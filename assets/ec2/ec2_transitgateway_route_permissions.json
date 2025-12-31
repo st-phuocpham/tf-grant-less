@@ -1,8 +1,14 @@
 {
-    "transitgateway_route": {
-        "create": ["CreateRoute"],
-        "read": ["SearchTransitGatewayRoutes"],
-        "update": ["ReplaceRoute"],
-        "delete": ["DeleteRoute"]
-    }
+  "transitgateway_route": {
+    "create": [
+      "CreateTransitGatewayRoute"
+    ],
+    "read": [
+      "SearchTransitGatewayRoutes"
+    ],
+    "update": [],
+    "delete": [
+      "DeleteTransitGatewayRoute"
+    ]
+  }
 }

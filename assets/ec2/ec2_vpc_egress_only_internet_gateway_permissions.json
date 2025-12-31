@@ -1,20 +1,14 @@
 {
   "vpc_egress_only_internet_gateway": {
     "create": [
-      "ec2:CreateEgressOnlyInternetGateway",
-      "ec2:CreateTags"
+      "CreateEgressOnlyInternetGateway"
     ],
     "read": [
-      "ec2:DescribeEgressOnlyInternetGateways",
-      "ec2:DescribeTags"
+      "DescribeEgressOnlyInternetGateways"
     ],
-    "update": [
-      "ec2:CreateTags",
-      "ec2:DeleteTags",
-      "ec2:DescribeTags"
-    ],
+    "update": [],
     "delete": [
-      "ec2:DeleteEgressOnlyInternetGateway"
+      "DeleteEgressOnlyInternetGateway"
     ]
   }
 }

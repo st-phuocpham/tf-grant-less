@@ -1,8 +1,8 @@
 {
-    "outposts_local_gateway_virtual_interface_data_source": {
-        "create": [],
-        "read": ["DescribeLocalGatewayVirtualInterfaces"],
-        "update": [],
-        "delete": []
-    }
+  "outposts_local_gateway_virtual_interface_data_source": {
+    "create": [],
+    "read": ["DescribeLocalGatewayVirtualInterfaces"],
+    "update": [],
+    "delete": []
+  }
 }

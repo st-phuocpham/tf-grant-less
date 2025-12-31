@@ -1,8 +1,8 @@
 {
-    "transitgateway_data_source": {
-        "create": [],
-        "read": ["DescribeTransitGateways"],
-        "update": [],
-        "delete": []
-    }
+  "transitgateway_data_source": {
+    "create": [],
+    "read": ["DescribeTransitGateways"],
+    "update": [],
+    "delete": []
+  }
 }

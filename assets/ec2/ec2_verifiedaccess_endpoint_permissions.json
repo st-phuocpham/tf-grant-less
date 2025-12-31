@@ -1,8 +1,18 @@
 {
-    "verifiedaccess_endpoint": {
-        "create": ["CreateVerifiedAccessEndpoint"],
-        "read": ["DescribeVerifiedAccessEndpoints"],
-        "update": ["ModifyVerifiedAccessEndpoint"],
-        "delete": ["DeleteVerifiedAccessEndpoint"]
-    }
+  "verifiedaccess_endpoint": {
+    "create": [
+      "CreateVerifiedAccessEndpoint"
+    ],
+    "read": [
+      "DescribeVerifiedAccessEndpoints",
+      "GetVerifiedAccessEndpointPolicy"
+    ],
+    "update": [
+      "ModifyVerifiedAccessEndpoint",
+      "ModifyVerifiedAccessEndpointPolicy"
+    ],
+    "delete": [
+      "DeleteVerifiedAccessEndpoint"
+    ]
+  }
 }

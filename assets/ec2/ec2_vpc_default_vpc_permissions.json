@@ -1,22 +1,15 @@
 {
   "vpc_default_vpc": {
     "create": [
-      "ec2:CreateDefaultVpc",
-      "ec2:CreateTags"
+      "CreateDefaultVpc"
     ],
     "read": [
-      "ec2:DescribeVpcs",
-      "ec2:DescribeTags",
-      "ec2:DescribeVpcAttribute"
+      "DescribeVpcs",
+      "DescribeVpcAttribute"
     ],
     "update": [
-      "ec2:ModifyVpcAttribute",
-      "ec2:CreateTags",
-      "ec2:DeleteTags",
-      "ec2:DescribeTags"
+      "ModifyVpcAttribute"
     ],
-    "delete": [
-      "ec2:DeleteVpc"
-    ]
+    "delete": []
   }
 }

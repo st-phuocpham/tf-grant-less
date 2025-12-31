@@ -1,8 +1,16 @@
 {
-    "vpc_dhcp_options": {
-        "create": ["CreateDhcpOptions"],
-        "read": ["DescribeDhcpOptions"],
-        "update": [],
-        "delete": ["DeleteDhcpOptions"]
-    }
+  "vpc_dhcp_options": {
+    "create": [
+      "CreateDhcpOptions"
+    ],
+    "read": [
+      "DescribeDhcpOptions"
+    ],
+    "update": [
+      "AssociateDhcpOptions"
+    ],
+    "delete": [
+      "DeleteDhcpOptions"
+    ]
+  }
 }

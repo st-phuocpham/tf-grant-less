@@ -1,17 +1,16 @@
 {
   "vpc_encryption_control": {
     "create": [
-      "ec2:ModifyVpcAttribute"
+      "CreateVpcEncryptionControl"
     ],
     "read": [
-      "ec2:DescribeVpcAttribute",
-      "ec2:DescribeVpcs"
+      "DescribeVpcEncryptionControls"
     ],
     "update": [
-      "ec2:ModifyVpcAttribute"
+      "ModifyVpcEncryptionControl"
     ],
     "delete": [
-      "ec2:ModifyVpcAttribute"
+      "DeleteVpcEncryptionControl"
     ]
   }
 }

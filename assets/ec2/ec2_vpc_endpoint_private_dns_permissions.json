@@ -1,0 +1,16 @@
+{
+  "vpc_endpoint_private_dns": {
+    "create": [
+      "ModifyVpcEndpoint"
+    ],
+    "read": [
+      "DescribeVpcEndpoints"
+    ],
+    "update": [
+      "ModifyVpcEndpoint"
+    ],
+    "delete": [
+      "ModifyVpcEndpoint"
+    ]
+  }
+}

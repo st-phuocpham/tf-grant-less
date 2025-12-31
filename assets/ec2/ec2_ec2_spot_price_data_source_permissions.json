@@ -1,8 +1,8 @@
 {
-    "ec2_spot_price_data_source": {
-        "create": [],
-        "read": ["DescribeSpotPriceHistory"],
-        "update": [],
-        "delete": []
-    }
+  "ec2_spot_price_data_source": {
+    "create": [],
+    "read": ["DescribeSpotPriceHistory"],
+    "update": [],
+    "delete": []
+  }
 }

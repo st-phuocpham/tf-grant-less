@@ -1,8 +1,8 @@
 {
-    "transitgateway_connect": {
-        "create": ["CreateTransitGatewayConnect"],
-        "read": ["DescribeTransitGatewayConnects"],
-        "update": [],
-        "delete": ["DeleteTransitGatewayConnect"]
-    }
+  "transitgateway_connect": {
+    "create": ["CreateTransitGatewayConnect"],
+    "read": ["DescribeTransitGatewayConnects"],
+    "update": [],
+    "delete": ["DeleteTransitGatewayConnect"]
+  }
 }

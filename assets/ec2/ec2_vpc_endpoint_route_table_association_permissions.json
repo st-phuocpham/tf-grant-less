@@ -1,0 +1,14 @@
+{
+  "vpc_endpoint_route_table_association": {
+    "create": [
+      "ModifyVpcEndpoint"
+    ],
+    "read": [
+      "DescribeVpcEndpoints"
+    ],
+    "update": [],
+    "delete": [
+      "ModifyVpcEndpoint"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
-    "transitgateway_dx_gateway_attachment_data_source": {
-        "create": [],
-        "read": ["DescribeTransitGatewayDirectConnectGatewayAttachments"],
-        "update": [],
-        "delete": []
-    }
+  "transitgateway_dx_gateway_attachment_data_source": {
+    "create": [],
+    "read": ["DescribeTransitGatewayAttachments"],
+    "update": [],
+    "delete": []
+  }
 }

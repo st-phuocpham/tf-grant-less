@@ -1,8 +1,8 @@
 {
-    "outposts_local_gateway_route": {
-        "create": ["CreateLocalGatewayRoute"],
-        "read": ["SearchLocalGatewayRoutes"],
-        "update": [],
-        "delete": ["DeleteLocalGatewayRoute"]
-    }
+  "outposts_local_gateway_route": {
+    "create": ["CreateLocalGatewayRoute"],
+    "read": ["SearchLocalGatewayRoutes"],
+    "update": [],
+    "delete": ["DeleteLocalGatewayRoute"]
+  }
 }

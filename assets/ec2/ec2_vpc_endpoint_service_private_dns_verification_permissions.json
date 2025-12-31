@@ -1,0 +1,12 @@
+{
+  "vpc_endpoint_service_private_dns_verification": {
+    "create": [
+      "StartVpcEndpointServicePrivateDnsVerification"
+    ],
+    "read": [
+      "DescribeVpcEndpointServiceConfigurations"
+    ],
+    "update": [],
+    "delete": []
+  }
+}

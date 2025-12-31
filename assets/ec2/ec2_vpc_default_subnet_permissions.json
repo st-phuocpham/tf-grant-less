@@ -1,22 +1,14 @@
 {
   "vpc_default_subnet": {
     "create": [
-      "ec2:CreateDefaultSubnet",
-      "ec2:CreateTags"
+      "CreateDefaultSubnet"
     ],
     "read": [
-      "ec2:DescribeSubnets",
-      "ec2:DescribeTags",
-      "ec2:DescribeAvailabilityZones"
+      "DescribeSubnets"
     ],
     "update": [
-      "ec2:ModifySubnetAttribute",
-      "ec2:CreateTags",
-      "ec2:DeleteTags",
-      "ec2:DescribeTags"
+      "ModifySubnetAttribute"
     ],
-    "delete": [
-      "ec2:DeleteSubnet"
-    ]
+    "delete": []
   }
 }

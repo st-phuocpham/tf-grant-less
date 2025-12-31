@@ -1,8 +1,8 @@
 {
     "ec2_instance": {
-        "create": ["RunInstances", "ModifyInstanceAttribute"],
-        "read": ["DescribeInstances", "DescribeInstanceAttribute"],
-        "update": ["ModifyInstanceAttribute", "StartInstances", "StopInstances"],
-        "delete": ["TerminateInstances"]
+        "create": ["RunInstances", "AssociateIamInstanceProfile"],
+        "read": ["DescribeInstances", "DescribeIamInstanceProfileAssociations", "DescribeInstanceTypes"],
+        "update": ["ModifyInstanceAttribute", "ModifyNetworkInterfaceAttribute", "AssignIpv6Addresses", "UnassignIpv6Addresses", "AssignPrivateIpAddresses", "UnassignPrivateIpAddresses", "ModifyInstanceMaintenanceOptions", "MonitorInstances", "UnmonitorInstances", "ModifyInstanceCreditSpecification", "ReplaceIamInstanceProfileAssociation"],
+        "delete": ["StopInstances", "TerminateInstances"]
     }
 }

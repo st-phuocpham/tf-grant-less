@@ -1,22 +1,16 @@
 {
   "vpc_block_public_access_exclusion": {
     "create": [
-      "ec2:CreateVpcBlockPublicAccessExclusion",
-      "ec2:CreateTags"
+      "CreateVpcBlockPublicAccessExclusion"
     ],
     "read": [
-      "ec2:DescribeVpcBlockPublicAccessExclusions",
-      "ec2:DescribeTags"
+      "DescribeVpcBlockPublicAccessExclusions"
     ],
     "update": [
-      "ec2:ModifyVpcBlockPublicAccessExclusion",
-      "ec2:CreateTags",
-      "ec2:DeleteTags",
-      "ec2:DescribeTags"
+      "ModifyVpcBlockPublicAccessExclusion"
     ],
     "delete": [
-      "ec2:DeleteVpcBlockPublicAccessExclusion",
-      "ec2:DescribeVpcBlockPublicAccessExclusions"
+      "DeleteVpcBlockPublicAccessExclusion"
     ]
   }
 }

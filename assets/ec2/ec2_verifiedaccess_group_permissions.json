@@ -1,8 +1,18 @@
 {
-    "verifiedaccess_group": {
-        "create": ["CreateVerifiedAccessGroup"],
-        "read": ["DescribeVerifiedAccessGroups"],
-        "update": ["ModifyVerifiedAccessGroup"],
-        "delete": ["DeleteVerifiedAccessGroup"]
-    }
+  "verifiedaccess_group": {
+    "create": [
+      "CreateVerifiedAccessGroup"
+    ],
+    "read": [
+      "DescribeVerifiedAccessGroups",
+      "GetVerifiedAccessGroupPolicy"
+    ],
+    "update": [
+      "ModifyVerifiedAccessGroup",
+      "ModifyVerifiedAccessGroupPolicy"
+    ],
+    "delete": [
+      "DeleteVerifiedAccessGroup"
+    ]
+  }
 }

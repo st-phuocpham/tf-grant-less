@@ -1,8 +1,16 @@
 {
-    "verifiedaccess_trust_provider": {
-        "create": ["CreateVerifiedAccessTrustProvider"],
-        "read": ["DescribeVerifiedAccessTrustProviders"],
-        "update": ["ModifyVerifiedAccessTrustProvider"],
-        "delete": ["DeleteVerifiedAccessTrustProvider"]
-    }
+  "verifiedaccess_trust_provider": {
+    "create": [
+      "CreateVerifiedAccessTrustProvider"
+    ],
+    "read": [
+      "DescribeVerifiedAccessTrustProviders"
+    ],
+    "update": [
+      "ModifyVerifiedAccessTrustProvider"
+    ],
+    "delete": [
+      "DeleteVerifiedAccessTrustProvider"
+    ]
+  }
 }

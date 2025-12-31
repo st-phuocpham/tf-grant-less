@@ -1,0 +1,8 @@
+{
+    "transitgateway_": {
+        "create": ["CreateTransitGateway", "ModifyTransitGateway"],
+        "read": ["DescribeTransitGateways"],
+        "update": ["ModifyTransitGateway"],
+        "delete": ["DeleteTransitGateway"]
+    }
+}

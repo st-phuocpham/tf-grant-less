@@ -3,6 +3,6 @@
         "create": ["EnableImageBlockPublicAccess"],
         "read": ["GetImageBlockPublicAccessState"],
         "update": ["EnableImageBlockPublicAccess", "DisableImageBlockPublicAccess"],
-        "delete": []
+        "delete": ["DisableImageBlockPublicAccess"]
     }
 }

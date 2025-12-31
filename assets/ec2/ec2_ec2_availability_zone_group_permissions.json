@@ -3,6 +3,6 @@
         "create": ["ModifyAvailabilityZoneGroup"],
         "read": ["DescribeAvailabilityZones"],
         "update": ["ModifyAvailabilityZoneGroup"],
-        "delete": []
+        "delete": ["ModifyAvailabilityZoneGroup"]
     }
 }

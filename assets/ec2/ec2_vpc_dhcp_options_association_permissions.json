@@ -1,17 +1,14 @@
 {
   "vpc_dhcp_options_association": {
     "create": [
-      "ec2:AssociateDhcpOptions"
+      "AssociateDhcpOptions"
     ],
     "read": [
-      "ec2:DescribeVpcs",
-      "ec2:DescribeDhcpOptions"
+      "DescribeVpcs"
     ],
-    "update": [
-      "ec2:AssociateDhcpOptions"
-    ],
+    "update": [],
     "delete": [
-      "ec2:AssociateDhcpOptions"
+      "AssociateDhcpOptions"
     ]
   }
 }

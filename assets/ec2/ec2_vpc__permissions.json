@@ -1,0 +1,23 @@
+{
+  "vpc_": {
+    "create": [
+      "CreateVpc"
+    ],
+    "read": [
+      "DescribeVpcs",
+      "DescribeVpcAttribute",
+      "DescribeNetworkAcls",
+      "DescribeRouteTables",
+      "DescribeSecurityGroups"
+    ],
+    "update": [
+      "ModifyVpcAttribute",
+      "AssociateVpcCidrBlock",
+      "DisassociateVpcCidrBlock",
+      "ModifyVpcTenancy"
+    ],
+    "delete": [
+      "DeleteVpc"
+    ]
+  }
+}

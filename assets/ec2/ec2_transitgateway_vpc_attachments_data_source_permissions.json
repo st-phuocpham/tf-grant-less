@@ -1,8 +1,10 @@
 {
-    "transitgateway_vpc_attachments_data_source": {
-        "create": [],
-        "read": ["DescribeTransitGatewayVpcAttachments"],
-        "update": [],
-        "delete": []
-    }
+  "transitgateway_vpc_attachments_data_source": {
+    "create": [],
+    "read": [
+      "DescribeTransitGatewayVpcAttachments"
+    ],
+    "update": [],
+    "delete": []
+  }
 }

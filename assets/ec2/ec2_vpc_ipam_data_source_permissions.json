@@ -1,0 +1,10 @@
+{
+    "vpc_ipam_data_source": {
+        "create": [],
+        "read": [
+            "DescribeIpams"
+        ],
+        "update": [],
+        "delete": []
+    }
+}

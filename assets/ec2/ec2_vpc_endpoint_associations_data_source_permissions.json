@@ -1,0 +1,10 @@
+{
+  "vpc_endpoint_associations_data_source": {
+    "create": [],
+    "read": [
+      "DescribeVpcEndpointServiceConfigurations"
+    ],
+    "update": [],
+    "delete": []
+  }
+}

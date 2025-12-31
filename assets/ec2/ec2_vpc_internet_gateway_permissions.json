@@ -1,8 +1,19 @@
 {
     "vpc_internet_gateway": {
-        "create": ["CreateInternetGateway"],
-        "read": ["DescribeInternetGateways"],
-        "update": [],
-        "delete": ["DeleteInternetGateway"]
+        "create": [
+            "CreateInternetGateway",
+            "AttachInternetGateway"
+        ],
+        "read": [
+            "DescribeInternetGateways"
+        ],
+        "update": [
+            "AttachInternetGateway",
+            "DetachInternetGateway"
+        ],
+        "delete": [
+            "DetachInternetGateway",
+            "DeleteInternetGateway"
+        ]
     }
 }

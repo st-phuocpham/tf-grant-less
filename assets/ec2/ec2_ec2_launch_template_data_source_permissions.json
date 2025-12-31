@@ -1,8 +1,8 @@
 {
-    "ec2_launch_template_data_source": {
-        "create": [],
-        "read": ["DescribeLaunchTemplates", "DescribeLaunchTemplateVersions"],
-        "update": [],
-        "delete": []
-    }
+  "ec2_launch_template_data_source": {
+    "create": [],
+    "read": ["DescribeLaunchTemplates"],
+    "update": [],
+    "delete": []
+  }
 }

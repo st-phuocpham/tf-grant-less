@@ -1,8 +1,8 @@
 {
-    "transitgateway_connect_peer": {
-        "create": ["CreateTransitGatewayConnectPeer"],
-        "read": ["DescribeTransitGatewayConnectPeers"],
-        "update": [],
-        "delete": ["DeleteTransitGatewayConnectPeer"]
-    }
+  "transitgateway_connect_peer": {
+    "create": ["CreateTransitGatewayConnectPeer"],
+    "read": ["DescribeTransitGatewayConnectPeers"],
+    "update": [],
+    "delete": ["DeleteTransitGatewayConnectPeer"]
+  }
 }

@@ -1,8 +1,16 @@
 {
-    "verifiedaccess_instance": {
-        "create": ["CreateVerifiedAccessInstance"],
-        "read": ["DescribeVerifiedAccessInstances"],
-        "update": ["ModifyVerifiedAccessInstance"],
-        "delete": ["DeleteVerifiedAccessInstance"]
-    }
+  "verifiedaccess_instance": {
+    "create": [
+      "CreateVerifiedAccessInstance"
+    ],
+    "read": [
+      "DescribeVerifiedAccessInstances"
+    ],
+    "update": [
+      "ModifyVerifiedAccessInstance"
+    ],
+    "delete": [
+      "DeleteVerifiedAccessInstance"
+    ]
+  }
 }

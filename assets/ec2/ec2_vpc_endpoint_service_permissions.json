@@ -1,8 +1,18 @@
 {
-    "vpc_endpoint_service": {
-        "create": ["CreateVpcEndpointServiceConfiguration"],
-        "read": ["DescribeVpcEndpointServiceConfigurations"],
-        "update": ["ModifyVpcEndpointServiceConfiguration"],
-        "delete": ["DeleteVpcEndpointServiceConfigurations"]
-    }
+  "vpc_endpoint_service": {
+    "create": [
+      "CreateVpcEndpointServiceConfiguration"
+    ],
+    "read": [
+      "DescribeVpcEndpointServiceConfigurations",
+      "DescribeVpcEndpointServicePermissions"
+    ],
+    "update": [
+      "ModifyVpcEndpointServiceConfiguration",
+      "ModifyVpcEndpointServicePermissions"
+    ],
+    "delete": [
+      "DeleteVpcEndpointServiceConfigurations"
+    ]
+  }
 }

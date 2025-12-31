@@ -1,7 +1,7 @@
 {
     "ec2_eip": {
-        "create": ["AllocateAddress"],
-        "read": ["DescribeAddresses"],
+        "create": ["AllocateAddress", "AssociateAddress"],
+        "read": ["DescribeAddresses", "DescribeAddressesAttribute"],
         "update": ["AssociateAddress", "DisassociateAddress"],
         "delete": ["ReleaseAddress"]
     }

@@ -1,7 +1,7 @@
 {
     "ebs_snapshot_create_volume_permission": {
         "create": ["ModifySnapshotAttribute"],
-        "read": ["DescribeSnapshotAttribute"],
+        "read": ["DescribeSnapshotAttribute", "DescribeSnapshots"],
         "update": [],
         "delete": ["ModifySnapshotAttribute"]
     }

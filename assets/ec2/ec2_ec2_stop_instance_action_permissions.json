@@ -1,8 +1,8 @@
 {
-    "ec2_stop_instance_action": {
-        "create": ["ModifyInstanceAttribute"],
-        "read": ["DescribeInstanceAttribute"],
-        "update": ["ModifyInstanceAttribute"],
-        "delete": []
-    }
+  "ec2_stop_instance_action": {
+    "create": [],
+    "read": [],
+    "update": ["StopInstances"],
+    "delete": []
+  }
 }

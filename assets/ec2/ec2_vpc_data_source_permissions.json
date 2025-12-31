@@ -1,8 +1,12 @@
 {
-    "vpc_data_source": {
-        "create": [],
-        "read": ["DescribeVpcs"],
-        "update": [],
-        "delete": []
-    }
+  "vpc_data_source": {
+    "create": [],
+    "read": [
+      "DescribeVpcs",
+      "DescribeVpcAttribute",
+      "DescribeRouteTables"
+    ],
+    "update": [],
+    "delete": []
+  }
 }

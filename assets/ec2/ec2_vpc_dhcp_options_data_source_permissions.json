@@ -2,8 +2,7 @@
   "vpc_dhcp_options_data_source": {
     "create": [],
     "read": [
-      "ec2:DescribeDhcpOptions",
-      "ec2:DescribeTags"
+      "DescribeDhcpOptions"
     ],
     "update": [],
     "delete": []

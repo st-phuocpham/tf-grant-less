@@ -1,8 +1,8 @@
 {
-    "ec2_key_pair": {
-        "create": ["ImportKeyPair", "CreateKeyPair"],
-        "read": ["DescribeKeyPairs"],
-        "update": [],
-        "delete": ["DeleteKeyPair"]
-    }
+  "ec2_key_pair": {
+    "create": ["ImportKeyPair"],
+    "read": ["DescribeKeyPairs"],
+    "update": [],
+    "delete": ["DeleteKeyPair"]
+  }
 }

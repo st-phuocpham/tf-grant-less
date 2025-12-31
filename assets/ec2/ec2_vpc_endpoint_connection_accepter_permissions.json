@@ -1,0 +1,14 @@
+{
+  "vpc_endpoint_connection_accepter": {
+    "create": [
+      "AcceptVpcEndpointConnections"
+    ],
+    "read": [
+      "DescribeVpcEndpointConnections"
+    ],
+    "update": [],
+    "delete": [
+      "RejectVpcEndpointConnections"
+    ]
+  }
+}

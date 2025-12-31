@@ -1,0 +1,17 @@
+{
+  "vpc_endpoint_security_group_association": {
+    "create": [
+      "ModifyVpcEndpoint"
+    ],
+    "read": [
+      "DescribeVpcEndpoints",
+      "DescribeSecurityGroups"
+    ],
+    "update": [
+      "ModifyVpcEndpoint"
+    ],
+    "delete": [
+      "ModifyVpcEndpoint"
+    ]
+  }
+}

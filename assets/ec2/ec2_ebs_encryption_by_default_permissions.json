@@ -1,8 +1,8 @@
 {
     "ebs_encryption_by_default": {
-        "create": ["EnableEbsEncryptionByDefault", "DisableEbsEncryptionByDefault", "GetEbsEncryptionByDefault"],
+        "create": ["EnableEbsEncryptionByDefault", "DisableEbsEncryptionByDefault"],
         "read": ["GetEbsEncryptionByDefault"],
-        "update": ["EnableEbsEncryptionByDefault", "DisableEbsEncryptionByDefault", "GetEbsEncryptionByDefault"],
+        "update": ["EnableEbsEncryptionByDefault", "DisableEbsEncryptionByDefault"],
         "delete": ["DisableEbsEncryptionByDefault"]
     }
 }

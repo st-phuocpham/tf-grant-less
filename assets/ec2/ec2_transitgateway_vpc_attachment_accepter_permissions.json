@@ -1,8 +1,17 @@
 {
-    "transitgateway_vpc_attachment_accepter": {
-        "create": ["AcceptTransitGatewayVpcAttachment"],
-        "read": ["DescribeTransitGatewayVpcAttachments"],
-        "update": [],
-        "delete": ["RejectTransitGatewayVpcAttachment"]
-    }
+  "transitgateway_vpc_attachment_accepter": {
+    "create": [
+      "AcceptTransitGatewayVpcAttachment"
+    ],
+    "read": [
+      "DescribeTransitGateways",
+      "DescribeTransitGatewayVpcAttachments",
+      "GetTransitGatewayRouteTableAssociations",
+      "GetTransitGatewayRouteTablePropagations"
+    ],
+    "update": [],
+    "delete": [
+      "DeleteTransitGatewayVpcAttachment"
+    ]
+  }
 }
