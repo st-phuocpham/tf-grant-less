@@ -1,0 +1,8 @@
+{
+    "vpnsite_gateway_data_source": {
+        "create": [],
+        "read": ["DescribeVpnGateways"],
+        "update": [],
+        "delete": []
+    }
+}

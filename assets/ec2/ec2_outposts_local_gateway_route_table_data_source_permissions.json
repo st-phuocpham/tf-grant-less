@@ -1,0 +1,8 @@
+{
+    "outposts_local_gateway_route_table_data_source": {
+        "create": [],
+        "read": ["DescribeLocalGatewayRouteTables"],
+        "update": [],
+        "delete": []
+    }
+}

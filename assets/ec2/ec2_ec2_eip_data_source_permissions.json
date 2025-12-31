@@ -1,0 +1,8 @@
+{
+    "ec2_eip_data_source": {
+        "create": [],
+        "read": ["DescribeAddresses"],
+        "update": [],
+        "delete": []
+    }
+}

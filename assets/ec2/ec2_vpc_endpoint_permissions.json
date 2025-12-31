@@ -1,0 +1,8 @@
+{
+    "vpc_endpoint": {
+        "create": ["CreateVpcEndpoint"],
+        "read": ["DescribeVpcEndpoints"],
+        "update": ["ModifyVpcEndpoint"],
+        "delete": ["DeleteVpcEndpoints"]
+    }
+}

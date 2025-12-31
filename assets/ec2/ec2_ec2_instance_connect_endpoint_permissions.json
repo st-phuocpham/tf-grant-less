@@ -1,0 +1,8 @@
+{
+    "ec2_instance_connect_endpoint": {
+        "create": ["CreateInstanceConnectEndpoint"],
+        "read": ["DescribeInstanceConnectEndpoints"],
+        "update": [],
+        "delete": ["DeleteInstanceConnectEndpoint"]
+    }
+}

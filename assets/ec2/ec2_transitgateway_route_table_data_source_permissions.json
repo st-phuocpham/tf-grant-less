@@ -1,0 +1,8 @@
+{
+    "transitgateway_route_table_data_source": {
+        "create": [],
+        "read": ["DescribeTransitGatewayRouteTables"],
+        "update": [],
+        "delete": []
+    }
+}

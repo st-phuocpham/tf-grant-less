@@ -1,0 +1,8 @@
+{
+    "ebs_snapshot_data_source": {
+        "create": [],
+        "read": ["DescribeSnapshots"],
+        "update": [],
+        "delete": []
+    }
+}

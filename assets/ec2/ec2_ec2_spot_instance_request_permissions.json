@@ -1,0 +1,8 @@
+{
+    "ec2_spot_instance_request": {
+        "create": ["RequestSpotInstances"],
+        "read": ["DescribeSpotInstanceRequests"],
+        "update": [],
+        "delete": ["CancelSpotInstanceRequests"]
+    }
+}

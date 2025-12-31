@@ -1,0 +1,8 @@
+{
+    "vpc_endpoint_service": {
+        "create": ["CreateVpcEndpointServiceConfiguration"],
+        "read": ["DescribeVpcEndpointServiceConfigurations"],
+        "update": ["ModifyVpcEndpointServiceConfiguration"],
+        "delete": ["DeleteVpcEndpointServiceConfigurations"]
+    }
+}

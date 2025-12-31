@@ -1,0 +1,8 @@
+{
+    "transitgateway_default_route_table_association": {
+        "create": ["AssociateTransitGatewayRouteTable"],
+        "read": ["GetTransitGatewayRouteTableAssociations"],
+        "update": [],
+        "delete": ["DisassociateTransitGatewayRouteTable"]
+    }
+}

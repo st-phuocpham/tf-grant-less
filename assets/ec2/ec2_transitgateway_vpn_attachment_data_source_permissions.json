@@ -1,0 +1,8 @@
+{
+    "transitgateway_vpn_attachment_data_source": {
+        "create": [],
+        "read": ["DescribeTransitGatewayVpnAttachments"],
+        "update": [],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ec2_allowed_images_settings": {
+        "create": ["EnableAllowedImagesSettings", "ReplaceImageCriteriaInAllowedImagesSettings"],
+        "read": ["GetAllowedImagesSettings"],
+        "update": ["EnableAllowedImagesSettings", "ReplaceImageCriteriaInAllowedImagesSettings"],
+        "delete": ["ReplaceImageCriteriaInAllowedImagesSettings", "DisableAllowedImagesSettings"]
+    }
+}

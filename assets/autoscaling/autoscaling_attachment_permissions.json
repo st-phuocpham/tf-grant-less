@@ -1,0 +1,8 @@
+{
+    "attachment": {
+        "create": ["AttachLoadBalancers", "AttachLoadBalancerTargetGroups", "DescribeAutoScalingGroups"],
+        "read": ["DescribeAutoScalingGroups"], 
+        "update": [],
+        "delete": ["DetachLoadBalancers", "DetachLoadBalancerTargetGroups"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ebs_snapshot_import": {
+        "create": ["ImportSnapshot", "ModifySnapshotTier"],
+        "read": ["DescribeSnapshots"],
+        "update": [],
+        "delete": ["DeleteSnapshot"]
+    }
+}

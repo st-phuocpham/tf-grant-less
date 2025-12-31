@@ -1,0 +1,8 @@
+{
+    "vpc_route_tables_data_source": {
+        "create": [],
+        "read": ["DescribeRouteTables"],
+        "update": [],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "vpc_peering_connection": {
+        "create": ["CreateVpcPeeringConnection"],
+        "read": ["DescribeVpcPeeringConnections"],
+        "update": ["ModifyVpcPeeringConnectionOptions"],
+        "delete": ["DeleteVpcPeeringConnection"]
+    }
+}

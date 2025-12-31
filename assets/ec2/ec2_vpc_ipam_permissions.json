@@ -1,0 +1,8 @@
+{
+    "vpc_ipam": {
+        "create": ["CreateIpam"],
+        "read": ["DescribeIpams"],
+        "update": ["ModifyIpam"],
+        "delete": ["DeleteIpam"]
+    }
+}

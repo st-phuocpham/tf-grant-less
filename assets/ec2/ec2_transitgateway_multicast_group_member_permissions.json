@@ -1,0 +1,8 @@
+{
+    "transitgateway_multicast_group_member": {
+        "create": ["RegisterTransitGatewayMulticastGroupMembers"],
+        "read": ["SearchTransitGatewayMulticastGroups"],
+        "update": [],
+        "delete": ["DeregisterTransitGatewayMulticastGroupMembers"]
+    }
+}

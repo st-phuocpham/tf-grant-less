@@ -1,0 +1,47 @@
+{
+    "group": {
+        "create": [
+            "CreateAutoScalingGroup",
+            "PutLifecycleHook", 
+            "UpdateAutoScalingGroup",
+            "SuspendProcesses",
+            "EnableMetricsCollection",
+            "PutWarmPool",
+            "DescribeAutoScalingGroups",
+            "DescribeInstanceHealth",
+            "DescribeTargetHealth"
+        ],
+        "read": [
+            "DescribeAutoScalingGroups",
+            "DescribeWarmPool"
+        ], 
+        "update": [
+            "UpdateAutoScalingGroup",
+            "DetachTrafficSources",
+            "AttachTrafficSources",
+            "DetachLoadBalancers", 
+            "AttachLoadBalancers",
+            "DetachLoadBalancerTargetGroups",
+            "AttachLoadBalancerTargetGroups",
+            "DisableMetricsCollection",
+            "EnableMetricsCollection",
+            "ResumeProcesses",
+            "SuspendProcesses",
+            "PutWarmPool",
+            "DeleteWarmPool",
+            "DescribeAutoScalingGroups",
+            "DescribeWarmPool",
+            "DescribeInstanceHealth", 
+            "DescribeTargetHealth",
+            "StartInstanceRefresh",
+            "CancelInstanceRefresh"
+        ],
+        "delete": [
+            "DescribeAutoScalingGroups",
+            "DeleteWarmPool",
+            "UpdateAutoScalingGroup", 
+            "SetInstanceProtection",
+            "DeleteAutoScalingGroup"
+        ]
+    }
+}

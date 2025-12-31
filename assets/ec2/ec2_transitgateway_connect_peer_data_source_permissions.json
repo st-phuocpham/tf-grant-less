@@ -1,0 +1,8 @@
+{
+    "transitgateway_connect_peer_data_source": {
+        "create": [],
+        "read": ["DescribeTransitGatewayConnectPeers"],
+        "update": [],
+        "delete": []
+    }
+}

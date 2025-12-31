@@ -1,0 +1,8 @@
+{
+    "vpc_endpoint_data_source": {
+        "create": [],
+        "read": ["DescribeVpcEndpoints"],
+        "update": [],
+        "delete": []
+    }
+}

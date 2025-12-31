@@ -1,0 +1,8 @@
+{
+    "vpc_dhcp_options": {
+        "create": ["CreateDhcpOptions"],
+        "read": ["DescribeDhcpOptions"],
+        "update": [],
+        "delete": ["DeleteDhcpOptions"]
+    }
+}

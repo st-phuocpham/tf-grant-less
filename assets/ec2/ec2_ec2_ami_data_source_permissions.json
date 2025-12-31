@@ -1,0 +1,8 @@
+{
+    "ec2_ami_data_source": {
+        "create": [],
+        "read": ["DescribeImages"],
+        "update": [],
+        "delete": []
+    }
+}

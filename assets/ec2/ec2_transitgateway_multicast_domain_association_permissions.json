@@ -1,0 +1,8 @@
+{
+    "transitgateway_multicast_domain_association": {
+        "create": ["AssociateTransitGatewayMulticastDomain"],
+        "read": ["GetTransitGatewayMulticastDomainAssociations"],
+        "update": [],
+        "delete": ["DisassociateTransitGatewayMulticastDomain"]
+    }
+}

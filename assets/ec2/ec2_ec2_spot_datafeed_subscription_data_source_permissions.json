@@ -1,0 +1,8 @@
+{
+    "ec2_spot_datafeed_subscription_data_source": {
+        "create": [],
+        "read": ["DescribeSpotDatafeedSubscription"],
+        "update": [],
+        "delete": []
+    }
+}

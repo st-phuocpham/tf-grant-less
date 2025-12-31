@@ -1,0 +1,4 @@
+{
+    "ec2": "/assets/ec2/resource_master.json",
+    "autoscaling": "/assets/autoscaling/resource_master.json"
+}

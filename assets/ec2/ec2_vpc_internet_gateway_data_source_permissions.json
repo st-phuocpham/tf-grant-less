@@ -1,0 +1,8 @@
+{
+    "vpc_internet_gateway_data_source": {
+        "create": [],
+        "read": ["DescribeInternetGateways"],
+        "update": [],
+        "delete": []
+    }
+}

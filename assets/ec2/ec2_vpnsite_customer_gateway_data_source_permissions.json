@@ -1,0 +1,8 @@
+{
+    "vpnsite_customer_gateway_data_source": {
+        "create": [],
+        "read": ["DescribeCustomerGateways"],
+        "update": [],
+        "delete": []
+    }
+}

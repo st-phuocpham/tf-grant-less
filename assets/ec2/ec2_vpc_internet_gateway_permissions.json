@@ -1,0 +1,8 @@
+{
+    "vpc_internet_gateway": {
+        "create": ["CreateInternetGateway"],
+        "read": ["DescribeInternetGateways"],
+        "update": [],
+        "delete": ["DeleteInternetGateway"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ec2_capacity_block_reservation": {
+        "create": ["PurchaseCapacityBlock"],
+        "read": ["DescribeCapacityReservations"],
+        "update": [],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ec2_availability_zone_data_source": {
+        "create": [],
+        "read": ["DescribeAvailabilityZones"],
+        "update": [],
+        "delete": []
+    }
+}

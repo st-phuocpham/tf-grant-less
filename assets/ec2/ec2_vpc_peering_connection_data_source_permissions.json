@@ -1,0 +1,8 @@
+{
+    "vpc_peering_connection_data_source": {
+        "create": [],
+        "read": ["DescribeVpcPeeringConnections"],
+        "update": [],
+        "delete": []
+    }
+}

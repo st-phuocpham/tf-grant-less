@@ -1,0 +1,8 @@
+{
+    "transitgateway_route": {
+        "create": ["CreateRoute"],
+        "read": ["SearchTransitGatewayRoutes"],
+        "update": ["ReplaceRoute"],
+        "delete": ["DeleteRoute"]
+    }
+}

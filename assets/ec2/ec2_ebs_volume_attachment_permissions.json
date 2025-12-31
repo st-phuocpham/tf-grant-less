@@ -1,0 +1,8 @@
+{
+    "ebs_volume_attachment": {
+        "create": ["AttachVolume"],
+        "read": ["DescribeVolumes"],
+        "update": [],
+        "delete": ["DetachVolume", "StopInstances"]
+    }
+}

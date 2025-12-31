@@ -1,0 +1,8 @@
+{
+    "ec2_capacity_block_offering_data_source": {
+        "create": [],
+        "read": ["DescribeCapacityBlockOfferings"],
+        "update": [],
+        "delete": []
+    }
+}

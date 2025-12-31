@@ -1,0 +1,8 @@
+{
+    "vpnsite_connection": {
+        "create": ["CreateVpnConnection"],
+        "read": ["DescribeVpnConnections"],
+        "update": ["ModifyVpnConnection"],
+        "delete": ["DeleteVpnConnection"]
+    }
+}

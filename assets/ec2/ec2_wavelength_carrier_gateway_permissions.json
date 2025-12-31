@@ -1,0 +1,8 @@
+{
+    "wavelength_carrier_gateway": {
+        "create": ["CreateCarrierGateway"],
+        "read": ["DescribeCarrierGateways"],
+        "update": [],
+        "delete": ["DeleteCarrierGateway"]
+    }
+}

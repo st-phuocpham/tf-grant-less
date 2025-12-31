@@ -1,0 +1,8 @@
+{
+    "vpc_security_group_rule": {
+        "create": ["AuthorizeSecurityGroupIngress", "AuthorizeSecurityGroupEgress"],
+        "read": ["DescribeSecurityGroupRules"],
+        "update": [],
+        "delete": ["RevokeSecurityGroupIngress", "RevokeSecurityGroupEgress"]
+    }
+}

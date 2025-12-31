@@ -1,0 +1,8 @@
+{
+    "verifiedaccess_endpoint": {
+        "create": ["CreateVerifiedAccessEndpoint"],
+        "read": ["DescribeVerifiedAccessEndpoints"],
+        "update": ["ModifyVerifiedAccessEndpoint"],
+        "delete": ["DeleteVerifiedAccessEndpoint"]
+    }
+}

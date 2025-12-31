@@ -1,0 +1,8 @@
+{
+    "transitgateway_policy_table_association": {
+        "create": ["AssociateTransitGatewayPolicyTable"],
+        "read": ["GetTransitGatewayPolicyTableAssociations"],
+        "update": [],
+        "delete": ["DisassociateTransitGatewayPolicyTable"]
+    }
+}

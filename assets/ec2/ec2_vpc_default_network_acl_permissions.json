@@ -1,0 +1,8 @@
+{
+    "vpc_default_network_acl": {
+        "create": [],
+        "read": ["DescribeNetworkAcls"],
+        "update": ["CreateNetworkAclEntry", "DeleteNetworkAclEntry"],
+        "delete": []
+    }
+}

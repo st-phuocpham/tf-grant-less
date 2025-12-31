@@ -1,0 +1,8 @@
+{
+    "schedule": {
+        "create": ["PutScheduledUpdateGroupAction", "DescribeScheduledActions"],
+        "read": ["DescribeScheduledActions"], 
+        "update": ["PutScheduledUpdateGroupAction", "DescribeScheduledActions"],
+        "delete": ["DeleteScheduledAction"]
+    }
+}

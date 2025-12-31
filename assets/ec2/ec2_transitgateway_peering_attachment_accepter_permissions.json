@@ -1,0 +1,8 @@
+{
+    "transitgateway_peering_attachment_accepter": {
+        "create": ["AcceptTransitGatewayPeeringAttachment"],
+        "read": ["DescribeTransitGatewayPeeringAttachments"],
+        "update": [],
+        "delete": ["RejectTransitGatewayPeeringAttachment"]
+    }
+}

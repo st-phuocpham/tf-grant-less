@@ -1,0 +1,8 @@
+{
+    "vpc_network_insights_path": {
+        "create": ["CreateNetworkInsightsPath"],
+        "read": ["DescribeNetworkInsightsPaths"],
+        "update": [],
+        "delete": ["DeleteNetworkInsightsPath"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ec2_ami_launch_permission": {
+        "create": ["ModifyImageAttribute"],
+        "read": ["DescribeImageAttribute"],
+        "update": [],
+        "delete": ["ModifyImageAttribute"]
+    }
+}

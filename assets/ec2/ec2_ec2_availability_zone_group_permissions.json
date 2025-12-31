@@ -1,0 +1,8 @@
+{
+    "ec2_availability_zone_group": {
+        "create": ["ModifyAvailabilityZoneGroup"],
+        "read": ["DescribeAvailabilityZones"],
+        "update": ["ModifyAvailabilityZoneGroup"],
+        "delete": []
+    }
+}

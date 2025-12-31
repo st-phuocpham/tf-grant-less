@@ -1,0 +1,8 @@
+{
+    "lifecycle_hook": {
+        "create": ["PutLifecycleHook", "DescribeLifecycleHooks"],
+        "read": ["DescribeLifecycleHooks"], 
+        "update": ["PutLifecycleHook", "DescribeLifecycleHooks"],
+        "delete": ["DeleteLifecycleHook"]
+    }
+}

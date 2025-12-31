@@ -1,0 +1,8 @@
+{
+    "vpc_traffic_mirror_filter": {
+        "create": ["CreateTrafficMirrorFilter"],
+        "read": ["DescribeTrafficMirrorFilters"],
+        "update": [],
+        "delete": ["DeleteTrafficMirrorFilter"]
+    }
+}

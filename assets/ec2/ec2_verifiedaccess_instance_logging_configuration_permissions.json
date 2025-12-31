@@ -1,0 +1,8 @@
+{
+    "verifiedaccess_instance_logging_configuration": {
+        "create": ["ModifyVerifiedAccessInstanceLoggingConfiguration"],
+        "read": ["DescribeVerifiedAccessInstanceLoggingConfigurations"],
+        "update": ["ModifyVerifiedAccessInstanceLoggingConfiguration"],
+        "delete": ["ModifyVerifiedAccessInstanceLoggingConfiguration"]
+    }
+}

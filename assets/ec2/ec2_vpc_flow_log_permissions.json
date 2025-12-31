@@ -1,0 +1,8 @@
+{
+    "vpc_flow_log": {
+        "create": ["CreateFlowLogs"],
+        "read": ["DescribeFlowLogs"],
+        "update": [],
+        "delete": ["DeleteFlowLogs"]
+    }
+}

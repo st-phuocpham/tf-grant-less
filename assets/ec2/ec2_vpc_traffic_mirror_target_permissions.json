@@ -1,0 +1,8 @@
+{
+    "vpc_traffic_mirror_target": {
+        "create": ["CreateTrafficMirrorTarget"],
+        "read": ["DescribeTrafficMirrorTargets"],
+        "update": [],
+        "delete": ["DeleteTrafficMirrorTarget"]
+    }
+}

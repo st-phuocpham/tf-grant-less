@@ -1,0 +1,8 @@
+{
+    "ebs_snapshot": {
+        "create": ["CreateSnapshot", "ModifySnapshotTier"],
+        "read": ["DescribeSnapshots"],
+        "update": ["ModifySnapshotTier", "RestoreSnapshotTier"],
+        "delete": ["DeleteSnapshot"]
+    }
+}

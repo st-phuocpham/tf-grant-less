@@ -1,0 +1,8 @@
+{
+    "ec2_instance_types_data_source": {
+        "create": [],
+        "read": ["DescribeInstanceTypes"],
+        "update": [],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "transitgateway_vpc_attachment_accepter": {
+        "create": ["AcceptTransitGatewayVpcAttachment"],
+        "read": ["DescribeTransitGatewayVpcAttachments"],
+        "update": [],
+        "delete": ["RejectTransitGatewayVpcAttachment"]
+    }
+}

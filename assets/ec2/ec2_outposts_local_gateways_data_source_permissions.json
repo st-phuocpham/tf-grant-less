@@ -1,0 +1,8 @@
+{
+    "outposts_local_gateways_data_source": {
+        "create": [],
+        "read": ["DescribeLocalGateways"],
+        "update": [],
+        "delete": []
+    }
+}

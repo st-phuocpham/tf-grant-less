@@ -1,0 +1,8 @@
+{
+    "vpc_nat_gateway_data_source": {
+        "create": [],
+        "read": ["DescribeNatGateways"],
+        "update": [],
+        "delete": []
+    }
+}

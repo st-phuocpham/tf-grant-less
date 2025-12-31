@@ -1,0 +1,8 @@
+{
+    "ec2_default_credit_specification": {
+        "create": ["ModifyDefaultCreditSpecification"],
+        "read": ["DescribeDefaultCreditSpecifications"],
+        "update": ["ModifyDefaultCreditSpecification"],
+        "delete": []
+    }
+}

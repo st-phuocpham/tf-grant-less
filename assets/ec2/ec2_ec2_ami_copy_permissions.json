@@ -1,0 +1,8 @@
+{
+    "ec2_ami_copy": {
+        "create": ["CopyImage"],
+        "read": ["DescribeImages", "GetInstanceUefiData"],
+        "update": ["ModifyImageAttribute", "EnableImageDeprecation", "DisableImageDeprecation"],
+        "delete": ["DeregisterImage", "DeleteSnapshot"]
+    }
+}

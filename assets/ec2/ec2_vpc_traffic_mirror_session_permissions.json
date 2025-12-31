@@ -1,0 +1,8 @@
+{
+    "vpc_traffic_mirror_session": {
+        "create": ["CreateTrafficMirrorSession"],
+        "read": ["DescribeTrafficMirrorSessions"],
+        "update": ["ModifyTrafficMirrorSession"],
+        "delete": ["DeleteTrafficMirrorSession"]
+    }
+}

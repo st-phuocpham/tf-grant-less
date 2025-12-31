@@ -1,0 +1,8 @@
+{
+    "vpnclient_endpoint": {
+        "create": ["CreateClientVpnEndpoint"],
+        "read": ["DescribeClientVpnEndpoints"],
+        "update": ["ModifyClientVpnEndpoint"],
+        "delete": ["DeleteClientVpnEndpoint"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "ec2_capacity_reservation": {
+        "create": ["CreateCapacityReservation"],
+        "read": ["DescribeCapacityReservations"],
+        "update": ["ModifyCapacityReservation"],
+        "delete": ["CancelCapacityReservation"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "vpc_default_route_table": {
+        "create": [],
+        "read": ["DescribeRouteTables"],
+        "update": ["CreateRoute", "DeleteRoute", "ReplaceRoute"],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "vpc_security_group_data_source": {
+        "create": [],
+        "read": ["DescribeSecurityGroups"],
+        "update": [],
+        "delete": []
+    }
+}

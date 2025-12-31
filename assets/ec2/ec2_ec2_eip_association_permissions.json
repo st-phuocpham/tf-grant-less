@@ -1,0 +1,8 @@
+{
+    "ec2_eip_association": {
+        "create": ["AssociateAddress"],
+        "read": ["DescribeAddresses"],
+        "update": [],
+        "delete": ["DisassociateAddress"]
+    }
+}

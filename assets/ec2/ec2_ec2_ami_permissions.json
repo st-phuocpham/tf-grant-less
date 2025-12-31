@@ -1,0 +1,8 @@
+{
+    "ec2_ami": {
+        "create": ["RegisterImage"],
+        "read": ["DescribeImages", "GetInstanceUefiData"],
+        "update": ["ModifyImageAttribute", "EnableImageDeprecation", "DisableImageDeprecation"],
+        "delete": ["DeregisterImage", "DeleteSnapshot"]
+    }
+}

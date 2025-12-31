@@ -1,0 +1,8 @@
+{
+    "transitgateway_policy_table": {
+        "create": ["CreateTransitGatewayPolicyTable"],
+        "read": ["DescribeTransitGatewayPolicyTables"],
+        "update": [],
+        "delete": ["DeleteTransitGatewayPolicyTable"]
+    }
+}

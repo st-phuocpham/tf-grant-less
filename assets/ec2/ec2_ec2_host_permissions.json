@@ -1,0 +1,8 @@
+{
+    "ec2_host": {
+        "create": ["AllocateHosts"],
+        "read": ["DescribeHosts"],
+        "update": ["ModifyHosts"],
+        "delete": ["ReleaseHosts"]
+    }
+}

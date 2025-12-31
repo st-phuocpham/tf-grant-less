@@ -1,0 +1,8 @@
+{
+    "vpnsite_connection_data_source": {
+        "create": [],
+        "read": ["DescribeVpnConnections"],
+        "update": [],
+        "delete": []
+    }
+}

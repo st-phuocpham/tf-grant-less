@@ -1,0 +1,8 @@
+{
+    "ebs_default_kms_key": {
+        "create": ["ModifyEbsDefaultKmsKeyId", "GetEbsDefaultKmsKeyId"],
+        "read": ["GetEbsDefaultKmsKeyId"],
+        "update": [],
+        "delete": ["ResetEbsDefaultKmsKeyId"]
+    }
+}

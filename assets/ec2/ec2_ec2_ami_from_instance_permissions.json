@@ -1,0 +1,8 @@
+{
+    "ec2_ami_from_instance": {
+        "create": ["CreateImage"],
+        "read": ["DescribeImages", "GetInstanceUefiData"],
+        "update": ["ModifyImageAttribute", "EnableImageDeprecation", "DisableImageDeprecation"],
+        "delete": ["DeregisterImage", "DeleteSnapshot"]
+    }
+}

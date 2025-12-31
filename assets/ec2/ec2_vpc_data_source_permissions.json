@@ -1,0 +1,8 @@
+{
+    "vpc_data_source": {
+        "create": [],
+        "read": ["DescribeVpcs"],
+        "update": [],
+        "delete": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "transitgateway_peering_attachment": {
+        "create": ["CreateTransitGatewayPeeringAttachment"],
+        "read": ["DescribeTransitGatewayPeeringAttachments"],
+        "update": [],
+        "delete": ["DeleteTransitGatewayPeeringAttachment"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "verifiedaccess_instance_trust_provider_attachment": {
+        "create": ["AttachVerifiedAccessTrustProvider"],
+        "read": ["DescribeVerifiedAccessInstanceTrustProviderAttachments"],
+        "update": [],
+        "delete": ["DetachVerifiedAccessTrustProvider"]
+    }
+}

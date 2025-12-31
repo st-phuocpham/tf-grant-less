@@ -1,0 +1,8 @@
+{
+    "ec2_instance_state": {
+        "create": ["StartInstances", "StopInstances"],
+        "read": ["DescribeInstances"],
+        "update": ["StartInstances", "StopInstances"],
+        "delete": []
+    }
+}

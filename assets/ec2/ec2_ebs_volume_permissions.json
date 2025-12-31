@@ -1,0 +1,8 @@
+{
+    "ebs_volume": {
+        "create": ["CreateVolume"],
+        "read": ["DescribeVolumes"],
+        "update": ["ModifyVolume"],
+        "delete": ["CreateSnapshot", "DeleteVolume"]
+    }
+}

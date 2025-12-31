@@ -1,0 +1,8 @@
+{
+    "outposts_coip_pool_data_source": {
+        "create": [],
+        "read": ["DescribeCoipPools"],
+        "update": [],
+        "delete": []
+    }
+}

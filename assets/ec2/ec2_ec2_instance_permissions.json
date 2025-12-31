@@ -1,0 +1,8 @@
+{
+    "ec2_instance": {
+        "create": ["RunInstances", "ModifyInstanceAttribute"],
+        "read": ["DescribeInstances", "DescribeInstanceAttribute"],
+        "update": ["ModifyInstanceAttribute", "StartInstances", "StopInstances"],
+        "delete": ["TerminateInstances"]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "vpc_route_table_association": {
+        "create": ["AssociateRouteTable"],
+        "read": ["DescribeRouteTables"],
+        "update": ["ReplaceRouteTableAssociation"],
+        "delete": ["DisassociateRouteTable"]
+    }
+}

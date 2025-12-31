@@ -1,0 +1,8 @@
+{
+    "notification": {
+        "create": ["PutNotificationConfiguration"],
+        "read": ["DescribeNotificationConfigurations"], 
+        "update": ["DeleteNotificationConfiguration", "PutNotificationConfiguration"],
+        "delete": ["DeleteNotificationConfiguration"]
+    }
+}

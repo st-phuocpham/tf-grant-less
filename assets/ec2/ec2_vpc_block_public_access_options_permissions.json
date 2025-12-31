@@ -1,0 +1,16 @@
+{
+  "vpc_block_public_access_options": {
+    "create": [
+      "ec2:ModifyVpcBlockPublicAccessOptions"
+    ],
+    "read": [
+      "ec2:DescribeVpcBlockPublicAccessOptions"
+    ],
+    "update": [
+      "ec2:ModifyVpcBlockPublicAccessOptions"
+    ],
+    "delete": [
+      "ec2:ModifyVpcBlockPublicAccessOptions"
+    ]
+  }
+}

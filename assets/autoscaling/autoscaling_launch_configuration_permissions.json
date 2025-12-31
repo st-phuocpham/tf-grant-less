@@ -1,0 +1,8 @@
+{
+    "launch_configuration": {
+        "create": ["CreateLaunchConfiguration", "DescribeImages"],
+        "read": ["DescribeLaunchConfigurations", "DescribeImages"], 
+        "update": [],
+        "delete": ["DeleteLaunchConfiguration"]
+    }
+}

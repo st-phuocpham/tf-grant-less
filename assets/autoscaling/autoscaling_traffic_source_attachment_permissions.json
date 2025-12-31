@@ -1,0 +1,8 @@
+{
+    "traffic_source_attachment": {
+        "create": ["AttachTrafficSources", "DescribeTrafficSources"],
+        "read": ["DescribeTrafficSources"], 
+        "update": [],
+        "delete": ["DetachTrafficSources", "DescribeTrafficSources"]
+    }
+}
