@@ -1,0 +1,15 @@
+{
+    "resourceLambdaFunctionAssociation": {
+        "create": [
+            "connect:AssociateLambdaFunction",
+            "connect:ListLambdaFunctions"
+        ],
+        "delete": [
+            "connect:DisassociateLambdaFunction"
+        ],
+        "read": [
+            "connect:ListLambdaFunctions"
+        ],
+        "update": []
+    }
+}

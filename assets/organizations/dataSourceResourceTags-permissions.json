@@ -1,0 +1,10 @@
+{
+    "dataSourceResourceTags": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

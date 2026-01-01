@@ -1,0 +1,10 @@
+{
+    "dataSourceSinks": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:ListSinks"
+        ],
+        "update": []
+    }
+}

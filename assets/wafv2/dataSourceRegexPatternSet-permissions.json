@@ -1,0 +1,11 @@
+{
+    "dataSourceRegexPatternSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:GetRegexPatternSet",
+            "wafv2:ListRegexPatternSets"
+        ],
+        "update": []
+    }
+}

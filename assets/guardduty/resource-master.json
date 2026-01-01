@@ -1,0 +1,14 @@
+{
+    "dataSourceDetector": "/assets/guardduty/dataSourceDetector-permissions.json",
+    "resourceDetector": "/assets/guardduty/resourceDetector-permissions.json",
+    "resourceDetectorFeature": "/assets/guardduty/resourceDetectorFeature-permissions.json",
+    "resourceFilter": "/assets/guardduty/resourceFilter-permissions.json",
+    "resourceIPSet": "/assets/guardduty/resourceIPSet-permissions.json",
+    "resourceInviteAccepter": "/assets/guardduty/resourceInviteAccepter-permissions.json",
+    "resourceMember": "/assets/guardduty/resourceMember-permissions.json",
+    "resourceOrganizationAdminAccount": "/assets/guardduty/resourceOrganizationAdminAccount-permissions.json",
+    "resourceOrganizationConfiguration": "/assets/guardduty/resourceOrganizationConfiguration-permissions.json",
+    "resourceOrganizationConfigurationFeature": "/assets/guardduty/resourceOrganizationConfigurationFeature-permissions.json",
+    "resourcePublishingDestination": "/assets/guardduty/resourcePublishingDestination-permissions.json",
+    "resourceThreatIntelSet": "/assets/guardduty/resourceThreatIntelSet-permissions.json"
+}

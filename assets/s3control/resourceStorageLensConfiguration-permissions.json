@@ -1,0 +1,23 @@
+{
+    "resourceStorageLensConfiguration": {
+        "create": [
+            "s3control:GetStorageLensConfiguration",
+            "s3control:GetStorageLensConfigurationTagging",
+            "s3control:PutStorageLensConfiguration"
+        ],
+        "delete": [
+            "s3control:DeleteStorageLensConfiguration"
+        ],
+        "read": [
+            "s3control:GetStorageLensConfiguration",
+            "s3control:GetStorageLensConfigurationTagging"
+        ],
+        "update": [
+            "s3control:DeleteStorageLensConfigurationTagging",
+            "s3control:GetStorageLensConfiguration",
+            "s3control:GetStorageLensConfigurationTagging",
+            "s3control:PutStorageLensConfiguration",
+            "s3control:PutStorageLensConfigurationTagging"
+        ]
+    }
+}

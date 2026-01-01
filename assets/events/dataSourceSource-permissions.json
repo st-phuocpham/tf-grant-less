@@ -1,0 +1,10 @@
+{
+    "dataSourceSource": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:ListEventSources"
+        ],
+        "update": []
+    }
+}

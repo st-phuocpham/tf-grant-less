@@ -1,0 +1,10 @@
+{
+    "dataSourceTaskExecution": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:RunTask"
+        ],
+        "update": []
+    }
+}

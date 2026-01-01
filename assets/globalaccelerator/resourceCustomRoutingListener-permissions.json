@@ -1,0 +1,21 @@
+{
+    "resourceCustomRoutingListener": {
+        "create": [
+            "globalaccelerator:CreateCustomRoutingListener",
+            "globalaccelerator:DescribeCustomRoutingAccelerator",
+            "globalaccelerator:DescribeCustomRoutingListener"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteCustomRoutingListener",
+            "globalaccelerator:DescribeCustomRoutingAccelerator"
+        ],
+        "read": [
+            "globalaccelerator:DescribeCustomRoutingListener"
+        ],
+        "update": [
+            "globalaccelerator:DescribeCustomRoutingAccelerator",
+            "globalaccelerator:DescribeCustomRoutingListener",
+            "globalaccelerator:UpdateCustomRoutingListener"
+        ]
+    }
+}

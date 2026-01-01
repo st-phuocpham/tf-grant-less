@@ -1,0 +1,18 @@
+{
+    "resourceResource": {
+        "create": [
+            "apigateway:CreateResource",
+            "apigateway:GetResource"
+        ],
+        "delete": [
+            "apigateway:DeleteResource"
+        ],
+        "read": [
+            "apigateway:GetResource"
+        ],
+        "update": [
+            "apigateway:GetResource",
+            "apigateway:UpdateResource"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceSubnetGroup": {
+        "create": [
+            "rds:CreateDBSubnetGroup",
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "delete": [
+            "rds:DeleteDBSubnetGroup",
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "read": [
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "update": [
+            "rds:DescribeDBSubnetGroups",
+            "rds:ModifyDBSubnetGroup"
+        ]
+    }
+}

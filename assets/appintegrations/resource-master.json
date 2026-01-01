@@ -1,0 +1,5 @@
+{
+    "dataSourceEventIntegration": "/assets/appintegrations/dataSourceEventIntegration-permissions.json",
+    "resourceDataIntegration": "/assets/appintegrations/resourceDataIntegration-permissions.json",
+    "resourceEventIntegration": "/assets/appintegrations/resourceEventIntegration-permissions.json"
+}

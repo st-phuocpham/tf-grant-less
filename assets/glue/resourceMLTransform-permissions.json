@@ -1,0 +1,19 @@
+{
+    "resourceMLTransform": {
+        "create": [
+            "glue:CreateMLTransform",
+            "glue:GetMLTransform"
+        ],
+        "delete": [
+            "glue:DeleteMLTransform",
+            "glue:GetMLTransform"
+        ],
+        "read": [
+            "glue:GetMLTransform"
+        ],
+        "update": [
+            "glue:GetMLTransform",
+            "glue:UpdateMLTransform"
+        ]
+    }
+}

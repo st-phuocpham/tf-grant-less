@@ -1,0 +1,16 @@
+{
+    "resourceStandardsSubscription": {
+        "create": [
+            "securityhub:BatchEnableStandards",
+            "securityhub:GetEnabledStandards"
+        ],
+        "delete": [
+            "securityhub:BatchDisableStandards",
+            "securityhub:GetEnabledStandards"
+        ],
+        "read": [
+            "securityhub:GetEnabledStandards"
+        ],
+        "update": []
+    }
+}

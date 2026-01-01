@@ -1,8 +1,0 @@
-{
-    "vpc_subnets_data_source": {
-        "create": [],
-        "read": ["DescribeSubnets"],
-        "update": [],
-        "delete": []
-    }
-}

@@ -1,0 +1,19 @@
+{
+    "resourceRoom": {
+        "create": [
+            "ivschat:CreateRoom",
+            "ivschat:GetRoom"
+        ],
+        "delete": [
+            "ivschat:DeleteRoom",
+            "ivschat:GetRoom"
+        ],
+        "read": [
+            "ivschat:GetRoom"
+        ],
+        "update": [
+            "ivschat:GetRoom",
+            "ivschat:UpdateRoom"
+        ]
+    }
+}

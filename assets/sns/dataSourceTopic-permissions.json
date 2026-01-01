@@ -1,0 +1,10 @@
+{
+    "dataSourceTopic": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sns:ListTopics"
+        ],
+        "update": []
+    }
+}

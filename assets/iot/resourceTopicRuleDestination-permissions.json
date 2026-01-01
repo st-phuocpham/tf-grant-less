@@ -1,0 +1,24 @@
+{
+    "resourceTopicRuleDestination": {
+        "create": [
+            "iot:CreateTopicRuleDestination",
+            "iot:GetTopicRuleDestination",
+            "iot:ListTopicRuleDestinations",
+            "iot:UpdateTopicRuleDestination"
+        ],
+        "delete": [
+            "iot:DeleteTopicRuleDestination",
+            "iot:GetTopicRuleDestination",
+            "iot:ListTopicRuleDestinations"
+        ],
+        "read": [
+            "iot:GetTopicRuleDestination",
+            "iot:ListTopicRuleDestinations"
+        ],
+        "update": [
+            "iot:GetTopicRuleDestination",
+            "iot:ListTopicRuleDestinations",
+            "iot:UpdateTopicRuleDestination"
+        ]
+    }
+}

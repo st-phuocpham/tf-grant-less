@@ -1,0 +1,6 @@
+{
+    "dataSourceRulesPackages": "/assets/inspector/dataSourceRulesPackages-permissions.json",
+    "resourceAssessmentTarget": "/assets/inspector/resourceAssessmentTarget-permissions.json",
+    "resourceAssessmentTemplate": "/assets/inspector/resourceAssessmentTemplate-permissions.json",
+    "resourceResourceGroup": "/assets/inspector/resourceResourceGroup-permissions.json"
+}

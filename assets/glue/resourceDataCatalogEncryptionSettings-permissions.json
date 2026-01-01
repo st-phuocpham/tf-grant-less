@@ -1,0 +1,12 @@
+{
+    "resourceDataCatalogEncryptionSettings": {
+        "create": [],
+        "delete": [
+            "glue:PutDataCatalogEncryptionSettings"
+        ],
+        "read": [
+            "glue:GetDataCatalogEncryptionSettings"
+        ],
+        "update": []
+    }
+}

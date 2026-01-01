@@ -1,0 +1,14 @@
+{
+    "resourceLaunchConfiguration": {
+        "create": [
+            "autoscaling:DescribeLaunchConfigurations"
+        ],
+        "delete": [
+            "autoscaling:DeleteLaunchConfiguration"
+        ],
+        "read": [
+            "autoscaling:DescribeLaunchConfigurations"
+        ],
+        "update": []
+    }
+}

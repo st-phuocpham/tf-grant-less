@@ -1,0 +1,18 @@
+{
+    "resourceContactChannel": {
+        "create": [
+            "ssmcontacts:CreateContactChannel",
+            "ssmcontacts:GetContactChannel"
+        ],
+        "delete": [
+            "ssmcontacts:DeleteContactChannel"
+        ],
+        "read": [
+            "ssmcontacts:GetContactChannel"
+        ],
+        "update": [
+            "ssmcontacts:GetContactChannel",
+            "ssmcontacts:UpdateContactChannel"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceObject": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:HeadObject",
+            "s3:Options"
+        ],
+        "update": []
+    }
+}

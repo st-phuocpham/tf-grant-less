@@ -1,0 +1,10 @@
+{
+    "dataSourceTransitGatewayVPCAttachment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayVpcAttachments"
+        ],
+        "update": []
+    }
+}

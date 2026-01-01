@@ -1,0 +1,18 @@
+{
+    "resourceBucketPublicAccessBlock": {
+        "create": [
+            "s3:GetPublicAccessBlock",
+            "s3:PutPublicAccessBlock"
+        ],
+        "delete": [
+            "s3:DeletePublicAccessBlock",
+            "s3:GetPublicAccessBlock"
+        ],
+        "read": [
+            "s3:GetPublicAccessBlock"
+        ],
+        "update": [
+            "s3:PutPublicAccessBlock"
+        ]
+    }
+}

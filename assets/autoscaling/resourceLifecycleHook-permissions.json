@@ -1,0 +1,12 @@
+{
+    "resourceLifecycleHook": {
+        "create": [],
+        "delete": [
+            "autoscaling:DeleteLifecycleHook"
+        ],
+        "read": [
+            "autoscaling:DescribeLifecycleHooks"
+        ],
+        "update": []
+    }
+}

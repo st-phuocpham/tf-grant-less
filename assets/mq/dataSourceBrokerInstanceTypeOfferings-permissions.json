@@ -1,0 +1,10 @@
+{
+    "dataSourceBrokerInstanceTypeOfferings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "mq:DescribeBrokerInstanceOptions"
+        ],
+        "update": []
+    }
+}

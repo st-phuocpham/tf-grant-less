@@ -1,0 +1,10 @@
+{
+    "dataSourceReplicationSubnetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeReplicationSubnetGroups"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceCustomerManagedPolicyAttachment": {
+        "create": [
+            "ssoadmin:AttachCustomerManagedPolicyReferenceToPermissionSet",
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:ListCustomerManagedPolicyReferencesInPermissionSet",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "delete": [
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:DetachCustomerManagedPolicyReferenceFromPermissionSet",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "read": [
+            "ssoadmin:ListCustomerManagedPolicyReferencesInPermissionSet"
+        ],
+        "update": []
+    }
+}

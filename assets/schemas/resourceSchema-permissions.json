@@ -1,0 +1,18 @@
+{
+    "resourceSchema": {
+        "create": [
+            "schemas:CreateSchema",
+            "schemas:DescribeSchema"
+        ],
+        "delete": [
+            "schemas:DeleteSchema"
+        ],
+        "read": [
+            "schemas:DescribeSchema"
+        ],
+        "update": [
+            "schemas:DescribeSchema",
+            "schemas:UpdateSchema"
+        ]
+    }
+}

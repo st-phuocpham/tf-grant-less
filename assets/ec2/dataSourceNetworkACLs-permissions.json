@@ -1,0 +1,10 @@
+{
+    "dataSourceNetworkACLs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

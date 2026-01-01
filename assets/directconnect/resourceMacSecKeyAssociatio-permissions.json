@@ -1,0 +1,11 @@
+{
+    "resourceMacSecKeyAssociatio": {
+        "create": [
+            "directconnect:AssociateMacSecKey",
+            "directconnect:DescribeConnections"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

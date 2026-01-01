@@ -1,0 +1,12 @@
+{
+    "dataSourceConnection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codestarconnections:GetConnection",
+            "codestarconnections:ListConnections",
+            "codestarconnections:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

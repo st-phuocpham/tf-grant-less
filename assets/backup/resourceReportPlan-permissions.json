@@ -1,0 +1,19 @@
+{
+    "resourceReportPlan": {
+        "create": [
+            "backup:CreateReportPlan",
+            "backup:DescribeReportPlan"
+        ],
+        "delete": [
+            "backup:DeleteReportPlan",
+            "backup:DescribeReportPlan"
+        ],
+        "read": [
+            "backup:DescribeReportPlan"
+        ],
+        "update": [
+            "backup:DescribeReportPlan",
+            "backup:UpdateReportPlan"
+        ]
+    }
+}

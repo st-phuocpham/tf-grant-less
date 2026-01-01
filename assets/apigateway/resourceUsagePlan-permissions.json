@@ -1,0 +1,20 @@
+{
+    "resourceUsagePlan": {
+        "create": [
+            "apigateway:CreateUsagePlan",
+            "apigateway:GetUsagePlan",
+            "apigateway:UpdateUsagePlan"
+        ],
+        "delete": [
+            "apigateway:DeleteUsagePlan",
+            "apigateway:UpdateUsagePlan"
+        ],
+        "read": [
+            "apigateway:GetUsagePlan"
+        ],
+        "update": [
+            "apigateway:GetUsagePlan",
+            "apigateway:UpdateUsagePlan"
+        ]
+    }
+}

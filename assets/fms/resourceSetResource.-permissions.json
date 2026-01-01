@@ -1,0 +1,19 @@
+{
+    "resourceSetResource.": {
+        "create": [
+            "fms:GetResourceSet",
+            "fms:PutResourceSet"
+        ],
+        "delete": [
+            "fms:DeleteResourceSet",
+            "fms:GetResourceSet"
+        ],
+        "read": [
+            "fms:GetResourceSet"
+        ],
+        "update": [
+            "fms:GetResourceSet",
+            "fms:PutResourceSet"
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "resourceParameterGroup": {
+        "create": [
+            "redshift:CreateClusterParameterGroup",
+            "redshift:DescribeClusterParameterGroups",
+            "redshift:DescribeClusterParameters",
+            "redshift:ModifyClusterParameterGroup"
+        ],
+        "delete": [
+            "redshift:DeleteClusterParameterGroup"
+        ],
+        "read": [
+            "redshift:DescribeClusterParameterGroups",
+            "redshift:DescribeClusterParameters"
+        ],
+        "update": [
+            "redshift:DescribeClusterParameterGroups",
+            "redshift:DescribeClusterParameters",
+            "redshift:ModifyClusterParameterGroup"
+        ]
+    }
+}

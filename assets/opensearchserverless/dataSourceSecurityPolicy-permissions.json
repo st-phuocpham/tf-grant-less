@@ -1,0 +1,10 @@
+{
+    "dataSourceSecurityPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "opensearchserverless:GetSecurityPolicy"
+        ],
+        "update": []
+    }
+}

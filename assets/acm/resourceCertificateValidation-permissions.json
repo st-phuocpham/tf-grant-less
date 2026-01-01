@@ -1,0 +1,12 @@
+{
+    "resourceCertificateValidation": {
+        "create": [
+            "acm:DescribeCertificate"
+        ],
+        "delete": [],
+        "read": [
+            "acm:DescribeCertificate"
+        ],
+        "update": []
+    }
+}

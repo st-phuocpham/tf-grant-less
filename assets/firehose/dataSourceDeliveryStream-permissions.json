@@ -1,0 +1,10 @@
+{
+    "dataSourceDeliveryStream": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "firehose:DescribeDeliveryStream"
+        ],
+        "update": []
+    }
+}

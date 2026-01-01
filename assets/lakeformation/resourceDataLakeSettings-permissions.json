@@ -1,0 +1,15 @@
+{
+    "resourceDataLakeSettings": {
+        "create": [
+            "lakeformation:GetDataLakeSettings",
+            "lakeformation:PutDataLakeSettings"
+        ],
+        "delete": [
+            "lakeformation:PutDataLakeSettings"
+        ],
+        "read": [
+            "lakeformation:GetDataLakeSettings"
+        ],
+        "update": []
+    }
+}

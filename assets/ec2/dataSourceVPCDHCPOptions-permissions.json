@@ -1,0 +1,10 @@
+{
+    "dataSourceVPCDHCPOptions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeDhcpOptions"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "dataSourceActiveReceiptRuleSet": "/assets/ses/dataSourceActiveReceiptRuleSet-permissions.json",
+    "dataSourceDomainIdentity": "/assets/ses/dataSourceDomainIdentity-permissions.json",
+    "dataSourceEmailIdentity": "/assets/ses/dataSourceEmailIdentity-permissions.json",
+    "resourceActiveReceiptRuleSet": "/assets/ses/resourceActiveReceiptRuleSet-permissions.json",
+    "resourceConfigurationSet": "/assets/ses/resourceConfigurationSet-permissions.json",
+    "resourceDomainDKIM": "/assets/ses/resourceDomainDKIM-permissions.json",
+    "resourceDomainIdentity": "/assets/ses/resourceDomainIdentity-permissions.json",
+    "resourceDomainIdentityVerification": "/assets/ses/resourceDomainIdentityVerification-permissions.json",
+    "resourceDomainMailFrom": "/assets/ses/resourceDomainMailFrom-permissions.json",
+    "resourceEmailIdentity": "/assets/ses/resourceEmailIdentity-permissions.json",
+    "resourceEventDestination": "/assets/ses/resourceEventDestination-permissions.json",
+    "resourceIdentityNotificationTopic": "/assets/ses/resourceIdentityNotificationTopic-permissions.json",
+    "resourceIdentityPolicy": "/assets/ses/resourceIdentityPolicy-permissions.json",
+    "resourceReceiptFilter": "/assets/ses/resourceReceiptFilter-permissions.json",
+    "resourceReceiptRule": "/assets/ses/resourceReceiptRule-permissions.json",
+    "resourceReceiptRuleSet": "/assets/ses/resourceReceiptRuleSet-permissions.json",
+    "resourceTemplate": "/assets/ses/resourceTemplate-permissions.json"
+}

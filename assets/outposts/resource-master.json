@@ -1,0 +1,8 @@
+{
+    "dataSourceOutpost": "/assets/outposts/dataSourceOutpost-permissions.json",
+    "dataSourceOutpostInstanceType": "/assets/outposts/dataSourceOutpostInstanceType-permissions.json",
+    "dataSourceOutpostInstanceTypes": "/assets/outposts/dataSourceOutpostInstanceTypes-permissions.json",
+    "dataSourceOutposts": "/assets/outposts/dataSourceOutposts-permissions.json",
+    "dataSourceSite": "/assets/outposts/dataSourceSite-permissions.json",
+    "dataSourceSites": "/assets/outposts/dataSourceSites-permissions.json"
+}

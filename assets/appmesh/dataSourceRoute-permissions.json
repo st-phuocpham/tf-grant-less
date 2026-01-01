@@ -1,0 +1,11 @@
+{
+    "dataSourceRoute": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeRoute",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

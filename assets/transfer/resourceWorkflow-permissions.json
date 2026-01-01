@@ -1,0 +1,17 @@
+{
+    "resourceWorkflow": {
+        "create": [
+            "transfer:CreateWorkflow",
+            "transfer:DescribeWorkflow"
+        ],
+        "delete": [
+            "transfer:DeleteWorkflow"
+        ],
+        "read": [
+            "transfer:DescribeWorkflow"
+        ],
+        "update": [
+            "transfer:DescribeWorkflow"
+        ]
+    }
+}

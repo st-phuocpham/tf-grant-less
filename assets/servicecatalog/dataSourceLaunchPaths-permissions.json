@@ -1,0 +1,10 @@
+{
+    "dataSourceLaunchPaths": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:ListLaunchPaths"
+        ],
+        "update": []
+    }
+}

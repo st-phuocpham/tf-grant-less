@@ -1,0 +1,5 @@
+{
+    "dataSourceConnection": "/assets/codestarconnections/dataSourceConnection-permissions.json",
+    "resourceConnection": "/assets/codestarconnections/resourceConnection-permissions.json",
+    "resourceHost": "/assets/codestarconnections/resourceHost-permissions.json"
+}

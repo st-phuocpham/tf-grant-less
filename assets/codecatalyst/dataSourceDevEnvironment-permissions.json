@@ -1,0 +1,10 @@
+{
+    "dataSourceDevEnvironment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codecatalyst:GetDevEnvironment"
+        ],
+        "update": []
+    }
+}

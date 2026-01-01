@@ -1,0 +1,10 @@
+{
+    "dataSourceReleaseLabels": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "emr:ListReleaseLabels"
+        ],
+        "update": []
+    }
+}

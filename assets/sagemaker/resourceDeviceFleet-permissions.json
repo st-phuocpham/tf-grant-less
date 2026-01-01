@@ -1,0 +1,18 @@
+{
+    "resourceDeviceFleet": {
+        "create": [
+            "sagemaker:CreateDeviceFleet",
+            "sagemaker:DescribeDeviceFleet"
+        ],
+        "delete": [
+            "sagemaker:DeleteDeviceFleet"
+        ],
+        "read": [
+            "sagemaker:DescribeDeviceFleet"
+        ],
+        "update": [
+            "sagemaker:DescribeDeviceFleet",
+            "sagemaker:UpdateDeviceFleet"
+        ]
+    }
+}

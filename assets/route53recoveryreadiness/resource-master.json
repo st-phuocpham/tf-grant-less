@@ -1,0 +1,6 @@
+{
+    "resourceCell": "/assets/route53recoveryreadiness/resourceCell-permissions.json",
+    "resourceReadinessCheck": "/assets/route53recoveryreadiness/resourceReadinessCheck-permissions.json",
+    "resourceRecoveryGroup": "/assets/route53recoveryreadiness/resourceRecoveryGroup-permissions.json",
+    "resourceResourceSet": "/assets/route53recoveryreadiness/resourceResourceSet-permissions.json"
+}

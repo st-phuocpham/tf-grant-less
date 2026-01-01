@@ -1,0 +1,18 @@
+{
+    "resourceVPCEndpointSecurityGroupAssociation": {
+        "create": [
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
+        "delete": [
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
+        "read": [
+            "ec2:DescribeVpcEndpoints"
+        ],
+        "update": []
+    }
+}

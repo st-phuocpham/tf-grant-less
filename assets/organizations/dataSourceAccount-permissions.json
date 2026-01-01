@@ -1,0 +1,11 @@
+{
+    "dataSourceAccount": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:DescribeAccount",
+            "organizations:ListParents"
+        ],
+        "update": []
+    }
+}

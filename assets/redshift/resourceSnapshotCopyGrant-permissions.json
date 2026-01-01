@@ -1,0 +1,18 @@
+{
+    "resourceSnapshotCopyGrant": {
+        "create": [
+            "redshift:CreateSnapshotCopyGrant",
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "delete": [
+            "redshift:DeleteSnapshotCopyGrant",
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "read": [
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "update": [
+            "redshift:DescribeSnapshotCopyGrants"
+        ]
+    }
+}

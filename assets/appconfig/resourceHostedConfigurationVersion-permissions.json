@@ -1,0 +1,15 @@
+{
+    "resourceHostedConfigurationVersion": {
+        "create": [
+            "appconfig:CreateHostedConfigurationVersion",
+            "appconfig:GetHostedConfigurationVersion"
+        ],
+        "delete": [
+            "appconfig:DeleteHostedConfigurationVersion"
+        ],
+        "read": [
+            "appconfig:GetHostedConfigurationVersion"
+        ],
+        "update": []
+    }
+}

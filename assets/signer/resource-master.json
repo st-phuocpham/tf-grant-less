@@ -1,0 +1,7 @@
+{
+    "dataSourceSigningJob": "/assets/signer/dataSourceSigningJob-permissions.json",
+    "dataSourceSigningProfile": "/assets/signer/dataSourceSigningProfile-permissions.json",
+    "resourceSigningJob": "/assets/signer/resourceSigningJob-permissions.json",
+    "resourceSigningProfile": "/assets/signer/resourceSigningProfile-permissions.json",
+    "resourceSigningProfilePermission": "/assets/signer/resourceSigningProfilePermission-permissions.json"
+}

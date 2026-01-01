@@ -1,0 +1,24 @@
+{
+    "resourceOrganizationConformancePack": {
+        "create": [
+            "configservice:DescribeOrganizationConformancePackStatuses",
+            "configservice:DescribeOrganizationConformancePacks",
+            "configservice:GetOrganizationConformancePackDetailedStatus",
+            "configservice:PutOrganizationConformancePack"
+        ],
+        "delete": [
+            "configservice:DeleteOrganizationConformancePack",
+            "configservice:DescribeOrganizationConformancePackStatuses",
+            "configservice:GetOrganizationConformancePackDetailedStatus"
+        ],
+        "read": [
+            "configservice:DescribeOrganizationConformancePacks"
+        ],
+        "update": [
+            "configservice:DescribeOrganizationConformancePackStatuses",
+            "configservice:DescribeOrganizationConformancePacks",
+            "configservice:GetOrganizationConformancePackDetailedStatus",
+            "configservice:PutOrganizationConformancePack"
+        ]
+    }
+}

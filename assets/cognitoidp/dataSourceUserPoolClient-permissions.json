@@ -1,0 +1,10 @@
+{
+    "dataSourceUserPoolClient": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidp:DescribeUserPoolClient"
+        ],
+        "update": []
+    }
+}

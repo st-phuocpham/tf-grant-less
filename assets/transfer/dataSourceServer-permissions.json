@@ -1,0 +1,10 @@
+{
+    "dataSourceServer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "transfer:DescribeServer"
+        ],
+        "update": []
+    }
+}

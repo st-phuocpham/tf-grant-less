@@ -1,0 +1,16 @@
+{
+    "resourceRecordingConfiguration": {
+        "create": [
+            "ivs:CreateRecordingConfiguration",
+            "ivs:GetRecordingConfiguration"
+        ],
+        "delete": [
+            "ivs:DeleteRecordingConfiguration",
+            "ivs:GetRecordingConfiguration"
+        ],
+        "read": [
+            "ivs:GetRecordingConfiguration"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,4 @@
+{
+    "resourceAnalyzer": "/assets/accessanalyzer/resourceAnalyzer-permissions.json",
+    "resourceArchiveRule": "/assets/accessanalyzer/resourceArchiveRule-permissions.json"
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceFramework": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeFramework"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceLaunch": {
+        "create": [
+            "evidently:CreateLaunch",
+            "evidently:GetLaunch"
+        ],
+        "delete": [
+            "evidently:DeleteLaunch",
+            "evidently:GetLaunch"
+        ],
+        "read": [
+            "evidently:GetLaunch"
+        ],
+        "update": [
+            "evidently:GetLaunch",
+            "evidently:UpdateLaunch"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceAccessPoint": {
+        "create": [
+            "efs:CreateAccessPoint",
+            "efs:DescribeAccessPoints"
+        ],
+        "delete": [
+            "efs:DeleteAccessPoint",
+            "efs:DescribeAccessPoints"
+        ],
+        "read": [
+            "efs:DescribeAccessPoints"
+        ],
+        "update": [
+            "efs:DescribeAccessPoints"
+        ]
+    }
+}

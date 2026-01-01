@@ -1,0 +1,10 @@
+{
+    "dataSourceViews.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "billing:ListBillingViews"
+        ],
+        "update": []
+    }
+}

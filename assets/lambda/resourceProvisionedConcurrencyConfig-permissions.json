@@ -1,0 +1,18 @@
+{
+    "resourceProvisionedConcurrencyConfig": {
+        "create": [
+            "lambda:GetProvisionedConcurrencyConfig",
+            "lambda:PutProvisionedConcurrencyConfig"
+        ],
+        "delete": [
+            "lambda:DeleteProvisionedConcurrencyConfig"
+        ],
+        "read": [
+            "lambda:GetProvisionedConcurrencyConfig"
+        ],
+        "update": [
+            "lambda:GetProvisionedConcurrencyConfig",
+            "lambda:PutProvisionedConcurrencyConfig"
+        ]
+    }
+}

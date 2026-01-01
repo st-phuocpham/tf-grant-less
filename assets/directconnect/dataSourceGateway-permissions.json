@@ -1,0 +1,10 @@
+{
+    "dataSourceGateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "update": []
+    }
+}

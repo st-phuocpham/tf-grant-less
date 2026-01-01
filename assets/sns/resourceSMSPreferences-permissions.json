@@ -1,0 +1,10 @@
+{
+    "resourceSMSPreferences": {
+        "create": [],
+        "delete": [
+            "sns:SetSMSAttributes"
+        ],
+        "read": [],
+        "update": []
+    }
+}

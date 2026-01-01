@@ -1,0 +1,11 @@
+{
+    "dataSourceVocabulary": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeVocabulary",
+            "connect:SearchVocabularies"
+        ],
+        "update": []
+    }
+}

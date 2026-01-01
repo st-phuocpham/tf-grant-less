@@ -1,0 +1,15 @@
+{
+    "dataSourceAuthorizationToken": "/assets/ecr/dataSourceAuthorizationToken-permissions.json",
+    "dataSourceImage": "/assets/ecr/dataSourceImage-permissions.json",
+    "dataSourcePullThroughCacheRule": "/assets/ecr/dataSourcePullThroughCacheRule-permissions.json",
+    "dataSourceRepository": "/assets/ecr/dataSourceRepository-permissions.json",
+    "dataSourceRepositoryCreationTemplate": "/assets/ecr/dataSourceRepositoryCreationTemplate-permissions.json",
+    "resourceLifecyclePolicy": "/assets/ecr/resourceLifecyclePolicy-permissions.json",
+    "resourcePullThroughCacheRule": "/assets/ecr/resourcePullThroughCacheRule-permissions.json",
+    "resourceRegistryPolicy": "/assets/ecr/resourceRegistryPolicy-permissions.json",
+    "resourceRegistryScanningConfiguration": "/assets/ecr/resourceRegistryScanningConfiguration-permissions.json",
+    "resourceReplicationConfiguration": "/assets/ecr/resourceReplicationConfiguration-permissions.json",
+    "resourceRepository": "/assets/ecr/resourceRepository-permissions.json",
+    "resourceRepositoryCreationTemplate": "/assets/ecr/resourceRepositoryCreationTemplate-permissions.json",
+    "resourceRepositoryPolicy": "/assets/ecr/resourceRepositoryPolicy-permissions.json"
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceWindowsFileSystem": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "fsx:DescribeFileSystems"
+        ],
+        "update": []
+    }
+}

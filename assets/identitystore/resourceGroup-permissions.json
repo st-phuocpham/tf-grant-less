@@ -1,0 +1,18 @@
+{
+    "resourceGroup": {
+        "create": [
+            "identitystore:CreateGroup",
+            "identitystore:DescribeGroup"
+        ],
+        "delete": [
+            "identitystore:DeleteGroup"
+        ],
+        "read": [
+            "identitystore:DescribeGroup"
+        ],
+        "update": [
+            "identitystore:DescribeGroup",
+            "identitystore:UpdateGroup"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceTableItem": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dynamodb:GetItem"
+        ],
+        "update": []
+    }
+}

@@ -1,8 +1,0 @@
-{
-  "ec2_serial_console_access": {
-    "create": ["EnableSerialConsoleAccess"],
-    "read": ["GetSerialConsoleAccessStatus"],
-    "update": ["EnableSerialConsoleAccess", "DisableSerialConsoleAccess"],
-    "delete": ["DisableSerialConsoleAccess"]
-  }
-}

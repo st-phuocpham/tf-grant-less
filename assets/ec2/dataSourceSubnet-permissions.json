@@ -1,0 +1,10 @@
+{
+    "dataSourceSubnet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSubnets"
+        ],
+        "update": []
+    }
+}

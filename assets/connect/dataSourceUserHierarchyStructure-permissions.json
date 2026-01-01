@@ -1,0 +1,10 @@
+{
+    "dataSourceUserHierarchyStructure": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeUserHierarchyStructure"
+        ],
+        "update": []
+    }
+}

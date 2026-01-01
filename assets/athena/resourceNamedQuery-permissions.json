@@ -1,0 +1,15 @@
+{
+    "resourceNamedQuery": {
+        "create": [
+            "athena:CreateNamedQuery",
+            "athena:GetNamedQuery"
+        ],
+        "delete": [
+            "athena:DeleteNamedQuery"
+        ],
+        "read": [
+            "athena:GetNamedQuery"
+        ],
+        "update": []
+    }
+}

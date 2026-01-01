@@ -1,0 +1,10 @@
+{
+    "dataSourceConnection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetConnections"
+        ],
+        "update": []
+    }
+}

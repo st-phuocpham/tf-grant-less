@@ -1,0 +1,17 @@
+{
+    "resourceKxUser": {
+        "create": [
+            "finspace:GetKxUser"
+        ],
+        "delete": [
+            "finspace:DeleteKxUser"
+        ],
+        "read": [
+            "finspace:GetKxUser"
+        ],
+        "update": [
+            "finspace:GetKxUser",
+            "finspace:UpdateKxUser"
+        ]
+    }
+}

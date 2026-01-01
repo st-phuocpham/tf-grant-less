@@ -1,0 +1,10 @@
+{
+    "dataSourceResource.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "bedrockagent:GetDataSource"
+        ],
+        "update": []
+    }
+}

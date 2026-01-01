@@ -1,0 +1,10 @@
+{
+    "dataSourceEnvironment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appconfig:GetEnvironment"
+        ],
+        "update": []
+    }
+}

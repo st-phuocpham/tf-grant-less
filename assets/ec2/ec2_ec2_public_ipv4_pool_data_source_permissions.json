@@ -1,8 +1,0 @@
-{
-  "ec2_public_ipv4_pool_data_source": {
-    "create": [],
-    "read": ["DescribePublicIpv4Pools"],
-    "update": [],
-    "delete": []
-  }
-}

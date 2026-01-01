@@ -1,0 +1,19 @@
+{
+    "resourceWorkgroup": {
+        "create": [
+            "redshiftserverless:CreateWorkgroup",
+            "redshiftserverless:GetWorkgroup"
+        ],
+        "delete": [
+            "redshiftserverless:DeleteWorkgroup",
+            "redshiftserverless:GetWorkgroup"
+        ],
+        "read": [
+            "redshiftserverless:GetWorkgroup"
+        ],
+        "update": [
+            "redshiftserverless:GetWorkgroup",
+            "redshiftserverless:UpdateWorkgroup"
+        ]
+    }
+}

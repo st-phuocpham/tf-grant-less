@@ -1,0 +1,25 @@
+{
+    "resourcePermissionSet": {
+        "create": [
+            "ssoadmin:CreatePermissionSet",
+            "ssoadmin:DescribePermissionSet",
+            "ssoadmin:ListTagsForResource"
+        ],
+        "delete": [
+            "ssoadmin:DeletePermissionSet"
+        ],
+        "read": [
+            "ssoadmin:DescribePermissionSet",
+            "ssoadmin:ListTagsForResource"
+        ],
+        "update": [
+            "ssoadmin:DescribePermissionSet",
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:ListTagsForResource",
+            "ssoadmin:ProvisionPermissionSet",
+            "ssoadmin:TagResource",
+            "ssoadmin:UntagResource",
+            "ssoadmin:UpdatePermissionSet"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "resourceInvocation": {
+        "create": [
+            "lambda:Invoke"
+        ],
+        "delete": [
+            "lambda:Invoke"
+        ],
+        "read": [],
+        "update": [
+            "lambda:Invoke"
+        ]
+    }
+}

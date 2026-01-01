@@ -1,0 +1,14 @@
+{
+    "resourceInboundConnection": {
+        "create": [],
+        "delete": [
+            "opensearch:DeleteInboundConnection",
+            "opensearch:DescribeInboundConnections",
+            "opensearch:RejectInboundConnection"
+        ],
+        "read": [
+            "opensearch:DescribeInboundConnections"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceJobTemplate": {
+        "create": [
+            "emrcontainers:CreateJobTemplate",
+            "emrcontainers:DescribeJobTemplate"
+        ],
+        "delete": [
+            "emrcontainers:DeleteJobTemplate"
+        ],
+        "read": [
+            "emrcontainers:DescribeJobTemplate"
+        ],
+        "update": []
+    }
+}

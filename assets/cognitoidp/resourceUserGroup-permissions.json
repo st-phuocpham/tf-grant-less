@@ -1,0 +1,18 @@
+{
+    "resourceUserGroup": {
+        "create": [
+            "cognitoidp:CreateGroup",
+            "cognitoidp:GetGroup"
+        ],
+        "delete": [
+            "cognitoidp:DeleteGroup"
+        ],
+        "read": [
+            "cognitoidp:GetGroup"
+        ],
+        "update": [
+            "cognitoidp:GetGroup",
+            "cognitoidp:UpdateGroup"
+        ]
+    }
+}

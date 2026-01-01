@@ -1,0 +1,10 @@
+{
+    "dataSourceDistribution": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetDistribution"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceLocalGateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeLocalGateways"
+        ],
+        "update": []
+    }
+}

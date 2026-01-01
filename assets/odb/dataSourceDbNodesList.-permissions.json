@@ -1,0 +1,10 @@
+{
+    "dataSourceDbNodesList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListDbNodes"
+        ],
+        "update": []
+    }
+}

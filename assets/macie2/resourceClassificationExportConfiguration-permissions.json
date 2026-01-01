@@ -1,0 +1,18 @@
+{
+    "resourceClassificationExportConfiguration": {
+        "create": [
+            "macie2:GetClassificationExportConfiguration",
+            "macie2:PutClassificationExportConfiguration"
+        ],
+        "delete": [
+            "macie2:PutClassificationExportConfiguration"
+        ],
+        "read": [
+            "macie2:GetClassificationExportConfiguration"
+        ],
+        "update": [
+            "macie2:GetClassificationExportConfiguration",
+            "macie2:PutClassificationExportConfiguration"
+        ]
+    }
+}

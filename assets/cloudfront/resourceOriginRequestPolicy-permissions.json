@@ -1,0 +1,18 @@
+{
+    "resourceOriginRequestPolicy": {
+        "create": [
+            "cloudfront:CreateOriginRequestPolicy",
+            "cloudfront:GetOriginRequestPolicy"
+        ],
+        "delete": [
+            "cloudfront:DeleteOriginRequestPolicy"
+        ],
+        "read": [
+            "cloudfront:GetOriginRequestPolicy"
+        ],
+        "update": [
+            "cloudfront:GetOriginRequestPolicy",
+            "cloudfront:UpdateOriginRequestPolicy"
+        ]
+    }
+}

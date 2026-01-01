@@ -1,0 +1,18 @@
+{
+    "resourceInstanceStorageConfig": {
+        "create": [
+            "connect:AssociateInstanceStorageConfig",
+            "connect:DescribeInstanceStorageConfig"
+        ],
+        "delete": [
+            "connect:DisassociateInstanceStorageConfig"
+        ],
+        "read": [
+            "connect:DescribeInstanceStorageConfig"
+        ],
+        "update": [
+            "connect:DescribeInstanceStorageConfig",
+            "connect:UpdateInstanceStorageConfig"
+        ]
+    }
+}

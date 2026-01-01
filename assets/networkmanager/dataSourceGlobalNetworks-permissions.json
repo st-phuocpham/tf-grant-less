@@ -1,0 +1,10 @@
+{
+    "dataSourceGlobalNetworks": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:DescribeGlobalNetworks"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceReceivedLicense": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "licensemanager:ListReceivedLicenses"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceNetworkACLRule": {
+        "create": [
+            "ec2:CreateNetworkAclEntry",
+            "ec2:DescribeNetworkAcls"
+        ],
+        "delete": [
+            "ec2:DeleteNetworkAclEntry"
+        ],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

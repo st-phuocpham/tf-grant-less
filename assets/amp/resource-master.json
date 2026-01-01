@@ -1,0 +1,8 @@
+{
+    "dataSourceWorkspace": "/assets/amp/dataSourceWorkspace-permissions.json",
+    "dataSourceWorkspaces": "/assets/amp/dataSourceWorkspaces-permissions.json",
+    "resourceAlertManagerDefinition": "/assets/amp/resourceAlertManagerDefinition-permissions.json",
+    "resourcePolicyResource.": "/assets/amp/resourcePolicyResource.-permissions.json",
+    "resourceRuleGroupNamespace": "/assets/amp/resourceRuleGroupNamespace-permissions.json",
+    "resourceWorkspace": "/assets/amp/resourceWorkspace-permissions.json"
+}

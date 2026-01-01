@@ -1,0 +1,10 @@
+{
+    "dataSourceWebACL": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafregional:ListWebACLs"
+        ],
+        "update": []
+    }
+}

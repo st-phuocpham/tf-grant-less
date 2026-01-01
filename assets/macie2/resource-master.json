@@ -1,0 +1,10 @@
+{
+    "resourceAccount": "/assets/macie2/resourceAccount-permissions.json",
+    "resourceClassificationExportConfiguration": "/assets/macie2/resourceClassificationExportConfiguration-permissions.json",
+    "resourceClassificationJob": "/assets/macie2/resourceClassificationJob-permissions.json",
+    "resourceCustomDataIdentifier": "/assets/macie2/resourceCustomDataIdentifier-permissions.json",
+    "resourceFindingsFilter": "/assets/macie2/resourceFindingsFilter-permissions.json",
+    "resourceInvitationAccepter": "/assets/macie2/resourceInvitationAccepter-permissions.json",
+    "resourceMember": "/assets/macie2/resourceMember-permissions.json",
+    "resourceOrganizationAdminAccount": "/assets/macie2/resourceOrganizationAdminAccount-permissions.json"
+}

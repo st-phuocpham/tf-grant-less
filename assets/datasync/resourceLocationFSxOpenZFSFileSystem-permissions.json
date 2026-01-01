@@ -1,0 +1,17 @@
+{
+    "resourceLocationFSxOpenZFSFileSystem": {
+        "create": [
+            "datasync:CreateLocationFsxOpenZfs",
+            "datasync:DescribeLocationFsxOpenZfs"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxOpenZfs"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxOpenZfs"
+        ]
+    }
+}

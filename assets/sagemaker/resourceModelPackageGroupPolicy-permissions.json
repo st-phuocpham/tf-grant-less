@@ -1,0 +1,12 @@
+{
+    "resourceModelPackageGroupPolicy": {
+        "create": [],
+        "delete": [
+            "sagemaker:DeleteModelPackageGroupPolicy"
+        ],
+        "read": [
+            "sagemaker:GetModelPackageGroupPolicy"
+        ],
+        "update": []
+    }
+}

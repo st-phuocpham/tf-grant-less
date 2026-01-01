@@ -1,0 +1,10 @@
+{
+    "dataSourceConfigurationSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetConfigurationSet"
+        ],
+        "update": []
+    }
+}

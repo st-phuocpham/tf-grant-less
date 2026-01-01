@@ -1,0 +1,19 @@
+{
+    "resourceUserProfile": {
+        "create": [
+            "sagemaker:CreateUserProfile",
+            "sagemaker:DescribeUserProfile"
+        ],
+        "delete": [
+            "sagemaker:DeleteUserProfile",
+            "sagemaker:DescribeUserProfile"
+        ],
+        "read": [
+            "sagemaker:DescribeUserProfile"
+        ],
+        "update": [
+            "sagemaker:DescribeUserProfile",
+            "sagemaker:UpdateUserProfile"
+        ]
+    }
+}

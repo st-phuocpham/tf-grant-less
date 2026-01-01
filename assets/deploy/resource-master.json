@@ -1,0 +1,6 @@
+{
+    "resource": "/assets/deploy/resource-permissions.json",
+    "resourceApp": "/assets/deploy/resourceApp-permissions.json",
+    "resourceDeploymentConfig": "/assets/deploy/resourceDeploymentConfig-permissions.json",
+    "resourceDeploymentGroup": "/assets/deploy/resourceDeploymentGroup-permissions.json"
+}

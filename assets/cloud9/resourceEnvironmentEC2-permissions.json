@@ -1,0 +1,19 @@
+{
+    "resourceEnvironmentEC2": {
+        "create": [
+            "cloud9:CreateEnvironmentEC2",
+            "cloud9:DescribeEnvironments"
+        ],
+        "delete": [
+            "cloud9:DeleteEnvironment",
+            "cloud9:DescribeEnvironments"
+        ],
+        "read": [
+            "cloud9:DescribeEnvironments"
+        ],
+        "update": [
+            "cloud9:DescribeEnvironments",
+            "cloud9:UpdateEnvironment"
+        ]
+    }
+}

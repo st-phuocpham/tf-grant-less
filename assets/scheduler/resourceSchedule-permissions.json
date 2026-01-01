@@ -1,0 +1,18 @@
+{
+    "resourceSchedule": {
+        "create": [
+            "scheduler:CreateSchedule",
+            "scheduler:GetSchedule"
+        ],
+        "delete": [
+            "scheduler:DeleteSchedule"
+        ],
+        "read": [
+            "scheduler:GetSchedule"
+        ],
+        "update": [
+            "scheduler:GetSchedule",
+            "scheduler:UpdateSchedule"
+        ]
+    }
+}

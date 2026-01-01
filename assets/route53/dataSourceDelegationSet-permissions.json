@@ -1,0 +1,10 @@
+{
+    "dataSourceDelegationSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53:GetReusableDelegationSet"
+        ],
+        "update": []
+    }
+}

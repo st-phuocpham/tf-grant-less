@@ -1,8 +1,0 @@
-{
-    "ec2_fleet": {
-        "create": ["CreateFleet"],
-        "read": ["DescribeFleets"],
-        "update": ["ModifyFleet"],
-        "delete": ["DeleteFleets"]
-    }
-}

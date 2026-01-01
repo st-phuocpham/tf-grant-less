@@ -1,0 +1,10 @@
+{
+    "dataSourceDbServersList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListDbServers"
+        ],
+        "update": []
+    }
+}

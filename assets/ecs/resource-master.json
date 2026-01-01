@@ -1,0 +1,15 @@
+{
+    "dataSourceCluster": "/assets/ecs/dataSourceCluster-permissions.json",
+    "dataSourceContainerDefinition": "/assets/ecs/dataSourceContainerDefinition-permissions.json",
+    "dataSourceService": "/assets/ecs/dataSourceService-permissions.json",
+    "dataSourceTaskDefinition": "/assets/ecs/dataSourceTaskDefinition-permissions.json",
+    "dataSourceTaskExecution": "/assets/ecs/dataSourceTaskExecution-permissions.json",
+    "resourceAccountSettingDefault": "/assets/ecs/resourceAccountSettingDefault-permissions.json",
+    "resourceCapacityProvider": "/assets/ecs/resourceCapacityProvider-permissions.json",
+    "resourceCluster": "/assets/ecs/resourceCluster-permissions.json",
+    "resourceClusterCapacityProviders": "/assets/ecs/resourceClusterCapacityProviders-permissions.json",
+    "resourceService": "/assets/ecs/resourceService-permissions.json",
+    "resourceTag": "/assets/ecs/resourceTag-permissions.json",
+    "resourceTaskDefinition": "/assets/ecs/resourceTaskDefinition-permissions.json",
+    "resourceTaskSet": "/assets/ecs/resourceTaskSet-permissions.json"
+}

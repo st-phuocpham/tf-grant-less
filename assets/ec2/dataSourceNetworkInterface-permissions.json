@@ -1,0 +1,10 @@
+{
+    "dataSourceNetworkInterface": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNetworkInterfaces"
+        ],
+        "update": []
+    }
+}

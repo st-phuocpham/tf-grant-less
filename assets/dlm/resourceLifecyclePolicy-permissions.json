@@ -1,0 +1,18 @@
+{
+    "resourceLifecyclePolicy": {
+        "create": [
+            "dlm:CreateLifecyclePolicy",
+            "dlm:GetLifecyclePolicy"
+        ],
+        "delete": [
+            "dlm:DeleteLifecyclePolicy"
+        ],
+        "read": [
+            "dlm:GetLifecyclePolicy"
+        ],
+        "update": [
+            "dlm:GetLifecyclePolicy",
+            "dlm:UpdateLifecyclePolicy"
+        ]
+    }
+}

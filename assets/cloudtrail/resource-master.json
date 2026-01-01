@@ -1,0 +1,5 @@
+{
+    "dataSourceServiceAccount": "/assets/cloudtrail/dataSourceServiceAccount-permissions.json",
+    "resourceEventDataStore": "/assets/cloudtrail/resourceEventDataStore-permissions.json",
+    "resourceTrail": "/assets/cloudtrail/resourceTrail-permissions.json"
+}

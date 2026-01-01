@@ -1,0 +1,16 @@
+{
+    "resourceUserGroupAssociation": {
+        "create": [
+            "elasticache:DescribeUserGroups",
+            "elasticache:ModifyUserGroup"
+        ],
+        "delete": [
+            "elasticache:DescribeUserGroups",
+            "elasticache:ModifyUserGroup"
+        ],
+        "read": [
+            "elasticache:DescribeUserGroups"
+        ],
+        "update": []
+    }
+}

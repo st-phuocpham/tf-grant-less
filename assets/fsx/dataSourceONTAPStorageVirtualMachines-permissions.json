@@ -1,0 +1,10 @@
+{
+    "dataSourceONTAPStorageVirtualMachines": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "fsx:DescribeStorageVirtualMachines"
+        ],
+        "update": []
+    }
+}

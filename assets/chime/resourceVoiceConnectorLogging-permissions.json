@@ -1,0 +1,18 @@
+{
+    "resourceVoiceConnectorLogging": {
+        "create": [
+            "chime:GetVoiceConnectorLoggingConfiguration",
+            "chime:PutVoiceConnectorLoggingConfiguration"
+        ],
+        "delete": [
+            "chime:PutVoiceConnectorLoggingConfiguration"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorLoggingConfiguration"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorLoggingConfiguration",
+            "chime:PutVoiceConnectorLoggingConfiguration"
+        ]
+    }
+}

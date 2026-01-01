@@ -1,0 +1,25 @@
+{
+    "resourceBroker": {
+        "create": [
+            "mq:CreateBroker",
+            "mq:DescribeBroker",
+            "mq:DescribeUser"
+        ],
+        "delete": [
+            "mq:DeleteBroker",
+            "mq:DescribeBroker"
+        ],
+        "read": [
+            "mq:DescribeBroker",
+            "mq:DescribeUser"
+        ],
+        "update": [
+            "mq:CreateUser",
+            "mq:DeleteUser",
+            "mq:DescribeBroker",
+            "mq:RebootBroker",
+            "mq:UpdateBroker",
+            "mq:UpdateUser"
+        ]
+    }
+}

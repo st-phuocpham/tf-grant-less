@@ -1,0 +1,18 @@
+{
+    "dataSourceONTAPFileSystem": "/assets/fsx/dataSourceONTAPFileSystem-permissions.json",
+    "dataSourceONTAPStorageVirtualMachine": "/assets/fsx/dataSourceONTAPStorageVirtualMachine-permissions.json",
+    "dataSourceONTAPStorageVirtualMachines": "/assets/fsx/dataSourceONTAPStorageVirtualMachines-permissions.json",
+    "dataSourceOpenZFSSnapshot": "/assets/fsx/dataSourceOpenZFSSnapshot-permissions.json",
+    "dataSourceWindowsFileSystem": "/assets/fsx/dataSourceWindowsFileSystem-permissions.json",
+    "resourceBackup": "/assets/fsx/resourceBackup-permissions.json",
+    "resourceDataRepositoryAssociation": "/assets/fsx/resourceDataRepositoryAssociation-permissions.json",
+    "resourceFileCache": "/assets/fsx/resourceFileCache-permissions.json",
+    "resourceLustreFileSystem": "/assets/fsx/resourceLustreFileSystem-permissions.json",
+    "resourceONTAPFileSystem": "/assets/fsx/resourceONTAPFileSystem-permissions.json",
+    "resourceONTAPStorageVirtualMachine": "/assets/fsx/resourceONTAPStorageVirtualMachine-permissions.json",
+    "resourceONTAPVolume": "/assets/fsx/resourceONTAPVolume-permissions.json",
+    "resourceOpenZFSFileSystem": "/assets/fsx/resourceOpenZFSFileSystem-permissions.json",
+    "resourceOpenZFSSnapshot": "/assets/fsx/resourceOpenZFSSnapshot-permissions.json",
+    "resourceOpenZFSVolume": "/assets/fsx/resourceOpenZFSVolume-permissions.json",
+    "resourceWindowsFileSystem": "/assets/fsx/resourceWindowsFileSystem-permissions.json"
+}

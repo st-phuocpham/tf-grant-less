@@ -1,0 +1,10 @@
+{
+    "dataSourceCiphertext": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:Encrypt"
+        ],
+        "update": []
+    }
+}

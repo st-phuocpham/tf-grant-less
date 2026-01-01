@@ -1,0 +1,10 @@
+{
+    "dataSourceRepositoryCreationTemplate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:DescribeRepositoryCreationTemplates"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceOpenIDConnectProvider": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetOpenIDConnectProvider",
+            "iam:ListOpenIDConnectProviders"
+        ],
+        "update": []
+    }
+}

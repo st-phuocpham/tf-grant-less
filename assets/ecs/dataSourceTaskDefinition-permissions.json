@@ -1,0 +1,10 @@
+{
+    "dataSourceTaskDefinition": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:DescribeTaskDefinition"
+        ],
+        "update": []
+    }
+}

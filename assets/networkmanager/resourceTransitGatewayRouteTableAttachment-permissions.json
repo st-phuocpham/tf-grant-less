@@ -1,0 +1,21 @@
+{
+    "resourceTransitGatewayRouteTableAttachment": {
+        "create": [
+            "networkmanager:CreateTransitGatewayRouteTableAttachment",
+            "networkmanager:GetTransitGatewayRouteTableAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetTransitGatewayRouteTableAttachment"
+        ],
+        "read": [
+            "networkmanager:GetTransitGatewayRouteTableAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetTransitGatewayRouteTableAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ]
+    }
+}

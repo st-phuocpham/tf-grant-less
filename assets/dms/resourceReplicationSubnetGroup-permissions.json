@@ -1,0 +1,18 @@
+{
+    "resourceReplicationSubnetGroup": {
+        "create": [
+            "dms:CreateReplicationSubnetGroup",
+            "dms:DescribeReplicationSubnetGroups"
+        ],
+        "delete": [
+            "dms:DeleteReplicationSubnetGroup"
+        ],
+        "read": [
+            "dms:DescribeReplicationSubnetGroups"
+        ],
+        "update": [
+            "dms:DescribeReplicationSubnetGroups",
+            "dms:ModifyReplicationSubnetGroup"
+        ]
+    }
+}

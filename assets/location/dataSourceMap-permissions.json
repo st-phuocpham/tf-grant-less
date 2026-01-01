@@ -1,0 +1,10 @@
+{
+    "dataSourceMap": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeMap"
+        ],
+        "update": []
+    }
+}

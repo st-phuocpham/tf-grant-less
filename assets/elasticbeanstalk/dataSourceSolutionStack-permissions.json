@@ -1,0 +1,10 @@
+{
+    "dataSourceSolutionStack": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticbeanstalk:ListAvailableSolutionStacks"
+        ],
+        "update": []
+    }
+}

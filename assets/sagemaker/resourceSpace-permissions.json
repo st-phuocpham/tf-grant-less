@@ -1,0 +1,19 @@
+{
+    "resourceSpace": {
+        "create": [
+            "sagemaker:CreateSpace",
+            "sagemaker:DescribeSpace"
+        ],
+        "delete": [
+            "sagemaker:DeleteSpace",
+            "sagemaker:DescribeSpace"
+        ],
+        "read": [
+            "sagemaker:DescribeSpace"
+        ],
+        "update": [
+            "sagemaker:DescribeSpace",
+            "sagemaker:UpdateSpace"
+        ]
+    }
+}

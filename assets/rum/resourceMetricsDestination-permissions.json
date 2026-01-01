@@ -1,0 +1,12 @@
+{
+    "resourceMetricsDestination": {
+        "create": [],
+        "delete": [
+            "rum:DeleteRumMetricsDestination"
+        ],
+        "read": [
+            "rum:ListRumMetricsDestinations"
+        ],
+        "update": []
+    }
+}

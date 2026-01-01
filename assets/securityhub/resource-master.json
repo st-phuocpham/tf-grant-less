@@ -1,0 +1,16 @@
+{
+    "resourceAccount": "/assets/securityhub/resourceAccount-permissions.json",
+    "resourceActionTarget": "/assets/securityhub/resourceActionTarget-permissions.json",
+    "resourceConfigurationPolicy": "/assets/securityhub/resourceConfigurationPolicy-permissions.json",
+    "resourceConfigurationPolicyAssociation": "/assets/securityhub/resourceConfigurationPolicyAssociation-permissions.json",
+    "resourceConfigurationPolicyAssociationCreateOr": "/assets/securityhub/resourceConfigurationPolicyAssociationCreateOr-permissions.json",
+    "resourceFindingAggregator": "/assets/securityhub/resourceFindingAggregator-permissions.json",
+    "resourceInsight": "/assets/securityhub/resourceInsight-permissions.json",
+    "resourceInviteAccepter": "/assets/securityhub/resourceInviteAccepter-permissions.json",
+    "resourceMember": "/assets/securityhub/resourceMember-permissions.json",
+    "resourceOrganizationAdminAccount": "/assets/securityhub/resourceOrganizationAdminAccount-permissions.json",
+    "resourceOrganizationConfiguration": "/assets/securityhub/resourceOrganizationConfiguration-permissions.json",
+    "resourceProductSubscription": "/assets/securityhub/resourceProductSubscription-permissions.json",
+    "resourceStandardsControl": "/assets/securityhub/resourceStandardsControl-permissions.json",
+    "resourceStandardsSubscription": "/assets/securityhub/resourceStandardsSubscription-permissions.json"
+}

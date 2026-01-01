@@ -1,0 +1,15 @@
+{
+    "resourceResource": {
+        "create": [
+            "lakeformation:DescribeResource",
+            "lakeformation:RegisterResource"
+        ],
+        "delete": [
+            "lakeformation:DeregisterResource"
+        ],
+        "read": [
+            "lakeformation:DescribeResource"
+        ],
+        "update": []
+    }
+}

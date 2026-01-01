@@ -1,0 +1,18 @@
+{
+    "resourceServiceNetwork": {
+        "create": [
+            "vpclattice:CreateServiceNetwork",
+            "vpclattice:GetServiceNetwork"
+        ],
+        "delete": [
+            "vpclattice:DeleteServiceNetwork"
+        ],
+        "read": [
+            "vpclattice:GetServiceNetwork"
+        ],
+        "update": [
+            "vpclattice:GetServiceNetwork",
+            "vpclattice:UpdateServiceNetwork"
+        ]
+    }
+}

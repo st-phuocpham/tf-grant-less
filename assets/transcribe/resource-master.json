@@ -1,0 +1,6 @@
+{
+    "resourceLanguageModel": "/assets/transcribe/resourceLanguageModel-permissions.json",
+    "resourceMedicalVocabulary": "/assets/transcribe/resourceMedicalVocabulary-permissions.json",
+    "resourceVocabulary": "/assets/transcribe/resourceVocabulary-permissions.json",
+    "resourceVocabularyFilter": "/assets/transcribe/resourceVocabularyFilter-permissions.json"
+}

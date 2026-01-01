@@ -1,0 +1,19 @@
+{
+    "resourceContactFlow": {
+        "create": [
+            "connect:CreateContactFlow",
+            "connect:DescribeContactFlow"
+        ],
+        "delete": [
+            "connect:DeleteContactFlow"
+        ],
+        "read": [
+            "connect:DescribeContactFlow"
+        ],
+        "update": [
+            "connect:DescribeContactFlow",
+            "connect:UpdateContactFlowContent",
+            "connect:UpdateContactFlowName"
+        ]
+    }
+}

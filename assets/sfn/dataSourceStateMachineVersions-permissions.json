@@ -1,0 +1,10 @@
+{
+    "dataSourceStateMachineVersions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:ListStateMachineVersions"
+        ],
+        "update": []
+    }
+}

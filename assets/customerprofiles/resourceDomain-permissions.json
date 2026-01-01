@@ -1,0 +1,18 @@
+{
+    "resourceDomain": {
+        "create": [
+            "customerprofiles:CreateDomain",
+            "customerprofiles:GetDomain"
+        ],
+        "delete": [
+            "customerprofiles:DeleteDomain"
+        ],
+        "read": [
+            "customerprofiles:GetDomain"
+        ],
+        "update": [
+            "customerprofiles:GetDomain",
+            "customerprofiles:UpdateDomain"
+        ]
+    }
+}

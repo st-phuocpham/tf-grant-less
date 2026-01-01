@@ -1,0 +1,10 @@
+{
+    "dataSourceEIPs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeAddresses"
+        ],
+        "update": []
+    }
+}

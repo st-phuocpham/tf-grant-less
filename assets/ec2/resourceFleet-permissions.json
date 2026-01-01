@@ -1,0 +1,19 @@
+{
+    "resourceFleet": {
+        "create": [
+            "ec2:CreateFleet",
+            "ec2:DescribeFleets"
+        ],
+        "delete": [
+            "ec2:DeleteFleets",
+            "ec2:DescribeFleets"
+        ],
+        "read": [
+            "ec2:DescribeFleets"
+        ],
+        "update": [
+            "ec2:DescribeFleets",
+            "ec2:ModifyFleet"
+        ]
+    }
+}

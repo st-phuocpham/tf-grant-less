@@ -1,0 +1,11 @@
+{
+    "dataSourceVirtualRouter": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualRouter",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

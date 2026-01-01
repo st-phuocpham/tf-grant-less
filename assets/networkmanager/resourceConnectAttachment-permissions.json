@@ -1,0 +1,21 @@
+{
+    "resourceConnectAttachment": {
+        "create": [
+            "networkmanager:CreateConnectAttachment",
+            "networkmanager:GetConnectAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetConnectAttachment"
+        ],
+        "read": [
+            "networkmanager:GetConnectAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetConnectAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceBucketLifecycleConfiguration": {
+        "create": [
+            "s3control:GetBucketLifecycleConfiguration",
+            "s3control:PutBucketLifecycleConfiguration"
+        ],
+        "delete": [
+            "s3control:DeleteBucketLifecycleConfiguration"
+        ],
+        "read": [
+            "s3control:GetBucketLifecycleConfiguration"
+        ],
+        "update": [
+            "s3control:GetBucketLifecycleConfiguration",
+            "s3control:PutBucketLifecycleConfiguration"
+        ]
+    }
+}

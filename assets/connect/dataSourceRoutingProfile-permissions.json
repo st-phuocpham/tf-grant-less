@@ -1,0 +1,12 @@
+{
+    "dataSourceRoutingProfile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeRoutingProfile",
+            "connect:ListRoutingProfileQueues",
+            "connect:ListRoutingProfiles"
+        ],
+        "update": []
+    }
+}

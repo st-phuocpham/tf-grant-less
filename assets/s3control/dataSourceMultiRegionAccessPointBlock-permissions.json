@@ -1,0 +1,10 @@
+{
+    "dataSourceMultiRegionAccessPointBlock": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3control:GetMultiRegionAccessPoint"
+        ],
+        "update": []
+    }
+}

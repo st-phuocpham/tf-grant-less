@@ -1,0 +1,18 @@
+{
+    "resourceVoiceProfileDomain": {
+        "create": [
+            "chimesdkvoice:CreateVoiceProfileDomain",
+            "chimesdkvoice:GetVoiceProfileDomain"
+        ],
+        "delete": [
+            "chimesdkvoice:DeleteVoiceProfileDomain"
+        ],
+        "read": [
+            "chimesdkvoice:GetVoiceProfileDomain"
+        ],
+        "update": [
+            "chimesdkvoice:GetVoiceProfileDomain",
+            "chimesdkvoice:UpdateVoiceProfileDomain"
+        ]
+    }
+}

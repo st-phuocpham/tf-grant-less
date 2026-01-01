@@ -1,0 +1,5 @@
+{
+    "resourceCluster": "/assets/dax/resourceCluster-permissions.json",
+    "resourceParameterGroup": "/assets/dax/resourceParameterGroup-permissions.json",
+    "resourceSubnetGroup": "/assets/dax/resourceSubnetGroup-permissions.json"
+}

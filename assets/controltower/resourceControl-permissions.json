@@ -1,0 +1,24 @@
+{
+    "resourceControl": {
+        "create": [
+            "controltower:EnableControl",
+            "controltower:GetControlOperation",
+            "controltower:GetEnabledControl",
+            "controltower:ListEnabledControls"
+        ],
+        "delete": [
+            "controltower:DisableControl",
+            "controltower:GetControlOperation"
+        ],
+        "read": [
+            "controltower:GetEnabledControl",
+            "controltower:ListEnabledControls"
+        ],
+        "update": [
+            "controltower:GetControlOperation",
+            "controltower:GetEnabledControl",
+            "controltower:ListEnabledControls",
+            "controltower:UpdateEnabledControl"
+        ]
+    }
+}

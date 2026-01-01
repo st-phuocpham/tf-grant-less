@@ -1,8 +1,0 @@
-{
-  "outposts_local_gateway_route_table_vpc_association": {
-    "create": ["CreateLocalGatewayRouteTableVpcAssociation"],
-    "read": ["DescribeLocalGatewayRouteTableVpcAssociations"],
-    "update": [],
-    "delete": ["DeleteLocalGatewayRouteTableVpcAssociation"]
-  }
-}

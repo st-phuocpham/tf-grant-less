@@ -1,0 +1,12 @@
+{
+    "resourceResourcePolicy": {
+        "create": [],
+        "delete": [
+            "codebuild:DeleteResourcePolicy"
+        ],
+        "read": [
+            "codebuild:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

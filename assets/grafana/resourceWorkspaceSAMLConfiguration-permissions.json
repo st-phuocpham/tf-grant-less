@@ -1,0 +1,10 @@
+{
+    "resourceWorkspaceSAMLConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "grafana:DescribeWorkspaceAuthentication"
+        ],
+        "update": []
+    }
+}

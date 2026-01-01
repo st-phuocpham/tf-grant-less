@@ -1,0 +1,18 @@
+{
+    "resourceGrant": {
+        "create": [
+            "licensemanager:CreateGrant",
+            "licensemanager:GetGrant"
+        ],
+        "delete": [
+            "licensemanager:DeleteGrant"
+        ],
+        "read": [
+            "licensemanager:GetGrant"
+        ],
+        "update": [
+            "licensemanager:CreateGrantVersion",
+            "licensemanager:GetGrant"
+        ]
+    }
+}

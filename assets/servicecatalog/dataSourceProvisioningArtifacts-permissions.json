@@ -1,0 +1,10 @@
+{
+    "dataSourceProvisioningArtifacts": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:ListProvisioningArtifacts"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceSSLNegotiationPolicy": {
+        "create": [
+            "elb:CreateLoadBalancerPolicy",
+            "elb:DescribeLoadBalancerPolicies",
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ],
+        "delete": [
+            "elb:DeleteLoadBalancerPolicy",
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancerPolicies",
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

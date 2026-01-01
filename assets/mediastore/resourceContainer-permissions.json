@@ -1,0 +1,18 @@
+{
+    "resourceContainer": {
+        "create": [
+            "mediastore:CreateContainer",
+            "mediastore:DescribeContainer"
+        ],
+        "delete": [
+            "mediastore:DeleteContainer",
+            "mediastore:DescribeContainer"
+        ],
+        "read": [
+            "mediastore:DescribeContainer"
+        ],
+        "update": [
+            "mediastore:DescribeContainer"
+        ]
+    }
+}

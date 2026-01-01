@@ -1,0 +1,10 @@
+{
+    "resourceDetectorFeature": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "guardduty:GetDetector"
+        ],
+        "update": []
+    }
+}

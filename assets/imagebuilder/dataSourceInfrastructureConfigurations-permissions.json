@@ -1,0 +1,10 @@
+{
+    "dataSourceInfrastructureConfigurations": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:ListInfrastructureConfigurations"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceDisk": {
+        "create": [
+            "lightsail:CreateDisk",
+            "lightsail:GetDisk",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteDisk",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetDisk"
+        ],
+        "update": [
+            "lightsail:GetDisk"
+        ]
+    }
+}

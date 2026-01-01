@@ -1,0 +1,10 @@
+{
+    "resourcePrimaryContact": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "account:GetContactInformation"
+        ],
+        "update": []
+    }
+}

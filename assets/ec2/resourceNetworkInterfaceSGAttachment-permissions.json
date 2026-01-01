@@ -1,0 +1,16 @@
+{
+    "resourceNetworkInterfaceSGAttachment": {
+        "create": [
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:ModifyNetworkInterfaceAttribute"
+        ],
+        "delete": [
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:ModifyNetworkInterfaceAttribute"
+        ],
+        "read": [
+            "ec2:DescribeNetworkInterfaces"
+        ],
+        "update": []
+    }
+}

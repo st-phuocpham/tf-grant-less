@@ -1,0 +1,19 @@
+{
+    "resourceEndpointAccess": {
+        "create": [
+            "redshiftserverless:CreateEndpointAccess",
+            "redshiftserverless:GetEndpointAccess"
+        ],
+        "delete": [
+            "redshiftserverless:DeleteEndpointAccess",
+            "redshiftserverless:GetEndpointAccess"
+        ],
+        "read": [
+            "redshiftserverless:GetEndpointAccess"
+        ],
+        "update": [
+            "redshiftserverless:GetEndpointAccess",
+            "redshiftserverless:UpdateEndpointAccess"
+        ]
+    }
+}

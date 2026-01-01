@@ -1,0 +1,12 @@
+{
+    "resourceSchedule": {
+        "create": [],
+        "delete": [
+            "autoscaling:DeleteScheduledAction"
+        ],
+        "read": [
+            "autoscaling:DescribeScheduledActions"
+        ],
+        "update": []
+    }
+}

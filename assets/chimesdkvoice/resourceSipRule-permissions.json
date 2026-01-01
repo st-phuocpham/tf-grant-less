@@ -1,0 +1,18 @@
+{
+    "resourceSipRule": {
+        "create": [
+            "chimesdkvoice:CreateSipRule",
+            "chimesdkvoice:GetSipRule"
+        ],
+        "delete": [
+            "chimesdkvoice:DeleteSipRule"
+        ],
+        "read": [
+            "chimesdkvoice:GetSipRule"
+        ],
+        "update": [
+            "chimesdkvoice:GetSipRule",
+            "chimesdkvoice:UpdateSipRule"
+        ]
+    }
+}

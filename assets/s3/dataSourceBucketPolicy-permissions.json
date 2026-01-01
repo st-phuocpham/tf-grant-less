@@ -1,0 +1,10 @@
+{
+    "dataSourceBucketPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:GetBucketPolicy"
+        ],
+        "update": []
+    }
+}

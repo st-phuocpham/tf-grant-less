@@ -1,0 +1,19 @@
+{
+    "resourceFleet": {
+        "create": [
+            "codebuild:BatchGetFleets",
+            "codebuild:CreateFleet"
+        ],
+        "delete": [
+            "codebuild:BatchGetFleets",
+            "codebuild:DeleteFleet"
+        ],
+        "read": [
+            "codebuild:BatchGetFleets"
+        ],
+        "update": [
+            "codebuild:BatchGetFleets",
+            "codebuild:UpdateFleet"
+        ]
+    }
+}

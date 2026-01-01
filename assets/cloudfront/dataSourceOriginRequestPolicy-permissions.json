@@ -1,0 +1,11 @@
+{
+    "dataSourceOriginRequestPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetOriginRequestPolicy",
+            "cloudfront:ListOriginRequestPolicies"
+        ],
+        "update": []
+    }
+}

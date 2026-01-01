@@ -1,0 +1,10 @@
+{
+    "dataSourceFleet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codebuild:BatchGetFleets"
+        ],
+        "update": []
+    }
+}

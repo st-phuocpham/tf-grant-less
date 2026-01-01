@@ -1,0 +1,15 @@
+{
+    "resourceIdentityCenterConfiguration.": {
+        "create": [
+            "lakeformation:CreateLakeFormationIdentityCenterConfiguration",
+            "lakeformation:DescribeLakeFormationIdentityCenterConfiguration"
+        ],
+        "delete": [
+            "lakeformation:DeleteLakeFormationIdentityCenterConfiguration"
+        ],
+        "read": [
+            "lakeformation:DescribeLakeFormationIdentityCenterConfiguration"
+        ],
+        "update": []
+    }
+}

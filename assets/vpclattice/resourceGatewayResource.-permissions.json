@@ -1,0 +1,19 @@
+{
+    "resourceGatewayResource.": {
+        "create": [
+            "vpclattice:CreateResourceGateway",
+            "vpclattice:GetResourceGateway"
+        ],
+        "delete": [
+            "vpclattice:DeleteResourceGateway",
+            "vpclattice:GetResourceGateway"
+        ],
+        "read": [
+            "vpclattice:GetResourceGateway"
+        ],
+        "update": [
+            "vpclattice:GetResourceGateway",
+            "vpclattice:UpdateResourceGateway"
+        ]
+    }
+}

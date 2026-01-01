@@ -1,0 +1,17 @@
+{
+    "resourceAggregateAuthorization": {
+        "create": [
+            "configservice:DescribeAggregationAuthorizations",
+            "configservice:PutAggregationAuthorization"
+        ],
+        "delete": [
+            "configservice:DeleteAggregationAuthorization"
+        ],
+        "read": [
+            "configservice:DescribeAggregationAuthorizations"
+        ],
+        "update": [
+            "configservice:DescribeAggregationAuthorizations"
+        ]
+    }
+}

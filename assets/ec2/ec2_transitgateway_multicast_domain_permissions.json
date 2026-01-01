@@ -1,8 +1,0 @@
-{
-  "transitgateway_multicast_domain": {
-    "create": ["CreateTransitGatewayMulticastDomain"],
-    "read": ["DescribeTransitGatewayMulticastDomains"],
-    "update": [],
-    "delete": ["DeleteTransitGatewayMulticastDomain"]
-  }
-}

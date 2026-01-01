@@ -1,0 +1,21 @@
+{
+    "resourceCoreNetworkPolicyAttachment": {
+        "create": [
+            "networkmanager:ExecuteCoreNetworkChangeSet",
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy",
+            "networkmanager:PutCoreNetworkPolicy"
+        ],
+        "delete": [],
+        "read": [
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy"
+        ],
+        "update": [
+            "networkmanager:ExecuteCoreNetworkChangeSet",
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy",
+            "networkmanager:PutCoreNetworkPolicy"
+        ]
+    }
+}

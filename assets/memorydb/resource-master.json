@@ -1,0 +1,14 @@
+{
+    "dataSourceACL": "/assets/memorydb/dataSourceACL-permissions.json",
+    "dataSourceCluster": "/assets/memorydb/dataSourceCluster-permissions.json",
+    "dataSourceParameterGroup": "/assets/memorydb/dataSourceParameterGroup-permissions.json",
+    "dataSourceSnapshot": "/assets/memorydb/dataSourceSnapshot-permissions.json",
+    "dataSourceSubnetGroup": "/assets/memorydb/dataSourceSubnetGroup-permissions.json",
+    "dataSourceUser": "/assets/memorydb/dataSourceUser-permissions.json",
+    "resourceACL": "/assets/memorydb/resourceACL-permissions.json",
+    "resourceCluster": "/assets/memorydb/resourceCluster-permissions.json",
+    "resourceParameterGroup": "/assets/memorydb/resourceParameterGroup-permissions.json",
+    "resourceSnapshot": "/assets/memorydb/resourceSnapshot-permissions.json",
+    "resourceSubnetGroup": "/assets/memorydb/resourceSubnetGroup-permissions.json",
+    "resourceUser": "/assets/memorydb/resourceUser-permissions.json"
+}

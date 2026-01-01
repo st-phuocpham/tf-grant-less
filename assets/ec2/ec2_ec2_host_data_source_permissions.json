@@ -1,8 +1,0 @@
-{
-    "ec2_host_data_source": {
-        "create": [],
-        "read": ["DescribeHosts"],
-        "update": [],
-        "delete": []
-    }
-}

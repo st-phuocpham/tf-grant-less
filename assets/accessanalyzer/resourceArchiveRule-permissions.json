@@ -1,0 +1,18 @@
+{
+    "resourceArchiveRule": {
+        "create": [
+            "accessanalyzer:CreateArchiveRule",
+            "accessanalyzer:GetArchiveRule"
+        ],
+        "delete": [
+            "accessanalyzer:DeleteArchiveRule"
+        ],
+        "read": [
+            "accessanalyzer:GetArchiveRule"
+        ],
+        "update": [
+            "accessanalyzer:GetArchiveRule",
+            "accessanalyzer:UpdateArchiveRule"
+        ]
+    }
+}

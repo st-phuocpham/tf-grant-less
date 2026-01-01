@@ -1,0 +1,16 @@
+{
+    "resourceTargetGroupAttachment": {
+        "create": [
+            "vpclattice:ListTargets",
+            "vpclattice:RegisterTargets"
+        ],
+        "delete": [
+            "vpclattice:DeregisterTargets",
+            "vpclattice:ListTargets"
+        ],
+        "read": [
+            "vpclattice:ListTargets"
+        ],
+        "update": []
+    }
+}

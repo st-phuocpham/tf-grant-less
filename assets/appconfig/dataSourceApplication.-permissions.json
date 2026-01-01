@@ -1,0 +1,10 @@
+{
+    "dataSourceApplication.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appconfig:ListApplications"
+        ],
+        "update": []
+    }
+}

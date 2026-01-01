@@ -1,0 +1,5 @@
+{
+    "resourcePolicy": "/assets/appautoscaling/resourcePolicy-permissions.json",
+    "resourceScheduledAction": "/assets/appautoscaling/resourceScheduledAction-permissions.json",
+    "resourceTarget": "/assets/appautoscaling/resourceTarget-permissions.json"
+}

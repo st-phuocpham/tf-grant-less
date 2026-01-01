@@ -1,0 +1,25 @@
+{
+    "resourceCertificateAuthority": {
+        "create": [
+            "acmpca:CreateCertificateAuthority",
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr"
+        ],
+        "delete": [
+            "acmpca:DeleteCertificateAuthority",
+            "acmpca:UpdateCertificateAuthority"
+        ],
+        "read": [
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr"
+        ],
+        "update": [
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr",
+            "acmpca:UpdateCertificateAuthority"
+        ]
+    }
+}

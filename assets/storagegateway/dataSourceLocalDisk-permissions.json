@@ -1,0 +1,10 @@
+{
+    "dataSourceLocalDisk": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "storagegateway:ListLocalDisks"
+        ],
+        "update": []
+    }
+}

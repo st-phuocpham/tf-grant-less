@@ -1,0 +1,15 @@
+{
+    "resourceUserLoginProfile": {
+        "create": [
+            "iam:CreateLoginProfile",
+            "iam:GetLoginProfile"
+        ],
+        "delete": [
+            "iam:DeleteLoginProfile"
+        ],
+        "read": [
+            "iam:GetLoginProfile"
+        ],
+        "update": []
+    }
+}

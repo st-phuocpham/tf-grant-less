@@ -1,0 +1,17 @@
+{
+    "resourceGraph": {
+        "create": [
+            "detective:CreateGraph",
+            "detective:ListGraphs"
+        ],
+        "delete": [
+            "detective:DeleteGraph"
+        ],
+        "read": [
+            "detective:ListGraphs"
+        ],
+        "update": [
+            "detective:ListGraphs"
+        ]
+    }
+}

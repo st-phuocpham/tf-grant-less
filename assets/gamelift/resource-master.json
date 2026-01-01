@@ -1,0 +1,8 @@
+{
+    "resourceAlias": "/assets/gamelift/resourceAlias-permissions.json",
+    "resourceBuild": "/assets/gamelift/resourceBuild-permissions.json",
+    "resourceFleet": "/assets/gamelift/resourceFleet-permissions.json",
+    "resourceGameServerGroup": "/assets/gamelift/resourceGameServerGroup-permissions.json",
+    "resourceGameSessionQueue": "/assets/gamelift/resourceGameSessionQueue-permissions.json",
+    "resourceScript": "/assets/gamelift/resourceScript-permissions.json"
+}

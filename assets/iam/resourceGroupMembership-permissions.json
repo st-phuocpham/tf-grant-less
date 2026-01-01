@@ -1,0 +1,19 @@
+{
+    "resourceGroupMembership": {
+        "create": [
+            "iam:AddUserToGroup",
+            "iam:GetGroup"
+        ],
+        "delete": [
+            "iam:RemoveUserFromGroup"
+        ],
+        "read": [
+            "iam:GetGroup"
+        ],
+        "update": [
+            "iam:AddUserToGroup",
+            "iam:GetGroup",
+            "iam:RemoveUserFromGroup"
+        ]
+    }
+}

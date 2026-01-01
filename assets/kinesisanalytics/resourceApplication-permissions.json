@@ -1,0 +1,32 @@
+{
+    "resourceApplication": {
+        "create": [
+            "kinesisanalytics:AddApplicationReferenceDataSource",
+            "kinesisanalytics:CreateApplication",
+            "kinesisanalytics:DescribeApplication",
+            "kinesisanalytics:StartApplication"
+        ],
+        "delete": [
+            "kinesisanalytics:DeleteApplication",
+            "kinesisanalytics:DescribeApplication"
+        ],
+        "read": [
+            "kinesisanalytics:DescribeApplication"
+        ],
+        "update": [
+            "kinesisanalytics:AddApplicationCloudWatchLoggingOption",
+            "kinesisanalytics:AddApplicationInput",
+            "kinesisanalytics:AddApplicationInputProcessingConfiguration",
+            "kinesisanalytics:AddApplicationOutput",
+            "kinesisanalytics:AddApplicationReferenceDataSource",
+            "kinesisanalytics:DeleteApplicationCloudWatchLoggingOption",
+            "kinesisanalytics:DeleteApplicationInputProcessingConfiguration",
+            "kinesisanalytics:DeleteApplicationOutput",
+            "kinesisanalytics:DeleteApplicationReferenceDataSource",
+            "kinesisanalytics:DescribeApplication",
+            "kinesisanalytics:StartApplication",
+            "kinesisanalytics:StopApplication",
+            "kinesisanalytics:UpdateApplication"
+        ]
+    }
+}

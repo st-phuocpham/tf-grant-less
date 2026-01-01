@@ -1,0 +1,10 @@
+{
+    "dataSourceUserSSHKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetSSHPublicKey"
+        ],
+        "update": []
+    }
+}

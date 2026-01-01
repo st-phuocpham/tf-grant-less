@@ -1,0 +1,14 @@
+{
+    "resourceWebACLAssociation": {
+        "create": [
+            "wafregional:AssociateWebACL"
+        ],
+        "delete": [
+            "wafregional:DisassociateWebACL"
+        ],
+        "read": [
+            "wafregional:GetWebACLForResource"
+        ],
+        "update": []
+    }
+}

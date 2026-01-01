@@ -1,0 +1,27 @@
+{
+    "resourcePolicyAttachment": {
+        "create": [
+            "iam:AttachGroupPolicy",
+            "iam:AttachRolePolicy",
+            "iam:AttachUserPolicy",
+            "iam:ListEntitiesForPolicy"
+        ],
+        "delete": [
+            "iam:DetachGroupPolicy",
+            "iam:DetachRolePolicy",
+            "iam:DetachUserPolicy"
+        ],
+        "read": [
+            "iam:ListEntitiesForPolicy"
+        ],
+        "update": [
+            "iam:AttachGroupPolicy",
+            "iam:AttachRolePolicy",
+            "iam:AttachUserPolicy",
+            "iam:DetachGroupPolicy",
+            "iam:DetachRolePolicy",
+            "iam:DetachUserPolicy",
+            "iam:ListEntitiesForPolicy"
+        ]
+    }
+}

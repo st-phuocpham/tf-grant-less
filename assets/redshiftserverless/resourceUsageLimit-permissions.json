@@ -1,0 +1,18 @@
+{
+    "resourceUsageLimit": {
+        "create": [
+            "redshiftserverless:CreateUsageLimit",
+            "redshiftserverless:GetUsageLimit"
+        ],
+        "delete": [
+            "redshiftserverless:DeleteUsageLimit"
+        ],
+        "read": [
+            "redshiftserverless:GetUsageLimit"
+        ],
+        "update": [
+            "redshiftserverless:GetUsageLimit",
+            "redshiftserverless:UpdateUsageLimit"
+        ]
+    }
+}

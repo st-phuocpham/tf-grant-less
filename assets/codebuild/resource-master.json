@@ -1,0 +1,9 @@
+{
+    "dataSourceFleet": "/assets/codebuild/dataSourceFleet-permissions.json",
+    "resourceFleet": "/assets/codebuild/resourceFleet-permissions.json",
+    "resourceProject": "/assets/codebuild/resourceProject-permissions.json",
+    "resourceReportGroup": "/assets/codebuild/resourceReportGroup-permissions.json",
+    "resourceResourcePolicy": "/assets/codebuild/resourceResourcePolicy-permissions.json",
+    "resourceSourceCredential": "/assets/codebuild/resourceSourceCredential-permissions.json",
+    "resourceWebhook": "/assets/codebuild/resourceWebhook-permissions.json"
+}

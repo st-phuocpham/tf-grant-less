@@ -1,0 +1,19 @@
+{
+    "resourceNotification": {
+        "create": [
+            "autoscaling:DescribeNotificationConfigurations",
+            "autoscaling:PutNotificationConfiguration"
+        ],
+        "delete": [
+            "autoscaling:DeleteNotificationConfiguration"
+        ],
+        "read": [
+            "autoscaling:DescribeNotificationConfigurations"
+        ],
+        "update": [
+            "autoscaling:DeleteNotificationConfiguration",
+            "autoscaling:DescribeNotificationConfigurations",
+            "autoscaling:PutNotificationConfiguration"
+        ]
+    }
+}

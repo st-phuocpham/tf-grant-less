@@ -1,0 +1,16 @@
+{
+    "resourceReplicationConfiguration": {
+        "create": [
+            "efs:CreateReplicationConfiguration",
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "delete": [
+            "efs:DeleteReplicationConfiguration",
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "read": [
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceRestAPI": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetResources",
+            "apigateway:GetRestApis"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceDetector": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "guardduty:GetDetector",
+            "guardduty:ListDetectors"
+        ],
+        "update": []
+    }
+}

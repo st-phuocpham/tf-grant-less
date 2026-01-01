@@ -1,0 +1,10 @@
+{
+    "dataSourceParameterGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBParameterGroups"
+        ],
+        "update": []
+    }
+}

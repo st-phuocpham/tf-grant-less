@@ -1,0 +1,19 @@
+{
+    "resourceHealthCheck": {
+        "create": [
+            "route53:ChangeTagsForResource",
+            "route53:CreateHealthCheck",
+            "route53:GetHealthCheck"
+        ],
+        "delete": [
+            "route53:DeleteHealthCheck"
+        ],
+        "read": [
+            "route53:GetHealthCheck"
+        ],
+        "update": [
+            "route53:GetHealthCheck",
+            "route53:UpdateHealthCheck"
+        ]
+    }
+}

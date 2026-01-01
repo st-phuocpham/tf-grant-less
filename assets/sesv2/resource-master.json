@@ -1,0 +1,16 @@
+{
+    "dataSourceConfigurationSet": "/assets/sesv2/dataSourceConfigurationSet-permissions.json",
+    "dataSourceDedicatedIPPool": "/assets/sesv2/dataSourceDedicatedIPPool-permissions.json",
+    "dataSourceEmailIdentity": "/assets/sesv2/dataSourceEmailIdentity-permissions.json",
+    "dataSourceEmailIdentityMailFromAttributes": "/assets/sesv2/dataSourceEmailIdentityMailFromAttributes-permissions.json",
+    "resourceAccountVDMAttributes": "/assets/sesv2/resourceAccountVDMAttributes-permissions.json",
+    "resourceConfigurationSet": "/assets/sesv2/resourceConfigurationSet-permissions.json",
+    "resourceConfigurationSetEventDestination": "/assets/sesv2/resourceConfigurationSetEventDestination-permissions.json",
+    "resourceContactList": "/assets/sesv2/resourceContactList-permissions.json",
+    "resourceDedicatedIPAssignment": "/assets/sesv2/resourceDedicatedIPAssignment-permissions.json",
+    "resourceDedicatedIPPool": "/assets/sesv2/resourceDedicatedIPPool-permissions.json",
+    "resourceEmailIdentity": "/assets/sesv2/resourceEmailIdentity-permissions.json",
+    "resourceEmailIdentityFeedbackAttributes": "/assets/sesv2/resourceEmailIdentityFeedbackAttributes-permissions.json",
+    "resourceEmailIdentityMailFromAttributes": "/assets/sesv2/resourceEmailIdentityMailFromAttributes-permissions.json",
+    "resourceEmailIdentityPolicy": "/assets/sesv2/resourceEmailIdentityPolicy-permissions.json"
+}

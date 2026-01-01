@@ -1,0 +1,4 @@
+{
+    "dataSourceQueue": "/assets/mediaconvert/dataSourceQueue-permissions.json",
+    "resourceQueue": "/assets/mediaconvert/resourceQueue-permissions.json"
+}

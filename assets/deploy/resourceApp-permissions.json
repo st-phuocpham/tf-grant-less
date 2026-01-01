@@ -1,0 +1,15 @@
+{
+    "resourceApp": {
+        "create": [
+            "deploy:CreateApplication",
+            "deploy:GetApplication"
+        ],
+        "delete": [
+            "deploy:DeleteApplication"
+        ],
+        "read": [
+            "deploy:GetApplication"
+        ],
+        "update": []
+    }
+}

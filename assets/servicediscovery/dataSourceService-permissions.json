@@ -1,0 +1,12 @@
+{
+    "dataSourceService": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicediscovery:GetService",
+            "servicediscovery:ListServices",
+            "servicediscovery:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

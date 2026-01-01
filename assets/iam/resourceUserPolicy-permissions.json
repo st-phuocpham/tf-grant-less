@@ -1,0 +1,12 @@
+{
+    "resourceUserPolicy": {
+        "create": [],
+        "delete": [
+            "iam:DeleteUserPolicy"
+        ],
+        "read": [
+            "iam:GetUserPolicy"
+        ],
+        "update": []
+    }
+}

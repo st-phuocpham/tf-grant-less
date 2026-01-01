@@ -1,0 +1,18 @@
+{
+    "resourceStudio": {
+        "create": [
+            "emr:CreateStudio",
+            "emr:DescribeStudio"
+        ],
+        "delete": [
+            "emr:DeleteStudio"
+        ],
+        "read": [
+            "emr:DescribeStudio"
+        ],
+        "update": [
+            "emr:DescribeStudio",
+            "emr:UpdateStudio"
+        ]
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "resourceStream": {
+        "create": [
+            "kinesis:CreateStream",
+            "kinesis:DescribeStreamSummary",
+            "kinesis:EnableEnhancedMonitoring",
+            "kinesis:IncreaseStreamRetentionPeriod",
+            "kinesis:StartStreamEncryption"
+        ],
+        "delete": [
+            "kinesis:DeleteStream",
+            "kinesis:DescribeStreamSummary"
+        ],
+        "read": [
+            "kinesis:DescribeStreamSummary"
+        ],
+        "update": [
+            "kinesis:DecreaseStreamRetentionPeriod",
+            "kinesis:DescribeStreamSummary",
+            "kinesis:DisableEnhancedMonitoring",
+            "kinesis:EnableEnhancedMonitoring",
+            "kinesis:IncreaseStreamRetentionPeriod",
+            "kinesis:StartStreamEncryption",
+            "kinesis:StopStreamEncryption",
+            "kinesis:UpdateMaxRecordSize",
+            "kinesis:UpdateShardCount",
+            "kinesis:UpdateStreamMode"
+        ]
+    }
+}

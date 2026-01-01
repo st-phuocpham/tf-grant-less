@@ -1,0 +1,12 @@
+{
+    "resourceVaultPolicy": {
+        "create": [],
+        "delete": [
+            "backup:DeleteBackupVaultAccessPolicy"
+        ],
+        "read": [
+            "backup:GetBackupVaultAccessPolicy"
+        ],
+        "update": []
+    }
+}

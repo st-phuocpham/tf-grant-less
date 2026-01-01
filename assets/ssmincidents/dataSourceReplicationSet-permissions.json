@@ -1,0 +1,11 @@
+{
+    "dataSourceReplicationSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmincidents:GetReplicationSet",
+            "ssmincidents:ListReplicationSets"
+        ],
+        "update": []
+    }
+}

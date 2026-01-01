@@ -1,0 +1,15 @@
+{
+    "resourceInvitationAccepter": {
+        "create": [
+            "detective:AcceptInvitation",
+            "detective:ListInvitations"
+        ],
+        "delete": [
+            "detective:DisassociateMembership"
+        ],
+        "read": [
+            "detective:ListInvitations"
+        ],
+        "update": []
+    }
+}

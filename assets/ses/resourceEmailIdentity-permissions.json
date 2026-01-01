@@ -1,0 +1,15 @@
+{
+    "resourceEmailIdentity": {
+        "create": [
+            "ses:GetIdentityVerificationAttributes",
+            "ses:VerifyEmailIdentity"
+        ],
+        "delete": [
+            "ses:DeleteIdentity"
+        ],
+        "read": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
+        "update": []
+    }
+}

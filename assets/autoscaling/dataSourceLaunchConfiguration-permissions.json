@@ -1,0 +1,10 @@
+{
+    "dataSourceLaunchConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "autoscaling:DescribeLaunchConfigurations"
+        ],
+        "update": []
+    }
+}

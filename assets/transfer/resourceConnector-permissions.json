@@ -1,0 +1,19 @@
+{
+    "resourceConnector": {
+        "create": [
+            "transfer:CreateConnector",
+            "transfer:DescribeConnector"
+        ],
+        "delete": [
+            "transfer:DeleteConnector",
+            "transfer:DescribeConnector"
+        ],
+        "read": [
+            "transfer:DescribeConnector"
+        ],
+        "update": [
+            "transfer:DescribeConnector",
+            "transfer:UpdateConnector"
+        ]
+    }
+}

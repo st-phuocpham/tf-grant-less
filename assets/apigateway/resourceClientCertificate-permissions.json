@@ -1,0 +1,18 @@
+{
+    "resourceClientCertificate": {
+        "create": [
+            "apigateway:GenerateClientCertificate",
+            "apigateway:GetClientCertificate"
+        ],
+        "delete": [
+            "apigateway:DeleteClientCertificate"
+        ],
+        "read": [
+            "apigateway:GetClientCertificate"
+        ],
+        "update": [
+            "apigateway:GetClientCertificate",
+            "apigateway:UpdateClientCertificate"
+        ]
+    }
+}

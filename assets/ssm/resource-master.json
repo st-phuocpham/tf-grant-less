@@ -1,0 +1,15 @@
+{
+    "dataSourceInstances": "/assets/ssm/dataSourceInstances-permissions.json",
+    "resourceActivation": "/assets/ssm/resourceActivation-permissions.json",
+    "resourceAssociation": "/assets/ssm/resourceAssociation-permissions.json",
+    "resourceDefaultPatchBaseline": "/assets/ssm/resourceDefaultPatchBaseline-permissions.json",
+    "resourceDocument": "/assets/ssm/resourceDocument-permissions.json",
+    "resourceMaintenanceWindow": "/assets/ssm/resourceMaintenanceWindow-permissions.json",
+    "resourceMaintenanceWindowTarget": "/assets/ssm/resourceMaintenanceWindowTarget-permissions.json",
+    "resourceMaintenanceWindowTask": "/assets/ssm/resourceMaintenanceWindowTask-permissions.json",
+    "resourceParameter": "/assets/ssm/resourceParameter-permissions.json",
+    "resourcePatchBaseline": "/assets/ssm/resourcePatchBaseline-permissions.json",
+    "resourcePatchGroup": "/assets/ssm/resourcePatchGroup-permissions.json",
+    "resourceResourceDataSync": "/assets/ssm/resourceResourceDataSync-permissions.json",
+    "resourceServiceSetting": "/assets/ssm/resourceServiceSetting-permissions.json"
+}

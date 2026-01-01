@@ -1,0 +1,10 @@
+{
+    "dataSourceCoIPPool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeCoipPools"
+        ],
+        "update": []
+    }
+}

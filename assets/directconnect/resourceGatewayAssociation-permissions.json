@@ -1,0 +1,20 @@
+{
+    "resourceGatewayAssociation": {
+        "create": [
+            "directconnect:AcceptDirectConnectGatewayAssociationProposal",
+            "directconnect:CreateDirectConnectGatewayAssociation",
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "delete": [
+            "directconnect:DeleteDirectConnectGatewayAssociation",
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "read": [
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "update": [
+            "directconnect:DescribeDirectConnectGatewayAssociations",
+            "directconnect:UpdateDirectConnectGatewayAssociation"
+        ]
+    }
+}

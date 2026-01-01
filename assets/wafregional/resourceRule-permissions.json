@@ -1,0 +1,20 @@
+{
+    "resourceRule": {
+        "create": [
+            "wafregional:CreateRule",
+            "wafregional:GetRule",
+            "wafregional:UpdateRule"
+        ],
+        "delete": [
+            "wafregional:DeleteRule",
+            "wafregional:UpdateRule"
+        ],
+        "read": [
+            "wafregional:GetRule"
+        ],
+        "update": [
+            "wafregional:GetRule",
+            "wafregional:UpdateRule"
+        ]
+    }
+}

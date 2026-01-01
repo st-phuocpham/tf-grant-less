@@ -1,0 +1,6 @@
+{
+    "dataSourceDevEnvironment": "/assets/codecatalyst/dataSourceDevEnvironment-permissions.json",
+    "resourceDevEnvironment": "/assets/codecatalyst/resourceDevEnvironment-permissions.json",
+    "resourceProject": "/assets/codecatalyst/resourceProject-permissions.json",
+    "resourceSourceRepository": "/assets/codecatalyst/resourceSourceRepository-permissions.json"
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceCredentials": "/assets/redshiftserverless/dataSourceCredentials-permissions.json",
+    "dataSourceNamespace": "/assets/redshiftserverless/dataSourceNamespace-permissions.json",
+    "dataSourceWorkgroup": "/assets/redshiftserverless/dataSourceWorkgroup-permissions.json",
+    "resourceEndpointAccess": "/assets/redshiftserverless/resourceEndpointAccess-permissions.json",
+    "resourceNamespace": "/assets/redshiftserverless/resourceNamespace-permissions.json",
+    "resourceResourcePolicy": "/assets/redshiftserverless/resourceResourcePolicy-permissions.json",
+    "resourceSnapshot": "/assets/redshiftserverless/resourceSnapshot-permissions.json",
+    "resourceUsageLimit": "/assets/redshiftserverless/resourceUsageLimit-permissions.json",
+    "resourceWorkgroup": "/assets/redshiftserverless/resourceWorkgroup-permissions.json"
+}

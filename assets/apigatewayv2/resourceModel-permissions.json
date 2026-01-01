@@ -1,0 +1,18 @@
+{
+    "resourceModel": {
+        "create": [
+            "apigatewayv2:CreateModel",
+            "apigatewayv2:GetModel"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteModel"
+        ],
+        "read": [
+            "apigatewayv2:GetModel"
+        ],
+        "update": [
+            "apigatewayv2:GetModel",
+            "apigatewayv2:UpdateModel"
+        ]
+    }
+}

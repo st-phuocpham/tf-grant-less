@@ -1,0 +1,10 @@
+{
+    "dataSourceLocation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeLocations"
+        ],
+        "update": []
+    }
+}

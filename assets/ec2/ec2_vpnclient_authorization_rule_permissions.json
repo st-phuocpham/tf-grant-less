@@ -1,8 +1,0 @@
-{
-    "vpnclient_authorization_rule": {
-        "create": ["AuthorizeClientVpnIngress"],
-        "read": ["DescribeClientVpnAuthorizationRules"],
-        "update": [],
-        "delete": ["RevokeClientVpnIngress"]
-    }
-}

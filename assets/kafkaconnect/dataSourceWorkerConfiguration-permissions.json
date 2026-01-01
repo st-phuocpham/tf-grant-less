@@ -1,0 +1,11 @@
+{
+    "dataSourceWorkerConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:DescribeWorkerConfiguration",
+            "kafkaconnect:ListWorkerConfigurations"
+        ],
+        "update": []
+    }
+}

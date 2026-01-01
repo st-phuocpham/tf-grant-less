@@ -1,0 +1,9 @@
+{
+    "dataSourceTopic": "/assets/sns/dataSourceTopic-permissions.json",
+    "resourcePlatformApplication": "/assets/sns/resourcePlatformApplication-permissions.json",
+    "resourceSMSPreferences": "/assets/sns/resourceSMSPreferences-permissions.json",
+    "resourceTopic": "/assets/sns/resourceTopic-permissions.json",
+    "resourceTopicDataProtectionPolicy": "/assets/sns/resourceTopicDataProtectionPolicy-permissions.json",
+    "resourceTopicPolicy": "/assets/sns/resourceTopicPolicy-permissions.json",
+    "resourceTopicSubscription": "/assets/sns/resourceTopicSubscription-permissions.json"
+}

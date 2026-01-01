@@ -1,0 +1,12 @@
+{
+    "resourceEventStream": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteEventStream"
+        ],
+        "read": [
+            "pinpoint:GetEventStream"
+        ],
+        "update": []
+    }
+}

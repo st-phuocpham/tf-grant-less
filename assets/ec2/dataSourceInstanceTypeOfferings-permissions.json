@@ -1,0 +1,10 @@
+{
+    "dataSourceInstanceTypeOfferings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInstanceTypeOfferings"
+        ],
+        "update": []
+    }
+}

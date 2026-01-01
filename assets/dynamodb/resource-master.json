@@ -1,0 +1,13 @@
+{
+    "dataSourceTable": "/assets/dynamodb/dataSourceTable-permissions.json",
+    "dataSourceTableItem": "/assets/dynamodb/dataSourceTableItem-permissions.json",
+    "resourceContributorInsights": "/assets/dynamodb/resourceContributorInsights-permissions.json",
+    "resourceGlobalTable": "/assets/dynamodb/resourceGlobalTable-permissions.json",
+    "resourceKinesisStreamingDestination": "/assets/dynamodb/resourceKinesisStreamingDestination-permissions.json",
+    "resourcePolicyResource.": "/assets/dynamodb/resourcePolicyResource.-permissions.json",
+    "resourceTable": "/assets/dynamodb/resourceTable-permissions.json",
+    "resourceTableExport": "/assets/dynamodb/resourceTableExport-permissions.json",
+    "resourceTableItem": "/assets/dynamodb/resourceTableItem-permissions.json",
+    "resourceTableReplica": "/assets/dynamodb/resourceTableReplica-permissions.json",
+    "resourceTag": "/assets/dynamodb/resourceTag-permissions.json"
+}

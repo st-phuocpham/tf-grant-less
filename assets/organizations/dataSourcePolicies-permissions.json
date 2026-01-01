@@ -1,0 +1,10 @@
+{
+    "dataSourcePolicies": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListPolicies"
+        ],
+        "update": []
+    }
+}

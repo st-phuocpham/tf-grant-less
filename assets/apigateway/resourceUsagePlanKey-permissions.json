@@ -1,0 +1,15 @@
+{
+    "resourceUsagePlanKey": {
+        "create": [
+            "apigateway:CreateUsagePlanKey",
+            "apigateway:GetUsagePlanKey"
+        ],
+        "delete": [
+            "apigateway:DeleteUsagePlanKey"
+        ],
+        "read": [
+            "apigateway:GetUsagePlanKey"
+        ],
+        "update": []
+    }
+}

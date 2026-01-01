@@ -1,0 +1,15 @@
+{
+    "resourceApprovalRuleTemplateAssociation": {
+        "create": [
+            "codecommit:AssociateApprovalRuleTemplateWithRepository",
+            "codecommit:ListRepositoriesForApprovalRuleTemplate"
+        ],
+        "delete": [
+            "codecommit:DisassociateApprovalRuleTemplateFromRepository"
+        ],
+        "read": [
+            "codecommit:ListRepositoriesForApprovalRuleTemplate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceAMILaunchPermission": {
+        "create": [
+            "ec2:DescribeImageAttribute",
+            "ec2:ModifyImageAttribute"
+        ],
+        "delete": [
+            "ec2:ModifyImageAttribute"
+        ],
+        "read": [
+            "ec2:DescribeImageAttribute"
+        ],
+        "update": []
+    }
+}

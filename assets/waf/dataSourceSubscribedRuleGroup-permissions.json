@@ -1,0 +1,10 @@
+{
+    "dataSourceSubscribedRuleGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListSubscribedRuleGroups"
+        ],
+        "update": []
+    }
+}

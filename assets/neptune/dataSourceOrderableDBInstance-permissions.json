@@ -1,0 +1,10 @@
+{
+    "dataSourceOrderableDBInstance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "neptune:DescribeOrderableDBInstanceOptions"
+        ],
+        "update": []
+    }
+}

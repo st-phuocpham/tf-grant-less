@@ -1,0 +1,10 @@
+{
+    "dataSourcePortfolio": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribePortfolio"
+        ],
+        "update": []
+    }
+}

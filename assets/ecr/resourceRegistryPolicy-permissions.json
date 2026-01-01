@@ -1,0 +1,12 @@
+{
+    "resourceRegistryPolicy": {
+        "create": [],
+        "delete": [
+            "ecr:DeleteRegistryPolicy"
+        ],
+        "read": [
+            "ecr:GetRegistryPolicy"
+        ],
+        "update": []
+    }
+}

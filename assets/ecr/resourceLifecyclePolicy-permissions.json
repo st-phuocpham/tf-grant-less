@@ -1,0 +1,15 @@
+{
+    "resourceLifecyclePolicy": {
+        "create": [
+            "ecr:GetLifecyclePolicy",
+            "ecr:PutLifecyclePolicy"
+        ],
+        "delete": [
+            "ecr:DeleteLifecyclePolicy"
+        ],
+        "read": [
+            "ecr:GetLifecyclePolicy"
+        ],
+        "update": []
+    }
+}

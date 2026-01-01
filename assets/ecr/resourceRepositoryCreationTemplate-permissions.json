@@ -1,0 +1,18 @@
+{
+    "resourceRepositoryCreationTemplate": {
+        "create": [
+            "ecr:CreateRepositoryCreationTemplate",
+            "ecr:DescribeRepositoryCreationTemplates"
+        ],
+        "delete": [
+            "ecr:DeleteRepositoryCreationTemplate"
+        ],
+        "read": [
+            "ecr:DescribeRepositoryCreationTemplates"
+        ],
+        "update": [
+            "ecr:DescribeRepositoryCreationTemplates",
+            "ecr:UpdateRepositoryCreationTemplate"
+        ]
+    }
+}

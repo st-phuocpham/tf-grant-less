@@ -1,0 +1,16 @@
+{
+    "resourceClusterRoleAssociation": {
+        "create": [
+            "rds:AddRoleToDBCluster",
+            "rds:DescribeDBClusters"
+        ],
+        "delete": [
+            "rds:DescribeDBClusters",
+            "rds:RemoveRoleFromDBCluster"
+        ],
+        "read": [
+            "rds:DescribeDBClusters"
+        ],
+        "update": []
+    }
+}

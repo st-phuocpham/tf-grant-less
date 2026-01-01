@@ -1,0 +1,9 @@
+{
+    "dataSourceApplication": "/assets/elasticbeanstalk/dataSourceApplication-permissions.json",
+    "dataSourceHostedZone": "/assets/elasticbeanstalk/dataSourceHostedZone-permissions.json",
+    "dataSourceSolutionStack": "/assets/elasticbeanstalk/dataSourceSolutionStack-permissions.json",
+    "resourceApplication": "/assets/elasticbeanstalk/resourceApplication-permissions.json",
+    "resourceApplicationVersion": "/assets/elasticbeanstalk/resourceApplicationVersion-permissions.json",
+    "resourceConfigurationTemplate": "/assets/elasticbeanstalk/resourceConfigurationTemplate-permissions.json",
+    "resourceEnvironment": "/assets/elasticbeanstalk/resourceEnvironment-permissions.json"
+}

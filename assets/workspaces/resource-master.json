@@ -1,0 +1,9 @@
+{
+    "dataSourceDirectory": "/assets/workspaces/dataSourceDirectory-permissions.json",
+    "dataSourceImage": "/assets/workspaces/dataSourceImage-permissions.json",
+    "dataSourceWorkspace": "/assets/workspaces/dataSourceWorkspace-permissions.json",
+    "dataSourceWorkspaceBundle": "/assets/workspaces/dataSourceWorkspaceBundle-permissions.json",
+    "resourceDirectory": "/assets/workspaces/resourceDirectory-permissions.json",
+    "resourceIPGroup": "/assets/workspaces/resourceIPGroup-permissions.json",
+    "resourceWorkspace": "/assets/workspaces/resourceWorkspace-permissions.json"
+}

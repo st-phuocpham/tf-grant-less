@@ -1,0 +1,19 @@
+{
+    "resourceClusterEndpoint": {
+        "create": [
+            "neptune:CreateDBClusterEndpoint",
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "delete": [
+            "neptune:DeleteDBClusterEndpoint",
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "read": [
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "update": [
+            "neptune:DescribeDBClusterEndpoints",
+            "neptune:ModifyDBClusterEndpoint"
+        ]
+    }
+}

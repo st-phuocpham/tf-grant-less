@@ -1,0 +1,19 @@
+{
+    "resourceSlotType": {
+        "create": [
+            "lexmodels:GetSlotType",
+            "lexmodels:PutSlotType"
+        ],
+        "delete": [
+            "lexmodels:DeleteSlotType",
+            "lexmodels:GetSlotType"
+        ],
+        "read": [
+            "lexmodels:GetSlotType"
+        ],
+        "update": [
+            "lexmodels:GetSlotType",
+            "lexmodels:PutSlotType"
+        ]
+    }
+}

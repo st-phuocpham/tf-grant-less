@@ -1,8 +1,0 @@
-{
-    "vpc_network_interface": {
-        "create": ["CreateNetworkInterface"],
-        "read": ["DescribeNetworkInterfaces"],
-        "update": ["ModifyNetworkInterfaceAttribute"],
-        "delete": ["DeleteNetworkInterface"]
-    }
-}

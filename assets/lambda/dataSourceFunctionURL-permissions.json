@@ -1,0 +1,10 @@
+{
+    "dataSourceFunctionURL": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "update": []
+    }
+}

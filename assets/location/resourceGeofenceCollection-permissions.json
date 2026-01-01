@@ -1,0 +1,18 @@
+{
+    "resourceGeofenceCollection": {
+        "create": [
+            "location:CreateGeofenceCollection",
+            "location:DescribeGeofenceCollection"
+        ],
+        "delete": [
+            "location:DeleteGeofenceCollection"
+        ],
+        "read": [
+            "location:DescribeGeofenceCollection"
+        ],
+        "update": [
+            "location:DescribeGeofenceCollection",
+            "location:UpdateGeofenceCollection"
+        ]
+    }
+}

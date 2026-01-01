@@ -1,0 +1,10 @@
+{
+    "dataSourceScript": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:CreateScript"
+        ],
+        "update": []
+    }
+}

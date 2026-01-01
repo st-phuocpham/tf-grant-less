@@ -1,0 +1,18 @@
+{
+    "resourcePullThroughCacheRule": {
+        "create": [
+            "ecr:CreatePullThroughCacheRule",
+            "ecr:DescribePullThroughCacheRules"
+        ],
+        "delete": [
+            "ecr:DeletePullThroughCacheRule"
+        ],
+        "read": [
+            "ecr:DescribePullThroughCacheRules"
+        ],
+        "update": [
+            "ecr:DescribePullThroughCacheRules",
+            "ecr:UpdatePullThroughCacheRule"
+        ]
+    }
+}

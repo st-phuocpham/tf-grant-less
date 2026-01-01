@@ -1,0 +1,12 @@
+{
+    "resourceWebACLLoggingConfiguration": {
+        "create": [],
+        "delete": [
+            "wafv2:DeleteLoggingConfiguration"
+        ],
+        "read": [
+            "wafv2:GetLoggingConfiguration"
+        ],
+        "update": []
+    }
+}

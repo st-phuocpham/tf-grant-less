@@ -1,0 +1,12 @@
+{
+    "dataSourceDataSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeDataSet",
+            "quicksight:DescribeDataSetPermissions",
+            "quicksight:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

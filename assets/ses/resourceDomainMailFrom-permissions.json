@@ -1,0 +1,12 @@
+{
+    "resourceDomainMailFrom": {
+        "create": [],
+        "delete": [
+            "ses:SetIdentityMailFromDomain"
+        ],
+        "read": [
+            "ses:GetIdentityMailFromDomainAttributes"
+        ],
+        "update": []
+    }
+}

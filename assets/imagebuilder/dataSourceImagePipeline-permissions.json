@@ -1,0 +1,10 @@
+{
+    "dataSourceImagePipeline": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetImagePipeline"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceConnectorProfile": {
+        "create": [
+            "appflow:CreateConnectorProfile",
+            "appflow:DescribeConnectorProfiles"
+        ],
+        "delete": [
+            "appflow:DeleteConnectorProfile"
+        ],
+        "read": [
+            "appflow:DescribeConnectorProfiles"
+        ],
+        "update": [
+            "appflow:DescribeConnectorProfiles",
+            "appflow:UpdateConnectorProfile"
+        ]
+    }
+}

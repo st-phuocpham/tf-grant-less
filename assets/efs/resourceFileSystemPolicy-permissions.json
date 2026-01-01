@@ -1,0 +1,12 @@
+{
+    "resourceFileSystemPolicy": {
+        "create": [],
+        "delete": [
+            "efs:DeleteFileSystemPolicy"
+        ],
+        "read": [
+            "efs:DescribeFileSystemPolicy"
+        ],
+        "update": []
+    }
+}

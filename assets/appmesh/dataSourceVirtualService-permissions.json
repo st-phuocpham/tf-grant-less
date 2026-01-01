@@ -1,0 +1,11 @@
+{
+    "dataSourceVirtualService": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualService",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "resourceActionTarget": {
+        "create": [
+            "securityhub:CreateActionTarget",
+            "securityhub:DescribeActionTargets"
+        ],
+        "delete": [
+            "securityhub:DeleteActionTarget"
+        ],
+        "read": [
+            "securityhub:DescribeActionTargets"
+        ],
+        "update": [
+            "securityhub:UpdateActionTarget"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceOrderableCluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshift:DescribeOrderableClusterOptions"
+        ],
+        "update": []
+    }
+}

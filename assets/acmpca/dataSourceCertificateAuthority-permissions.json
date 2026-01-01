@@ -1,0 +1,12 @@
+{
+    "dataSourceCertificateAuthority": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr"
+        ],
+        "update": []
+    }
+}

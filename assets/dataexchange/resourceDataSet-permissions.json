@@ -1,0 +1,18 @@
+{
+    "resourceDataSet": {
+        "create": [
+            "dataexchange:CreateDataSet",
+            "dataexchange:GetDataSet"
+        ],
+        "delete": [
+            "dataexchange:DeleteDataSet"
+        ],
+        "read": [
+            "dataexchange:GetDataSet"
+        ],
+        "update": [
+            "dataexchange:GetDataSet",
+            "dataexchange:UpdateDataSet"
+        ]
+    }
+}

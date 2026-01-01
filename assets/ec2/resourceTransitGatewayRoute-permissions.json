@@ -1,0 +1,16 @@
+{
+    "resourceTransitGatewayRoute": {
+        "create": [
+            "ec2:CreateTransitGatewayRoute",
+            "ec2:SearchTransitGatewayRoutes"
+        ],
+        "delete": [
+            "ec2:DeleteTransitGatewayRoute",
+            "ec2:SearchTransitGatewayRoutes"
+        ],
+        "read": [
+            "ec2:SearchTransitGatewayRoutes"
+        ],
+        "update": []
+    }
+}

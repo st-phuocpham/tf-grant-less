@@ -1,0 +1,10 @@
+{
+    "dataSourceFirewallConfig": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallConfig"
+        ],
+        "update": []
+    }
+}

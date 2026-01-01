@@ -1,0 +1,11 @@
+{
+    "dataSourceParameterGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeParameterGroups",
+            "memorydb:DescribeParameters"
+        ],
+        "update": []
+    }
+}

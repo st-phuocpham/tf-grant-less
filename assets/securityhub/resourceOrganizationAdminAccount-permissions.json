@@ -1,0 +1,16 @@
+{
+    "resourceOrganizationAdminAccount": {
+        "create": [
+            "securityhub:EnableOrganizationAdminAccount",
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "delete": [
+            "securityhub:DisableOrganizationAdminAccount",
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "read": [
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "update": []
+    }
+}

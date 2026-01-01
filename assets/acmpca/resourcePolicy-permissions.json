@@ -1,0 +1,12 @@
+{
+    "resourcePolicy": {
+        "create": [],
+        "delete": [
+            "acmpca:DeletePolicy"
+        ],
+        "read": [
+            "acmpca:GetPolicy"
+        ],
+        "update": []
+    }
+}

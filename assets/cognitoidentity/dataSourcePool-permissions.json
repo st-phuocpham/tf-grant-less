@@ -1,0 +1,11 @@
+{
+    "dataSourcePool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidentity:DescribeIdentityPool",
+            "cognitoidentity:ListIdentityPools"
+        ],
+        "update": []
+    }
+}

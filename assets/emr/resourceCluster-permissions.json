@@ -1,0 +1,43 @@
+{
+    "resourceCluster": {
+        "create": [
+            "emr:DescribeCluster",
+            "emr:GetAutoTerminationPolicy",
+            "emr:ListBootstrapActions",
+            "emr:ListInstanceFleets",
+            "emr:ListInstanceGroups",
+            "emr:ListSteps",
+            "emr:RunJobFlow",
+            "emr:SetTerminationProtection"
+        ],
+        "delete": [
+            "emr:DescribeCluster",
+            "emr:TerminateJobFlows"
+        ],
+        "read": [
+            "emr:DescribeCluster",
+            "emr:GetAutoTerminationPolicy",
+            "emr:ListBootstrapActions",
+            "emr:ListInstanceFleets",
+            "emr:ListInstanceGroups",
+            "emr:ListSteps"
+        ],
+        "update": [
+            "emr:DescribeCluster",
+            "emr:GetAutoTerminationPolicy",
+            "emr:ListBootstrapActions",
+            "emr:ListInstanceFleets",
+            "emr:ListInstanceGroups",
+            "emr:ListSteps",
+            "emr:ModifyCluster",
+            "emr:ModifyInstanceGroups",
+            "emr:PutAutoScalingPolicy",
+            "emr:PutAutoTerminationPolicy",
+            "emr:RemoveAutoScalingPolicy",
+            "emr:RemoveAutoTerminationPolicy",
+            "emr:SetTerminationProtection",
+            "emr:SetUnhealthyNodeReplacement",
+            "emr:SetVisibleToAllUsers"
+        ]
+    }
+}

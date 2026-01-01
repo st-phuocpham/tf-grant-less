@@ -1,0 +1,10 @@
+{
+    "dataSourceKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:DescribeKey"
+        ],
+        "update": []
+    }
+}

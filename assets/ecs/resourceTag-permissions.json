@@ -1,0 +1,21 @@
+{
+    "resourceTag": {
+        "create": [
+            "ecs:ListTagsForResource",
+            "ecs:TagResource",
+            "ecs:UntagResource"
+        ],
+        "delete": [
+            "ecs:TagResource",
+            "ecs:UntagResource"
+        ],
+        "read": [
+            "ecs:ListTagsForResource"
+        ],
+        "update": [
+            "ecs:ListTagsForResource",
+            "ecs:TagResource",
+            "ecs:UntagResource"
+        ]
+    }
+}

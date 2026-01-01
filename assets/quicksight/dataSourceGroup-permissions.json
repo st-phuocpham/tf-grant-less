@@ -1,0 +1,10 @@
+{
+    "dataSourceGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeGroup"
+        ],
+        "update": []
+    }
+}

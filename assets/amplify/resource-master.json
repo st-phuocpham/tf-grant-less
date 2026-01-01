@@ -1,0 +1,7 @@
+{
+    "resourceApp": "/assets/amplify/resourceApp-permissions.json",
+    "resourceBackendEnvironment": "/assets/amplify/resourceBackendEnvironment-permissions.json",
+    "resourceBranch": "/assets/amplify/resourceBranch-permissions.json",
+    "resourceDomainAssociation": "/assets/amplify/resourceDomainAssociation-permissions.json",
+    "resourceWebhook": "/assets/amplify/resourceWebhook-permissions.json"
+}

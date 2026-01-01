@@ -1,0 +1,10 @@
+{
+    "dataSourceRealtimeLogConfig": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetRealtimeLogConfig"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceTrackerAssociations": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:ListTrackerConsumers"
+        ],
+        "update": []
+    }
+}

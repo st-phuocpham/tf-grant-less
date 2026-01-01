@@ -1,0 +1,13 @@
+{
+    "resourceConformancePack": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConformancePack",
+            "configservice:DescribeConformancePackStatus"
+        ],
+        "read": [
+            "configservice:DescribeConformancePacks"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceDedicatedIPPool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetDedicatedIpPool",
+            "sesv2:GetDedicatedIps"
+        ],
+        "update": []
+    }
+}

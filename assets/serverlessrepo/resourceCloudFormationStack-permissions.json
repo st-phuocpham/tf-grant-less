@@ -1,0 +1,14 @@
+{
+    "resourceCloudFormationStack": {
+        "create": [
+            "serverlessrepo:GetApplication"
+        ],
+        "delete": [],
+        "read": [
+            "serverlessrepo:GetApplication"
+        ],
+        "update": [
+            "serverlessrepo:GetApplication"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "resourceLocationFSxWindowsFileSystem": {
+        "create": [
+            "datasync:CreateLocationFsxWindows",
+            "datasync:DescribeLocationFsxWindows"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxWindows"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxWindows"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceAuthorizationToken": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:GetAuthorizationToken"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceRulesPackages": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "inspector:ListRulesPackages"
+        ],
+        "update": []
+    }
+}

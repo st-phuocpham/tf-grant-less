@@ -1,0 +1,16 @@
+{
+    "resourceNetworkPeeringConnection.": {
+        "create": [
+            "odb:CreateOdbPeeringConnection",
+            "odb:GetOdbPeeringConnection"
+        ],
+        "delete": [
+            "odb:DeleteOdbPeeringConnection",
+            "odb:GetOdbPeeringConnection"
+        ],
+        "read": [
+            "odb:GetOdbPeeringConnection"
+        ],
+        "update": []
+    }
+}

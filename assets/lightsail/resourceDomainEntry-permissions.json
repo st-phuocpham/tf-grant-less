@@ -1,0 +1,17 @@
+{
+    "resourceDomainEntry": {
+        "create": [
+            "lightsail:CreateDomainEntry",
+            "lightsail:GetDomain",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteDomainEntry",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetDomain"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceFilter": {
+        "create": [
+            "guardduty:CreateFilter",
+            "guardduty:GetFilter"
+        ],
+        "delete": [
+            "guardduty:DeleteFilter"
+        ],
+        "read": [
+            "guardduty:GetFilter"
+        ],
+        "update": [
+            "guardduty:GetFilter",
+            "guardduty:UpdateFilter"
+        ]
+    }
+}

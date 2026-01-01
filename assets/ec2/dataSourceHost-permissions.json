@@ -1,0 +1,10 @@
+{
+    "dataSourceHost": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeHosts"
+        ],
+        "update": []
+    }
+}

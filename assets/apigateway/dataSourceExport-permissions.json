@@ -1,0 +1,10 @@
+{
+    "dataSourceExport": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetExport"
+        ],
+        "update": []
+    }
+}

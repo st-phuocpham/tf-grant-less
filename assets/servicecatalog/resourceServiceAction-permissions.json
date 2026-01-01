@@ -1,0 +1,19 @@
+{
+    "resourceServiceAction": {
+        "create": [
+            "servicecatalog:CreateServiceAction",
+            "servicecatalog:DescribeServiceAction"
+        ],
+        "delete": [
+            "servicecatalog:DeleteServiceAction",
+            "servicecatalog:DescribeServiceAction"
+        ],
+        "read": [
+            "servicecatalog:DescribeServiceAction"
+        ],
+        "update": [
+            "servicecatalog:DescribeServiceAction",
+            "servicecatalog:UpdateServiceAction"
+        ]
+    }
+}

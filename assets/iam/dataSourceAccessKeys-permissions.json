@@ -1,0 +1,10 @@
+{
+    "dataSourceAccessKeys": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListAccessKeys"
+        ],
+        "update": []
+    }
+}

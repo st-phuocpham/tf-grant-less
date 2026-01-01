@@ -1,0 +1,16 @@
+{
+    "resourceProductPortfolioAssociation": {
+        "create": [
+            "servicecatalog:AssociateProductWithPortfolio",
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateProductFromPortfolio",
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
+        "read": [
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
+        "update": []
+    }
+}

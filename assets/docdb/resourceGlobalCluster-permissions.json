@@ -1,0 +1,22 @@
+{
+    "resourceGlobalCluster": {
+        "create": [
+            "docdb:CreateGlobalCluster",
+            "docdb:DescribeGlobalClusters"
+        ],
+        "delete": [
+            "docdb:DeleteGlobalCluster",
+            "docdb:DescribeGlobalClusters",
+            "docdb:RemoveFromGlobalCluster"
+        ],
+        "read": [
+            "docdb:DescribeGlobalClusters"
+        ],
+        "update": [
+            "docdb:DescribeDBClusters",
+            "docdb:DescribeGlobalClusters",
+            "docdb:ModifyDBCluster",
+            "docdb:ModifyGlobalCluster"
+        ]
+    }
+}

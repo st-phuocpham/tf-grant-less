@@ -1,0 +1,10 @@
+{
+    "dataSourceIPAMPreviewNextCIDR": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:AllocateIpamPoolCidr"
+        ],
+        "update": []
+    }
+}

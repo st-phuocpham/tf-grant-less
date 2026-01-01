@@ -1,0 +1,18 @@
+{
+    "resourceUserDefinedFunction": {
+        "create": [
+            "glue:CreateUserDefinedFunction",
+            "glue:GetUserDefinedFunction"
+        ],
+        "delete": [
+            "glue:DeleteUserDefinedFunction"
+        ],
+        "read": [
+            "glue:GetUserDefinedFunction"
+        ],
+        "update": [
+            "glue:GetUserDefinedFunction",
+            "glue:UpdateUserDefinedFunction"
+        ]
+    }
+}

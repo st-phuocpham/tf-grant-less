@@ -1,0 +1,21 @@
+{
+    "resourceEnabler": {
+        "create": [
+            "inspector2:BatchGetAccountStatus",
+            "inspector2:Disable",
+            "inspector2:Enable"
+        ],
+        "delete": [
+            "inspector2:BatchGetAccountStatus",
+            "inspector2:Disable"
+        ],
+        "read": [
+            "inspector2:BatchGetAccountStatus"
+        ],
+        "update": [
+            "inspector2:BatchGetAccountStatus",
+            "inspector2:Disable",
+            "inspector2:Enable"
+        ]
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "resourceCustomActionType": "/assets/codepipeline/resourceCustomActionType-permissions.json",
+    "resourcePipeline": "/assets/codepipeline/resourcePipeline-permissions.json",
+    "resourceWebhook": "/assets/codepipeline/resourceWebhook-permissions.json"
+}

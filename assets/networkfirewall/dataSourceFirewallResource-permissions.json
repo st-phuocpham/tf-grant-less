@@ -1,0 +1,10 @@
+{
+    "dataSourceFirewallResource": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkfirewall:DescribeFirewall"
+        ],
+        "update": []
+    }
+}

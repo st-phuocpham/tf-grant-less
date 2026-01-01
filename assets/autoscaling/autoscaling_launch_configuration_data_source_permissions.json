@@ -1,8 +1,0 @@
-{
-    "launch_configuration_data_source": {
-        "create": [],
-        "read": ["DescribeLaunchConfigurations", "DescribeImages"], 
-        "update": [],
-        "delete": []
-    }
-}

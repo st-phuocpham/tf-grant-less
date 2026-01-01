@@ -1,0 +1,12 @@
+{
+    "resourceWorkspaceAPIKey": {
+        "create": [
+            "grafana:CreateWorkspaceApiKey"
+        ],
+        "delete": [
+            "grafana:DeleteWorkspaceApiKey"
+        ],
+        "read": [],
+        "update": []
+    }
+}

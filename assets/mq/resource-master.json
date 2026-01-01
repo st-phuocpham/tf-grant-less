@@ -1,0 +1,7 @@
+{
+    "dataSourceBroker": "/assets/mq/dataSourceBroker-permissions.json",
+    "dataSourceBrokerEngineTypes": "/assets/mq/dataSourceBrokerEngineTypes-permissions.json",
+    "dataSourceBrokerInstanceTypeOfferings": "/assets/mq/dataSourceBrokerInstanceTypeOfferings-permissions.json",
+    "resourceBroker": "/assets/mq/resourceBroker-permissions.json",
+    "resourceConfiguration": "/assets/mq/resourceConfiguration-permissions.json"
+}

@@ -1,0 +1,8 @@
+{
+    "dataSourceAuthorizationToken": "/assets/codeartifact/dataSourceAuthorizationToken-permissions.json",
+    "dataSourceRepositoryEndpoint": "/assets/codeartifact/dataSourceRepositoryEndpoint-permissions.json",
+    "resourceDomain": "/assets/codeartifact/resourceDomain-permissions.json",
+    "resourceDomainPermissionsPolicy": "/assets/codeartifact/resourceDomainPermissionsPolicy-permissions.json",
+    "resourceRepository": "/assets/codeartifact/resourceRepository-permissions.json",
+    "resourceRepositoryPermissionsPolicy": "/assets/codeartifact/resourceRepositoryPermissionsPolicy-permissions.json"
+}

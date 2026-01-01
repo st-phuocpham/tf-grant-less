@@ -1,0 +1,10 @@
+{
+    "resourceLoggingOptions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:GetV2LoggingOptions"
+        ],
+        "update": []
+    }
+}

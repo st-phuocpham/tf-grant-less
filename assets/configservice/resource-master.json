@@ -1,0 +1,14 @@
+{
+    "resourceAggregateAuthorization": "/assets/configservice/resourceAggregateAuthorization-permissions.json",
+    "resourceConfigRule": "/assets/configservice/resourceConfigRule-permissions.json",
+    "resourceConfigurationAggregator": "/assets/configservice/resourceConfigurationAggregator-permissions.json",
+    "resourceConfigurationRecorder": "/assets/configservice/resourceConfigurationRecorder-permissions.json",
+    "resourceConfigurationRecorderStatus": "/assets/configservice/resourceConfigurationRecorderStatus-permissions.json",
+    "resourceConformancePack": "/assets/configservice/resourceConformancePack-permissions.json",
+    "resourceDeliveryChannel": "/assets/configservice/resourceDeliveryChannel-permissions.json",
+    "resourceOrganizationConformancePack": "/assets/configservice/resourceOrganizationConformancePack-permissions.json",
+    "resourceOrganizationCustomPolicyRule": "/assets/configservice/resourceOrganizationCustomPolicyRule-permissions.json",
+    "resourceOrganizationCustomRule": "/assets/configservice/resourceOrganizationCustomRule-permissions.json",
+    "resourceOrganizationManagedRule": "/assets/configservice/resourceOrganizationManagedRule-permissions.json",
+    "resourceRemediationConfiguration": "/assets/configservice/resourceRemediationConfiguration-permissions.json"
+}

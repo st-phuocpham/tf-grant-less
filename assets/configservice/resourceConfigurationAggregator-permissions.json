@@ -1,0 +1,12 @@
+{
+    "resourceConfigurationAggregator": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConfigurationAggregator"
+        ],
+        "read": [
+            "configservice:DescribeConfigurationAggregators"
+        ],
+        "update": []
+    }
+}

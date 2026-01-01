@@ -1,0 +1,10 @@
+{
+    "dataSourceNetworksList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListOdbNetworks"
+        ],
+        "update": []
+    }
+}

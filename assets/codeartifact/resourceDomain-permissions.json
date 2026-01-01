@@ -1,0 +1,17 @@
+{
+    "resourceDomain": {
+        "create": [
+            "codeartifact:CreateDomain",
+            "codeartifact:DescribeDomain"
+        ],
+        "delete": [
+            "codeartifact:DeleteDomain"
+        ],
+        "read": [
+            "codeartifact:DescribeDomain"
+        ],
+        "update": [
+            "codeartifact:DescribeDomain"
+        ]
+    }
+}

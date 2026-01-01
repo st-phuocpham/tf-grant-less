@@ -1,0 +1,12 @@
+{
+    "resourceEmailChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteEmailChannel"
+        ],
+        "read": [
+            "pinpoint:GetEmailChannel"
+        ],
+        "update": []
+    }
+}

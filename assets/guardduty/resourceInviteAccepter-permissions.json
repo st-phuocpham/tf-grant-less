@@ -1,0 +1,16 @@
+{
+    "resourceInviteAccepter": {
+        "create": [
+            "guardduty:AcceptInvitation",
+            "guardduty:GetMasterAccount",
+            "guardduty:ListInvitations"
+        ],
+        "delete": [
+            "guardduty:DisassociateFromMasterAccount"
+        ],
+        "read": [
+            "guardduty:GetMasterAccount"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "dataSourceLaunchTemplate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates"
+        ],
+        "update": []
+    }
+}

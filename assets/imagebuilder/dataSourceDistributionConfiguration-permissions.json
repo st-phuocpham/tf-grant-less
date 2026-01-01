@@ -1,0 +1,10 @@
+{
+    "dataSourceDistributionConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetDistributionConfiguration"
+        ],
+        "update": []
+    }
+}

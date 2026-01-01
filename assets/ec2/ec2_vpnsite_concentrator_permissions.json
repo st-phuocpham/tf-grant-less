@@ -1,8 +1,0 @@
-{
-    "vpnsite_concentrator": {
-        "create": ["CreateVpnConnectionRoute"],
-        "read": ["DescribeVpnConnections"],
-        "update": [],
-        "delete": ["DeleteVpnConnectionRoute"]
-    }
-}

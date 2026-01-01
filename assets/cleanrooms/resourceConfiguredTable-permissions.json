@@ -1,0 +1,18 @@
+{
+    "resourceConfiguredTable": {
+        "create": [
+            "cleanrooms:CreateConfiguredTable",
+            "cleanrooms:GetConfiguredTable"
+        ],
+        "delete": [
+            "cleanrooms:DeleteConfiguredTable"
+        ],
+        "read": [
+            "cleanrooms:GetConfiguredTable"
+        ],
+        "update": [
+            "cleanrooms:GetConfiguredTable",
+            "cleanrooms:UpdateConfiguredTable"
+        ]
+    }
+}

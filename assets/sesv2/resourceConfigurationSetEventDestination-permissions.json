@@ -1,0 +1,18 @@
+{
+    "resourceConfigurationSetEventDestination": {
+        "create": [
+            "sesv2:CreateConfigurationSetEventDestination",
+            "sesv2:GetConfigurationSetEventDestinations"
+        ],
+        "delete": [
+            "sesv2:DeleteConfigurationSetEventDestination"
+        ],
+        "read": [
+            "sesv2:GetConfigurationSetEventDestinations"
+        ],
+        "update": [
+            "sesv2:GetConfigurationSetEventDestinations",
+            "sesv2:UpdateConfigurationSetEventDestination"
+        ]
+    }
+}

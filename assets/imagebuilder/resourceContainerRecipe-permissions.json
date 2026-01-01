@@ -1,0 +1,17 @@
+{
+    "resourceContainerRecipe": {
+        "create": [
+            "imagebuilder:CreateContainerRecipe",
+            "imagebuilder:GetContainerRecipe"
+        ],
+        "delete": [
+            "imagebuilder:DeleteContainerRecipe"
+        ],
+        "read": [
+            "imagebuilder:GetContainerRecipe"
+        ],
+        "update": [
+            "imagebuilder:GetContainerRecipe"
+        ]
+    }
+}

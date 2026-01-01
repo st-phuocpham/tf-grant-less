@@ -1,0 +1,19 @@
+{
+    "resourceCustomDBEngineVersion": {
+        "create": [
+            "rds:CreateCustomDBEngineVersion",
+            "rds:DescribeDBEngineVersions"
+        ],
+        "delete": [
+            "rds:DeleteCustomDBEngineVersion",
+            "rds:DescribeDBEngineVersions"
+        ],
+        "read": [
+            "rds:DescribeDBEngineVersions"
+        ],
+        "update": [
+            "rds:DescribeDBEngineVersions",
+            "rds:ModifyCustomDBEngineVersion"
+        ]
+    }
+}

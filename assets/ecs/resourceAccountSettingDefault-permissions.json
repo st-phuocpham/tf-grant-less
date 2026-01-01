@@ -1,0 +1,12 @@
+{
+    "resourceAccountSettingDefault": {
+        "create": [],
+        "delete": [
+            "ecs:PutAccountSettingDefault"
+        ],
+        "read": [
+            "ecs:ListAccountSettings"
+        ],
+        "update": []
+    }
+}

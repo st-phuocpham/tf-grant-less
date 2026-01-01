@@ -1,0 +1,18 @@
+{
+    "resourceLocationSMB": {
+        "create": [
+            "datasync:CreateLocationSmb",
+            "datasync:DescribeLocationSmb"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationSmb"
+        ],
+        "update": [
+            "datasync:DescribeLocationSmb",
+            "datasync:UpdateLocationSmb"
+        ]
+    }
+}

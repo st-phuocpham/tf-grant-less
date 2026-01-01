@@ -1,0 +1,10 @@
+{
+    "dataSourceSigningJob": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "signer:DescribeSigningJob"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "resourceKeyPolicy": {
+        "create": [
+            "kms:DescribeKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:ListResourceTags",
+            "kms:PutKeyPolicy"
+        ],
+        "delete": [
+            "kms:GetKeyPolicy",
+            "kms:PutKeyPolicy"
+        ],
+        "read": [
+            "kms:DescribeKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:ListResourceTags"
+        ],
+        "update": [
+            "kms:DescribeKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:ListResourceTags",
+            "kms:PutKeyPolicy"
+        ]
+    }
+}

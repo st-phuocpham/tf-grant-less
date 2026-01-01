@@ -1,0 +1,10 @@
+{
+    "dataSourceType": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudformation:DescribeType"
+        ],
+        "update": []
+    }
+}

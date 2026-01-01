@@ -1,0 +1,12 @@
+{
+    "resourceRepositoryPermissionsPolicy": {
+        "create": [],
+        "delete": [
+            "codeartifact:DeleteRepositoryPermissionsPolicy"
+        ],
+        "read": [
+            "codeartifact:GetRepositoryPermissionsPolicy"
+        ],
+        "update": []
+    }
+}

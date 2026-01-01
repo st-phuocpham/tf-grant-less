@@ -1,0 +1,9 @@
+{
+    "resourceDirectoryConfig": "/assets/appstream/resourceDirectoryConfig-permissions.json",
+    "resourceFleet": "/assets/appstream/resourceFleet-permissions.json",
+    "resourceFleetStackAssociation": "/assets/appstream/resourceFleetStackAssociation-permissions.json",
+    "resourceImageBuilder": "/assets/appstream/resourceImageBuilder-permissions.json",
+    "resourceStack": "/assets/appstream/resourceStack-permissions.json",
+    "resourceUser": "/assets/appstream/resourceUser-permissions.json",
+    "resourceUserStackAssociation": "/assets/appstream/resourceUserStackAssociation-permissions.json"
+}

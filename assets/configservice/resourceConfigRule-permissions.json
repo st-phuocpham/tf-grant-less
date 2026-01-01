@@ -1,0 +1,13 @@
+{
+    "resourceConfigRule": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConfigRule",
+            "configservice:DescribeConfigRules"
+        ],
+        "read": [
+            "configservice:DescribeConfigRules"
+        ],
+        "update": []
+    }
+}

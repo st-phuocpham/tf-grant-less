@@ -1,8 +1,0 @@
-{
-  "tag": {
-    "create": ["CreateTags"],
-    "read": ["DescribeTags"],
-    "update": ["CreateTags", "DeleteTags"],
-    "delete": ["DeleteTags"]
-  }
-}

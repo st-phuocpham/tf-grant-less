@@ -1,0 +1,10 @@
+{
+    "dataSourceAuthorizers": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetAuthorizers"
+        ],
+        "update": []
+    }
+}

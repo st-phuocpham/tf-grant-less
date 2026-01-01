@@ -1,0 +1,6 @@
+{
+    "resourceEncryptionConfig": "/assets/xray/resourceEncryptionConfig-permissions.json",
+    "resourceGroup": "/assets/xray/resourceGroup-permissions.json",
+    "resourcePolicyResource.": "/assets/xray/resourcePolicyResource.-permissions.json",
+    "resourceSamplingRule": "/assets/xray/resourceSamplingRule-permissions.json"
+}

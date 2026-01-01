@@ -1,0 +1,23 @@
+{
+    "resourceKxCluster": {
+        "create": [
+            "finspace:CreateKxCluster",
+            "finspace:GetKxCluster",
+            "finspace:GetKxEnvironment"
+        ],
+        "delete": [
+            "finspace:DeleteKxCluster",
+            "finspace:GetKxCluster"
+        ],
+        "read": [
+            "finspace:GetKxCluster",
+            "finspace:GetKxEnvironment"
+        ],
+        "update": [
+            "finspace:GetKxCluster",
+            "finspace:GetKxEnvironment",
+            "finspace:UpdateKxClusterCodeConfiguration",
+            "finspace:UpdateKxClusterDatabases"
+        ]
+    }
+}

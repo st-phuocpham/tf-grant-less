@@ -1,0 +1,20 @@
+{
+    "resourceLedger": {
+        "create": [
+            "qldb:CreateLedger",
+            "qldb:DescribeLedger"
+        ],
+        "delete": [
+            "qldb:DeleteLedger",
+            "qldb:DescribeLedger"
+        ],
+        "read": [
+            "qldb:DescribeLedger"
+        ],
+        "update": [
+            "qldb:DescribeLedger",
+            "qldb:UpdateLedger",
+            "qldb:UpdateLedgerPermissionsMode"
+        ]
+    }
+}

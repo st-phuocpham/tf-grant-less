@@ -1,0 +1,10 @@
+{
+    "dataSourceGiVersionsList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListGiVersions"
+        ],
+        "update": []
+    }
+}

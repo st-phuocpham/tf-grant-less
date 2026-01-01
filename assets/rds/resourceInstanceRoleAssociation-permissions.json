@@ -1,0 +1,16 @@
+{
+    "resourceInstanceRoleAssociation": {
+        "create": [
+            "rds:AddRoleToDBInstance",
+            "rds:DescribeDBInstances"
+        ],
+        "delete": [
+            "rds:DescribeDBInstances",
+            "rds:RemoveRoleFromDBInstance"
+        ],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
+        "update": []
+    }
+}

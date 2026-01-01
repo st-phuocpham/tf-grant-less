@@ -1,0 +1,10 @@
+{
+    "dataSourcePlaceIndex": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribePlaceIndex"
+        ],
+        "update": []
+    }
+}

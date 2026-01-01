@@ -1,0 +1,13 @@
+{
+    "resourceDomainPolicy": {
+        "create": [],
+        "delete": [
+            "opensearch:DescribeDomain",
+            "opensearch:UpdateDomainConfig"
+        ],
+        "read": [
+            "opensearch:DescribeDomain"
+        ],
+        "update": []
+    }
+}

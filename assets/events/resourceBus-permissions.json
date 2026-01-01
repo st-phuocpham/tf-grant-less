@@ -1,0 +1,20 @@
+{
+    "resourceBus": {
+        "create": [
+            "events:CreateEventBus",
+            "events:DescribeEventBus",
+            "events:TagResource",
+            "events:UntagResource"
+        ],
+        "delete": [
+            "events:DeleteEventBus"
+        ],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": [
+            "events:DescribeEventBus",
+            "events:UpdateEventBus"
+        ]
+    }
+}

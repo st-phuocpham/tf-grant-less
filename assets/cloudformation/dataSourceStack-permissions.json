@@ -1,0 +1,11 @@
+{
+    "dataSourceStack": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudformation:DescribeStacks",
+            "cloudformation:GetTemplate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "resourceInstance": {
+        "create": [
+            "lightsail:CreateInstances",
+            "lightsail:EnableAddOn",
+            "lightsail:GetInstance",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteInstance",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetInstance"
+        ],
+        "update": [
+            "lightsail:DisableAddOn",
+            "lightsail:EnableAddOn",
+            "lightsail:GetInstance",
+            "lightsail:GetOperation",
+            "lightsail:SetIpAddressType"
+        ]
+    }
+}

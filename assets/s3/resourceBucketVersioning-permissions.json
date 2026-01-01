@@ -1,0 +1,18 @@
+{
+    "resourceBucketVersioning": {
+        "create": [
+            "s3:GetBucketVersioning",
+            "s3:PutBucketVersioning"
+        ],
+        "delete": [
+            "s3:PutBucketVersioning"
+        ],
+        "read": [
+            "s3:GetBucketVersioning"
+        ],
+        "update": [
+            "s3:GetBucketVersioning",
+            "s3:PutBucketVersioning"
+        ]
+    }
+}

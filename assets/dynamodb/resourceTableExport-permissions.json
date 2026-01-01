@@ -1,0 +1,13 @@
+{
+    "resourceTableExport": {
+        "create": [
+            "dynamodb:DescribeExport",
+            "dynamodb:ExportTableToPointInTime"
+        ],
+        "delete": [],
+        "read": [
+            "dynamodb:DescribeExport"
+        ],
+        "update": []
+    }
+}

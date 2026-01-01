@@ -1,0 +1,27 @@
+{
+    "resourcePolicy": {
+        "create": [
+            "iam:CreatePolicy",
+            "iam:GetPolicy",
+            "iam:GetPolicyVersion",
+            "iam:TagPolicy",
+            "iam:UntagPolicy"
+        ],
+        "delete": [
+            "iam:DeletePolicy",
+            "iam:DeletePolicyVersion",
+            "iam:ListPolicyVersions"
+        ],
+        "read": [
+            "iam:GetPolicy",
+            "iam:GetPolicyVersion"
+        ],
+        "update": [
+            "iam:CreatePolicyVersion",
+            "iam:DeletePolicyVersion",
+            "iam:GetPolicy",
+            "iam:GetPolicyVersion",
+            "iam:ListPolicyVersions"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceType": {
+        "create": [
+            "appsync:CreateType",
+            "appsync:GetType"
+        ],
+        "delete": [
+            "appsync:DeleteType"
+        ],
+        "read": [
+            "appsync:GetType"
+        ],
+        "update": [
+            "appsync:GetType",
+            "appsync:UpdateType"
+        ]
+    }
+}

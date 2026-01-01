@@ -1,0 +1,10 @@
+{
+    "dataSourceGlobalCluster.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeGlobalClusters"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceCluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudhsmv2:DescribeClusters"
+        ],
+        "update": []
+    }
+}

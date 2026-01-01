@@ -1,0 +1,10 @@
+{
+    "dataSourceEBSDefaultKMSKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:GetEbsDefaultKmsKeyId"
+        ],
+        "update": []
+    }
+}

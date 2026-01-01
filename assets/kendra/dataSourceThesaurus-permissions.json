@@ -1,0 +1,11 @@
+{
+    "dataSourceThesaurus": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeThesaurus",
+            "kendra:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

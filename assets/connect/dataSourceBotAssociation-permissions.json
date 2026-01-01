@@ -1,0 +1,10 @@
+{
+    "dataSourceBotAssociation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListBots"
+        ],
+        "update": []
+    }
+}

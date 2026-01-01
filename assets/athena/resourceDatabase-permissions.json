@@ -1,0 +1,19 @@
+{
+    "resourceDatabase": {
+        "create": [
+            "athena:GetDatabase",
+            "athena:GetQueryExecution",
+            "athena:GetQueryResults",
+            "athena:StartQueryExecution"
+        ],
+        "delete": [
+            "athena:GetQueryExecution",
+            "athena:GetQueryResults",
+            "athena:StartQueryExecution"
+        ],
+        "read": [
+            "athena:GetDatabase"
+        ],
+        "update": []
+    }
+}

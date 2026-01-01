@@ -1,0 +1,16 @@
+{
+    "resourceTargetAccountConfiguration.": {
+        "create": [
+            "fis:CreateTargetAccountConfiguration"
+        ],
+        "delete": [
+            "fis:DeleteTargetAccountConfiguration"
+        ],
+        "read": [
+            "fis:GetTargetAccountConfiguration"
+        ],
+        "update": [
+            "fis:UpdateTargetAccountConfiguration"
+        ]
+    }
+}

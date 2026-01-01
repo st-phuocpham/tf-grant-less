@@ -1,0 +1,10 @@
+{
+    "dataSourceReplicationTask": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeReplicationTasks"
+        ],
+        "update": []
+    }
+}

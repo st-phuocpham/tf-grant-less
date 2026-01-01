@@ -1,0 +1,20 @@
+{
+    "resourceIndex": {
+        "create": [
+            "kendra:CreateIndex",
+            "kendra:DescribeIndex",
+            "kendra:UpdateIndex"
+        ],
+        "delete": [
+            "kendra:DeleteIndex",
+            "kendra:DescribeIndex"
+        ],
+        "read": [
+            "kendra:DescribeIndex"
+        ],
+        "update": [
+            "kendra:DescribeIndex",
+            "kendra:UpdateIndex"
+        ]
+    }
+}

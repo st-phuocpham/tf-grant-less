@@ -1,0 +1,16 @@
+{
+    "resourceClusterActivityStream": {
+        "create": [
+            "rds:DescribeDBClusters",
+            "rds:StartActivityStream"
+        ],
+        "delete": [
+            "rds:DescribeDBClusters",
+            "rds:StopActivityStream"
+        ],
+        "read": [
+            "rds:DescribeDBClusters"
+        ],
+        "update": []
+    }
+}

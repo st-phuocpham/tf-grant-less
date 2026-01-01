@@ -1,0 +1,10 @@
+{
+    "dataSourceEngineVersion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "docdb:DescribeDBEngineVersions"
+        ],
+        "update": []
+    }
+}

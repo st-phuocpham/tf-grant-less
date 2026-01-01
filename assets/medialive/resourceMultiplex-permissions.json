@@ -1,0 +1,23 @@
+{
+    "resourceMultiplex": {
+        "create": [
+            "medialive:CreateMultiplex",
+            "medialive:DescribeMultiplex",
+            "medialive:StartMultiplex"
+        ],
+        "delete": [
+            "medialive:DeleteMultiplex",
+            "medialive:DescribeMultiplex",
+            "medialive:StopMultiplex"
+        ],
+        "read": [
+            "medialive:DescribeMultiplex"
+        ],
+        "update": [
+            "medialive:DescribeMultiplex",
+            "medialive:StartMultiplex",
+            "medialive:StopMultiplex",
+            "medialive:UpdateMultiplex"
+        ]
+    }
+}

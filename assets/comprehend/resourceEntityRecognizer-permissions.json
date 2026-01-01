@@ -1,0 +1,21 @@
+{
+    "resourceEntityRecognizer": {
+        "create": [
+            "comprehend:CreateEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer"
+        ],
+        "delete": [
+            "comprehend:DeleteEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer",
+            "comprehend:ListEntityRecognizers",
+            "comprehend:StopTrainingEntityRecognizer"
+        ],
+        "read": [
+            "comprehend:DescribeEntityRecognizer"
+        ],
+        "update": [
+            "comprehend:CreateEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer"
+        ]
+    }
+}

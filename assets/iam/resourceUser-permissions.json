@@ -1,0 +1,24 @@
+{
+    "resourceUser": {
+        "create": [
+            "iam:CreateUser",
+            "iam:GetUser",
+            "iam:TagUser",
+            "iam:UntagUser"
+        ],
+        "delete": [
+            "iam:DeleteUser",
+            "iam:ListGroupsForUser",
+            "iam:RemoveUserFromGroup"
+        ],
+        "read": [
+            "iam:GetUser"
+        ],
+        "update": [
+            "iam:DeleteUserPermissionsBoundary",
+            "iam:GetUser",
+            "iam:PutUserPermissionsBoundary",
+            "iam:UpdateUser"
+        ]
+    }
+}

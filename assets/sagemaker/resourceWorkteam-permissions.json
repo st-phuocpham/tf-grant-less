@@ -1,0 +1,18 @@
+{
+    "resourceWorkteam": {
+        "create": [
+            "sagemaker:CreateWorkteam",
+            "sagemaker:DescribeWorkteam"
+        ],
+        "delete": [
+            "sagemaker:DeleteWorkteam"
+        ],
+        "read": [
+            "sagemaker:DescribeWorkteam"
+        ],
+        "update": [
+            "sagemaker:DescribeWorkteam",
+            "sagemaker:UpdateWorkteam"
+        ]
+    }
+}

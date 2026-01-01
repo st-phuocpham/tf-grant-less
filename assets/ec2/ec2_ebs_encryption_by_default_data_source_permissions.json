@@ -1,8 +1,0 @@
-{
-    "ebs_encryption_by_default_data_source": {
-        "create": [],
-        "read": ["GetEbsEncryptionByDefault"],
-        "update": [],
-        "delete": []
-    }
-}

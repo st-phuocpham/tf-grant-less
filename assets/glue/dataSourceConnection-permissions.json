@@ -1,0 +1,10 @@
+{
+    "dataSourceConnection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:GetConnection"
+        ],
+        "update": []
+    }
+}

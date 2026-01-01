@@ -1,0 +1,19 @@
+{
+    "resourceConnector": {
+        "create": [
+            "kafkaconnect:CreateConnector",
+            "kafkaconnect:DescribeConnector"
+        ],
+        "delete": [
+            "kafkaconnect:DeleteConnector",
+            "kafkaconnect:DescribeConnector"
+        ],
+        "read": [
+            "kafkaconnect:DescribeConnector"
+        ],
+        "update": [
+            "kafkaconnect:DescribeConnector",
+            "kafkaconnect:UpdateConnector"
+        ]
+    }
+}

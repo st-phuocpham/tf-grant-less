@@ -1,0 +1,4 @@
+{
+    "resourceKeyspace": "/assets/keyspaces/resourceKeyspace-permissions.json",
+    "resourceTable": "/assets/keyspaces/resourceTable-permissions.json"
+}

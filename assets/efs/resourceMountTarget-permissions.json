@@ -1,0 +1,22 @@
+{
+    "resourceMountTarget": {
+        "create": [
+            "efs:CreateMountTarget",
+            "efs:DescribeMountTargetSecurityGroups",
+            "efs:DescribeMountTargets"
+        ],
+        "delete": [
+            "efs:DeleteMountTarget",
+            "efs:DescribeMountTargets"
+        ],
+        "read": [
+            "efs:DescribeMountTargetSecurityGroups",
+            "efs:DescribeMountTargets"
+        ],
+        "update": [
+            "efs:DescribeMountTargetSecurityGroups",
+            "efs:DescribeMountTargets",
+            "efs:ModifyMountTargetSecurityGroups"
+        ]
+    }
+}

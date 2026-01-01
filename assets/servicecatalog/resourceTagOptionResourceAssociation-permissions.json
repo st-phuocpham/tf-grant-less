@@ -1,0 +1,16 @@
+{
+    "resourceTagOptionResourceAssociation": {
+        "create": [
+            "servicecatalog:AssociateTagOptionWithResource",
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateTagOptionFromResource",
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "read": [
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "update": []
+    }
+}

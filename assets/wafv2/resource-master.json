@@ -1,0 +1,13 @@
+{
+    "dataSourceIPSet": "/assets/wafv2/dataSourceIPSet-permissions.json",
+    "dataSourceRegexPatternSet": "/assets/wafv2/dataSourceRegexPatternSet-permissions.json",
+    "dataSourceRuleGroup": "/assets/wafv2/dataSourceRuleGroup-permissions.json",
+    "dataSourceWebACL": "/assets/wafv2/dataSourceWebACL-permissions.json",
+    "resourceIPSet": "/assets/wafv2/resourceIPSet-permissions.json",
+    "resourceRegexPatternSet": "/assets/wafv2/resourceRegexPatternSet-permissions.json",
+    "resourceRuleGroup": "/assets/wafv2/resourceRuleGroup-permissions.json",
+    "resourceWebACL": "/assets/wafv2/resourceWebACL-permissions.json",
+    "resourceWebACLAssociation": "/assets/wafv2/resourceWebACLAssociation-permissions.json",
+    "resourceWebACLLoggingConfiguration": "/assets/wafv2/resourceWebACLLoggingConfiguration-permissions.json",
+    "resourceWebACLRuleGroupAssociation.": "/assets/wafv2/resourceWebACLRuleGroupAssociation.-permissions.json"
+}

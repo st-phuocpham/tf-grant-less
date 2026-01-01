@@ -1,8 +1,0 @@
-{
-    "ec2_instance_type_offerings_data_source": {
-        "create": [],
-        "read": ["DescribeInstanceTypeOfferings"],
-        "update": [],
-        "delete": []
-    }
-}

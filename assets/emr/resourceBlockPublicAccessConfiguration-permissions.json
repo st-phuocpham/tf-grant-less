@@ -1,0 +1,15 @@
+{
+    "resourceBlockPublicAccessConfiguration": {
+        "create": [
+            "emr:GetBlockPublicAccessConfiguration",
+            "emr:PutBlockPublicAccessConfiguration"
+        ],
+        "delete": [
+            "emr:PutBlockPublicAccessConfiguration"
+        ],
+        "read": [
+            "emr:GetBlockPublicAccessConfiguration"
+        ],
+        "update": []
+    }
+}

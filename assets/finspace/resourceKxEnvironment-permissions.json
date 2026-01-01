@@ -1,0 +1,21 @@
+{
+    "resourceKxEnvironment": {
+        "create": [
+            "finspace:CreateKxEnvironment",
+            "finspace:GetKxEnvironment",
+            "finspace:TagResource",
+            "finspace:UntagResource"
+        ],
+        "delete": [
+            "finspace:DeleteKxEnvironment",
+            "finspace:GetKxEnvironment"
+        ],
+        "read": [
+            "finspace:GetKxEnvironment"
+        ],
+        "update": [
+            "finspace:GetKxEnvironment",
+            "finspace:UpdateKxEnvironment"
+        ]
+    }
+}

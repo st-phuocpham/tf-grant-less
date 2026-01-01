@@ -1,0 +1,15 @@
+{
+    "resourceFleetStackAssociation": {
+        "create": [
+            "appstream:AssociateFleet",
+            "appstream:ListAssociatedStacks"
+        ],
+        "delete": [
+            "appstream:DisassociateFleet"
+        ],
+        "read": [
+            "appstream:ListAssociatedStacks"
+        ],
+        "update": []
+    }
+}

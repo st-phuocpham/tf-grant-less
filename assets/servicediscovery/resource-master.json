@@ -1,0 +1,10 @@
+{
+    "dataSourceDNSNamespace": "/assets/servicediscovery/dataSourceDNSNamespace-permissions.json",
+    "dataSourceHTTPNamespace": "/assets/servicediscovery/dataSourceHTTPNamespace-permissions.json",
+    "dataSourceService": "/assets/servicediscovery/dataSourceService-permissions.json",
+    "resourceHTTPNamespace": "/assets/servicediscovery/resourceHTTPNamespace-permissions.json",
+    "resourceInstance": "/assets/servicediscovery/resourceInstance-permissions.json",
+    "resourcePrivateDNSNamespace": "/assets/servicediscovery/resourcePrivateDNSNamespace-permissions.json",
+    "resourcePublicDNSNamespace": "/assets/servicediscovery/resourcePublicDNSNamespace-permissions.json",
+    "resourceService": "/assets/servicediscovery/resourceService-permissions.json"
+}

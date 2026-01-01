@@ -1,0 +1,10 @@
+{
+    "dataSourceSAMLProvider": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetSAMLProvider"
+        ],
+        "update": []
+    }
+}

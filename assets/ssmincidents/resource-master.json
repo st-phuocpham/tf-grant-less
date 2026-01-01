@@ -1,0 +1,6 @@
+{
+    "dataSourceReplicationSet": "/assets/ssmincidents/dataSourceReplicationSet-permissions.json",
+    "dataSourceResponsePlan": "/assets/ssmincidents/dataSourceResponsePlan-permissions.json",
+    "resourceReplicationSet": "/assets/ssmincidents/resourceReplicationSet-permissions.json",
+    "resourceResponsePlan": "/assets/ssmincidents/resourceResponsePlan-permissions.json"
+}

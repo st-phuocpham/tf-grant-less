@@ -1,0 +1,11 @@
+{
+    "dataSourceFunction": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:DescribeFunction",
+            "cloudfront:GetFunction"
+        ],
+        "update": []
+    }
+}

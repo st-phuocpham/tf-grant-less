@@ -1,0 +1,5 @@
+{
+    "resourceAlternateContact": "/assets/account/resourceAlternateContact-permissions.json",
+    "resourcePrimaryContact": "/assets/account/resourcePrimaryContact-permissions.json",
+    "resourceRegion": "/assets/account/resourceRegion-permissions.json"
+}

@@ -1,0 +1,33 @@
+{
+    "resourceRegisteredDomain": {
+        "create": [
+            "route53domains:DeleteTagsForDomain",
+            "route53domains:DisableDomainAutoRenew",
+            "route53domains:DisableDomainTransferLock",
+            "route53domains:EnableDomainAutoRenew",
+            "route53domains:EnableDomainTransferLock",
+            "route53domains:GetDomainDetail",
+            "route53domains:GetOperationDetail",
+            "route53domains:ListTagsForDomain",
+            "route53domains:UpdateDomainContact",
+            "route53domains:UpdateDomainContactPrivacy",
+            "route53domains:UpdateDomainNameservers",
+            "route53domains:UpdateTagsForDomain"
+        ],
+        "delete": [],
+        "read": [
+            "route53domains:GetDomainDetail"
+        ],
+        "update": [
+            "route53domains:DisableDomainAutoRenew",
+            "route53domains:DisableDomainTransferLock",
+            "route53domains:EnableDomainAutoRenew",
+            "route53domains:EnableDomainTransferLock",
+            "route53domains:GetDomainDetail",
+            "route53domains:GetOperationDetail",
+            "route53domains:UpdateDomainContact",
+            "route53domains:UpdateDomainContactPrivacy",
+            "route53domains:UpdateDomainNameservers"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceCanonicalUserID": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:ListBuckets"
+        ],
+        "update": []
+    }
+}

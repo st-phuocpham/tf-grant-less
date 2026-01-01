@@ -1,0 +1,10 @@
+{
+    "dataSourceSnapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeSnapshots"
+        ],
+        "update": []
+    }
+}

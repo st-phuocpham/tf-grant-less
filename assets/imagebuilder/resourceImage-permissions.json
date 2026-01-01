@@ -1,0 +1,17 @@
+{
+    "resourceImage": {
+        "create": [
+            "imagebuilder:CreateImage",
+            "imagebuilder:GetImage"
+        ],
+        "delete": [
+            "imagebuilder:DeleteImage"
+        ],
+        "read": [
+            "imagebuilder:GetImage"
+        ],
+        "update": [
+            "imagebuilder:GetImage"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceRule": {
+        "create": [
+            "rbin:CreateRule",
+            "rbin:GetRule"
+        ],
+        "delete": [
+            "rbin:DeleteRule",
+            "rbin:GetRule"
+        ],
+        "read": [
+            "rbin:GetRule"
+        ],
+        "update": [
+            "rbin:GetRule",
+            "rbin:UpdateRule"
+        ]
+    }
+}

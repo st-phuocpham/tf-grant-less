@@ -1,0 +1,10 @@
+{
+    "dataSourceWorkspaceBundle": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "workspaces:DescribeWorkspaceBundles"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceDevice": {
+        "create": [
+            "sagemaker:DescribeDevice",
+            "sagemaker:RegisterDevices"
+        ],
+        "delete": [
+            "sagemaker:DeregisterDevices"
+        ],
+        "read": [
+            "sagemaker:DescribeDevice"
+        ],
+        "update": [
+            "sagemaker:DescribeDevice",
+            "sagemaker:UpdateDevices"
+        ]
+    }
+}

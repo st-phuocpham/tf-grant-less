@@ -1,0 +1,19 @@
+{
+    "resourceLFTag": {
+        "create": [
+            "lakeformation:CreateLFTag",
+            "lakeformation:GetLFTag",
+            "lakeformation:UpdateLFTag"
+        ],
+        "delete": [
+            "lakeformation:DeleteLFTag"
+        ],
+        "read": [
+            "lakeformation:GetLFTag"
+        ],
+        "update": [
+            "lakeformation:GetLFTag",
+            "lakeformation:UpdateLFTag"
+        ]
+    }
+}

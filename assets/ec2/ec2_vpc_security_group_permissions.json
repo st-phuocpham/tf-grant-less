@@ -1,8 +1,0 @@
-{
-    "vpc_security_group": {
-        "create": ["CreateSecurityGroup"],
-        "read": ["DescribeSecurityGroups"],
-        "update": ["AuthorizeSecurityGroupIngress", "AuthorizeSecurityGroupEgress", "RevokeSecurityGroupIngress", "RevokeSecurityGroupEgress"],
-        "delete": ["DeleteSecurityGroup"]
-    }
-}

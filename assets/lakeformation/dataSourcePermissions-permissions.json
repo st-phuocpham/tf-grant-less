@@ -1,0 +1,10 @@
+{
+    "dataSourcePermissions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lakeformation:ListPermissions"
+        ],
+        "update": []
+    }
+}

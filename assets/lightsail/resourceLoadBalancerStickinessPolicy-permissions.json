@@ -1,0 +1,21 @@
+{
+    "resourceLoadBalancerStickinessPolicy": {
+        "create": [
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ],
+        "delete": [
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ],
+        "read": [
+            "lightsail:GetLoadBalancer"
+        ],
+        "update": [
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ]
+    }
+}

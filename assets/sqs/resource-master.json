@@ -1,0 +1,5 @@
+{
+    "dataSourceQueue": "/assets/sqs/dataSourceQueue-permissions.json",
+    "dataSourceQueues": "/assets/sqs/dataSourceQueues-permissions.json",
+    "resourceQueue": "/assets/sqs/resourceQueue-permissions.json"
+}

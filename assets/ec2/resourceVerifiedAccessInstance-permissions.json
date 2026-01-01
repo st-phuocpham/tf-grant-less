@@ -1,0 +1,18 @@
+{
+    "resourceVerifiedAccessInstance": {
+        "create": [
+            "ec2:CreateVerifiedAccessInstance",
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "delete": [
+            "ec2:DeleteVerifiedAccessInstance"
+        ],
+        "read": [
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "update": [
+            "ec2:DescribeVerifiedAccessInstances",
+            "ec2:ModifyVerifiedAccessInstance"
+        ]
+    }
+}

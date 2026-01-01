@@ -1,0 +1,21 @@
+{
+    "dataSourceAlias": "/assets/lambda/dataSourceAlias-permissions.json",
+    "dataSourceCodeSigningConfig": "/assets/lambda/dataSourceCodeSigningConfig-permissions.json",
+    "dataSourceFunction": "/assets/lambda/dataSourceFunction-permissions.json",
+    "dataSourceFunctionURL": "/assets/lambda/dataSourceFunctionURL-permissions.json",
+    "dataSourceFunctions": "/assets/lambda/dataSourceFunctions-permissions.json",
+    "dataSourceInvocation": "/assets/lambda/dataSourceInvocation-permissions.json",
+    "dataSourceLayerVersion": "/assets/lambda/dataSourceLayerVersion-permissions.json",
+    "resourceAlias": "/assets/lambda/resourceAlias-permissions.json",
+    "resourceCapacityProvider.": "/assets/lambda/resourceCapacityProvider.-permissions.json",
+    "resourceCodeSigningConfig": "/assets/lambda/resourceCodeSigningConfig-permissions.json",
+    "resourceEventSourceMapping": "/assets/lambda/resourceEventSourceMapping-permissions.json",
+    "resourceFunction": "/assets/lambda/resourceFunction-permissions.json",
+    "resourceFunctionEventInvokeConfig": "/assets/lambda/resourceFunctionEventInvokeConfig-permissions.json",
+    "resourceFunctionURL": "/assets/lambda/resourceFunctionURL-permissions.json",
+    "resourceInvocation": "/assets/lambda/resourceInvocation-permissions.json",
+    "resourceLayerVersion": "/assets/lambda/resourceLayerVersion-permissions.json",
+    "resourceLayerVersionPermission": "/assets/lambda/resourceLayerVersionPermission-permissions.json",
+    "resourcePermission": "/assets/lambda/resourcePermission-permissions.json",
+    "resourceProvisionedConcurrencyConfig": "/assets/lambda/resourceProvisionedConcurrencyConfig-permissions.json"
+}

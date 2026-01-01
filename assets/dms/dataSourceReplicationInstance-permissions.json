@@ -1,0 +1,10 @@
+{
+    "dataSourceReplicationInstance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeReplicationInstances"
+        ],
+        "update": []
+    }
+}

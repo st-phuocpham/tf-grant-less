@@ -1,0 +1,11 @@
+{
+    "dataSourceService": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:DescribeServices",
+            "ecs:Options"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "dataSourceAccount": "/assets/organizations/dataSourceAccount-permissions.json",
+    "dataSourceDelegatedAdministrators": "/assets/organizations/dataSourceDelegatedAdministrators-permissions.json",
+    "dataSourceDelegatedServices": "/assets/organizations/dataSourceDelegatedServices-permissions.json",
+    "dataSourceOrganization": "/assets/organizations/dataSourceOrganization-permissions.json",
+    "dataSourceOrganizationalUnit": "/assets/organizations/dataSourceOrganizationalUnit-permissions.json",
+    "dataSourceOrganizationalUnitChildAccounts": "/assets/organizations/dataSourceOrganizationalUnitChildAccounts-permissions.json",
+    "dataSourceOrganizationalUnitDescendantAccounts": "/assets/organizations/dataSourceOrganizationalUnitDescendantAccounts-permissions.json",
+    "dataSourceOrganizationalUnitDescendantOrganizationalUnits": "/assets/organizations/dataSourceOrganizationalUnitDescendantOrganizationalUnits-permissions.json",
+    "dataSourceOrganizationalUnits": "/assets/organizations/dataSourceOrganizationalUnits-permissions.json",
+    "dataSourcePolicies": "/assets/organizations/dataSourcePolicies-permissions.json",
+    "dataSourcePoliciesForTarget": "/assets/organizations/dataSourcePoliciesForTarget-permissions.json",
+    "dataSourcePolicy": "/assets/organizations/dataSourcePolicy-permissions.json",
+    "dataSourceResourceTags": "/assets/organizations/dataSourceResourceTags-permissions.json",
+    "resourceAccount": "/assets/organizations/resourceAccount-permissions.json",
+    "resourceDelegatedAdministrator": "/assets/organizations/resourceDelegatedAdministrator-permissions.json",
+    "resourceOrganization": "/assets/organizations/resourceOrganization-permissions.json",
+    "resourceOrganizationalUnit": "/assets/organizations/resourceOrganizationalUnit-permissions.json",
+    "resourcePolicy": "/assets/organizations/resourcePolicy-permissions.json",
+    "resourcePolicyAttachment": "/assets/organizations/resourcePolicyAttachment-permissions.json",
+    "resourceResourcePolicy": "/assets/organizations/resourceResourcePolicy-permissions.json",
+    "resourceTag": "/assets/organizations/resourceTag-permissions.json"
+}

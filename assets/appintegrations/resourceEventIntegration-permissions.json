@@ -1,0 +1,18 @@
+{
+    "resourceEventIntegration": {
+        "create": [
+            "appintegrations:CreateEventIntegration",
+            "appintegrations:GetEventIntegration"
+        ],
+        "delete": [
+            "appintegrations:DeleteEventIntegration"
+        ],
+        "read": [
+            "appintegrations:GetEventIntegration"
+        ],
+        "update": [
+            "appintegrations:GetEventIntegration",
+            "appintegrations:UpdateEventIntegration"
+        ]
+    }
+}

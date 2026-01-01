@@ -1,0 +1,10 @@
+{
+    "dataSourceEBSSnapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSnapshots"
+        ],
+        "update": []
+    }
+}

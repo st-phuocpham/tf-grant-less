@@ -1,0 +1,10 @@
+{
+    "dataSourceReservedOffering": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeReservedDBInstancesOfferings"
+        ],
+        "update": []
+    }
+}

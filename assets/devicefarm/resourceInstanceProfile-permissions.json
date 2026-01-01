@@ -1,0 +1,20 @@
+{
+    "resourceInstanceProfile": {
+        "create": [
+            "devicefarm:CreateInstanceProfile",
+            "devicefarm:GetInstanceProfile",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteInstanceProfile"
+        ],
+        "read": [
+            "devicefarm:GetInstanceProfile"
+        ],
+        "update": [
+            "devicefarm:GetInstanceProfile",
+            "devicefarm:UpdateInstanceProfile"
+        ]
+    }
+}

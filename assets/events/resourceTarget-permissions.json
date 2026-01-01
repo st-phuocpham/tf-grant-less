@@ -1,0 +1,18 @@
+{
+    "resourceTarget": {
+        "create": [
+            "events:ListTargetsByRule",
+            "events:PutTargets"
+        ],
+        "delete": [
+            "events:RemoveTargets"
+        ],
+        "read": [
+            "events:ListTargetsByRule"
+        ],
+        "update": [
+            "events:ListTargetsByRule",
+            "events:PutTargets"
+        ]
+    }
+}

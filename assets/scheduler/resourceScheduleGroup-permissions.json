@@ -1,0 +1,18 @@
+{
+    "resourceScheduleGroup": {
+        "create": [
+            "scheduler:CreateScheduleGroup",
+            "scheduler:GetScheduleGroup"
+        ],
+        "delete": [
+            "scheduler:DeleteScheduleGroup",
+            "scheduler:GetScheduleGroup"
+        ],
+        "read": [
+            "scheduler:GetScheduleGroup"
+        ],
+        "update": [
+            "scheduler:GetScheduleGroup"
+        ]
+    }
+}

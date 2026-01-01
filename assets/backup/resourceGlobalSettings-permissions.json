@@ -1,0 +1,13 @@
+{
+    "resourceGlobalSettings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeGlobalSettings"
+        ],
+        "update": [
+            "backup:DescribeGlobalSettings",
+            "backup:UpdateGlobalSettings"
+        ]
+    }
+}

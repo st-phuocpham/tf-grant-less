@@ -1,0 +1,19 @@
+{
+    "resourceWorkspace": {
+        "create": [
+            "workspaces:CreateWorkspaces",
+            "workspaces:DescribeWorkspaces"
+        ],
+        "delete": [
+            "workspaces:DescribeWorkspaces",
+            "workspaces:TerminateWorkspaces"
+        ],
+        "read": [
+            "workspaces:DescribeWorkspaces"
+        ],
+        "update": [
+            "workspaces:DescribeWorkspaces",
+            "workspaces:ModifyWorkspaceProperties"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "resourceDomainSAMLOptions": {
+        "create": [],
+        "delete": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:UpdateElasticsearchDomainConfig"
+        ],
+        "read": [
+            "elasticsearch:DescribeElasticsearchDomain"
+        ],
+        "update": []
+    }
+}

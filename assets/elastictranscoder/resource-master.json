@@ -1,0 +1,4 @@
+{
+    "resourcePipeline": "/assets/elastictranscoder/resourcePipeline-permissions.json",
+    "resourcePreset": "/assets/elastictranscoder/resourcePreset-permissions.json"
+}

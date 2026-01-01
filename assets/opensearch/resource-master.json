@@ -1,0 +1,12 @@
+{
+    "dataSourceDomain": "/assets/opensearch/dataSourceDomain-permissions.json",
+    "resourceDomain": "/assets/opensearch/resourceDomain-permissions.json",
+    "resourceDomainPolicy": "/assets/opensearch/resourceDomainPolicy-permissions.json",
+    "resourceDomainSAMLOptions": "/assets/opensearch/resourceDomainSAMLOptions-permissions.json",
+    "resourceInboundConnection": "/assets/opensearch/resourceInboundConnection-permissions.json",
+    "resourceInboundConnectionAccepter": "/assets/opensearch/resourceInboundConnectionAccepter-permissions.json",
+    "resourceOutboundConnection": "/assets/opensearch/resourceOutboundConnection-permissions.json",
+    "resourcePackage": "/assets/opensearch/resourcePackage-permissions.json",
+    "resourcePackageAssociation": "/assets/opensearch/resourcePackageAssociation-permissions.json",
+    "resourceVPCEndpoint": "/assets/opensearch/resourceVPCEndpoint-permissions.json"
+}

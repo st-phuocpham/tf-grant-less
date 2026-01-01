@@ -1,0 +1,22 @@
+{
+    "resourceInternetGateway": {
+        "create": [
+            "ec2:AttachInternetGateway",
+            "ec2:CreateInternetGateway",
+            "ec2:DescribeInternetGateways"
+        ],
+        "delete": [
+            "ec2:DeleteInternetGateway",
+            "ec2:DescribeInternetGateways",
+            "ec2:DetachInternetGateway"
+        ],
+        "read": [
+            "ec2:DescribeInternetGateways"
+        ],
+        "update": [
+            "ec2:AttachInternetGateway",
+            "ec2:DescribeInternetGateways",
+            "ec2:DetachInternetGateway"
+        ]
+    }
+}

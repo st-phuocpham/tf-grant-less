@@ -1,0 +1,16 @@
+{
+    "resourceBudgetResourceAssociation": {
+        "create": [
+            "servicecatalog:AssociateBudgetWithResource",
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateBudgetFromResource",
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "read": [
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "update": []
+    }
+}

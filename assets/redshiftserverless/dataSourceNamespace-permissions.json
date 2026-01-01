@@ -1,0 +1,10 @@
+{
+    "dataSourceNamespace": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshiftserverless:GetNamespace"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceConnector": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListConnectors"
+        ],
+        "update": []
+    }
+}

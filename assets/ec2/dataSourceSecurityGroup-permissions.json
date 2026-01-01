@@ -1,0 +1,10 @@
+{
+    "dataSourceSecurityGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSecurityGroups"
+        ],
+        "update": []
+    }
+}

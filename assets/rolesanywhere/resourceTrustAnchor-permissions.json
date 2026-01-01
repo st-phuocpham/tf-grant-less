@@ -1,0 +1,20 @@
+{
+    "resourceTrustAnchor": {
+        "create": [
+            "rolesanywhere:CreateTrustAnchor",
+            "rolesanywhere:GetTrustAnchor"
+        ],
+        "delete": [
+            "rolesanywhere:DeleteTrustAnchor"
+        ],
+        "read": [
+            "rolesanywhere:GetTrustAnchor"
+        ],
+        "update": [
+            "rolesanywhere:DisableTrustAnchor",
+            "rolesanywhere:EnableTrustAnchor",
+            "rolesanywhere:GetTrustAnchor",
+            "rolesanywhere:UpdateTrustAnchor"
+        ]
+    }
+}

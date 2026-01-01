@@ -1,0 +1,17 @@
+{
+    "resourceMaintenanceWindowTarget": {
+        "create": [
+            "ssm:DescribeMaintenanceWindowTargets",
+            "ssm:RegisterTargetWithMaintenanceWindow"
+        ],
+        "delete": [
+            "ssm:DeregisterTargetFromMaintenanceWindow"
+        ],
+        "read": [
+            "ssm:DescribeMaintenanceWindowTargets"
+        ],
+        "update": [
+            "ssm:UpdateMaintenanceWindowTarget"
+        ]
+    }
+}

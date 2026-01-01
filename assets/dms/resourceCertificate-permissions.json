@@ -1,0 +1,17 @@
+{
+    "resourceCertificate": {
+        "create": [
+            "dms:DescribeCertificates",
+            "dms:ImportCertificate"
+        ],
+        "delete": [
+            "dms:DeleteCertificate"
+        ],
+        "read": [
+            "dms:DescribeCertificates"
+        ],
+        "update": [
+            "dms:DescribeCertificates"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceTrigger": {
+        "create": [
+            "codecommit:GetRepositoryTriggers",
+            "codecommit:PutRepositoryTriggers"
+        ],
+        "delete": [
+            "codecommit:PutRepositoryTriggers"
+        ],
+        "read": [
+            "codecommit:GetRepositoryTriggers"
+        ],
+        "update": []
+    }
+}

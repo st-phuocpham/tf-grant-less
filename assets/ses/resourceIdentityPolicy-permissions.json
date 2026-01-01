@@ -1,0 +1,18 @@
+{
+    "resourceIdentityPolicy": {
+        "create": [
+            "ses:GetIdentityPolicies",
+            "ses:PutIdentityPolicy"
+        ],
+        "delete": [
+            "ses:DeleteIdentityPolicy"
+        ],
+        "read": [
+            "ses:GetIdentityPolicies"
+        ],
+        "update": [
+            "ses:GetIdentityPolicies",
+            "ses:PutIdentityPolicy"
+        ]
+    }
+}

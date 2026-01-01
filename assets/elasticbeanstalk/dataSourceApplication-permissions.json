@@ -1,0 +1,10 @@
+{
+    "dataSourceApplication": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticbeanstalk:DescribeApplications"
+        ],
+        "update": []
+    }
+}

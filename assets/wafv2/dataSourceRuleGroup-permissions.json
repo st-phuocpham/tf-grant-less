@@ -1,0 +1,10 @@
+{
+    "dataSourceRuleGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:ListRuleGroups"
+        ],
+        "update": []
+    }
+}

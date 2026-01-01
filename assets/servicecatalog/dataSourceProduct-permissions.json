@@ -1,0 +1,10 @@
+{
+    "dataSourceProduct": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribeProductAsAdmin"
+        ],
+        "update": []
+    }
+}

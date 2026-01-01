@@ -1,0 +1,11 @@
+{
+    "dataSourceLayerVersion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetLayerVersion",
+            "lambda:ListLayerVersions"
+        ],
+        "update": []
+    }
+}

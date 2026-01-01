@@ -1,0 +1,11 @@
+{
+    "dataSourceQueue": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeQueue",
+            "connect:ListQueues"
+        ],
+        "update": []
+    }
+}

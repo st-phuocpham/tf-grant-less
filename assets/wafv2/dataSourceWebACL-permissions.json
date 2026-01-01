@@ -1,0 +1,12 @@
+{
+    "dataSourceWebACL": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:GetWebACL",
+            "wafv2:GetWebACLForResource",
+            "wafv2:ListWebACLs"
+        ],
+        "update": []
+    }
+}

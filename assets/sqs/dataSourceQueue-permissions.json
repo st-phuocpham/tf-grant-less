@@ -1,0 +1,11 @@
+{
+    "dataSourceQueue": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sqs:GetQueueAttributes",
+            "sqs:GetQueueUrl"
+        ],
+        "update": []
+    }
+}

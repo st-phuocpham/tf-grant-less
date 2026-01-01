@@ -1,0 +1,19 @@
+{
+    "resourceStack": {
+        "create": [
+            "appstream:CreateStack",
+            "appstream:DescribeStacks"
+        ],
+        "delete": [
+            "appstream:DeleteStack",
+            "appstream:DescribeStacks"
+        ],
+        "read": [
+            "appstream:DescribeStacks"
+        ],
+        "update": [
+            "appstream:DescribeStacks",
+            "appstream:UpdateStack"
+        ]
+    }
+}

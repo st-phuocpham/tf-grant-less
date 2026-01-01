@@ -1,0 +1,19 @@
+{
+    "resourceService": {
+        "create": [
+            "vpclattice:CreateService",
+            "vpclattice:GetService"
+        ],
+        "delete": [
+            "vpclattice:DeleteService",
+            "vpclattice:GetService"
+        ],
+        "read": [
+            "vpclattice:GetService"
+        ],
+        "update": [
+            "vpclattice:GetService",
+            "vpclattice:UpdateService"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceInternetGateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInternetGateways"
+        ],
+        "update": []
+    }
+}

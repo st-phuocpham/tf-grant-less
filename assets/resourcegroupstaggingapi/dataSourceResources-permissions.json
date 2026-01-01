@@ -1,0 +1,10 @@
+{
+    "dataSourceResources": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "resourcegroupstaggingapi:GetResources"
+        ],
+        "update": []
+    }
+}

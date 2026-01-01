@@ -1,0 +1,18 @@
+{
+    "resourceVPCIngressConnection": {
+        "create": [
+            "apprunner:CreateVpcIngressConnection",
+            "apprunner:DescribeVpcIngressConnection"
+        ],
+        "delete": [
+            "apprunner:DeleteVpcIngressConnection",
+            "apprunner:DescribeVpcIngressConnection"
+        ],
+        "read": [
+            "apprunner:DescribeVpcIngressConnection"
+        ],
+        "update": [
+            "apprunner:DescribeVpcIngressConnection"
+        ]
+    }
+}

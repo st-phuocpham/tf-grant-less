@@ -1,0 +1,13 @@
+{
+    "resourceRegionSettings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeRegionSettings"
+        ],
+        "update": [
+            "backup:DescribeRegionSettings",
+            "backup:UpdateRegionSettings"
+        ]
+    }
+}

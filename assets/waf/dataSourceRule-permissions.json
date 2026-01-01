@@ -1,0 +1,10 @@
+{
+    "dataSourceRule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListRules"
+        ],
+        "update": []
+    }
+}

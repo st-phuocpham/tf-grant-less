@@ -1,8 +1,0 @@
-{
-    "vpc_network_insights_analysis": {
-        "create": ["StartNetworkInsightsAnalysis"],
-        "read": ["DescribeNetworkInsightsAnalyses"],
-        "update": [],
-        "delete": ["DeleteNetworkInsightsAnalysis"]
-    }
-}

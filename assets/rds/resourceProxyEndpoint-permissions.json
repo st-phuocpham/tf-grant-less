@@ -1,0 +1,19 @@
+{
+    "resourceProxyEndpoint": {
+        "create": [
+            "rds:CreateDBProxyEndpoint",
+            "rds:DescribeDBProxyEndpoints"
+        ],
+        "delete": [
+            "rds:DeleteDBProxyEndpoint",
+            "rds:DescribeDBProxyEndpoints"
+        ],
+        "read": [
+            "rds:DescribeDBProxyEndpoints"
+        ],
+        "update": [
+            "rds:DescribeDBProxyEndpoints",
+            "rds:ModifyDBProxyEndpoint"
+        ]
+    }
+}

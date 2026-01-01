@@ -1,8 +1,0 @@
-{
-    "ec2_instance_metadata_defaults": {
-        "create": ["ModifyInstanceMetadataDefaults"],
-        "read": ["GetInstanceMetadataDefaults"],
-        "update": ["ModifyInstanceMetadataDefaults"],
-        "delete": ["ModifyInstanceMetadataDefaults"]
-    }
-}

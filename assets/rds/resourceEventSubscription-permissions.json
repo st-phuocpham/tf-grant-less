@@ -1,0 +1,21 @@
+{
+    "resourceEventSubscription": {
+        "create": [
+            "rds:CreateEventSubscription",
+            "rds:DescribeEventSubscriptions"
+        ],
+        "delete": [
+            "rds:DeleteEventSubscription",
+            "rds:DescribeEventSubscriptions"
+        ],
+        "read": [
+            "rds:DescribeEventSubscriptions"
+        ],
+        "update": [
+            "rds:AddSourceIdentifierToSubscription",
+            "rds:DescribeEventSubscriptions",
+            "rds:ModifyEventSubscription",
+            "rds:RemoveSourceIdentifierFromSubscription"
+        ]
+    }
+}

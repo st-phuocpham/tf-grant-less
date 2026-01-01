@@ -1,0 +1,19 @@
+{
+    "resourceCertificate": {
+        "create": [
+            "lightsail:CreateCertificate",
+            "lightsail:GetCertificates",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteCertificate",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetCertificates"
+        ],
+        "update": [
+            "lightsail:GetCertificates"
+        ]
+    }
+}

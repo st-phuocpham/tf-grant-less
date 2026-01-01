@@ -1,0 +1,13 @@
+{
+    "dataSourceExperience": "/assets/kendra/dataSourceExperience-permissions.json",
+    "dataSourceFaq": "/assets/kendra/dataSourceFaq-permissions.json",
+    "dataSourceIndex": "/assets/kendra/dataSourceIndex-permissions.json",
+    "dataSourceQuerySuggestionsBlockList": "/assets/kendra/dataSourceQuerySuggestionsBlockList-permissions.json",
+    "dataSourceThesaurus": "/assets/kendra/dataSourceThesaurus-permissions.json",
+    "resourceDataSource": "/assets/kendra/resourceDataSource-permissions.json",
+    "resourceExperience": "/assets/kendra/resourceExperience-permissions.json",
+    "resourceFaq": "/assets/kendra/resourceFaq-permissions.json",
+    "resourceIndex": "/assets/kendra/resourceIndex-permissions.json",
+    "resourceQuerySuggestionsBlockList": "/assets/kendra/resourceQuerySuggestionsBlockList-permissions.json",
+    "resourceThesaurus": "/assets/kendra/resourceThesaurus-permissions.json"
+}

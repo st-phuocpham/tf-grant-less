@@ -1,0 +1,20 @@
+{
+    "resourceProvisioningArtifact": {
+        "create": [
+            "servicecatalog:CreateProvisioningArtifact",
+            "servicecatalog:DescribeProvisioningArtifact",
+            "servicecatalog:UpdateProvisioningArtifact"
+        ],
+        "delete": [
+            "servicecatalog:DeleteProvisioningArtifact",
+            "servicecatalog:DescribeProvisioningArtifact"
+        ],
+        "read": [
+            "servicecatalog:DescribeProvisioningArtifact"
+        ],
+        "update": [
+            "servicecatalog:DescribeProvisioningArtifact",
+            "servicecatalog:UpdateProvisioningArtifact"
+        ]
+    }
+}

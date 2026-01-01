@@ -1,0 +1,18 @@
+{
+    "resourceWorkerConfiguration": {
+        "create": [
+            "kafkaconnect:CreateWorkerConfiguration",
+            "kafkaconnect:DescribeWorkerConfiguration"
+        ],
+        "delete": [
+            "kafkaconnect:DeleteWorkerConfiguration",
+            "kafkaconnect:DescribeWorkerConfiguration"
+        ],
+        "read": [
+            "kafkaconnect:DescribeWorkerConfiguration"
+        ],
+        "update": [
+            "kafkaconnect:DescribeWorkerConfiguration"
+        ]
+    }
+}

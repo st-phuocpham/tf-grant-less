@@ -1,0 +1,11 @@
+{
+    "dataSourceFileSystem": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeFileSystems",
+            "efs:DescribeLifecycleConfiguration"
+        ],
+        "update": []
+    }
+}

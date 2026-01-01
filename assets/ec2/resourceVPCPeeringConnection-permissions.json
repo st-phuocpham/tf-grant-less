@@ -1,0 +1,22 @@
+{
+    "resourceVPCPeeringConnection": {
+        "create": [
+            "ec2:AcceptVpcPeeringConnection",
+            "ec2:CreateVpcPeeringConnection",
+            "ec2:DescribeVpcPeeringConnections",
+            "ec2:ModifyVpcPeeringConnectionOptions"
+        ],
+        "delete": [
+            "ec2:DeleteVpcPeeringConnection",
+            "ec2:DescribeVpcPeeringConnections"
+        ],
+        "read": [
+            "ec2:DescribeVpcPeeringConnections"
+        ],
+        "update": [
+            "ec2:AcceptVpcPeeringConnection",
+            "ec2:DescribeVpcPeeringConnections",
+            "ec2:ModifyVpcPeeringConnectionOptions"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceServiceNetworkVPCAssociation": {
+        "create": [
+            "vpclattice:CreateServiceNetworkVpcAssociation",
+            "vpclattice:GetServiceNetworkVpcAssociation"
+        ],
+        "delete": [
+            "vpclattice:DeleteServiceNetworkVpcAssociation",
+            "vpclattice:GetServiceNetworkVpcAssociation"
+        ],
+        "read": [
+            "vpclattice:GetServiceNetworkVpcAssociation"
+        ],
+        "update": [
+            "vpclattice:GetServiceNetworkVpcAssociation",
+            "vpclattice:UpdateServiceNetworkVpcAssociation"
+        ]
+    }
+}

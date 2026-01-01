@@ -1,0 +1,18 @@
+{
+    "resourceWebhook": {
+        "create": [
+            "amplify:CreateWebhook",
+            "amplify:GetWebhook"
+        ],
+        "delete": [
+            "amplify:DeleteWebhook"
+        ],
+        "read": [
+            "amplify:GetWebhook"
+        ],
+        "update": [
+            "amplify:GetWebhook",
+            "amplify:UpdateWebhook"
+        ]
+    }
+}

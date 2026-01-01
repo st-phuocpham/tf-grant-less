@@ -1,0 +1,6 @@
+{
+    "dataSourceAuthorizationToken": "/assets/ecrpublic/dataSourceAuthorizationToken-permissions.json",
+    "dataSourceImages.": "/assets/ecrpublic/dataSourceImages.-permissions.json",
+    "resourceRepository": "/assets/ecrpublic/resourceRepository-permissions.json",
+    "resourceRepositoryPolicy": "/assets/ecrpublic/resourceRepositoryPolicy-permissions.json"
+}

@@ -1,0 +1,12 @@
+{
+    "resourceAuthPolicy": {
+        "create": [],
+        "delete": [
+            "vpclattice:DeleteAuthPolicy"
+        ],
+        "read": [
+            "vpclattice:GetAuthPolicy"
+        ],
+        "update": []
+    }
+}

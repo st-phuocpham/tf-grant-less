@@ -1,0 +1,5 @@
+{
+    "dataSourceLedger": "/assets/qldb/dataSourceLedger-permissions.json",
+    "resourceLedger": "/assets/qldb/resourceLedger-permissions.json",
+    "resourceStream": "/assets/qldb/resourceStream-permissions.json"
+}

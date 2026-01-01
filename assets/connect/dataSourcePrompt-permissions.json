@@ -1,0 +1,10 @@
+{
+    "dataSourcePrompt": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListPrompts"
+        ],
+        "update": []
+    }
+}

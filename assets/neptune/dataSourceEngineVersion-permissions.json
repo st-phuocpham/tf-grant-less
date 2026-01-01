@@ -1,0 +1,10 @@
+{
+    "dataSourceEngineVersion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "neptune:DescribeDBEngineVersions"
+        ],
+        "update": []
+    }
+}

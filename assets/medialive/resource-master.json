@@ -1,0 +1,6 @@
+{
+    "resourceChannel": "/assets/medialive/resourceChannel-permissions.json",
+    "resourceInput": "/assets/medialive/resourceInput-permissions.json",
+    "resourceInputSecurityGroup": "/assets/medialive/resourceInputSecurityGroup-permissions.json",
+    "resourceMultiplex": "/assets/medialive/resourceMultiplex-permissions.json"
+}

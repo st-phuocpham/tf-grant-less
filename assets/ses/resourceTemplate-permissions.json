@@ -1,0 +1,18 @@
+{
+    "resourceTemplate": {
+        "create": [
+            "ses:CreateTemplate",
+            "ses:GetTemplate"
+        ],
+        "delete": [
+            "ses:DeleteTemplate"
+        ],
+        "read": [
+            "ses:GetTemplate"
+        ],
+        "update": [
+            "ses:GetTemplate",
+            "ses:UpdateTemplate"
+        ]
+    }
+}

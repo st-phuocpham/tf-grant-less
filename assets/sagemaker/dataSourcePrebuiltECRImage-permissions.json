@@ -1,0 +1,8 @@
+{
+    "dataSourcePrebuiltECRImage": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

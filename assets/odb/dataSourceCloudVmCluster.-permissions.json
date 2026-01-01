@@ -1,0 +1,10 @@
+{
+    "dataSourceCloudVmCluster.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:GetCloudVmCluster"
+        ],
+        "update": []
+    }
+}

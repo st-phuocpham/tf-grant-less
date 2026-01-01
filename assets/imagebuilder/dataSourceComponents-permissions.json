@@ -1,0 +1,10 @@
+{
+    "dataSourceComponents": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:ListComponents"
+        ],
+        "update": []
+    }
+}

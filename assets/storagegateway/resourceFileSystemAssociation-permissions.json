@@ -1,0 +1,19 @@
+{
+    "resourceFileSystemAssociation": {
+        "create": [
+            "storagegateway:AssociateFileSystem",
+            "storagegateway:DescribeFileSystemAssociations"
+        ],
+        "delete": [
+            "storagegateway:DescribeFileSystemAssociations",
+            "storagegateway:DisassociateFileSystem"
+        ],
+        "read": [
+            "storagegateway:DescribeFileSystemAssociations"
+        ],
+        "update": [
+            "storagegateway:DescribeFileSystemAssociations",
+            "storagegateway:UpdateFileSystemAssociation"
+        ]
+    }
+}

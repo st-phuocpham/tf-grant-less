@@ -1,0 +1,18 @@
+{
+    "resourceResolver": {
+        "create": [
+            "appsync:CreateResolver",
+            "appsync:GetResolver"
+        ],
+        "delete": [
+            "appsync:DeleteResolver"
+        ],
+        "read": [
+            "appsync:GetResolver"
+        ],
+        "update": [
+            "appsync:GetResolver",
+            "appsync:UpdateResolver"
+        ]
+    }
+}

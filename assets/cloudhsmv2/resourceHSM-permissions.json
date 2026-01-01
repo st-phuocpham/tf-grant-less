@@ -1,0 +1,16 @@
+{
+    "resourceHSM": {
+        "create": [
+            "cloudhsmv2:CreateHsm",
+            "cloudhsmv2:DescribeClusters"
+        ],
+        "delete": [
+            "cloudhsmv2:DeleteHsm",
+            "cloudhsmv2:DescribeClusters"
+        ],
+        "read": [
+            "cloudhsmv2:DescribeClusters"
+        ],
+        "update": []
+    }
+}

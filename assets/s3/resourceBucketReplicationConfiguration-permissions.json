@@ -1,0 +1,19 @@
+{
+    "resourceBucketReplicationConfiguration": {
+        "create": [
+            "s3:GetBucketReplication",
+            "s3:PutBucketReplication"
+        ],
+        "delete": [
+            "s3:DeleteBucketReplication",
+            "s3:GetBucketReplication"
+        ],
+        "read": [
+            "s3:GetBucketReplication"
+        ],
+        "update": [
+            "s3:GetBucketReplication",
+            "s3:PutBucketReplication"
+        ]
+    }
+}

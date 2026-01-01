@@ -1,0 +1,15 @@
+{
+    "resourceDeployment": {
+        "create": [
+            "appconfig:GetDeployment",
+            "appconfig:StartDeployment"
+        ],
+        "delete": [],
+        "read": [
+            "appconfig:GetDeployment"
+        ],
+        "update": [
+            "appconfig:GetDeployment"
+        ]
+    }
+}

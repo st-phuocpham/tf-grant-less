@@ -1,0 +1,15 @@
+{
+    "resourceTrackerAssociation": {
+        "create": [
+            "location:AssociateTrackerConsumer",
+            "location:ListTrackerConsumers"
+        ],
+        "delete": [
+            "location:DisassociateTrackerConsumer"
+        ],
+        "read": [
+            "location:ListTrackerConsumers"
+        ],
+        "update": []
+    }
+}

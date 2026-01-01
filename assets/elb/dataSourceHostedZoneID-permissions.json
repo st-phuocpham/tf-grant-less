@@ -1,0 +1,8 @@
+{
+    "dataSourceHostedZoneID": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

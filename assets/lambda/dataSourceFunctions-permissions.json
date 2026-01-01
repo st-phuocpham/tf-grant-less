@@ -1,0 +1,10 @@
+{
+    "dataSourceFunctions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:ListFunctions"
+        ],
+        "update": []
+    }
+}

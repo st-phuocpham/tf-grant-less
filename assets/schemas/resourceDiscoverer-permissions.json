@@ -1,0 +1,18 @@
+{
+    "resourceDiscoverer": {
+        "create": [
+            "schemas:CreateDiscoverer",
+            "schemas:DescribeDiscoverer"
+        ],
+        "delete": [
+            "schemas:DeleteDiscoverer"
+        ],
+        "read": [
+            "schemas:DescribeDiscoverer"
+        ],
+        "update": [
+            "schemas:DescribeDiscoverer",
+            "schemas:UpdateDiscoverer"
+        ]
+    }
+}

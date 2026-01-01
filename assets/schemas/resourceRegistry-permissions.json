@@ -1,0 +1,18 @@
+{
+    "resourceRegistry": {
+        "create": [
+            "schemas:CreateRegistry",
+            "schemas:DescribeRegistry"
+        ],
+        "delete": [
+            "schemas:DeleteRegistry"
+        ],
+        "read": [
+            "schemas:DescribeRegistry"
+        ],
+        "update": [
+            "schemas:DescribeRegistry",
+            "schemas:UpdateRegistry"
+        ]
+    }
+}

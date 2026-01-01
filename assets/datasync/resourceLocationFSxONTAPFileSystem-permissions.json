@@ -1,0 +1,17 @@
+{
+    "resourceLocationFSxONTAPFileSystem": {
+        "create": [
+            "datasync:CreateLocationFsxOntap",
+            "datasync:DescribeLocationFsxOntap"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxOntap"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxOntap"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceLink": {
+        "create": [
+            "oam:CreateLink",
+            "oam:GetLink"
+        ],
+        "delete": [
+            "oam:DeleteLink"
+        ],
+        "read": [
+            "oam:GetLink"
+        ],
+        "update": [
+            "oam:GetLink",
+            "oam:UpdateLink"
+        ]
+    }
+}

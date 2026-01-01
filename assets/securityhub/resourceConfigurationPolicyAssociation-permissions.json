@@ -1,0 +1,12 @@
+{
+    "resourceConfigurationPolicyAssociation": {
+        "create": [],
+        "delete": [
+            "securityhub:StartConfigurationPolicyDisassociation"
+        ],
+        "read": [
+            "securityhub:GetConfigurationPolicyAssociation"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceLocalGatewayVirtualInterface": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeLocalGatewayVirtualInterfaces"
+        ],
+        "update": []
+    }
+}

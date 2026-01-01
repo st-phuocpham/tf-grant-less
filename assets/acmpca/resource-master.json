@@ -1,0 +1,9 @@
+{
+    "dataSourceCertificate": "/assets/acmpca/dataSourceCertificate-permissions.json",
+    "dataSourceCertificateAuthority": "/assets/acmpca/dataSourceCertificateAuthority-permissions.json",
+    "resourceCertificate": "/assets/acmpca/resourceCertificate-permissions.json",
+    "resourceCertificateAuthority": "/assets/acmpca/resourceCertificateAuthority-permissions.json",
+    "resourceCertificateAuthorityCertificate": "/assets/acmpca/resourceCertificateAuthorityCertificate-permissions.json",
+    "resourcePermission": "/assets/acmpca/resourcePermission-permissions.json",
+    "resourcePolicy": "/assets/acmpca/resourcePolicy-permissions.json"
+}

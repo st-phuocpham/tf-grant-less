@@ -1,0 +1,8 @@
+{
+    "dataSourceCostCategory": "/assets/ce/dataSourceCostCategory-permissions.json",
+    "dataSourceTags": "/assets/ce/dataSourceTags-permissions.json",
+    "resourceAnomalyMonitor": "/assets/ce/resourceAnomalyMonitor-permissions.json",
+    "resourceAnomalySubscription": "/assets/ce/resourceAnomalySubscription-permissions.json",
+    "resourceCostAllocationTag": "/assets/ce/resourceCostAllocationTag-permissions.json",
+    "resourceCostCategory": "/assets/ce/resourceCostCategory-permissions.json"
+}

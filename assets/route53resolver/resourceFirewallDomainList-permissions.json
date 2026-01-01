@@ -1,0 +1,23 @@
+{
+    "resourceFirewallDomainList": {
+        "create": [
+            "route53resolver:CreateFirewallDomainList",
+            "route53resolver:GetFirewallDomainList",
+            "route53resolver:ListFirewallDomains",
+            "route53resolver:UpdateFirewallDomains"
+        ],
+        "delete": [
+            "route53resolver:DeleteFirewallDomainList",
+            "route53resolver:GetFirewallDomainList"
+        ],
+        "read": [
+            "route53resolver:GetFirewallDomainList",
+            "route53resolver:ListFirewallDomains"
+        ],
+        "update": [
+            "route53resolver:GetFirewallDomainList",
+            "route53resolver:ListFirewallDomains",
+            "route53resolver:UpdateFirewallDomains"
+        ]
+    }
+}

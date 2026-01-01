@@ -1,0 +1,21 @@
+{
+    "resourceSecurityProfile": {
+        "create": [
+            "connect:CreateSecurityProfile",
+            "connect:DescribeSecurityProfile",
+            "connect:ListSecurityProfilePermissions"
+        ],
+        "delete": [
+            "connect:DeleteSecurityProfile"
+        ],
+        "read": [
+            "connect:DescribeSecurityProfile",
+            "connect:ListSecurityProfilePermissions"
+        ],
+        "update": [
+            "connect:DescribeSecurityProfile",
+            "connect:ListSecurityProfilePermissions",
+            "connect:UpdateSecurityProfile"
+        ]
+    }
+}

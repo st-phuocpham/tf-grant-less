@@ -1,0 +1,10 @@
+{
+    "dataSourceTransitGatewayConnectPeer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayConnectPeers"
+        ],
+        "update": []
+    }
+}

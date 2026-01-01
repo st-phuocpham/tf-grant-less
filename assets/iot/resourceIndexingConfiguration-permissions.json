@@ -1,0 +1,10 @@
+{
+    "resourceIndexingConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:GetIndexingConfiguration"
+        ],
+        "update": []
+    }
+}

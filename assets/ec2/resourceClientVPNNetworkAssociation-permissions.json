@@ -1,0 +1,16 @@
+{
+    "resourceClientVPNNetworkAssociation": {
+        "create": [
+            "ec2:AssociateClientVpnTargetNetwork",
+            "ec2:DescribeClientVpnTargetNetworks"
+        ],
+        "delete": [
+            "ec2:DescribeClientVpnTargetNetworks",
+            "ec2:DisassociateClientVpnTargetNetwork"
+        ],
+        "read": [
+            "ec2:DescribeClientVpnTargetNetworks"
+        ],
+        "update": []
+    }
+}

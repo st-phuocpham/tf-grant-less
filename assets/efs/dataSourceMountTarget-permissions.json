@@ -1,0 +1,11 @@
+{
+    "dataSourceMountTarget": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeMountTargetSecurityGroups",
+            "efs:DescribeMountTargets"
+        ],
+        "update": []
+    }
+}

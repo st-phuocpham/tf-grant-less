@@ -1,0 +1,10 @@
+{
+    "dataSourceRegistrationCode": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:GetRegistrationCode"
+        ],
+        "update": []
+    }
+}

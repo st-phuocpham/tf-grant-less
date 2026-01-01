@@ -1,0 +1,20 @@
+{
+    "resourceIPSet": {
+        "create": [
+            "waf:CreateIPSet",
+            "waf:GetIPSet",
+            "waf:UpdateIPSet"
+        ],
+        "delete": [
+            "waf:DeleteIPSet",
+            "waf:UpdateIPSet"
+        ],
+        "read": [
+            "waf:GetIPSet"
+        ],
+        "update": [
+            "waf:GetIPSet",
+            "waf:UpdateIPSet"
+        ]
+    }
+}

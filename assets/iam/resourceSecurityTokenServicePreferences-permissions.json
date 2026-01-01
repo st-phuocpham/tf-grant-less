@@ -1,0 +1,10 @@
+{
+    "resourceSecurityTokenServicePreferences": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetAccountSummary"
+        ],
+        "update": []
+    }
+}

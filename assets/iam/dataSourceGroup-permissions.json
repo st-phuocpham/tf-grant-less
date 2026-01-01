@@ -1,0 +1,10 @@
+{
+    "dataSourceGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetGroup"
+        ],
+        "update": []
+    }
+}

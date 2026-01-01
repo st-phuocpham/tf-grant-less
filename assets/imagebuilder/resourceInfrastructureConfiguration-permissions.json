@@ -1,0 +1,18 @@
+{
+    "resourceInfrastructureConfiguration": {
+        "create": [
+            "imagebuilder:CreateInfrastructureConfiguration",
+            "imagebuilder:GetInfrastructureConfiguration"
+        ],
+        "delete": [
+            "imagebuilder:DeleteInfrastructureConfiguration"
+        ],
+        "read": [
+            "imagebuilder:GetInfrastructureConfiguration"
+        ],
+        "update": [
+            "imagebuilder:GetInfrastructureConfiguration",
+            "imagebuilder:UpdateInfrastructureConfiguration"
+        ]
+    }
+}

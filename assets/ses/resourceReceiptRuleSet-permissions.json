@@ -1,0 +1,15 @@
+{
+    "resourceReceiptRuleSet": {
+        "create": [
+            "ses:CreateReceiptRuleSet",
+            "ses:DescribeReceiptRuleSet"
+        ],
+        "delete": [
+            "ses:DeleteReceiptRuleSet"
+        ],
+        "read": [
+            "ses:DescribeReceiptRuleSet"
+        ],
+        "update": []
+    }
+}

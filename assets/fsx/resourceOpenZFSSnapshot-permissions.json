@@ -1,0 +1,19 @@
+{
+    "resourceOpenZFSSnapshot": {
+        "create": [
+            "fsx:CreateSnapshot",
+            "fsx:DescribeSnapshots"
+        ],
+        "delete": [
+            "fsx:DeleteSnapshot",
+            "fsx:DescribeSnapshots"
+        ],
+        "read": [
+            "fsx:DescribeSnapshots"
+        ],
+        "update": [
+            "fsx:DescribeSnapshots",
+            "fsx:UpdateSnapshot"
+        ]
+    }
+}

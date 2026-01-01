@@ -1,0 +1,20 @@
+{
+    "resourceSQLInjectionMatchSet": {
+        "create": [
+            "waf:CreateSqlInjectionMatchSet",
+            "waf:GetSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ],
+        "read": [
+            "waf:GetSqlInjectionMatchSet"
+        ],
+        "update": [
+            "waf:GetSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ]
+    }
+}

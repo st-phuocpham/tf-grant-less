@@ -1,0 +1,11 @@
+{
+    "dataSourceAlias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:DescribeKey",
+            "kms:ListAliases"
+        ],
+        "update": []
+    }
+}

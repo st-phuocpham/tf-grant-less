@@ -1,0 +1,19 @@
+{
+    "resourceVPCLink": {
+        "create": [
+            "apigateway:CreateVpcLink",
+            "apigateway:GetVpcLink"
+        ],
+        "delete": [
+            "apigateway:DeleteVpcLink",
+            "apigateway:GetVpcLink"
+        ],
+        "read": [
+            "apigateway:GetVpcLink"
+        ],
+        "update": [
+            "apigateway:GetVpcLink",
+            "apigateway:UpdateVpcLink"
+        ]
+    }
+}

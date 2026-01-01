@@ -1,0 +1,17 @@
+{
+    "resourceHSMClientCertificate": {
+        "create": [
+            "redshift:CreateHsmClientCertificate",
+            "redshift:DescribeHsmClientCertificates"
+        ],
+        "delete": [
+            "redshift:DeleteHsmClientCertificate"
+        ],
+        "read": [
+            "redshift:DescribeHsmClientCertificates"
+        ],
+        "update": [
+            "redshift:DescribeHsmClientCertificates"
+        ]
+    }
+}

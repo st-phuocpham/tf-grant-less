@@ -1,0 +1,10 @@
+{
+    "dataSourceQueues": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sqs:ListQueues"
+        ],
+        "update": []
+    }
+}

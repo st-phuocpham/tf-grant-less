@@ -1,0 +1,12 @@
+{
+    "resourceEBSSnapshotBlockPublicAccess": {
+        "create": [],
+        "delete": [
+            "ec2:DisableSnapshotBlockPublicAccess"
+        ],
+        "read": [
+            "ec2:GetSnapshotBlockPublicAccessState"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceRules": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverRules"
+        ],
+        "update": []
+    }
+}

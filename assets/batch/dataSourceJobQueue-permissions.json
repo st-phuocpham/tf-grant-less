@@ -1,0 +1,10 @@
+{
+    "dataSourceJobQueue": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "batch:DescribeJobQueues"
+        ],
+        "update": []
+    }
+}

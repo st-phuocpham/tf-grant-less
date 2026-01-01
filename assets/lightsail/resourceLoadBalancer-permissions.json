@@ -1,0 +1,21 @@
+{
+    "resourceLoadBalancer": {
+        "create": [
+            "lightsail:CreateLoadBalancer",
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteLoadBalancer",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetLoadBalancer"
+        ],
+        "update": [
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ]
+    }
+}

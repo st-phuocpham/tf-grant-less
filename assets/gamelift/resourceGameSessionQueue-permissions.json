@@ -1,0 +1,19 @@
+{
+    "resourceGameSessionQueue": {
+        "create": [
+            "gamelift:CreateGameSessionQueue",
+            "gamelift:DescribeGameSessionQueues"
+        ],
+        "delete": [
+            "gamelift:DeleteGameSessionQueue",
+            "gamelift:DescribeGameSessionQueues"
+        ],
+        "read": [
+            "gamelift:DescribeGameSessionQueues"
+        ],
+        "update": [
+            "gamelift:DescribeGameSessionQueues",
+            "gamelift:UpdateGameSessionQueue"
+        ]
+    }
+}

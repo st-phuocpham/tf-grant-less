@@ -1,0 +1,19 @@
+{
+    "resourceONTAPFileSystem": {
+        "create": [
+            "fsx:CreateFileSystem",
+            "fsx:DescribeFileSystems"
+        ],
+        "delete": [
+            "fsx:DeleteFileSystem",
+            "fsx:DescribeFileSystems"
+        ],
+        "read": [
+            "fsx:DescribeFileSystems"
+        ],
+        "update": [
+            "fsx:DescribeFileSystems",
+            "fsx:UpdateFileSystem"
+        ]
+    }
+}

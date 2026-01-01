@@ -1,0 +1,18 @@
+{
+    "resourceVocabulary": {
+        "create": [
+            "connect:CreateVocabulary",
+            "connect:DescribeVocabulary"
+        ],
+        "delete": [
+            "connect:DeleteVocabulary",
+            "connect:DescribeVocabulary"
+        ],
+        "read": [
+            "connect:DescribeVocabulary"
+        ],
+        "update": [
+            "connect:DescribeVocabulary"
+        ]
+    }
+}

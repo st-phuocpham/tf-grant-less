@@ -1,0 +1,13 @@
+{
+    "resourceContainerServiceDeploymentVersion": {
+        "create": [
+            "lightsail:CreateContainerServiceDeployment",
+            "lightsail:GetContainerServiceDeployments"
+        ],
+        "delete": [],
+        "read": [
+            "lightsail:GetContainerServiceDeployments"
+        ],
+        "update": []
+    }
+}

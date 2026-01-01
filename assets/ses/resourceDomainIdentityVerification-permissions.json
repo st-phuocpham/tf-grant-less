@@ -1,0 +1,12 @@
+{
+    "resourceDomainIdentityVerification": {
+        "create": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
+        "delete": [],
+        "read": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
+        "update": []
+    }
+}

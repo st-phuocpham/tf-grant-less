@@ -1,0 +1,10 @@
+{
+    "dataSourceListener": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetListener"
+        ],
+        "update": []
+    }
+}

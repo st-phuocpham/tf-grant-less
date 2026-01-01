@@ -1,0 +1,6 @@
+{
+    "dataSourceStreamKey": "/assets/ivs/dataSourceStreamKey-permissions.json",
+    "resourceChannel": "/assets/ivs/resourceChannel-permissions.json",
+    "resourcePlaybackKeyPair": "/assets/ivs/resourcePlaybackKeyPair-permissions.json",
+    "resourceRecordingConfiguration": "/assets/ivs/resourceRecordingConfiguration-permissions.json"
+}

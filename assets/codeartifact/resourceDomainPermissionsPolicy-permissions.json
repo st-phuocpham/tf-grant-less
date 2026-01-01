@@ -1,0 +1,12 @@
+{
+    "resourceDomainPermissionsPolicy": {
+        "create": [],
+        "delete": [
+            "codeartifact:DeleteDomainPermissionsPolicy"
+        ],
+        "read": [
+            "codeartifact:GetDomainPermissionsPolicy"
+        ],
+        "update": []
+    }
+}

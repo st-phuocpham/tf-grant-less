@@ -1,0 +1,31 @@
+{
+    "resourceDirectory": {
+        "create": [
+            "workspaces:AssociateIpGroups",
+            "workspaces:DescribeWorkspaceDirectories",
+            "workspaces:ModifyCertificateBasedAuthProperties",
+            "workspaces:ModifySamlProperties",
+            "workspaces:ModifySelfservicePermissions",
+            "workspaces:ModifyWorkspaceAccessProperties",
+            "workspaces:ModifyWorkspaceCreationProperties",
+            "workspaces:RegisterWorkspaceDirectory"
+        ],
+        "delete": [
+            "workspaces:DeregisterWorkspaceDirectory",
+            "workspaces:DescribeWorkspaceDirectories"
+        ],
+        "read": [
+            "workspaces:DescribeWorkspaceDirectories"
+        ],
+        "update": [
+            "workspaces:AssociateIpGroups",
+            "workspaces:DescribeWorkspaceDirectories",
+            "workspaces:DisassociateIpGroups",
+            "workspaces:ModifyCertificateBasedAuthProperties",
+            "workspaces:ModifySamlProperties",
+            "workspaces:ModifySelfservicePermissions",
+            "workspaces:ModifyWorkspaceAccessProperties",
+            "workspaces:ModifyWorkspaceCreationProperties"
+        ]
+    }
+}

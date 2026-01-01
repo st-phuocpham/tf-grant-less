@@ -1,0 +1,18 @@
+{
+    "resourceKxDatabase": {
+        "create": [
+            "finspace:CreateKxDatabase",
+            "finspace:GetKxDatabase"
+        ],
+        "delete": [
+            "finspace:DeleteKxDatabase"
+        ],
+        "read": [
+            "finspace:GetKxDatabase"
+        ],
+        "update": [
+            "finspace:GetKxDatabase",
+            "finspace:UpdateKxDatabase"
+        ]
+    }
+}

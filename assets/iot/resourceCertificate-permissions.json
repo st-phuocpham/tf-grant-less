@@ -1,0 +1,22 @@
+{
+    "resourceCertificate": {
+        "create": [
+            "iot:CreateCertificateFromCsr",
+            "iot:CreateKeysAndCertificate",
+            "iot:DescribeCertificate",
+            "iot:RegisterCertificate",
+            "iot:RegisterCertificateWithoutCA"
+        ],
+        "delete": [
+            "iot:DeleteCertificate",
+            "iot:UpdateCertificate"
+        ],
+        "read": [
+            "iot:DescribeCertificate"
+        ],
+        "update": [
+            "iot:DescribeCertificate",
+            "iot:UpdateCertificate"
+        ]
+    }
+}

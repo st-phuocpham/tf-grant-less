@@ -1,0 +1,10 @@
+{
+    "dataSourceAccountPublicAccessBlock": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3control:GetPublicAccessBlock"
+        ],
+        "update": []
+    }
+}

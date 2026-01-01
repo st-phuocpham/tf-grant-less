@@ -1,0 +1,18 @@
+{
+    "resourceArchive": {
+        "create": [
+            "events:CreateArchive",
+            "events:DescribeArchive"
+        ],
+        "delete": [
+            "events:DeleteArchive"
+        ],
+        "read": [
+            "events:DescribeArchive"
+        ],
+        "update": [
+            "events:DescribeArchive",
+            "events:UpdateArchive"
+        ]
+    }
+}

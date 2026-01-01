@@ -1,0 +1,15 @@
+{
+    "resourceActivation": {
+        "create": [
+            "ssm:CreateActivation",
+            "ssm:DescribeActivations"
+        ],
+        "delete": [
+            "ssm:DeleteActivation"
+        ],
+        "read": [
+            "ssm:DescribeActivations"
+        ],
+        "update": []
+    }
+}

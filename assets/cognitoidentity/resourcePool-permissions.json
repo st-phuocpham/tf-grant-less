@@ -1,0 +1,18 @@
+{
+    "resourcePool": {
+        "create": [
+            "cognitoidentity:CreateIdentityPool",
+            "cognitoidentity:DescribeIdentityPool"
+        ],
+        "delete": [
+            "cognitoidentity:DeleteIdentityPool"
+        ],
+        "read": [
+            "cognitoidentity:DescribeIdentityPool"
+        ],
+        "update": [
+            "cognitoidentity:DescribeIdentityPool",
+            "cognitoidentity:UpdateIdentityPool"
+        ]
+    }
+}

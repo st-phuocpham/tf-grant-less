@@ -1,0 +1,19 @@
+{
+    "resourceAccountPublicAccessBlock": {
+        "create": [
+            "s3control:GetPublicAccessBlock",
+            "s3control:PutPublicAccessBlock"
+        ],
+        "delete": [
+            "s3control:DeletePublicAccessBlock",
+            "s3control:GetPublicAccessBlock"
+        ],
+        "read": [
+            "s3control:GetPublicAccessBlock"
+        ],
+        "update": [
+            "s3control:GetPublicAccessBlock",
+            "s3control:PutPublicAccessBlock"
+        ]
+    }
+}

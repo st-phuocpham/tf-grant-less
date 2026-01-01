@@ -1,0 +1,10 @@
+{
+    "dataSourceAccessPoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeAccessPoints"
+        ],
+        "update": []
+    }
+}

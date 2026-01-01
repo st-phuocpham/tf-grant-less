@@ -1,0 +1,19 @@
+{
+    "resourceMethod": {
+        "create": [
+            "apigateway:PutMethod"
+        ],
+        "delete": [
+            "apigateway:DeleteMethod"
+        ],
+        "read": [
+            "apigateway:GetMethod"
+        ],
+        "update": [
+            "apigateway:GetIntegration",
+            "apigateway:GetMethod",
+            "apigateway:UpdateIntegration",
+            "apigateway:UpdateMethod"
+        ]
+    }
+}

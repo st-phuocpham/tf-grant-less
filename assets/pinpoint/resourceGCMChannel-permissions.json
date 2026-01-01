@@ -1,0 +1,12 @@
+{
+    "resourceGCMChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteGcmChannel"
+        ],
+        "read": [
+            "pinpoint:GetGcmChannel"
+        ],
+        "update": []
+    }
+}

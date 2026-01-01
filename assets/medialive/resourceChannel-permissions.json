@@ -1,0 +1,23 @@
+{
+    "resourceChannel": {
+        "create": [
+            "medialive:CreateChannel",
+            "medialive:DescribeChannel",
+            "medialive:StartChannel"
+        ],
+        "delete": [
+            "medialive:DeleteChannel",
+            "medialive:DescribeChannel",
+            "medialive:StopChannel"
+        ],
+        "read": [
+            "medialive:DescribeChannel"
+        ],
+        "update": [
+            "medialive:DescribeChannel",
+            "medialive:StartChannel",
+            "medialive:StopChannel",
+            "medialive:UpdateChannel"
+        ]
+    }
+}

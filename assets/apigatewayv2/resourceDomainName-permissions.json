@@ -1,0 +1,18 @@
+{
+    "resourceDomainName": {
+        "create": [
+            "apigatewayv2:CreateDomainName",
+            "apigatewayv2:GetDomainName"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteDomainName"
+        ],
+        "read": [
+            "apigatewayv2:GetDomainName"
+        ],
+        "update": [
+            "apigatewayv2:GetDomainName",
+            "apigatewayv2:UpdateDomainName"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "resourcePermissionSetInlinePolicy": {
+        "create": [],
+        "delete": [
+            "ssoadmin:DeleteInlinePolicyFromPermissionSet",
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "read": [
+            "ssoadmin:GetInlinePolicyForPermissionSet"
+        ],
+        "update": []
+    }
+}

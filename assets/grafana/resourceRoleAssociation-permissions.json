@@ -1,0 +1,12 @@
+{
+    "resourceRoleAssociation": {
+        "create": [],
+        "delete": [
+            "grafana:UpdatePermissions"
+        ],
+        "read": [
+            "grafana:ListPermissions"
+        ],
+        "update": []
+    }
+}

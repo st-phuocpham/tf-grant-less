@@ -1,0 +1,19 @@
+{
+    "resourceWorkforce": {
+        "create": [
+            "sagemaker:CreateWorkforce",
+            "sagemaker:DescribeWorkforce"
+        ],
+        "delete": [
+            "sagemaker:DeleteWorkforce",
+            "sagemaker:DescribeWorkforce"
+        ],
+        "read": [
+            "sagemaker:DescribeWorkforce"
+        ],
+        "update": [
+            "sagemaker:DescribeWorkforce",
+            "sagemaker:UpdateWorkforce"
+        ]
+    }
+}

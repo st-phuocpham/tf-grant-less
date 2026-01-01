@@ -1,0 +1,18 @@
+{
+    "resourcePipeline": {
+        "create": [
+            "codepipeline:CreatePipeline",
+            "codepipeline:GetPipeline"
+        ],
+        "delete": [
+            "codepipeline:DeletePipeline"
+        ],
+        "read": [
+            "codepipeline:GetPipeline"
+        ],
+        "update": [
+            "codepipeline:GetPipeline",
+            "codepipeline:UpdatePipeline"
+        ]
+    }
+}

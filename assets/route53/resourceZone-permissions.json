@@ -1,0 +1,36 @@
+{
+    "resourceZone": {
+        "create": [
+            "route53:AssociateVPCWithHostedZone",
+            "route53:ChangeTagsForResource",
+            "route53:CreateHostedZone",
+            "route53:GetChange",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets",
+            "route53:UpdateHostedZoneFeatures"
+        ],
+        "delete": [
+            "route53:ChangeResourceRecordSets",
+            "route53:DeleteHostedZone",
+            "route53:DisableHostedZoneDNSSEC",
+            "route53:GetChange",
+            "route53:GetDNSSEC",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets",
+            "route53:UpdateHostedZoneFeatures"
+        ],
+        "read": [
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ],
+        "update": [
+            "route53:AssociateVPCWithHostedZone",
+            "route53:DisassociateVPCFromHostedZone",
+            "route53:GetChange",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets",
+            "route53:UpdateHostedZoneComment",
+            "route53:UpdateHostedZoneFeatures"
+        ]
+    }
+}

@@ -1,8 +1,0 @@
-{
-  "transitgateway_prefix_list_reference": {
-    "create": ["CreateTransitGatewayPrefixListReference"],
-    "read": ["GetTransitGatewayPrefixListReferences"],
-    "update": [],
-    "delete": ["DeleteTransitGatewayPrefixListReference"]
-  }
-}

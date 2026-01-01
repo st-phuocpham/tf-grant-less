@@ -1,0 +1,10 @@
+{
+    "dataSourceSubnetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceChannel": {
+        "create": [
+            "mediapackage:CreateChannel",
+            "mediapackage:DescribeChannel"
+        ],
+        "delete": [
+            "mediapackage:DeleteChannel",
+            "mediapackage:DescribeChannel"
+        ],
+        "read": [
+            "mediapackage:DescribeChannel"
+        ],
+        "update": [
+            "mediapackage:DescribeChannel",
+            "mediapackage:UpdateChannel"
+        ]
+    }
+}

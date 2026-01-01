@@ -1,0 +1,10 @@
+{
+    "dataSourceReportDefinition": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cur:DescribeReportDefinitions"
+        ],
+        "update": []
+    }
+}

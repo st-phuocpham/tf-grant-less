@@ -1,0 +1,8 @@
+{
+    "dataSourceContact": "/assets/ssmcontacts/dataSourceContact-permissions.json",
+    "dataSourceContactChannel": "/assets/ssmcontacts/dataSourceContactChannel-permissions.json",
+    "dataSourcePlan": "/assets/ssmcontacts/dataSourcePlan-permissions.json",
+    "resourceContact": "/assets/ssmcontacts/resourceContact-permissions.json",
+    "resourceContactChannel": "/assets/ssmcontacts/resourceContactChannel-permissions.json",
+    "resourcePlan": "/assets/ssmcontacts/resourcePlan-permissions.json"
+}

@@ -1,0 +1,15 @@
+{
+    "dataSourceUserPoolClient": "/assets/cognitoidp/dataSourceUserPoolClient-permissions.json",
+    "dataSourceUserPoolSigningCertificate": "/assets/cognitoidp/dataSourceUserPoolSigningCertificate-permissions.json",
+    "dataSourceUserPools": "/assets/cognitoidp/dataSourceUserPools-permissions.json",
+    "dataSourceuserPoolClients": "/assets/cognitoidp/dataSourceuserPoolClients-permissions.json",
+    "resourceIdentityProvider": "/assets/cognitoidp/resourceIdentityProvider-permissions.json",
+    "resourceResourceServer": "/assets/cognitoidp/resourceResourceServer-permissions.json",
+    "resourceRiskConfiguration": "/assets/cognitoidp/resourceRiskConfiguration-permissions.json",
+    "resourceUser": "/assets/cognitoidp/resourceUser-permissions.json",
+    "resourceUserGroup": "/assets/cognitoidp/resourceUserGroup-permissions.json",
+    "resourceUserInGroup": "/assets/cognitoidp/resourceUserInGroup-permissions.json",
+    "resourceUserPool": "/assets/cognitoidp/resourceUserPool-permissions.json",
+    "resourceUserPoolDomain": "/assets/cognitoidp/resourceUserPoolDomain-permissions.json",
+    "resourceUserPoolUICustomization": "/assets/cognitoidp/resourceUserPoolUICustomization-permissions.json"
+}

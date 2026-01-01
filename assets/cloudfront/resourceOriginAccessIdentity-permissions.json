@@ -1,0 +1,18 @@
+{
+    "resourceOriginAccessIdentity": {
+        "create": [
+            "cloudfront:CreateCloudFrontOriginAccessIdentity",
+            "cloudfront:GetCloudFrontOriginAccessIdentity"
+        ],
+        "delete": [
+            "cloudfront:DeleteCloudFrontOriginAccessIdentity"
+        ],
+        "read": [
+            "cloudfront:GetCloudFrontOriginAccessIdentity"
+        ],
+        "update": [
+            "cloudfront:GetCloudFrontOriginAccessIdentity",
+            "cloudfront:UpdateCloudFrontOriginAccessIdentity"
+        ]
+    }
+}

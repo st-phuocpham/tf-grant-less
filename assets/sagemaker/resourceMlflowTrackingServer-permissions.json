@@ -1,0 +1,19 @@
+{
+    "resourceMlflowTrackingServer": {
+        "create": [
+            "sagemaker:CreateMlflowTrackingServer",
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "delete": [
+            "sagemaker:DeleteMlflowTrackingServer",
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "read": [
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "update": [
+            "sagemaker:DescribeMlflowTrackingServer",
+            "sagemaker:UpdateMlflowTrackingServer"
+        ]
+    }
+}

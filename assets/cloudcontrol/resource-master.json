@@ -1,0 +1,4 @@
+{
+    "dataSourceResource": "/assets/cloudcontrol/dataSourceResource-permissions.json",
+    "resourceResource": "/assets/cloudcontrol/resourceResource-permissions.json"
+}

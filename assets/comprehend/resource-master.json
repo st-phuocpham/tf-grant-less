@@ -1,0 +1,4 @@
+{
+    "resourceDocumentClassifier": "/assets/comprehend/resourceDocumentClassifier-permissions.json",
+    "resourceEntityRecognizer": "/assets/comprehend/resourceEntityRecognizer-permissions.json"
+}

@@ -1,0 +1,19 @@
+{
+    "resourceReplicationInstance": {
+        "create": [
+            "dms:CreateReplicationInstance",
+            "dms:DescribeReplicationInstances"
+        ],
+        "delete": [
+            "dms:DeleteReplicationInstance",
+            "dms:DescribeReplicationInstances"
+        ],
+        "read": [
+            "dms:DescribeReplicationInstances"
+        ],
+        "update": [
+            "dms:DescribeReplicationInstances",
+            "dms:ModifyReplicationInstance"
+        ]
+    }
+}

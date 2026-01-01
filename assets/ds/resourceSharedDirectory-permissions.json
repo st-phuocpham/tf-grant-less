@@ -1,0 +1,12 @@
+{
+    "resourceSharedDirectory": {
+        "create": [
+            "ds:ShareDirectory"
+        ],
+        "delete": [
+            "ds:UnshareDirectory"
+        ],
+        "read": [],
+        "update": []
+    }
+}

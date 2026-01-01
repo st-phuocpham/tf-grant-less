@@ -1,0 +1,23 @@
+{
+    "dataSourceComponent": "/assets/imagebuilder/dataSourceComponent-permissions.json",
+    "dataSourceComponents": "/assets/imagebuilder/dataSourceComponents-permissions.json",
+    "dataSourceContainerRecipe": "/assets/imagebuilder/dataSourceContainerRecipe-permissions.json",
+    "dataSourceContainerRecipes": "/assets/imagebuilder/dataSourceContainerRecipes-permissions.json",
+    "dataSourceDistributionConfiguration": "/assets/imagebuilder/dataSourceDistributionConfiguration-permissions.json",
+    "dataSourceDistributionConfigurations": "/assets/imagebuilder/dataSourceDistributionConfigurations-permissions.json",
+    "dataSourceImage": "/assets/imagebuilder/dataSourceImage-permissions.json",
+    "dataSourceImagePipeline": "/assets/imagebuilder/dataSourceImagePipeline-permissions.json",
+    "dataSourceImagePipelines": "/assets/imagebuilder/dataSourceImagePipelines-permissions.json",
+    "dataSourceImageRecipe": "/assets/imagebuilder/dataSourceImageRecipe-permissions.json",
+    "dataSourceImageRecipes": "/assets/imagebuilder/dataSourceImageRecipes-permissions.json",
+    "dataSourceInfrastructureConfiguration": "/assets/imagebuilder/dataSourceInfrastructureConfiguration-permissions.json",
+    "dataSourceInfrastructureConfigurations": "/assets/imagebuilder/dataSourceInfrastructureConfigurations-permissions.json",
+    "resourceComponent": "/assets/imagebuilder/resourceComponent-permissions.json",
+    "resourceContainerRecipe": "/assets/imagebuilder/resourceContainerRecipe-permissions.json",
+    "resourceDistributionConfiguration": "/assets/imagebuilder/resourceDistributionConfiguration-permissions.json",
+    "resourceImage": "/assets/imagebuilder/resourceImage-permissions.json",
+    "resourceImagePipeline": "/assets/imagebuilder/resourceImagePipeline-permissions.json",
+    "resourceImageRecipe": "/assets/imagebuilder/resourceImageRecipe-permissions.json",
+    "resourceInfrastructureConfiguration": "/assets/imagebuilder/resourceInfrastructureConfiguration-permissions.json",
+    "resourceWorkflow": "/assets/imagebuilder/resourceWorkflow-permissions.json"
+}

@@ -1,0 +1,12 @@
+{
+    "resourceConfigurationRecorderStatus": {
+        "create": [],
+        "delete": [
+            "configservice:StopConfigurationRecorder"
+        ],
+        "read": [
+            "configservice:DescribeConfigurationRecorderStatus"
+        ],
+        "update": []
+    }
+}

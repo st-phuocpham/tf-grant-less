@@ -1,0 +1,15 @@
+{
+    "resourceConnectionAssociation": {
+        "create": [
+            "directconnect:AssociateConnectionWithLag",
+            "directconnect:DescribeConnections"
+        ],
+        "delete": [
+            "directconnect:DisassociateConnectionFromLag"
+        ],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
+        "update": []
+    }
+}

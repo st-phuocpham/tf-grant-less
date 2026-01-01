@@ -1,0 +1,10 @@
+{
+    "dataSourceTransitGatewayDxGatewayAttachment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayAttachments"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceResource": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudcontrol:GetResource"
+        ],
+        "update": []
+    }
+}

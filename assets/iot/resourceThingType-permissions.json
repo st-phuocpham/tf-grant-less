@@ -1,0 +1,20 @@
+{
+    "resourceThingType": {
+        "create": [
+            "iot:CreateThingType",
+            "iot:DeprecateThingType",
+            "iot:DescribeThingType"
+        ],
+        "delete": [
+            "iot:DeleteThingType",
+            "iot:DeprecateThingType"
+        ],
+        "read": [
+            "iot:DescribeThingType"
+        ],
+        "update": [
+            "iot:DeprecateThingType",
+            "iot:DescribeThingType"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceEndpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverEndpointIpAddresses",
+            "route53resolver:ListResolverEndpoints"
+        ],
+        "update": []
+    }
+}

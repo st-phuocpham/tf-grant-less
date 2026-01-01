@@ -1,0 +1,10 @@
+{
+    "dataSourceUser": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeUsers"
+        ],
+        "update": []
+    }
+}

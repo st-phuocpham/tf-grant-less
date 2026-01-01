@@ -1,0 +1,10 @@
+{
+    "dataSourceRouterConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeRouterConfiguration"
+        ],
+        "update": []
+    }
+}

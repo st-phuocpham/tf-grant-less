@@ -1,0 +1,21 @@
+{
+    "resourcePublicDNSNamespace": {
+        "create": [
+            "servicediscovery:CreatePublicDnsNamespace",
+            "servicediscovery:GetNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "delete": [
+            "servicediscovery:DeleteNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "read": [
+            "servicediscovery:GetNamespace"
+        ],
+        "update": [
+            "servicediscovery:GetNamespace",
+            "servicediscovery:GetOperation",
+            "servicediscovery:UpdatePublicDnsNamespace"
+        ]
+    }
+}

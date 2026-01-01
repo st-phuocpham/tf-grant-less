@@ -1,0 +1,19 @@
+{
+    "resourceTrafficMirrorFilter": {
+        "create": [
+            "ec2:CreateTrafficMirrorFilter",
+            "ec2:DescribeTrafficMirrorFilters",
+            "ec2:ModifyTrafficMirrorFilterNetworkServices"
+        ],
+        "delete": [
+            "ec2:DeleteTrafficMirrorFilter"
+        ],
+        "read": [
+            "ec2:DescribeTrafficMirrorFilters"
+        ],
+        "update": [
+            "ec2:DescribeTrafficMirrorFilters",
+            "ec2:ModifyTrafficMirrorFilterNetworkServices"
+        ]
+    }
+}

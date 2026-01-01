@@ -31,7 +31,10 @@ const copyAssetsPlugin = () => {
       }
       
       copyRecursive('./assets', './dist/assets')
+      // Copy favicon folder into the distribution so favicons are available in production
+      copyRecursive('./favicon_io', './dist/favicon_io')
       console.log('✓ Assets folder copied to dist/assets (excluding wallpaper)')
+      console.log('✓ favicon_io copied to dist/favicon_io (if present)')
     }
   }
 }

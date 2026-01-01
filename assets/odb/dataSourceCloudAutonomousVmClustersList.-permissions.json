@@ -1,0 +1,10 @@
+{
+    "dataSourceCloudAutonomousVmClustersList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListCloudAutonomousVmClusters"
+        ],
+        "update": []
+    }
+}

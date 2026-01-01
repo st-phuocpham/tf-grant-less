@@ -1,0 +1,15 @@
+{
+    "resourceSecurityConfiguration": {
+        "create": [
+            "emr:CreateSecurityConfiguration",
+            "emr:DescribeSecurityConfiguration"
+        ],
+        "delete": [
+            "emr:DeleteSecurityConfiguration"
+        ],
+        "read": [
+            "emr:DescribeSecurityConfiguration"
+        ],
+        "update": []
+    }
+}

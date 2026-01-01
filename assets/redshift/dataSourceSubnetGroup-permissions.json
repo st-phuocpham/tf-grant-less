@@ -1,0 +1,10 @@
+{
+    "dataSourceSubnetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshift:DescribeClusterSubnetGroups"
+        ],
+        "update": []
+    }
+}

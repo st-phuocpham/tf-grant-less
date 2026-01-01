@@ -1,0 +1,23 @@
+{
+    "resourceRuleGroup": {
+        "create": [
+            "wafregional:CreateRuleGroup",
+            "wafregional:GetRuleGroup",
+            "wafregional:ListActivatedRulesInRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ],
+        "delete": [
+            "wafregional:DeleteRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ],
+        "read": [
+            "wafregional:GetRuleGroup",
+            "wafregional:ListActivatedRulesInRuleGroup"
+        ],
+        "update": [
+            "wafregional:GetRuleGroup",
+            "wafregional:ListActivatedRulesInRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "resourceBucketIntelligentTieringConfiguration": {
+        "create": [],
+        "delete": [
+            "s3:DeleteBucketIntelligentTieringConfiguration",
+            "s3:GetBucketIntelligentTieringConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketIntelligentTieringConfiguration"
+        ],
+        "update": []
+    }
+}

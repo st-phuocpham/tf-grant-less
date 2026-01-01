@@ -1,0 +1,18 @@
+{
+    "resourceRealtimeLogConfig": {
+        "create": [
+            "cloudfront:CreateRealtimeLogConfig",
+            "cloudfront:GetRealtimeLogConfig"
+        ],
+        "delete": [
+            "cloudfront:DeleteRealtimeLogConfig"
+        ],
+        "read": [
+            "cloudfront:GetRealtimeLogConfig"
+        ],
+        "update": [
+            "cloudfront:GetRealtimeLogConfig",
+            "cloudfront:UpdateRealtimeLogConfig"
+        ]
+    }
+}

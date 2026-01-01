@@ -1,8 +1,0 @@
-{
-    "vpc": {
-        "create": ["CreateVpc"],
-        "read": ["DescribeVpcs", "DescribeVpcAttribute"],
-        "update": ["ModifyVpcAttribute"],
-        "delete": ["DeleteVpc"]
-    }
-}

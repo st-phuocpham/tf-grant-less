@@ -1,0 +1,12 @@
+{
+    "resourceRemediationConfiguration": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteRemediationConfiguration"
+        ],
+        "read": [
+            "configservice:DescribeRemediationConfigurations"
+        ],
+        "update": []
+    }
+}

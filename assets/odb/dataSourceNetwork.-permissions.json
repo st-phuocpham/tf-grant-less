@@ -1,0 +1,10 @@
+{
+    "dataSourceNetwork.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:GetOdbNetwork"
+        ],
+        "update": []
+    }
+}

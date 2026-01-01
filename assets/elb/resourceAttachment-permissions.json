@@ -1,0 +1,14 @@
+{
+    "resourceAttachment": {
+        "create": [
+            "elb:RegisterInstancesWithLoadBalancer"
+        ],
+        "delete": [
+            "elb:DeregisterInstancesFromLoadBalancer"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

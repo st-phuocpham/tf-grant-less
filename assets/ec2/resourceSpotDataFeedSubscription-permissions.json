@@ -1,0 +1,15 @@
+{
+    "resourceSpotDataFeedSubscription": {
+        "create": [
+            "ec2:CreateSpotDatafeedSubscription",
+            "ec2:DescribeSpotDatafeedSubscription"
+        ],
+        "delete": [
+            "ec2:DeleteSpotDatafeedSubscription"
+        ],
+        "read": [
+            "ec2:DescribeSpotDatafeedSubscription"
+        ],
+        "update": []
+    }
+}

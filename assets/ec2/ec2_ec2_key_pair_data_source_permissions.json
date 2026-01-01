@@ -1,8 +1,0 @@
-{
-  "ec2_key_pair_data_source": {
-    "create": [],
-    "read": ["DescribeKeyPairs"],
-    "update": [],
-    "delete": []
-  }
-}

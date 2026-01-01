@@ -1,0 +1,10 @@
+{
+    "dataSourceIntent": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetIntent"
+        ],
+        "update": []
+    }
+}

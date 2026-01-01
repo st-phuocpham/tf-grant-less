@@ -1,0 +1,10 @@
+{
+    "dataSourceSigningProfile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "signer:GetSigningProfile"
+        ],
+        "update": []
+    }
+}

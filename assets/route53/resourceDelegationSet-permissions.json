@@ -1,0 +1,15 @@
+{
+    "resourceDelegationSet": {
+        "create": [
+            "route53:CreateReusableDelegationSet",
+            "route53:GetReusableDelegationSet"
+        ],
+        "delete": [
+            "route53:DeleteReusableDelegationSet"
+        ],
+        "read": [
+            "route53:GetReusableDelegationSet"
+        ],
+        "update": []
+    }
+}

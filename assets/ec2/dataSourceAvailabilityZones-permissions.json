@@ -1,0 +1,10 @@
+{
+    "dataSourceAvailabilityZones": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeAvailabilityZones"
+        ],
+        "update": []
+    }
+}

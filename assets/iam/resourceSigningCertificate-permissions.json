@@ -1,0 +1,19 @@
+{
+    "resourceSigningCertificate": {
+        "create": [
+            "iam:ListSigningCertificates",
+            "iam:UpdateSigningCertificate",
+            "iam:UploadSigningCertificate"
+        ],
+        "delete": [
+            "iam:DeleteSigningCertificate"
+        ],
+        "read": [
+            "iam:ListSigningCertificates"
+        ],
+        "update": [
+            "iam:ListSigningCertificates",
+            "iam:UpdateSigningCertificate"
+        ]
+    }
+}

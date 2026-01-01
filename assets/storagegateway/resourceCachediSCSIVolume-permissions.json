@@ -1,0 +1,17 @@
+{
+    "resourceCachediSCSIVolume": {
+        "create": [
+            "storagegateway:CreateCachediSCSIVolume",
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ],
+        "delete": [
+            "storagegateway:DeleteVolume"
+        ],
+        "read": [
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ],
+        "update": [
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ]
+    }
+}

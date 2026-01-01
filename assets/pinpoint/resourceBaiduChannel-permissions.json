@@ -1,0 +1,12 @@
+{
+    "resourceBaiduChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteBaiduChannel"
+        ],
+        "read": [
+            "pinpoint:GetBaiduChannel"
+        ],
+        "update": []
+    }
+}

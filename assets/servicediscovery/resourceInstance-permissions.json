@@ -1,0 +1,13 @@
+{
+    "resourceInstance": {
+        "create": [],
+        "delete": [
+            "servicediscovery:DeregisterInstance",
+            "servicediscovery:GetOperation"
+        ],
+        "read": [
+            "servicediscovery:GetInstance"
+        ],
+        "update": []
+    }
+}

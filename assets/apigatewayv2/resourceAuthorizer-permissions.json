@@ -1,0 +1,19 @@
+{
+    "resourceAuthorizer": {
+        "create": [
+            "apigatewayv2:CreateAuthorizer",
+            "apigatewayv2:GetApi",
+            "apigatewayv2:GetAuthorizer"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteAuthorizer"
+        ],
+        "read": [
+            "apigatewayv2:GetAuthorizer"
+        ],
+        "update": [
+            "apigatewayv2:GetAuthorizer",
+            "apigatewayv2:UpdateAuthorizer"
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "resourceClusterParameterGroup": {
+        "create": [
+            "docdb:CreateDBClusterParameterGroup",
+            "docdb:DescribeDBClusterParameterGroups",
+            "docdb:DescribeDBClusterParameters",
+            "docdb:ModifyDBClusterParameterGroup"
+        ],
+        "delete": [
+            "docdb:DeleteDBClusterParameterGroup",
+            "docdb:DescribeDBClusterParameterGroups"
+        ],
+        "read": [
+            "docdb:DescribeDBClusterParameterGroups",
+            "docdb:DescribeDBClusterParameters"
+        ],
+        "update": [
+            "docdb:DescribeDBClusterParameterGroups",
+            "docdb:DescribeDBClusterParameters",
+            "docdb:ModifyDBClusterParameterGroup"
+        ]
+    }
+}

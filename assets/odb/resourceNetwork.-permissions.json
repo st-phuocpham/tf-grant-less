@@ -1,0 +1,19 @@
+{
+    "resourceNetwork.": {
+        "create": [
+            "odb:CreateOdbNetwork",
+            "odb:GetOdbNetwork"
+        ],
+        "delete": [
+            "odb:DeleteOdbNetwork",
+            "odb:GetOdbNetwork"
+        ],
+        "read": [
+            "odb:GetOdbNetwork"
+        ],
+        "update": [
+            "odb:GetOdbNetwork",
+            "odb:UpdateOdbNetwork"
+        ]
+    }
+}

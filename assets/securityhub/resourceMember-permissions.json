@@ -1,0 +1,17 @@
+{
+    "resourceMember": {
+        "create": [
+            "securityhub:CreateMembers",
+            "securityhub:GetMembers",
+            "securityhub:InviteMembers"
+        ],
+        "delete": [
+            "securityhub:DeleteMembers",
+            "securityhub:DisassociateMembers"
+        ],
+        "read": [
+            "securityhub:GetMembers"
+        ],
+        "update": []
+    }
+}

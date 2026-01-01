@@ -1,0 +1,17 @@
+{
+    "resourceDataQualityJobDefinition": {
+        "create": [
+            "sagemaker:CreateDataQualityJobDefinition",
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ],
+        "delete": [
+            "sagemaker:DeleteDataQualityJobDefinition"
+        ],
+        "read": [
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ],
+        "update": [
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ]
+    }
+}

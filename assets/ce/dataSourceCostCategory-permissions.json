@@ -1,0 +1,11 @@
+{
+    "dataSourceCostCategory": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ce:DescribeCostCategoryDefinition",
+            "ce:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "resourceOrganizationConfiguration": {
+        "create": [],
+        "delete": [
+            "securityhub:DescribeOrganizationConfiguration",
+            "securityhub:UpdateOrganizationConfiguration"
+        ],
+        "read": [
+            "securityhub:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "securityhub:DescribeOrganizationConfiguration",
+            "securityhub:UpdateOrganizationConfiguration"
+        ]
+    }
+}

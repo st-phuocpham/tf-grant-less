@@ -1,0 +1,19 @@
+{
+    "resourceHub": {
+        "create": [
+            "sagemaker:CreateHub",
+            "sagemaker:DescribeHub"
+        ],
+        "delete": [
+            "sagemaker:DeleteHub",
+            "sagemaker:DescribeHub"
+        ],
+        "read": [
+            "sagemaker:DescribeHub"
+        ],
+        "update": [
+            "sagemaker:DescribeHub",
+            "sagemaker:UpdateHub"
+        ]
+    }
+}

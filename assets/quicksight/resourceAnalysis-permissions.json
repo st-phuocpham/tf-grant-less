@@ -1,0 +1,25 @@
+{
+    "resourceAnalysis": {
+        "create": [
+            "quicksight:CreateAnalysis",
+            "quicksight:DescribeAnalysis",
+            "quicksight:DescribeAnalysisDefinition",
+            "quicksight:DescribeAnalysisPermissions"
+        ],
+        "delete": [
+            "quicksight:DeleteAnalysis"
+        ],
+        "read": [
+            "quicksight:DescribeAnalysis",
+            "quicksight:DescribeAnalysisDefinition",
+            "quicksight:DescribeAnalysisPermissions"
+        ],
+        "update": [
+            "quicksight:DescribeAnalysis",
+            "quicksight:DescribeAnalysisDefinition",
+            "quicksight:DescribeAnalysisPermissions",
+            "quicksight:UpdateAnalysis",
+            "quicksight:UpdateAnalysisPermissions"
+        ]
+    }
+}

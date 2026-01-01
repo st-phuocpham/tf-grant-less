@@ -1,0 +1,18 @@
+{
+    "resourceRevision": {
+        "create": [
+            "dataexchange:CreateRevision",
+            "dataexchange:GetRevision"
+        ],
+        "delete": [
+            "dataexchange:DeleteRevision"
+        ],
+        "read": [
+            "dataexchange:GetRevision"
+        ],
+        "update": [
+            "dataexchange:GetRevision",
+            "dataexchange:UpdateRevision"
+        ]
+    }
+}

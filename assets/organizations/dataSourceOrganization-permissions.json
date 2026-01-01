@@ -1,0 +1,13 @@
+{
+    "dataSourceOrganization": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:DescribeOrganization",
+            "organizations:ListAWSServiceAccessForOrganization",
+            "organizations:ListAccounts",
+            "organizations:ListRoots"
+        ],
+        "update": []
+    }
+}

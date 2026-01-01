@@ -1,0 +1,19 @@
+{
+    "resourceKxDataview": {
+        "create": [
+            "finspace:CreateKxDataview",
+            "finspace:GetKxDataview"
+        ],
+        "delete": [
+            "finspace:DeleteKxDataview",
+            "finspace:GetKxDataview"
+        ],
+        "read": [
+            "finspace:GetKxDataview"
+        ],
+        "update": [
+            "finspace:GetKxDataview",
+            "finspace:UpdateKxDataview"
+        ]
+    }
+}

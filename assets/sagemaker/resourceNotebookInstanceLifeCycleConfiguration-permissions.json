@@ -1,0 +1,18 @@
+{
+    "resourceNotebookInstanceLifeCycleConfiguration": {
+        "create": [
+            "sagemaker:CreateNotebookInstanceLifecycleConfig",
+            "sagemaker:DescribeNotebookInstanceLifecycleConfig"
+        ],
+        "delete": [
+            "sagemaker:DeleteNotebookInstanceLifecycleConfig"
+        ],
+        "read": [
+            "sagemaker:DescribeNotebookInstanceLifecycleConfig"
+        ],
+        "update": [
+            "sagemaker:DescribeNotebookInstanceLifecycleConfig",
+            "sagemaker:UpdateNotebookInstanceLifecycleConfig"
+        ]
+    }
+}

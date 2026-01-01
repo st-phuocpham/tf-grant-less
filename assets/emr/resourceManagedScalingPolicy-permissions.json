@@ -1,0 +1,14 @@
+{
+    "resourceManagedScalingPolicy": {
+        "create": [
+            "emr:PutManagedScalingPolicy"
+        ],
+        "delete": [
+            "emr:RemoveManagedScalingPolicy"
+        ],
+        "read": [
+            "emr:GetManagedScalingPolicy"
+        ],
+        "update": []
+    }
+}

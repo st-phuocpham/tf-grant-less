@@ -1,0 +1,17 @@
+{
+    "dataSourceAccessEntry": "/assets/eks/dataSourceAccessEntry-permissions.json",
+    "dataSourceAddon": "/assets/eks/dataSourceAddon-permissions.json",
+    "dataSourceAddonVersion": "/assets/eks/dataSourceAddonVersion-permissions.json",
+    "dataSourceCluster": "/assets/eks/dataSourceCluster-permissions.json",
+    "dataSourceClusterAuth": "/assets/eks/dataSourceClusterAuth-permissions.json",
+    "dataSourceClusters": "/assets/eks/dataSourceClusters-permissions.json",
+    "dataSourceNodeGroup": "/assets/eks/dataSourceNodeGroup-permissions.json",
+    "dataSourceNodeGroups": "/assets/eks/dataSourceNodeGroups-permissions.json",
+    "resourceAccessEntry": "/assets/eks/resourceAccessEntry-permissions.json",
+    "resourceAccessPolicyAssociation": "/assets/eks/resourceAccessPolicyAssociation-permissions.json",
+    "resourceAddon": "/assets/eks/resourceAddon-permissions.json",
+    "resourceCluster": "/assets/eks/resourceCluster-permissions.json",
+    "resourceFargateProfile": "/assets/eks/resourceFargateProfile-permissions.json",
+    "resourceIdentityProviderConfig": "/assets/eks/resourceIdentityProviderConfig-permissions.json",
+    "resourceNodeGroup": "/assets/eks/resourceNodeGroup-permissions.json"
+}

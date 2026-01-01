@@ -1,0 +1,24 @@
+{
+    "resourceParameterGroup": {
+        "create": [
+            "rds:CreateDBParameterGroup",
+            "rds:DescribeDBParameterGroups",
+            "rds:DescribeDBParameters",
+            "rds:ModifyDBParameterGroup",
+            "rds:ResetDBParameterGroup"
+        ],
+        "delete": [
+            "rds:DeleteDBParameterGroup"
+        ],
+        "read": [
+            "rds:DescribeDBParameterGroups",
+            "rds:DescribeDBParameters"
+        ],
+        "update": [
+            "rds:DescribeDBParameterGroups",
+            "rds:DescribeDBParameters",
+            "rds:ModifyDBParameterGroup",
+            "rds:ResetDBParameterGroup"
+        ]
+    }
+}

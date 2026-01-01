@@ -1,0 +1,10 @@
+{
+    "dataSourceVPCLink": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetVpcLinks"
+        ],
+        "update": []
+    }
+}

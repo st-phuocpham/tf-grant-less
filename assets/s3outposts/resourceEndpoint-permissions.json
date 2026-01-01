@@ -1,0 +1,15 @@
+{
+    "resourceEndpoint": {
+        "create": [
+            "s3outposts:CreateEndpoint",
+            "s3outposts:ListEndpoints"
+        ],
+        "delete": [
+            "s3outposts:DeleteEndpoint"
+        ],
+        "read": [
+            "s3outposts:ListEndpoints"
+        ],
+        "update": []
+    }
+}

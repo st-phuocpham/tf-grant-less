@@ -1,0 +1,11 @@
+{
+    "dataSourceMesh": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeMesh",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

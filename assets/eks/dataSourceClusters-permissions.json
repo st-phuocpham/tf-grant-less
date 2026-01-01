@@ -1,0 +1,10 @@
+{
+    "dataSourceClusters": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:ListClusters"
+        ],
+        "update": []
+    }
+}

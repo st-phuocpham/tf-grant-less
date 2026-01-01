@@ -1,0 +1,18 @@
+{
+    "resourceVoiceConnectorOrigination": {
+        "create": [
+            "chime:GetVoiceConnectorOrigination",
+            "chime:PutVoiceConnectorOrigination"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorOrigination"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorOrigination"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorOrigination",
+            "chime:PutVoiceConnectorOrigination"
+        ]
+    }
+}

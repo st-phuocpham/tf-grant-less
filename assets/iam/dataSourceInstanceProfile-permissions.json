@@ -1,0 +1,10 @@
+{
+    "dataSourceInstanceProfile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetInstanceProfile"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceTracker": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeTracker"
+        ],
+        "update": []
+    }
+}

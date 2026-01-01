@@ -1,0 +1,15 @@
+{
+    "resourcePermissions": {
+        "create": [
+            "lakeformation:GrantPermissions",
+            "lakeformation:ListPermissions"
+        ],
+        "delete": [
+            "lakeformation:RevokePermissions"
+        ],
+        "read": [
+            "lakeformation:ListPermissions"
+        ],
+        "update": []
+    }
+}

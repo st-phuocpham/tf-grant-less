@@ -1,0 +1,11 @@
+{
+    "dataSourceIndex": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeIndex",
+            "kendra:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

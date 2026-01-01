@@ -1,0 +1,15 @@
+{
+    "resourcePermission": {
+        "create": [
+            "acmpca:CreatePermission",
+            "acmpca:ListPermissions"
+        ],
+        "delete": [
+            "acmpca:DeletePermission"
+        ],
+        "read": [
+            "acmpca:ListPermissions"
+        ],
+        "update": []
+    }
+}

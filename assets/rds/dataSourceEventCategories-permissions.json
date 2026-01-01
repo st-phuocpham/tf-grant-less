@@ -1,0 +1,10 @@
+{
+    "dataSourceEventCategories": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeEventCategories"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "dataSourcePermissionSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssoadmin:DescribePermissionSet",
+            "ssoadmin:ListPermissionSets",
+            "ssoadmin:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

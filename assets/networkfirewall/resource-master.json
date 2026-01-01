@@ -1,0 +1,10 @@
+{
+    "dataSourceFirewallPolicy": "/assets/networkfirewall/dataSourceFirewallPolicy-permissions.json",
+    "dataSourceFirewallResource": "/assets/networkfirewall/dataSourceFirewallResource-permissions.json",
+    "dataSourceResourcePolicy": "/assets/networkfirewall/dataSourceResourcePolicy-permissions.json",
+    "resourceFirewall": "/assets/networkfirewall/resourceFirewall-permissions.json",
+    "resourceFirewallPolicy": "/assets/networkfirewall/resourceFirewallPolicy-permissions.json",
+    "resourceLoggingConfiguration": "/assets/networkfirewall/resourceLoggingConfiguration-permissions.json",
+    "resourceResourcePolicy": "/assets/networkfirewall/resourceResourcePolicy-permissions.json",
+    "resourceRuleGroup": "/assets/networkfirewall/resourceRuleGroup-permissions.json"
+}

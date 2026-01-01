@@ -1,0 +1,10 @@
+{
+    "resourceAccessKeyStatus": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": [
+            "iam:UpdateAccessKey"
+        ]
+    }
+}

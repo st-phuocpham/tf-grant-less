@@ -1,0 +1,18 @@
+{
+    "resourcePipeline": {
+        "create": [
+            "datapipeline:CreatePipeline",
+            "datapipeline:DescribePipelines"
+        ],
+        "delete": [
+            "datapipeline:DeletePipeline",
+            "datapipeline:DescribePipelines"
+        ],
+        "read": [
+            "datapipeline:DescribePipelines"
+        ],
+        "update": [
+            "datapipeline:DescribePipelines"
+        ]
+    }
+}

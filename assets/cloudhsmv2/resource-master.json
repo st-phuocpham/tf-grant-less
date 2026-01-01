@@ -1,0 +1,5 @@
+{
+    "dataSourceCluster": "/assets/cloudhsmv2/dataSourceCluster-permissions.json",
+    "resourceCluster": "/assets/cloudhsmv2/resourceCluster-permissions.json",
+    "resourceHSM": "/assets/cloudhsmv2/resourceHSM-permissions.json"
+}

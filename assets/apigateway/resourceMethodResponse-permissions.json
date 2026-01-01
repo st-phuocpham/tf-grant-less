@@ -1,0 +1,17 @@
+{
+    "resourceMethodResponse": {
+        "create": [
+            "apigateway:PutMethodResponse"
+        ],
+        "delete": [
+            "apigateway:DeleteMethodResponse"
+        ],
+        "read": [
+            "apigateway:GetMethodResponse"
+        ],
+        "update": [
+            "apigateway:GetMethodResponse",
+            "apigateway:UpdateMethodResponse"
+        ]
+    }
+}

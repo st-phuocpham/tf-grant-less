@@ -1,0 +1,9 @@
+{
+    "dataSourceCustomRoutingAccelerator": "/assets/globalaccelerator/dataSourceCustomRoutingAccelerator-permissions.json",
+    "resourceAccelerator": "/assets/globalaccelerator/resourceAccelerator-permissions.json",
+    "resourceCustomRoutingAccelerator": "/assets/globalaccelerator/resourceCustomRoutingAccelerator-permissions.json",
+    "resourceCustomRoutingEndpointGroup": "/assets/globalaccelerator/resourceCustomRoutingEndpointGroup-permissions.json",
+    "resourceCustomRoutingListener": "/assets/globalaccelerator/resourceCustomRoutingListener-permissions.json",
+    "resourceEndpointGroup": "/assets/globalaccelerator/resourceEndpointGroup-permissions.json",
+    "resourceListener": "/assets/globalaccelerator/resourceListener-permissions.json"
+}

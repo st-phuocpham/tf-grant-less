@@ -1,0 +1,18 @@
+{
+    "resourceLocalGatewayRouteTableVPCAssociation": {
+        "create": [
+            "ec2:CreateLocalGatewayRouteTableVpcAssociation",
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ],
+        "delete": [
+            "ec2:DeleteLocalGatewayRouteTableVpcAssociation",
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ],
+        "read": [
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ],
+        "update": [
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ]
+    }
+}

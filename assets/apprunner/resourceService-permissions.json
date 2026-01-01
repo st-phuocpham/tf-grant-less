@@ -1,0 +1,22 @@
+{
+    "resourceService": {
+        "create": [
+            "apprunner:CreateService",
+            "apprunner:DescribeCustomDomains",
+            "apprunner:DescribeService"
+        ],
+        "delete": [
+            "apprunner:DeleteService",
+            "apprunner:DescribeService"
+        ],
+        "read": [
+            "apprunner:DescribeCustomDomains",
+            "apprunner:DescribeService"
+        ],
+        "update": [
+            "apprunner:DescribeCustomDomains",
+            "apprunner:DescribeService",
+            "apprunner:UpdateService"
+        ]
+    }
+}

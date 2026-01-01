@@ -1,0 +1,10 @@
+{
+    "dataSourceDataLakeSettings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lakeformation:GetDataLakeSettings"
+        ],
+        "update": []
+    }
+}

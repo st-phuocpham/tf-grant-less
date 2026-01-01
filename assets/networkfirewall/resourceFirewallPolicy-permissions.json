@@ -1,0 +1,19 @@
+{
+    "resourceFirewallPolicy": {
+        "create": [
+            "networkfirewall:CreateFirewallPolicy",
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "delete": [
+            "networkfirewall:DeleteFirewallPolicy",
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "read": [
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "update": [
+            "networkfirewall:DescribeFirewallPolicy",
+            "networkfirewall:UpdateFirewallPolicy"
+        ]
+    }
+}

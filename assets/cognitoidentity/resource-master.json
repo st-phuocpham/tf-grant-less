@@ -1,0 +1,6 @@
+{
+    "dataSourcePool": "/assets/cognitoidentity/dataSourcePool-permissions.json",
+    "resourcePool": "/assets/cognitoidentity/resourcePool-permissions.json",
+    "resourcePoolProviderPrincipalTag": "/assets/cognitoidentity/resourcePoolProviderPrincipalTag-permissions.json",
+    "resourcePoolRolesAttachment": "/assets/cognitoidentity/resourcePoolRolesAttachment-permissions.json"
+}

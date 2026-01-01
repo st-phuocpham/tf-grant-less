@@ -1,0 +1,15 @@
+{
+    "dataSourceAccountPublicAccessBlock": "/assets/s3control/dataSourceAccountPublicAccessBlock-permissions.json",
+    "dataSourceMultiRegionAccessPointBlock": "/assets/s3control/dataSourceMultiRegionAccessPointBlock-permissions.json",
+    "resourceAccessPoint": "/assets/s3control/resourceAccessPoint-permissions.json",
+    "resourceAccessPointPolicy": "/assets/s3control/resourceAccessPointPolicy-permissions.json",
+    "resourceAccountPublicAccessBlock": "/assets/s3control/resourceAccountPublicAccessBlock-permissions.json",
+    "resourceBucket": "/assets/s3control/resourceBucket-permissions.json",
+    "resourceBucketLifecycleConfiguration": "/assets/s3control/resourceBucketLifecycleConfiguration-permissions.json",
+    "resourceBucketPolicy": "/assets/s3control/resourceBucketPolicy-permissions.json",
+    "resourceMultiRegionAccessPoint": "/assets/s3control/resourceMultiRegionAccessPoint-permissions.json",
+    "resourceMultiRegionAccessPointPolicy": "/assets/s3control/resourceMultiRegionAccessPointPolicy-permissions.json",
+    "resourceObjectLambdaAccessPoint": "/assets/s3control/resourceObjectLambdaAccessPoint-permissions.json",
+    "resourceObjectLambdaAccessPointPolicy": "/assets/s3control/resourceObjectLambdaAccessPointPolicy-permissions.json",
+    "resourceStorageLensConfiguration": "/assets/s3control/resourceStorageLensConfiguration-permissions.json"
+}

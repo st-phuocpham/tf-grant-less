@@ -1,0 +1,5 @@
+#!/bin/bash
+for service in $(find ../internal/service/ -maxdepth 1 -type d | rev | cut -d "/" -f1 | rev); do
+    echo "Analyzing service: $service"
+    bash ./get-permission-one-service.sh $service
+done

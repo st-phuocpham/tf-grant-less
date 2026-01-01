@@ -1,0 +1,10 @@
+{
+    "dataSourceAPIKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetApiKey"
+        ],
+        "update": []
+    }
+}

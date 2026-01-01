@@ -1,0 +1,18 @@
+{
+    "resourceThingGroup": {
+        "create": [
+            "iot:CreateThingGroup",
+            "iot:DescribeThingGroup"
+        ],
+        "delete": [
+            "iot:DeleteThingGroup"
+        ],
+        "read": [
+            "iot:DescribeThingGroup"
+        ],
+        "update": [
+            "iot:DescribeThingGroup",
+            "iot:UpdateThingGroup"
+        ]
+    }
+}

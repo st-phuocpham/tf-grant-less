@@ -1,0 +1,23 @@
+{
+    "resourceAddon": {
+        "create": [
+            "eks:CreateAddon",
+            "eks:DescribeAddon",
+            "eks:DescribePodIdentityAssociation"
+        ],
+        "delete": [
+            "eks:DeleteAddon",
+            "eks:DescribeAddon"
+        ],
+        "read": [
+            "eks:DescribeAddon",
+            "eks:DescribePodIdentityAssociation"
+        ],
+        "update": [
+            "eks:DescribeAddon",
+            "eks:DescribePodIdentityAssociation",
+            "eks:DescribeUpdate",
+            "eks:UpdateAddon"
+        ]
+    }
+}

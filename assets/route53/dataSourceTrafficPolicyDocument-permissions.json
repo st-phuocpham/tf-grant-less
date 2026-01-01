@@ -1,0 +1,8 @@
+{
+    "dataSourceTrafficPolicyDocument": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

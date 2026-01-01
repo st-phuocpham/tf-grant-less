@@ -1,0 +1,10 @@
+{
+    "resourceSharingWithOrganization": {
+        "create": [
+            "ram:EnableSharingWithAwsOrganization"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

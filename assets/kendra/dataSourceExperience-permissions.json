@@ -1,0 +1,10 @@
+{
+    "dataSourceExperience": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeExperience"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "resourcePrincipalAssociation": {
+        "create": [
+            "ram:AssociateResourceShare",
+            "ram:GetResourceShareAssociations"
+        ],
+        "delete": [
+            "ram:DisassociateResourceShare",
+            "ram:GetResourceShareAssociations"
+        ],
+        "read": [
+            "ram:GetResourceShareAssociations"
+        ],
+        "update": []
+    }
+}

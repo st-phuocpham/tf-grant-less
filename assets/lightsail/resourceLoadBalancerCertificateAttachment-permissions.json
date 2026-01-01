@@ -1,0 +1,14 @@
+{
+    "resourceLoadBalancerCertificateAttachment": {
+        "create": [
+            "lightsail:AttachLoadBalancerTlsCertificate",
+            "lightsail:GetLoadBalancerTlsCertificates",
+            "lightsail:GetOperation"
+        ],
+        "delete": [],
+        "read": [
+            "lightsail:GetLoadBalancerTlsCertificates"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceStream": {
+        "create": [
+            "kinesisvideo:CreateStream",
+            "kinesisvideo:DescribeStream"
+        ],
+        "delete": [
+            "kinesisvideo:DeleteStream",
+            "kinesisvideo:DescribeStream"
+        ],
+        "read": [
+            "kinesisvideo:DescribeStream"
+        ],
+        "update": [
+            "kinesisvideo:DescribeStream",
+            "kinesisvideo:UpdateStream"
+        ]
+    }
+}

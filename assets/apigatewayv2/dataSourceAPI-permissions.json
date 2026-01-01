@@ -1,0 +1,10 @@
+{
+    "dataSourceAPI": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigatewayv2:GetApi"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "resourceNodeGroup": {
+        "create": [
+            "eks:CreateNodegroup",
+            "eks:DescribeNodegroup"
+        ],
+        "delete": [
+            "eks:DeleteNodegroup",
+            "eks:DescribeNodegroup"
+        ],
+        "read": [
+            "eks:DescribeNodegroup"
+        ],
+        "update": [
+            "eks:DescribeNodegroup",
+            "eks:DescribeUpdate",
+            "eks:UpdateNodegroupConfig",
+            "eks:UpdateNodegroupVersion"
+        ]
+    }
+}

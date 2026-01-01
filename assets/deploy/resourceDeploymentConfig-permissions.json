@@ -1,0 +1,15 @@
+{
+    "resourceDeploymentConfig": {
+        "create": [
+            "deploy:CreateDeploymentConfig",
+            "deploy:GetDeploymentConfig"
+        ],
+        "delete": [
+            "deploy:DeleteDeploymentConfig"
+        ],
+        "read": [
+            "deploy:GetDeploymentConfig"
+        ],
+        "update": []
+    }
+}

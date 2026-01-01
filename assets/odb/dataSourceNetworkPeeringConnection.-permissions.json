@@ -1,0 +1,11 @@
+{
+    "dataSourceNetworkPeeringConnection.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:GetOdbPeeringConnection",
+            "odb:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

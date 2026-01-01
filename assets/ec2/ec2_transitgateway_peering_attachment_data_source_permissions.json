@@ -1,8 +1,0 @@
-{
-  "transitgateway_peering_attachment_data_source": {
-    "create": [],
-    "read": ["DescribeTransitGatewayPeeringAttachments"],
-    "update": [],
-    "delete": []
-  }
-}

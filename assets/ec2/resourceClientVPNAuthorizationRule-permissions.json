@@ -1,0 +1,16 @@
+{
+    "resourceClientVPNAuthorizationRule": {
+        "create": [
+            "ec2:AuthorizeClientVpnIngress",
+            "ec2:DescribeClientVpnAuthorizationRules"
+        ],
+        "delete": [
+            "ec2:DescribeClientVpnAuthorizationRules",
+            "ec2:RevokeClientVpnIngress"
+        ],
+        "read": [
+            "ec2:DescribeClientVpnAuthorizationRules"
+        ],
+        "update": []
+    }
+}

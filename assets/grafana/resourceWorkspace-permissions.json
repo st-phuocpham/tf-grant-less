@@ -1,0 +1,23 @@
+{
+    "resourceWorkspace": {
+        "create": [
+            "grafana:CreateWorkspace",
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration"
+        ],
+        "delete": [
+            "grafana:DeleteWorkspace",
+            "grafana:DescribeWorkspace"
+        ],
+        "read": [
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration"
+        ],
+        "update": [
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration",
+            "grafana:UpdateWorkspace",
+            "grafana:UpdateWorkspaceConfiguration"
+        ]
+    }
+}

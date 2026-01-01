@@ -1,0 +1,14 @@
+{
+    "dataSourceCluster": "/assets/elasticache/dataSourceCluster-permissions.json",
+    "dataSourceReplicationGroup": "/assets/elasticache/dataSourceReplicationGroup-permissions.json",
+    "dataSourceSubnetGroup": "/assets/elasticache/dataSourceSubnetGroup-permissions.json",
+    "dataSourceUser": "/assets/elasticache/dataSourceUser-permissions.json",
+    "resourceCluster": "/assets/elasticache/resourceCluster-permissions.json",
+    "resourceGlobalReplicationGroup": "/assets/elasticache/resourceGlobalReplicationGroup-permissions.json",
+    "resourceParameterGroup": "/assets/elasticache/resourceParameterGroup-permissions.json",
+    "resourceReplicationGroup": "/assets/elasticache/resourceReplicationGroup-permissions.json",
+    "resourceSubnetGroup": "/assets/elasticache/resourceSubnetGroup-permissions.json",
+    "resourceUser": "/assets/elasticache/resourceUser-permissions.json",
+    "resourceUserGroup": "/assets/elasticache/resourceUserGroup-permissions.json",
+    "resourceUserGroupAssociation": "/assets/elasticache/resourceUserGroupAssociation-permissions.json"
+}

@@ -1,0 +1,12 @@
+{
+    "resourceCertificate": {
+        "create": [],
+        "delete": [
+            "rds:ModifyCertificates"
+        ],
+        "read": [
+            "rds:DescribeCertificates"
+        ],
+        "update": []
+    }
+}

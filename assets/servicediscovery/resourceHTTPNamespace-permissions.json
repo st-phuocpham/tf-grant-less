@@ -1,0 +1,19 @@
+{
+    "resourceHTTPNamespace": {
+        "create": [
+            "servicediscovery:CreateHttpNamespace",
+            "servicediscovery:GetNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "delete": [
+            "servicediscovery:DeleteNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "read": [
+            "servicediscovery:GetNamespace"
+        ],
+        "update": [
+            "servicediscovery:GetNamespace"
+        ]
+    }
+}

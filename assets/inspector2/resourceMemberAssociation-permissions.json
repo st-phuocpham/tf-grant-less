@@ -1,0 +1,16 @@
+{
+    "resourceMemberAssociation": {
+        "create": [
+            "inspector2:AssociateMember",
+            "inspector2:GetMember"
+        ],
+        "delete": [
+            "inspector2:DisassociateMember",
+            "inspector2:GetMember"
+        ],
+        "read": [
+            "inspector2:GetMember"
+        ],
+        "update": []
+    }
+}

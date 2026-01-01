@@ -1,0 +1,10 @@
+{
+    "dataSourceContainerRecipe": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetContainerRecipe"
+        ],
+        "update": []
+    }
+}

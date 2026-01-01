@@ -1,0 +1,15 @@
+{
+    "resourceMember": {
+        "create": [
+            "detective:CreateMembers",
+            "detective:ListMembers"
+        ],
+        "delete": [
+            "detective:DeleteMembers"
+        ],
+        "read": [
+            "detective:ListMembers"
+        ],
+        "update": []
+    }
+}

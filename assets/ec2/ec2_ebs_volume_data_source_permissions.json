@@ -1,8 +1,0 @@
-{
-    "ebs_volume_data_source": {
-        "create": [],
-        "read": ["DescribeVolumes"],
-        "update": [],
-        "delete": []
-    }
-}

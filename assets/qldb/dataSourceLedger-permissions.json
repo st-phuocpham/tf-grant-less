@@ -1,0 +1,11 @@
+{
+    "dataSourceLedger": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "qldb:DescribeLedger",
+            "qldb:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

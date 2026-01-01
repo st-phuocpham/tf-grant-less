@@ -1,0 +1,19 @@
+{
+    "resourceUserPoolDomain": {
+        "create": [
+            "cognitoidp:CreateUserPoolDomain",
+            "cognitoidp:DescribeUserPoolDomain"
+        ],
+        "delete": [
+            "cognitoidp:DeleteUserPoolDomain",
+            "cognitoidp:DescribeUserPoolDomain"
+        ],
+        "read": [
+            "cognitoidp:DescribeUserPoolDomain"
+        ],
+        "update": [
+            "cognitoidp:DescribeUserPoolDomain",
+            "cognitoidp:UpdateUserPoolDomain"
+        ]
+    }
+}

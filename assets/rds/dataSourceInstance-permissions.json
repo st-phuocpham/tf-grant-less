@@ -1,0 +1,10 @@
+{
+    "dataSourceInstance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
+        "update": []
+    }
+}

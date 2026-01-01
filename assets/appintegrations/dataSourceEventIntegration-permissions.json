@@ -1,0 +1,10 @@
+{
+    "dataSourceEventIntegration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appintegrations:GetEventIntegration"
+        ],
+        "update": []
+    }
+}

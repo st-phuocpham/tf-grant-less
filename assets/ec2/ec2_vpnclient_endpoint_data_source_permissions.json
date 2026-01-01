@@ -1,8 +1,0 @@
-{
-    "vpnclient_endpoint_data_source": {
-        "create": [],
-        "read": ["DescribeClientVpnEndpoints"],
-        "update": [],
-        "delete": []
-    }
-}

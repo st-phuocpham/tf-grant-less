@@ -1,0 +1,12 @@
+{
+    "resourceResourcePolicy": {
+        "create": [],
+        "delete": [
+            "redshift:DeleteResourcePolicy"
+        ],
+        "read": [
+            "redshift:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "resourceFleet": {
+        "create": [
+            "appstream:CreateFleet",
+            "appstream:DescribeFleets",
+            "appstream:StartFleet"
+        ],
+        "delete": [
+            "appstream:DeleteFleet",
+            "appstream:DescribeFleets",
+            "appstream:StopFleet"
+        ],
+        "read": [
+            "appstream:DescribeFleets"
+        ],
+        "update": [
+            "appstream:DescribeFleets",
+            "appstream:StartFleet",
+            "appstream:StopFleet",
+            "appstream:UpdateFleet"
+        ]
+    }
+}

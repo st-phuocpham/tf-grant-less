@@ -1,0 +1,16 @@
+{
+    "resourcePackageAssociation": {
+        "create": [
+            "opensearch:AssociatePackage",
+            "opensearch:ListPackagesForDomain"
+        ],
+        "delete": [
+            "opensearch:DissociatePackage",
+            "opensearch:ListPackagesForDomain"
+        ],
+        "read": [
+            "opensearch:ListPackagesForDomain"
+        ],
+        "update": []
+    }
+}

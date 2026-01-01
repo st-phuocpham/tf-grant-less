@@ -1,0 +1,23 @@
+{
+    "resourceParameter": {
+        "create": [
+            "ssm:AddTagsToResource",
+            "ssm:DescribeParameters",
+            "ssm:GetParameter",
+            "ssm:PutParameter",
+            "ssm:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "ssm:DeleteParameter"
+        ],
+        "read": [
+            "ssm:DescribeParameters",
+            "ssm:GetParameter"
+        ],
+        "update": [
+            "ssm:DescribeParameters",
+            "ssm:GetParameter",
+            "ssm:PutParameter"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "resourceClusterPolicy": {
+        "create": [],
+        "delete": [
+            "kafka:DeleteClusterPolicy"
+        ],
+        "read": [
+            "kafka:GetClusterPolicy"
+        ],
+        "update": []
+    }
+}

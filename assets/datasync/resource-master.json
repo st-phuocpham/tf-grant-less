@@ -1,0 +1,15 @@
+{
+    "resourceAgent": "/assets/datasync/resourceAgent-permissions.json",
+    "resourceLocationAzureBlob": "/assets/datasync/resourceLocationAzureBlob-permissions.json",
+    "resourceLocationEFS": "/assets/datasync/resourceLocationEFS-permissions.json",
+    "resourceLocationFSxLustreFileSystem": "/assets/datasync/resourceLocationFSxLustreFileSystem-permissions.json",
+    "resourceLocationFSxONTAPFileSystem": "/assets/datasync/resourceLocationFSxONTAPFileSystem-permissions.json",
+    "resourceLocationFSxOpenZFSFileSystem": "/assets/datasync/resourceLocationFSxOpenZFSFileSystem-permissions.json",
+    "resourceLocationFSxWindowsFileSystem": "/assets/datasync/resourceLocationFSxWindowsFileSystem-permissions.json",
+    "resourceLocationHDFS": "/assets/datasync/resourceLocationHDFS-permissions.json",
+    "resourceLocationNFS": "/assets/datasync/resourceLocationNFS-permissions.json",
+    "resourceLocationObjectStorage": "/assets/datasync/resourceLocationObjectStorage-permissions.json",
+    "resourceLocationS3": "/assets/datasync/resourceLocationS3-permissions.json",
+    "resourceLocationSMB": "/assets/datasync/resourceLocationSMB-permissions.json",
+    "resourceTask": "/assets/datasync/resourceTask-permissions.json"
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceOriginAccessIdentities": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:ListCloudFrontOriginAccessIdentities"
+        ],
+        "update": []
+    }
+}

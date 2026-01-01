@@ -1,0 +1,20 @@
+{
+    "resourceProject": {
+        "create": [
+            "devicefarm:CreateProject",
+            "devicefarm:GetProject",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteProject"
+        ],
+        "read": [
+            "devicefarm:GetProject"
+        ],
+        "update": [
+            "devicefarm:GetProject",
+            "devicefarm:UpdateProject"
+        ]
+    }
+}

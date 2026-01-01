@@ -1,0 +1,10 @@
+{
+    "resourceDefaultVPCDHCPOptions": {
+        "create": [
+            "ec2:DescribeDhcpOptions"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

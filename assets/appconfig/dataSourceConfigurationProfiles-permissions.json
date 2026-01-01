@@ -1,0 +1,10 @@
+{
+    "dataSourceConfigurationProfiles": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appconfig:ListConfigurationProfiles"
+        ],
+        "update": []
+    }
+}

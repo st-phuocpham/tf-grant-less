@@ -1,0 +1,10 @@
+{
+    "dataSourceBus": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": []
+    }
+}

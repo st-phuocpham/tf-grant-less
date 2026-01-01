@@ -1,0 +1,17 @@
+{
+    "resourceSigningProfile": {
+        "create": [
+            "signer:GetSigningProfile",
+            "signer:PutSigningProfile"
+        ],
+        "delete": [
+            "signer:CancelSigningProfile"
+        ],
+        "read": [
+            "signer:GetSigningProfile"
+        ],
+        "update": [
+            "signer:GetSigningProfile"
+        ]
+    }
+}

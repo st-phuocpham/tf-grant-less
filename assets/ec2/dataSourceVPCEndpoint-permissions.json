@@ -1,0 +1,11 @@
+{
+    "dataSourceVPCEndpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribePrefixLists",
+            "ec2:DescribeVpcEndpoints"
+        ],
+        "update": []
+    }
+}

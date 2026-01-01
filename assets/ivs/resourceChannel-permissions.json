@@ -1,0 +1,19 @@
+{
+    "resourceChannel": {
+        "create": [
+            "ivs:CreateChannel",
+            "ivs:GetChannel"
+        ],
+        "delete": [
+            "ivs:DeleteChannel",
+            "ivs:GetChannel"
+        ],
+        "read": [
+            "ivs:GetChannel"
+        ],
+        "update": [
+            "ivs:GetChannel",
+            "ivs:UpdateChannel"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "resourceRegistryScanningConfiguration": {
+        "create": [],
+        "delete": [
+            "ecr:PutRegistryScanningConfiguration"
+        ],
+        "read": [
+            "ecr:GetRegistryScanningConfiguration"
+        ],
+        "update": []
+    }
+}

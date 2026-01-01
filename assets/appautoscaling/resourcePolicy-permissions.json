@@ -1,0 +1,10 @@
+{
+    "resourcePolicy": {
+        "create": [],
+        "delete": [
+            "appautoscaling:DeleteScalingPolicy"
+        ],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "resourcePlaybackKeyPair": {
+        "create": [
+            "ivs:GetPlaybackKeyPair",
+            "ivs:ImportPlaybackKeyPair"
+        ],
+        "delete": [
+            "ivs:DeletePlaybackKeyPair",
+            "ivs:GetPlaybackKeyPair"
+        ],
+        "read": [
+            "ivs:GetPlaybackKeyPair"
+        ],
+        "update": []
+    }
+}

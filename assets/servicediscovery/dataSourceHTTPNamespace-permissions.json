@@ -1,0 +1,12 @@
+{
+    "dataSourceHTTPNamespace": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicediscovery:GetNamespace",
+            "servicediscovery:ListNamespaces",
+            "servicediscovery:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

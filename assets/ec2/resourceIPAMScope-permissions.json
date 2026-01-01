@@ -1,0 +1,19 @@
+{
+    "resourceIPAMScope": {
+        "create": [
+            "ec2:CreateIpamScope",
+            "ec2:DescribeIpamScopes"
+        ],
+        "delete": [
+            "ec2:DeleteIpamScope",
+            "ec2:DescribeIpamScopes"
+        ],
+        "read": [
+            "ec2:DescribeIpamScopes"
+        ],
+        "update": [
+            "ec2:DescribeIpamScopes",
+            "ec2:ModifyIpamScope"
+        ]
+    }
+}

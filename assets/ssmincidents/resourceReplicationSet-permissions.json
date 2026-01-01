@@ -1,0 +1,19 @@
+{
+    "resourceReplicationSet": {
+        "create": [
+            "ssmincidents:CreateReplicationSet",
+            "ssmincidents:GetReplicationSet"
+        ],
+        "delete": [
+            "ssmincidents:DeleteReplicationSet",
+            "ssmincidents:GetReplicationSet"
+        ],
+        "read": [
+            "ssmincidents:GetReplicationSet"
+        ],
+        "update": [
+            "ssmincidents:GetReplicationSet",
+            "ssmincidents:UpdateReplicationSet"
+        ]
+    }
+}

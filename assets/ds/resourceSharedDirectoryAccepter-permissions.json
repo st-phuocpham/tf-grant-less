@@ -1,0 +1,12 @@
+{
+    "resourceSharedDirectoryAccepter": {
+        "create": [
+            "ds:AcceptSharedDirectory"
+        ],
+        "delete": [
+            "ds:DeleteDirectory"
+        ],
+        "read": [],
+        "update": []
+    }
+}

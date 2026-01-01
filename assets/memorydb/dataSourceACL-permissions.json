@@ -1,0 +1,10 @@
+{
+    "dataSourceACL": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeACLs"
+        ],
+        "update": []
+    }
+}

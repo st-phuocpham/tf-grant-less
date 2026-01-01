@@ -1,0 +1,20 @@
+{
+    "dataSourceIPSet": "/assets/wafregional/dataSourceIPSet-permissions.json",
+    "dataSourceRateBasedRule": "/assets/wafregional/dataSourceRateBasedRule-permissions.json",
+    "dataSourceRule": "/assets/wafregional/dataSourceRule-permissions.json",
+    "dataSourceSubscribedRuleGroup": "/assets/wafregional/dataSourceSubscribedRuleGroup-permissions.json",
+    "dataSourceWebACL": "/assets/wafregional/dataSourceWebACL-permissions.json",
+    "resourceByteMatchSet": "/assets/wafregional/resourceByteMatchSet-permissions.json",
+    "resourceGeoMatchSet": "/assets/wafregional/resourceGeoMatchSet-permissions.json",
+    "resourceIPSet": "/assets/wafregional/resourceIPSet-permissions.json",
+    "resourceRateBasedRule": "/assets/wafregional/resourceRateBasedRule-permissions.json",
+    "resourceRegexMatchSet": "/assets/wafregional/resourceRegexMatchSet-permissions.json",
+    "resourceRegexPatternSet": "/assets/wafregional/resourceRegexPatternSet-permissions.json",
+    "resourceRule": "/assets/wafregional/resourceRule-permissions.json",
+    "resourceRuleGroup": "/assets/wafregional/resourceRuleGroup-permissions.json",
+    "resourceSQLInjectionMatchSet": "/assets/wafregional/resourceSQLInjectionMatchSet-permissions.json",
+    "resourceSizeConstraintSet": "/assets/wafregional/resourceSizeConstraintSet-permissions.json",
+    "resourceWebACL": "/assets/wafregional/resourceWebACL-permissions.json",
+    "resourceWebACLAssociation": "/assets/wafregional/resourceWebACLAssociation-permissions.json",
+    "resourceXSSMatchSet": "/assets/wafregional/resourceXSSMatchSet-permissions.json"
+}

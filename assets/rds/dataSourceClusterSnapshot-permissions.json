@@ -1,0 +1,10 @@
+{
+    "dataSourceClusterSnapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBClusterSnapshots"
+        ],
+        "update": []
+    }
+}

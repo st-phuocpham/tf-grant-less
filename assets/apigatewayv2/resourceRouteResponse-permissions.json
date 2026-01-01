@@ -1,0 +1,18 @@
+{
+    "resourceRouteResponse": {
+        "create": [
+            "apigatewayv2:CreateRouteResponse",
+            "apigatewayv2:GetRouteResponse"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteRouteResponse"
+        ],
+        "read": [
+            "apigatewayv2:GetRouteResponse"
+        ],
+        "update": [
+            "apigatewayv2:GetRouteResponse",
+            "apigatewayv2:UpdateRouteResponse"
+        ]
+    }
+}

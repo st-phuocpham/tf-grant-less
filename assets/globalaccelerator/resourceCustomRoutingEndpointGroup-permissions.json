@@ -1,0 +1,18 @@
+{
+    "resourceCustomRoutingEndpointGroup": {
+        "create": [
+            "globalaccelerator:AddCustomRoutingEndpoints",
+            "globalaccelerator:CreateCustomRoutingEndpointGroup",
+            "globalaccelerator:DescribeCustomRoutingAccelerator",
+            "globalaccelerator:DescribeCustomRoutingEndpointGroup"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteCustomRoutingEndpointGroup",
+            "globalaccelerator:DescribeCustomRoutingAccelerator"
+        ],
+        "read": [
+            "globalaccelerator:DescribeCustomRoutingEndpointGroup"
+        ],
+        "update": []
+    }
+}

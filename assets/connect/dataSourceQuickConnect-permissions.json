@@ -1,0 +1,11 @@
+{
+    "dataSourceQuickConnect": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeQuickConnect",
+            "connect:ListQuickConnects"
+        ],
+        "update": []
+    }
+}

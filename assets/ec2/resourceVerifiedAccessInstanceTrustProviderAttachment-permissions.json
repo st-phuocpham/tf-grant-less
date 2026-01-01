@@ -1,0 +1,15 @@
+{
+    "resourceVerifiedAccessInstanceTrustProviderAttachment": {
+        "create": [
+            "ec2:AttachVerifiedAccessTrustProvider",
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "delete": [
+            "ec2:DetachVerifiedAccessTrustProvider"
+        ],
+        "read": [
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "update": []
+    }
+}

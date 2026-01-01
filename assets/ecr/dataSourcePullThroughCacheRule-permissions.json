@@ -1,0 +1,10 @@
+{
+    "dataSourcePullThroughCacheRule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:DescribePullThroughCacheRules"
+        ],
+        "update": []
+    }
+}

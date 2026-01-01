@@ -1,0 +1,18 @@
+{
+    "resourceConditionalForwarder": {
+        "create": [
+            "ds:CreateConditionalForwarder",
+            "ds:DescribeConditionalForwarders"
+        ],
+        "delete": [
+            "ds:DeleteConditionalForwarder"
+        ],
+        "read": [
+            "ds:DescribeConditionalForwarders"
+        ],
+        "update": [
+            "ds:DescribeConditionalForwarders",
+            "ds:UpdateConditionalForwarder"
+        ]
+    }
+}

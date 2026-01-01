@@ -1,0 +1,19 @@
+{
+    "resourceEndpoint": {
+        "create": [
+            "events:CreateEndpoint",
+            "events:DescribeEndpoint"
+        ],
+        "delete": [
+            "events:DeleteEndpoint",
+            "events:DescribeEndpoint"
+        ],
+        "read": [
+            "events:DescribeEndpoint"
+        ],
+        "update": [
+            "events:DescribeEndpoint",
+            "events:UpdateEndpoint"
+        ]
+    }
+}

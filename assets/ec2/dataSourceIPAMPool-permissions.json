@@ -1,0 +1,10 @@
+{
+    "dataSourceIPAMPool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeIpamPools"
+        ],
+        "update": []
+    }
+}

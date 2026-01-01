@@ -1,0 +1,10 @@
+{
+    "dataSourceRateBasedRule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListRateBasedRules"
+        ],
+        "update": []
+    }
+}

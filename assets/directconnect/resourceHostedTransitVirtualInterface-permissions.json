@@ -1,0 +1,16 @@
+{
+    "resourceHostedTransitVirtualInterface": {
+        "create": [
+            "directconnect:AllocateTransitVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "delete": [
+            "directconnect:DeleteVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "read": [
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "update": []
+    }
+}

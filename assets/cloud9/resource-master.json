@@ -1,0 +1,4 @@
+{
+    "resourceEnvironmentEC2": "/assets/cloud9/resourceEnvironmentEC2-permissions.json",
+    "resourceEnvironmentMembership": "/assets/cloud9/resourceEnvironmentMembership-permissions.json"
+}

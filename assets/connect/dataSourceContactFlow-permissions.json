@@ -1,0 +1,11 @@
+{
+    "dataSourceContactFlow": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeContactFlow",
+            "connect:ListContactFlows"
+        ],
+        "update": []
+    }
+}

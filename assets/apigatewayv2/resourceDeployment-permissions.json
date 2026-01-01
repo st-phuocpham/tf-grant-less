@@ -1,0 +1,18 @@
+{
+    "resourceDeployment": {
+        "create": [
+            "apigatewayv2:CreateDeployment",
+            "apigatewayv2:GetDeployment"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteDeployment"
+        ],
+        "read": [
+            "apigatewayv2:GetDeployment"
+        ],
+        "update": [
+            "apigatewayv2:GetDeployment",
+            "apigatewayv2:UpdateDeployment"
+        ]
+    }
+}

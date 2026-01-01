@@ -1,0 +1,18 @@
+{
+    "resourceCertificate": {
+        "create": [
+            "transfer:DescribeCertificate",
+            "transfer:ImportCertificate"
+        ],
+        "delete": [
+            "transfer:DeleteCertificate"
+        ],
+        "read": [
+            "transfer:DescribeCertificate"
+        ],
+        "update": [
+            "transfer:DescribeCertificate",
+            "transfer:UpdateCertificate"
+        ]
+    }
+}

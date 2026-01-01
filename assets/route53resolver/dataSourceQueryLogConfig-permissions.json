@@ -1,0 +1,11 @@
+{
+    "dataSourceQueryLogConfig": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverQueryLogConfigs",
+            "route53resolver:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

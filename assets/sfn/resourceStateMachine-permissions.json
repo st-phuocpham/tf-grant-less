@@ -1,0 +1,22 @@
+{
+    "resourceStateMachine": {
+        "create": [
+            "sfn:CreateStateMachine",
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachineVersions"
+        ],
+        "delete": [
+            "sfn:DeleteStateMachine",
+            "sfn:DescribeStateMachine"
+        ],
+        "read": [
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachineVersions"
+        ],
+        "update": [
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachineVersions",
+            "sfn:UpdateStateMachine"
+        ]
+    }
+}

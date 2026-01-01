@@ -1,0 +1,10 @@
+{
+    "dataSourcePipelineDefinition": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "datapipeline:GetPipelineDefinition"
+        ],
+        "update": []
+    }
+}

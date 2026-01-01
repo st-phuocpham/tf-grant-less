@@ -1,0 +1,12 @@
+{
+    "dataSourceServiceQuota": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicequotas:GetAWSDefaultServiceQuota",
+            "servicequotas:GetServiceQuota",
+            "servicequotas:ListAWSDefaultServiceQuotas"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceCatalogDatabase": {
+        "create": [
+            "glue:CreateDatabase",
+            "glue:GetDatabase"
+        ],
+        "delete": [
+            "glue:DeleteDatabase"
+        ],
+        "read": [
+            "glue:GetDatabase"
+        ],
+        "update": [
+            "glue:GetDatabase",
+            "glue:UpdateDatabase"
+        ]
+    }
+}

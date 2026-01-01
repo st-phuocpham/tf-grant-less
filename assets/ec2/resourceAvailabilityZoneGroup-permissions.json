@@ -1,0 +1,16 @@
+{
+    "resourceAvailabilityZoneGroup": {
+        "create": [
+            "ec2:DescribeAvailabilityZones",
+            "ec2:ModifyAvailabilityZoneGroup"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeAvailabilityZones"
+        ],
+        "update": [
+            "ec2:DescribeAvailabilityZones",
+            "ec2:ModifyAvailabilityZoneGroup"
+        ]
+    }
+}

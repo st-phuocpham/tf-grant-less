@@ -1,0 +1,10 @@
+{
+    "dataSourceKafkaVersion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:ListKafkaVersions"
+        ],
+        "update": []
+    }
+}

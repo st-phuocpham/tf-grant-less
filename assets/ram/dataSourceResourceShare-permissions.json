@@ -1,0 +1,11 @@
+{
+    "dataSourceResourceShare": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ram:GetResourceShares",
+            "ram:ListResources"
+        ],
+        "update": []
+    }
+}

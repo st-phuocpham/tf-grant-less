@@ -1,0 +1,17 @@
+{
+    "resourceDedicatedIPPool": {
+        "create": [
+            "sesv2:CreateDedicatedIpPool",
+            "sesv2:GetDedicatedIpPool"
+        ],
+        "delete": [
+            "sesv2:DeleteDedicatedIpPool"
+        ],
+        "read": [
+            "sesv2:GetDedicatedIpPool"
+        ],
+        "update": [
+            "sesv2:GetDedicatedIpPool"
+        ]
+    }
+}

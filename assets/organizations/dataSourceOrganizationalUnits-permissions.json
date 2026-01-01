@@ -1,0 +1,10 @@
+{
+    "dataSourceOrganizationalUnits": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
+        "update": []
+    }
+}

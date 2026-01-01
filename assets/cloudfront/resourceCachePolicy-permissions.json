@@ -1,0 +1,18 @@
+{
+    "resourceCachePolicy": {
+        "create": [
+            "cloudfront:CreateCachePolicy",
+            "cloudfront:GetCachePolicy"
+        ],
+        "delete": [
+            "cloudfront:DeleteCachePolicy"
+        ],
+        "read": [
+            "cloudfront:GetCachePolicy"
+        ],
+        "update": [
+            "cloudfront:GetCachePolicy",
+            "cloudfront:UpdateCachePolicy"
+        ]
+    }
+}

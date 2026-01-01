@@ -1,0 +1,14 @@
+{
+    "dataSourceApplication.": "/assets/appconfig/dataSourceApplication.-permissions.json",
+    "dataSourceConfigurationProfile": "/assets/appconfig/dataSourceConfigurationProfile-permissions.json",
+    "dataSourceConfigurationProfiles": "/assets/appconfig/dataSourceConfigurationProfiles-permissions.json",
+    "dataSourceEnvironment": "/assets/appconfig/dataSourceEnvironment-permissions.json",
+    "dataSourceEnvironments": "/assets/appconfig/dataSourceEnvironments-permissions.json",
+    "resourceApplication": "/assets/appconfig/resourceApplication-permissions.json",
+    "resourceConfigurationProfile": "/assets/appconfig/resourceConfigurationProfile-permissions.json",
+    "resourceDeployment": "/assets/appconfig/resourceDeployment-permissions.json",
+    "resourceDeploymentStrategy": "/assets/appconfig/resourceDeploymentStrategy-permissions.json",
+    "resourceExtension": "/assets/appconfig/resourceExtension-permissions.json",
+    "resourceExtensionAssociation": "/assets/appconfig/resourceExtensionAssociation-permissions.json",
+    "resourceHostedConfigurationVersion": "/assets/appconfig/resourceHostedConfigurationVersion-permissions.json"
+}

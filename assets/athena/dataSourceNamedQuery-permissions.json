@@ -1,0 +1,11 @@
+{
+    "dataSourceNamedQuery": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "athena:BatchGetNamedQuery",
+            "athena:ListNamedQueries"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "dataSourceAnalysis": "/assets/quicksight/dataSourceAnalysis-permissions.json",
+    "dataSourceDataSet": "/assets/quicksight/dataSourceDataSet-permissions.json",
+    "dataSourceGroup": "/assets/quicksight/dataSourceGroup-permissions.json",
+    "dataSourceTheme": "/assets/quicksight/dataSourceTheme-permissions.json",
+    "dataSourceUser": "/assets/quicksight/dataSourceUser-permissions.json",
+    "resourceAccountSubscription": "/assets/quicksight/resourceAccountSubscription-permissions.json",
+    "resourceAnalysis": "/assets/quicksight/resourceAnalysis-permissions.json",
+    "resourceDashboard": "/assets/quicksight/resourceDashboard-permissions.json",
+    "resourceDataSet": "/assets/quicksight/resourceDataSet-permissions.json",
+    "resourceDataSource": "/assets/quicksight/resourceDataSource-permissions.json",
+    "resourceFolder": "/assets/quicksight/resourceFolder-permissions.json",
+    "resourceGroup": "/assets/quicksight/resourceGroup-permissions.json",
+    "resourceGroupMembership": "/assets/quicksight/resourceGroupMembership-permissions.json",
+    "resourceTemplate": "/assets/quicksight/resourceTemplate-permissions.json",
+    "resourceTheme": "/assets/quicksight/resourceTheme-permissions.json",
+    "resourceUser": "/assets/quicksight/resourceUser-permissions.json"
+}

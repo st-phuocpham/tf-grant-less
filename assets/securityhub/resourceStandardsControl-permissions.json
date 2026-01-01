@@ -1,0 +1,10 @@
+{
+    "resourceStandardsControl": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "securityhub:DescribeStandardsControls"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceGatewayRoute": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeGatewayRoute",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

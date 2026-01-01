@@ -1,0 +1,7 @@
+{
+    "dataSourceService": "/assets/servicequotas/dataSourceService-permissions.json",
+    "dataSourceServiceQuota": "/assets/servicequotas/dataSourceServiceQuota-permissions.json",
+    "dataSourceTemplates.": "/assets/servicequotas/dataSourceTemplates.-permissions.json",
+    "resourceServiceQuota": "/assets/servicequotas/resourceServiceQuota-permissions.json",
+    "resourceTemplateAssociation.": "/assets/servicequotas/resourceTemplateAssociation.-permissions.json"
+}

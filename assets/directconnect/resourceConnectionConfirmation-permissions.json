@@ -1,0 +1,13 @@
+{
+    "resourceConnectionConfirmation": {
+        "create": [
+            "directconnect:ConfirmConnection",
+            "directconnect:DescribeConnections"
+        ],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
+        "update": []
+    }
+}

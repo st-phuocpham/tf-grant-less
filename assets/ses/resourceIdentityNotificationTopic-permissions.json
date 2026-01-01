@@ -1,0 +1,12 @@
+{
+    "resourceIdentityNotificationTopic": {
+        "create": [],
+        "delete": [
+            "ses:SetIdentityNotificationTopic"
+        ],
+        "read": [
+            "ses:GetIdentityNotificationAttributes"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceDirectory": "/assets/ds/dataSourceDirectory-permissions.json",
+    "resourceConditionalForwarder": "/assets/ds/resourceConditionalForwarder-permissions.json",
+    "resourceDirectory": "/assets/ds/resourceDirectory-permissions.json",
+    "resourceLogSubscription": "/assets/ds/resourceLogSubscription-permissions.json",
+    "resourceRadiusSettings": "/assets/ds/resourceRadiusSettings-permissions.json",
+    "resourceRegion": "/assets/ds/resourceRegion-permissions.json",
+    "resourceSharedDirectory": "/assets/ds/resourceSharedDirectory-permissions.json",
+    "resourceSharedDirectoryAccepter": "/assets/ds/resourceSharedDirectoryAccepter-permissions.json"
+}

@@ -1,0 +1,16 @@
+{
+    "resourceCustomDomainAssociation": {
+        "create": [
+            "apprunner:AssociateCustomDomain",
+            "apprunner:DescribeCustomDomains"
+        ],
+        "delete": [
+            "apprunner:DescribeCustomDomains",
+            "apprunner:DisassociateCustomDomain"
+        ],
+        "read": [
+            "apprunner:DescribeCustomDomains"
+        ],
+        "update": []
+    }
+}

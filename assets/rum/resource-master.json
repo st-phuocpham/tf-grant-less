@@ -1,0 +1,4 @@
+{
+    "resourceAppMonitor": "/assets/rum/resourceAppMonitor-permissions.json",
+    "resourceMetricsDestination": "/assets/rum/resourceMetricsDestination-permissions.json"
+}

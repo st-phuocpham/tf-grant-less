@@ -1,0 +1,5 @@
+{
+    "dataSourceCertificate": "/assets/acm/dataSourceCertificate-permissions.json",
+    "resourceCertificate": "/assets/acm/resourceCertificate-permissions.json",
+    "resourceCertificateValidation": "/assets/acm/resourceCertificateValidation-permissions.json"
+}

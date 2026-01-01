@@ -1,0 +1,13 @@
+{
+    "resourceDomainServiceAccessPolicy": {
+        "create": [],
+        "delete": [
+            "cloudsearch:DescribeServiceAccessPolicies",
+            "cloudsearch:UpdateServiceAccessPolicies"
+        ],
+        "read": [
+            "cloudsearch:DescribeServiceAccessPolicies"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "resourceInstance": {
+        "create": [
+            "rds:CreateDBInstance",
+            "rds:CreateDBInstanceReadReplica",
+            "rds:DescribeDBInstances",
+            "rds:ModifyDBInstance",
+            "rds:RebootDBInstance",
+            "rds:RestoreDBInstanceFromDBSnapshot",
+            "rds:RestoreDBInstanceFromS3",
+            "rds:RestoreDBInstanceToPointInTime"
+        ],
+        "delete": [
+            "rds:DeleteDBInstance",
+            "rds:DescribeDBInstances",
+            "rds:ModifyDBInstance"
+        ],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
+        "update": [
+            "rds:DeleteBlueGreenDeployment",
+            "rds:DeleteDBInstance",
+            "rds:DescribeBlueGreenDeployments",
+            "rds:DescribeDBInstances",
+            "rds:ModifyDBInstance",
+            "rds:PromoteReadReplica"
+        ]
+    }
+}

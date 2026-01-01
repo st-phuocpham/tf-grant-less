@@ -1,0 +1,23 @@
+{
+    "resourceFunction": {
+        "create": [
+            "cloudfront:CreateFunction",
+            "cloudfront:DescribeFunction",
+            "cloudfront:GetFunction",
+            "cloudfront:PublishFunction"
+        ],
+        "delete": [
+            "cloudfront:DeleteFunction"
+        ],
+        "read": [
+            "cloudfront:DescribeFunction",
+            "cloudfront:GetFunction"
+        ],
+        "update": [
+            "cloudfront:DescribeFunction",
+            "cloudfront:GetFunction",
+            "cloudfront:PublishFunction",
+            "cloudfront:UpdateFunction"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceReservedInstance": {
+        "create": [
+            "rds:DescribeReservedDBInstances",
+            "rds:PurchaseReservedDBInstancesOffering"
+        ],
+        "delete": [],
+        "read": [
+            "rds:DescribeReservedDBInstances"
+        ],
+        "update": [
+            "rds:DescribeReservedDBInstances"
+        ]
+    }
+}

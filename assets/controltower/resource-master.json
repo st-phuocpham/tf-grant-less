@@ -1,0 +1,6 @@
+{
+    "dataSourceControls": "/assets/controltower/dataSourceControls-permissions.json",
+    "resourceBaseline.": "/assets/controltower/resourceBaseline.-permissions.json",
+    "resourceControl": "/assets/controltower/resourceControl-permissions.json",
+    "resourceLandingZone": "/assets/controltower/resourceLandingZone-permissions.json"
+}

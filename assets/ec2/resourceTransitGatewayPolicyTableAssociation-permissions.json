@@ -1,0 +1,19 @@
+{
+    "resourceTransitGatewayPolicyTableAssociation": {
+        "create": [
+            "ec2:AssociateTransitGatewayPolicyTable",
+            "ec2:DescribeTransitGatewayAttachments",
+            "ec2:DisassociateTransitGatewayRouteTable",
+            "ec2:GetTransitGatewayPolicyTableAssociations",
+            "ec2:GetTransitGatewayRouteTableAssociations"
+        ],
+        "delete": [
+            "ec2:DisassociateTransitGatewayPolicyTable",
+            "ec2:GetTransitGatewayPolicyTableAssociations"
+        ],
+        "read": [
+            "ec2:GetTransitGatewayPolicyTableAssociations"
+        ],
+        "update": []
+    }
+}

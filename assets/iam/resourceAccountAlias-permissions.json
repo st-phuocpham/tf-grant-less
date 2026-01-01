@@ -1,0 +1,14 @@
+{
+    "resourceAccountAlias": {
+        "create": [
+            "iam:CreateAccountAlias"
+        ],
+        "delete": [
+            "iam:DeleteAccountAlias"
+        ],
+        "read": [
+            "iam:ListAccountAliases"
+        ],
+        "update": []
+    }
+}

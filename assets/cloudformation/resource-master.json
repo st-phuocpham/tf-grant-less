@@ -1,0 +1,10 @@
+{
+    "dataSourceExport": "/assets/cloudformation/dataSourceExport-permissions.json",
+    "dataSourceStack": "/assets/cloudformation/dataSourceStack-permissions.json",
+    "dataSourceType": "/assets/cloudformation/dataSourceType-permissions.json",
+    "resourceStack": "/assets/cloudformation/resourceStack-permissions.json",
+    "resourceStackInstances": "/assets/cloudformation/resourceStackInstances-permissions.json",
+    "resourceStackSet": "/assets/cloudformation/resourceStackSet-permissions.json",
+    "resourceStackSetInstance": "/assets/cloudformation/resourceStackSetInstance-permissions.json",
+    "resourceType": "/assets/cloudformation/resourceType-permissions.json"
+}

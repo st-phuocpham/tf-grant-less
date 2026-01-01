@@ -1,0 +1,18 @@
+{
+    "resourcePlatformApplication": {
+        "create": [
+            "sns:CreatePlatformApplication",
+            "sns:GetPlatformApplicationAttributes"
+        ],
+        "delete": [
+            "sns:DeletePlatformApplication"
+        ],
+        "read": [
+            "sns:GetPlatformApplicationAttributes"
+        ],
+        "update": [
+            "sns:GetPlatformApplicationAttributes",
+            "sns:SetPlatformApplicationAttributes"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceCustomPlugin": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListCustomPlugins"
+        ],
+        "update": []
+    }
+}

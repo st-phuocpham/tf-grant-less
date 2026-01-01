@@ -1,0 +1,18 @@
+{
+    "resourceLocationAzureBlob": {
+        "create": [
+            "datasync:CreateLocationAzureBlob",
+            "datasync:DescribeLocationAzureBlob"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationAzureBlob"
+        ],
+        "update": [
+            "datasync:DescribeLocationAzureBlob",
+            "datasync:UpdateLocationAzureBlob"
+        ]
+    }
+}

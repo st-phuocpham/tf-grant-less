@@ -1,0 +1,7 @@
+{
+    "dataSourceGroup": "/assets/identitystore/dataSourceGroup-permissions.json",
+    "dataSourceUser": "/assets/identitystore/dataSourceUser-permissions.json",
+    "resourceGroup": "/assets/identitystore/resourceGroup-permissions.json",
+    "resourceGroupMembership": "/assets/identitystore/resourceGroupMembership-permissions.json",
+    "resourceUser": "/assets/identitystore/resourceUser-permissions.json"
+}

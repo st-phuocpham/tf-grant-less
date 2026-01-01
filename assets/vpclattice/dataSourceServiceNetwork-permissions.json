@@ -1,0 +1,11 @@
+{
+    "dataSourceServiceNetwork": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetServiceNetwork",
+            "vpclattice:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

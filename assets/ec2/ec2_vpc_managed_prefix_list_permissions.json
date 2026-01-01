@@ -1,8 +1,0 @@
-{
-    "vpc_managed_prefix_list": {
-        "create": ["CreateManagedPrefixList"],
-        "read": ["DescribeManagedPrefixLists"],
-        "update": ["ModifyManagedPrefixList"],
-        "delete": ["DeleteManagedPrefixList"]
-    }
-}

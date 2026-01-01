@@ -1,0 +1,10 @@
+{
+    "dataSourceFirewallRuleGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallRuleGroup"
+        ],
+        "update": []
+    }
+}

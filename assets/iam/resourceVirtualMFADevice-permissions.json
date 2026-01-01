@@ -1,0 +1,23 @@
+{
+    "resourceVirtualMFADevice": {
+        "create": [
+            "iam:CreateVirtualMFADevice",
+            "iam:ListMFADeviceTags",
+            "iam:ListVirtualMFADevices",
+            "iam:TagMFADevice",
+            "iam:UntagMFADevice"
+        ],
+        "delete": [
+            "iam:DeactivateMFADevice",
+            "iam:DeleteVirtualMFADevice"
+        ],
+        "read": [
+            "iam:ListMFADeviceTags",
+            "iam:ListVirtualMFADevices"
+        ],
+        "update": [
+            "iam:ListMFADeviceTags",
+            "iam:ListVirtualMFADevices"
+        ]
+    }
+}

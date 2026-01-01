@@ -1,0 +1,20 @@
+{
+    "dataSourceAuthPolicy": "/assets/vpclattice/dataSourceAuthPolicy-permissions.json",
+    "dataSourceListener": "/assets/vpclattice/dataSourceListener-permissions.json",
+    "dataSourceResourcePolicy": "/assets/vpclattice/dataSourceResourcePolicy-permissions.json",
+    "dataSourceService": "/assets/vpclattice/dataSourceService-permissions.json",
+    "dataSourceServiceNetwork": "/assets/vpclattice/dataSourceServiceNetwork-permissions.json",
+    "resourceAccessLogSubscription": "/assets/vpclattice/resourceAccessLogSubscription-permissions.json",
+    "resourceAuthPolicy": "/assets/vpclattice/resourceAuthPolicy-permissions.json",
+    "resourceConfigurationResource.": "/assets/vpclattice/resourceConfigurationResource.-permissions.json",
+    "resourceGatewayResource.": "/assets/vpclattice/resourceGatewayResource.-permissions.json",
+    "resourceListener": "/assets/vpclattice/resourceListener-permissions.json",
+    "resourceListenerRule": "/assets/vpclattice/resourceListenerRule-permissions.json",
+    "resourceResourcePolicy": "/assets/vpclattice/resourceResourcePolicy-permissions.json",
+    "resourceService": "/assets/vpclattice/resourceService-permissions.json",
+    "resourceServiceNetwork": "/assets/vpclattice/resourceServiceNetwork-permissions.json",
+    "resourceServiceNetworkServiceAssociation": "/assets/vpclattice/resourceServiceNetworkServiceAssociation-permissions.json",
+    "resourceServiceNetworkVPCAssociation": "/assets/vpclattice/resourceServiceNetworkVPCAssociation-permissions.json",
+    "resourceTargetGroup": "/assets/vpclattice/resourceTargetGroup-permissions.json",
+    "resourceTargetGroupAttachment": "/assets/vpclattice/resourceTargetGroupAttachment-permissions.json"
+}

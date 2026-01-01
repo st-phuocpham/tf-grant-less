@@ -1,0 +1,24 @@
+{
+    "resourceParameterGroup": {
+        "create": [
+            "elasticache:CreateCacheParameterGroup",
+            "elasticache:DescribeCacheParameterGroups",
+            "elasticache:DescribeCacheParameters",
+            "elasticache:ModifyCacheParameterGroup",
+            "elasticache:ResetCacheParameterGroup"
+        ],
+        "delete": [
+            "elasticache:DeleteCacheParameterGroup"
+        ],
+        "read": [
+            "elasticache:DescribeCacheParameterGroups",
+            "elasticache:DescribeCacheParameters"
+        ],
+        "update": [
+            "elasticache:DescribeCacheParameterGroups",
+            "elasticache:DescribeCacheParameters",
+            "elasticache:ModifyCacheParameterGroup",
+            "elasticache:ResetCacheParameterGroup"
+        ]
+    }
+}

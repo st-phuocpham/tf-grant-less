@@ -1,0 +1,12 @@
+{
+    "resourceUserInGroup": {
+        "create": [
+            "cognitoidp:AdminAddUserToGroup"
+        ],
+        "delete": [
+            "cognitoidp:AdminRemoveUserFromGroup"
+        ],
+        "read": [],
+        "update": []
+    }
+}

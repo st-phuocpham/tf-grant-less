@@ -1,0 +1,10 @@
+{
+    "dataSourceSelection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:GetBackupSelection"
+        ],
+        "update": []
+    }
+}

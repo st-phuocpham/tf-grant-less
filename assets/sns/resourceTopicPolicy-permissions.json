@@ -1,0 +1,12 @@
+{
+    "resourceTopicPolicy": {
+        "create": [],
+        "delete": [
+            "sns:SetTopicAttributes"
+        ],
+        "read": [
+            "sns:GetTopicAttributes"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceAppMonitor": {
+        "create": [
+            "rum:CreateAppMonitor",
+            "rum:GetAppMonitor"
+        ],
+        "delete": [
+            "rum:DeleteAppMonitor"
+        ],
+        "read": [
+            "rum:GetAppMonitor"
+        ],
+        "update": [
+            "rum:GetAppMonitor",
+            "rum:UpdateAppMonitor"
+        ]
+    }
+}

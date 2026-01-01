@@ -1,0 +1,15 @@
+{
+    "resourceInstancePublicPorts": {
+        "create": [
+            "lightsail:GetInstancePortStates",
+            "lightsail:PutInstancePublicPorts"
+        ],
+        "delete": [
+            "lightsail:CloseInstancePublicPorts"
+        ],
+        "read": [
+            "lightsail:GetInstancePortStates"
+        ],
+        "update": []
+    }
+}

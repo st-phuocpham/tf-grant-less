@@ -1,0 +1,10 @@
+{
+    "dataSourceOrderableInstance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeOrderableDBInstanceOptions"
+        ],
+        "update": []
+    }
+}

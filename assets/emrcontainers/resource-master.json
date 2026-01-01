@@ -1,0 +1,5 @@
+{
+    "dataSourceVirtualCluster": "/assets/emrcontainers/dataSourceVirtualCluster-permissions.json",
+    "resourceJobTemplate": "/assets/emrcontainers/resourceJobTemplate-permissions.json",
+    "resourceVirtualCluster": "/assets/emrcontainers/resourceVirtualCluster-permissions.json"
+}

@@ -1,0 +1,18 @@
+{
+    "resourceStreamConsumer": {
+        "create": [
+            "kinesis:DescribeStreamConsumer",
+            "kinesis:RegisterStreamConsumer"
+        ],
+        "delete": [
+            "kinesis:DeregisterStreamConsumer",
+            "kinesis:DescribeStreamConsumer"
+        ],
+        "read": [
+            "kinesis:DescribeStreamConsumer"
+        ],
+        "update": [
+            "kinesis:DescribeStreamConsumer"
+        ]
+    }
+}

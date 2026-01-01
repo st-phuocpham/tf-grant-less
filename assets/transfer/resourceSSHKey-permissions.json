@@ -1,0 +1,15 @@
+{
+    "resourceSSHKey": {
+        "create": [
+            "transfer:DescribeUser",
+            "transfer:ImportSshPublicKey"
+        ],
+        "delete": [
+            "transfer:DeleteSshPublicKey"
+        ],
+        "read": [
+            "transfer:DescribeUser"
+        ],
+        "update": []
+    }
+}

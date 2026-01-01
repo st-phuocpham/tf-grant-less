@@ -1,0 +1,13 @@
+{
+    "resourceEBSSnapshotCopy": {
+        "create": [
+            "ec2:CopySnapshot",
+            "ec2:DescribeSnapshotTierStatus",
+            "ec2:DescribeSnapshots",
+            "ec2:ModifySnapshotTier"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

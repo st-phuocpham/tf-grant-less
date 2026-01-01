@@ -1,0 +1,12 @@
+{
+    "dataSourceBroker": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "mq:DescribeBroker",
+            "mq:DescribeUser",
+            "mq:ListBrokers"
+        ],
+        "update": []
+    }
+}

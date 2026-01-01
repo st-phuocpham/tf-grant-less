@@ -1,0 +1,15 @@
+{
+    "resourceOrganizationAdminAccount": {
+        "create": [
+            "macie2:EnableOrganizationAdminAccount",
+            "macie2:ListOrganizationAdminAccounts"
+        ],
+        "delete": [
+            "macie2:DisableOrganizationAdminAccount"
+        ],
+        "read": [
+            "macie2:ListOrganizationAdminAccounts"
+        ],
+        "update": []
+    }
+}

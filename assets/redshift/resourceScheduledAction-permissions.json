@@ -1,0 +1,17 @@
+{
+    "resourceScheduledAction": {
+        "create": [
+            "redshift:CreateScheduledAction",
+            "redshift:DescribeScheduledActions"
+        ],
+        "delete": [
+            "redshift:DeleteScheduledAction"
+        ],
+        "read": [
+            "redshift:DescribeScheduledActions"
+        ],
+        "update": [
+            "redshift:ModifyScheduledAction"
+        ]
+    }
+}

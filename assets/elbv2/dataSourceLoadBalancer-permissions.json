@@ -1,0 +1,11 @@
+{
+    "dataSourceLoadBalancer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elbv2:DescribeLoadBalancerAttributes",
+            "elbv2:DescribeTags"
+        ],
+        "update": []
+    }
+}

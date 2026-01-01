@@ -1,0 +1,20 @@
+{
+    "resourceRegexMatchSet": {
+        "create": [
+            "wafregional:CreateRegexMatchSet",
+            "wafregional:GetRegexMatchSet",
+            "wafregional:UpdateRegexMatchSet"
+        ],
+        "delete": [
+            "wafregional:DeleteRegexMatchSet",
+            "wafregional:UpdateRegexMatchSet"
+        ],
+        "read": [
+            "wafregional:GetRegexMatchSet"
+        ],
+        "update": [
+            "wafregional:GetRegexMatchSet",
+            "wafregional:UpdateRegexMatchSet"
+        ]
+    }
+}

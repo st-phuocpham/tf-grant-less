@@ -1,0 +1,16 @@
+{
+    "resourceOrganizationAdminAccount": {
+        "create": [
+            "detective:EnableOrganizationAdminAccount",
+            "detective:ListOrganizationAdminAccounts"
+        ],
+        "delete": [
+            "detective:DisableOrganizationAdminAccount",
+            "detective:ListOrganizationAdminAccounts"
+        ],
+        "read": [
+            "detective:ListOrganizationAdminAccounts"
+        ],
+        "update": []
+    }
+}

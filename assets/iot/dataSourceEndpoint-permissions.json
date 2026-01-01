@@ -1,0 +1,10 @@
+{
+    "dataSourceEndpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:DescribeEndpoint"
+        ],
+        "update": []
+    }
+}

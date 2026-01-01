@@ -1,0 +1,10 @@
+{
+    "dataSourceNetworkInsightsAnalysis": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNetworkInsightsAnalyses"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "resourceBucketACL": {
+        "create": [
+            "s3:GetBucketAcl",
+            "s3:PutBucketAcl"
+        ],
+        "delete": [],
+        "read": [
+            "s3:GetBucketAcl"
+        ],
+        "update": [
+            "s3:GetBucketAcl",
+            "s3:PutBucketAcl"
+        ]
+    }
+}

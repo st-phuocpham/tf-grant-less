@@ -1,0 +1,17 @@
+{
+    "resourceLocationS3": {
+        "create": [
+            "datasync:CreateLocationS3",
+            "datasync:DescribeLocationS3"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationS3"
+        ],
+        "update": [
+            "datasync:DescribeLocationS3"
+        ]
+    }
+}

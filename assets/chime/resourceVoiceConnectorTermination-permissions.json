@@ -1,0 +1,18 @@
+{
+    "resourceVoiceConnectorTermination": {
+        "create": [
+            "chime:GetVoiceConnectorTermination",
+            "chime:PutVoiceConnectorTermination"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorTermination"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorTermination"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorTermination",
+            "chime:PutVoiceConnectorTermination"
+        ]
+    }
+}

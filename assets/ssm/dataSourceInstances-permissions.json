@@ -1,0 +1,12 @@
+{
+    "dataSourceInstances": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssm:DescribeInstanceInformation",
+            "ssm:DescribeParameters",
+            "ssm:GetParameter"
+        ],
+        "update": []
+    }
+}

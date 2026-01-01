@@ -1,0 +1,10 @@
+{
+    "dataSourceDataCatalogEncryptionSettings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:GetDataCatalogEncryptionSettings"
+        ],
+        "update": []
+    }
+}

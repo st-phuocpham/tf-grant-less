@@ -1,0 +1,10 @@
+{
+    "dataSourceSerialConsoleAccess": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:GetSerialConsoleAccessStatus"
+        ],
+        "update": []
+    }
+}

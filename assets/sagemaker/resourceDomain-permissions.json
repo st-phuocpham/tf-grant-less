@@ -1,0 +1,19 @@
+{
+    "resourceDomain": {
+        "create": [
+            "sagemaker:CreateDomain",
+            "sagemaker:DescribeDomain"
+        ],
+        "delete": [
+            "sagemaker:DeleteDomain",
+            "sagemaker:DescribeDomain"
+        ],
+        "read": [
+            "sagemaker:DescribeDomain"
+        ],
+        "update": [
+            "sagemaker:DescribeDomain",
+            "sagemaker:UpdateDomain"
+        ]
+    }
+}

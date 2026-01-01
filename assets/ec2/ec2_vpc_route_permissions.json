@@ -1,8 +1,0 @@
-{
-    "vpc_route": {
-        "create": ["CreateRoute"],
-        "read": ["DescribeRouteTables"],
-        "update": ["ReplaceRoute"],
-        "delete": ["DeleteRoute"]
-    }
-}

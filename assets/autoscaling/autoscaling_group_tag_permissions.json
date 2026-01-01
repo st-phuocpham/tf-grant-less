@@ -1,8 +1,0 @@
-{
-    "group_tag": {
-        "create": ["CreateOrUpdateTags", "DescribeTags"],
-        "read": ["DescribeTags"], 
-        "update": ["CreateOrUpdateTags", "DescribeTags"],
-        "delete": ["DeleteTags"]
-    }
-}

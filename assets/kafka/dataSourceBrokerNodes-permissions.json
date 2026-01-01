@@ -1,0 +1,10 @@
+{
+    "dataSourceBrokerNodes": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:ListNodes"
+        ],
+        "update": []
+    }
+}

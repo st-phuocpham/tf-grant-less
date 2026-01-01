@@ -1,0 +1,13 @@
+{
+    "resourceADMChannel": "/assets/pinpoint/resourceADMChannel-permissions.json",
+    "resourceAPNSChannel": "/assets/pinpoint/resourceAPNSChannel-permissions.json",
+    "resourceAPNSSandboxChannel": "/assets/pinpoint/resourceAPNSSandboxChannel-permissions.json",
+    "resourceAPNSVoIPChannel": "/assets/pinpoint/resourceAPNSVoIPChannel-permissions.json",
+    "resourceAPNSVoIPSandboxChannel": "/assets/pinpoint/resourceAPNSVoIPSandboxChannel-permissions.json",
+    "resourceApp": "/assets/pinpoint/resourceApp-permissions.json",
+    "resourceBaiduChannel": "/assets/pinpoint/resourceBaiduChannel-permissions.json",
+    "resourceEmailChannel": "/assets/pinpoint/resourceEmailChannel-permissions.json",
+    "resourceEventStream": "/assets/pinpoint/resourceEventStream-permissions.json",
+    "resourceGCMChannel": "/assets/pinpoint/resourceGCMChannel-permissions.json",
+    "resourceSMSChannel": "/assets/pinpoint/resourceSMSChannel-permissions.json"
+}

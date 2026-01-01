@@ -1,0 +1,10 @@
+{
+    "dataSourceSubnetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeSubnetGroups"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceRuleGroupAssociation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallRuleGroupAssociation"
+        ],
+        "update": []
+    }
+}

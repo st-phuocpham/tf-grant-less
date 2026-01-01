@@ -1,0 +1,15 @@
+{
+    "resourcePreset": {
+        "create": [
+            "elastictranscoder:CreatePreset",
+            "elastictranscoder:ReadPreset"
+        ],
+        "delete": [
+            "elastictranscoder:DeletePreset"
+        ],
+        "read": [
+            "elastictranscoder:ReadPreset"
+        ],
+        "update": []
+    }
+}

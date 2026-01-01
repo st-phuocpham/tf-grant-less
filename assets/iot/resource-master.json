@@ -1,0 +1,22 @@
+{
+    "dataSourceEndpoint": "/assets/iot/dataSourceEndpoint-permissions.json",
+    "dataSourceRegistrationCode": "/assets/iot/dataSourceRegistrationCode-permissions.json",
+    "resourceAuthorizer": "/assets/iot/resourceAuthorizer-permissions.json",
+    "resourceCACertificate": "/assets/iot/resourceCACertificate-permissions.json",
+    "resourceCertificate": "/assets/iot/resourceCertificate-permissions.json",
+    "resourceDomainConfiguration": "/assets/iot/resourceDomainConfiguration-permissions.json",
+    "resourceEventConfigurations": "/assets/iot/resourceEventConfigurations-permissions.json",
+    "resourceIndexingConfiguration": "/assets/iot/resourceIndexingConfiguration-permissions.json",
+    "resourceLoggingOptions": "/assets/iot/resourceLoggingOptions-permissions.json",
+    "resourcePolicy": "/assets/iot/resourcePolicy-permissions.json",
+    "resourcePolicyAttachment": "/assets/iot/resourcePolicyAttachment-permissions.json",
+    "resourceProvisioningTemplate": "/assets/iot/resourceProvisioningTemplate-permissions.json",
+    "resourceRoleAlias": "/assets/iot/resourceRoleAlias-permissions.json",
+    "resourceThing": "/assets/iot/resourceThing-permissions.json",
+    "resourceThingGroup": "/assets/iot/resourceThingGroup-permissions.json",
+    "resourceThingGroupMembership": "/assets/iot/resourceThingGroupMembership-permissions.json",
+    "resourceThingPrincipalAttachment": "/assets/iot/resourceThingPrincipalAttachment-permissions.json",
+    "resourceThingType": "/assets/iot/resourceThingType-permissions.json",
+    "resourceTopicRule": "/assets/iot/resourceTopicRule-permissions.json",
+    "resourceTopicRuleDestination": "/assets/iot/resourceTopicRuleDestination-permissions.json"
+}

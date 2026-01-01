@@ -1,0 +1,12 @@
+{
+    "resourceAPNSSandboxChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsSandboxChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsSandboxChannel"
+        ],
+        "update": []
+    }
+}

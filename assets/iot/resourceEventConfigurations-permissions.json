@@ -1,0 +1,10 @@
+{
+    "resourceEventConfigurations": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:DescribeEventConfigurations"
+        ],
+        "update": []
+    }
+}

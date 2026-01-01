@@ -1,0 +1,16 @@
+{
+    "resourceApplicationSnapshot": {
+        "create": [
+            "kinesisanalyticsv2:CreateApplicationSnapshot",
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
+        "delete": [
+            "kinesisanalyticsv2:DeleteApplicationSnapshot",
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
+        "read": [
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
+        "update": []
+    }
+}

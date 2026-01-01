@@ -1,0 +1,18 @@
+{
+    "resourceAutoScalingConfiguration": {
+        "create": [
+            "apprunner:CreateAutoScalingConfiguration",
+            "apprunner:DescribeAutoScalingConfiguration"
+        ],
+        "delete": [
+            "apprunner:DeleteAutoScalingConfiguration",
+            "apprunner:DescribeAutoScalingConfiguration"
+        ],
+        "read": [
+            "apprunner:DescribeAutoScalingConfiguration"
+        ],
+        "update": [
+            "apprunner:DescribeAutoScalingConfiguration"
+        ]
+    }
+}

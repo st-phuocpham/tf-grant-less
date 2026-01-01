@@ -1,0 +1,15 @@
+{
+    "resourceGlobalSettings": {
+        "create": [],
+        "delete": [
+            "chimesdkvoice:UpdateGlobalSettings"
+        ],
+        "read": [
+            "chimesdkvoice:GetGlobalSettings"
+        ],
+        "update": [
+            "chimesdkvoice:GetGlobalSettings",
+            "chimesdkvoice:UpdateGlobalSettings"
+        ]
+    }
+}

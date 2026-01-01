@@ -1,0 +1,10 @@
+{
+    "dataSourceTransitGatewayRouteTable": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
+        "update": []
+    }
+}

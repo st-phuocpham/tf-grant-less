@@ -1,0 +1,4 @@
+{
+    "dataSourceApplication": "/assets/serverlessrepo/dataSourceApplication-permissions.json",
+    "resourceCloudFormationStack": "/assets/serverlessrepo/resourceCloudFormationStack-permissions.json"
+}

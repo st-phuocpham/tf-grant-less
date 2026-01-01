@@ -1,0 +1,12 @@
+{
+    "resourceBucketNotification": {
+        "create": [],
+        "delete": [
+            "s3:PutBucketNotificationConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketNotificationConfiguration"
+        ],
+        "update": []
+    }
+}

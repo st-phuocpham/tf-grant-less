@@ -1,0 +1,19 @@
+{
+    "resourcePipe": {
+        "create": [
+            "pipes:CreatePipe",
+            "pipes:DescribePipe"
+        ],
+        "delete": [
+            "pipes:DeletePipe",
+            "pipes:DescribePipe"
+        ],
+        "read": [
+            "pipes:DescribePipe"
+        ],
+        "update": [
+            "pipes:DescribePipe",
+            "pipes:UpdatePipe"
+        ]
+    }
+}

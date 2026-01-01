@@ -1,0 +1,23 @@
+{
+    "resourceDatabase": {
+        "create": [
+            "lightsail:CreateRelationalDatabase",
+            "lightsail:GetOperation",
+            "lightsail:GetRelationalDatabase",
+            "lightsail:UpdateRelationalDatabase"
+        ],
+        "delete": [
+            "lightsail:DeleteRelationalDatabase",
+            "lightsail:GetOperation",
+            "lightsail:GetRelationalDatabase"
+        ],
+        "read": [
+            "lightsail:GetRelationalDatabase"
+        ],
+        "update": [
+            "lightsail:GetOperation",
+            "lightsail:GetRelationalDatabase",
+            "lightsail:UpdateRelationalDatabase"
+        ]
+    }
+}

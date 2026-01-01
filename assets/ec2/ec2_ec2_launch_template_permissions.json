@@ -1,8 +1,0 @@
-{
-  "ec2_launch_template": {
-    "create": ["CreateLaunchTemplate", "CreateLaunchTemplateVersion"],
-    "read": ["DescribeLaunchTemplates", "DescribeLaunchTemplateVersions"],
-    "update": ["ModifyLaunchTemplate", "CreateLaunchTemplateVersion"],
-    "delete": ["DeleteLaunchTemplate"]
-  }
-}

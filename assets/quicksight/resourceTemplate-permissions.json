@@ -1,0 +1,25 @@
+{
+    "resourceTemplate": {
+        "create": [
+            "quicksight:CreateTemplate",
+            "quicksight:DescribeTemplate",
+            "quicksight:DescribeTemplateDefinition",
+            "quicksight:DescribeTemplatePermissions"
+        ],
+        "delete": [
+            "quicksight:DeleteTemplate"
+        ],
+        "read": [
+            "quicksight:DescribeTemplate",
+            "quicksight:DescribeTemplateDefinition",
+            "quicksight:DescribeTemplatePermissions"
+        ],
+        "update": [
+            "quicksight:DescribeTemplate",
+            "quicksight:DescribeTemplateDefinition",
+            "quicksight:DescribeTemplatePermissions",
+            "quicksight:UpdateTemplate",
+            "quicksight:UpdateTemplatePermissions"
+        ]
+    }
+}

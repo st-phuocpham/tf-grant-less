@@ -1,0 +1,10 @@
+{
+    "dataSourceAccessEntry": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeAccessEntry"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "dataSourceServer": "/assets/transfer/dataSourceServer-permissions.json",
+    "resourceAccess": "/assets/transfer/resourceAccess-permissions.json",
+    "resourceAgreement": "/assets/transfer/resourceAgreement-permissions.json",
+    "resourceCertificate": "/assets/transfer/resourceCertificate-permissions.json",
+    "resourceConnector": "/assets/transfer/resourceConnector-permissions.json",
+    "resourceProfile": "/assets/transfer/resourceProfile-permissions.json",
+    "resourceSSHKey": "/assets/transfer/resourceSSHKey-permissions.json",
+    "resourceServer": "/assets/transfer/resourceServer-permissions.json",
+    "resourceTag": "/assets/transfer/resourceTag-permissions.json",
+    "resourceUser": "/assets/transfer/resourceUser-permissions.json",
+    "resourceWorkflow": "/assets/transfer/resourceWorkflow-permissions.json"
+}

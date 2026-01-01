@@ -1,0 +1,11 @@
+{
+    "dataSourceOrganizationalUnitDescendantAccounts": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListAccountsForParent",
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
+        "update": []
+    }
+}

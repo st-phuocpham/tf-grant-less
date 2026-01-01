@@ -1,0 +1,11 @@
+{
+    "dataSourceActivity": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:DescribeActivity",
+            "sfn:ListActivities"
+        ],
+        "update": []
+    }
+}

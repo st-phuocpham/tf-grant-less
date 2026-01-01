@@ -1,0 +1,23 @@
+{
+    "resourceParameterGroup": {
+        "create": [
+            "neptune:CreateDBParameterGroup",
+            "neptune:DescribeDBParameterGroups",
+            "neptune:DescribeDBParameters",
+            "neptune:ModifyDBParameterGroup"
+        ],
+        "delete": [
+            "neptune:DeleteDBParameterGroup"
+        ],
+        "read": [
+            "neptune:DescribeDBParameterGroups",
+            "neptune:DescribeDBParameters"
+        ],
+        "update": [
+            "neptune:DescribeDBParameterGroups",
+            "neptune:DescribeDBParameters",
+            "neptune:ModifyDBParameterGroup",
+            "neptune:ResetDBParameterGroup"
+        ]
+    }
+}

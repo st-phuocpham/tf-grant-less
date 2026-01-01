@@ -1,0 +1,21 @@
+{
+    "resourceCluster": {
+        "create": [
+            "dax:CreateCluster",
+            "dax:DescribeClusters"
+        ],
+        "delete": [
+            "dax:DeleteCluster",
+            "dax:DescribeClusters"
+        ],
+        "read": [
+            "dax:DescribeClusters"
+        ],
+        "update": [
+            "dax:DecreaseReplicationFactor",
+            "dax:DescribeClusters",
+            "dax:IncreaseReplicationFactor",
+            "dax:UpdateCluster"
+        ]
+    }
+}

@@ -1,0 +1,4 @@
+{
+    "resourceConnectorProfile": "/assets/appflow/resourceConnectorProfile-permissions.json",
+    "resourceFlow": "/assets/appflow/resourceFlow-permissions.json"
+}

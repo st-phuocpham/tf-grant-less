@@ -1,0 +1,10 @@
+{
+    "dataSourceRepository": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codecommit:GetRepository"
+        ],
+        "update": []
+    }
+}

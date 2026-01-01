@@ -1,0 +1,10 @@
+{
+    "dataSourceStreamConsumer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kinesis:ListStreamConsumers"
+        ],
+        "update": []
+    }
+}

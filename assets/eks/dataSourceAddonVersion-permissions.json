@@ -1,0 +1,10 @@
+{
+    "dataSourceAddonVersion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeAddonVersions"
+        ],
+        "update": []
+    }
+}

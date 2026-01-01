@@ -1,0 +1,12 @@
+{
+    "resourceTopicDataProtectionPolicy": {
+        "create": [],
+        "delete": [
+            "sns:PutDataProtectionPolicy"
+        ],
+        "read": [
+            "sns:GetDataProtectionPolicy"
+        ],
+        "update": []
+    }
+}

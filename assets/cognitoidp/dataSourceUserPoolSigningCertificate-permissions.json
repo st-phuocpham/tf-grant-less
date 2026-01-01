@@ -1,0 +1,10 @@
+{
+    "dataSourceUserPoolSigningCertificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidp:GetSigningCertificate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "resourceConfig": {
+        "create": [
+            "route53resolver:ListResolverConfigs",
+            "route53resolver:UpdateResolverConfig"
+        ],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverConfigs"
+        ],
+        "update": [
+            "route53resolver:ListResolverConfigs",
+            "route53resolver:UpdateResolverConfig"
+        ]
+    }
+}

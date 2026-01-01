@@ -1,0 +1,10 @@
+{
+    "dataSourceUser": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeUser"
+        ],
+        "update": []
+    }
+}

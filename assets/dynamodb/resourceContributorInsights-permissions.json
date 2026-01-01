@@ -1,0 +1,16 @@
+{
+    "resourceContributorInsights": {
+        "create": [
+            "dynamodb:DescribeContributorInsights",
+            "dynamodb:UpdateContributorInsights"
+        ],
+        "delete": [
+            "dynamodb:DescribeContributorInsights",
+            "dynamodb:UpdateContributorInsights"
+        ],
+        "read": [
+            "dynamodb:DescribeContributorInsights"
+        ],
+        "update": []
+    }
+}

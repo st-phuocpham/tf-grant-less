@@ -1,0 +1,10 @@
+{
+    "dataSourceDirectory": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "workspaces:DescribeWorkspaceDirectories"
+        ],
+        "update": []
+    }
+}

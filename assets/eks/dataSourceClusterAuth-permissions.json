@@ -1,0 +1,8 @@
+{
+    "dataSourceClusterAuth": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

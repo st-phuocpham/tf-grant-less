@@ -1,0 +1,19 @@
+{
+    "resourceLoggingConfiguration": {
+        "create": [
+            "ivschat:CreateLoggingConfiguration",
+            "ivschat:GetLoggingConfiguration"
+        ],
+        "delete": [
+            "ivschat:DeleteLoggingConfiguration",
+            "ivschat:GetLoggingConfiguration"
+        ],
+        "read": [
+            "ivschat:GetLoggingConfiguration"
+        ],
+        "update": [
+            "ivschat:GetLoggingConfiguration",
+            "ivschat:UpdateLoggingConfiguration"
+        ]
+    }
+}

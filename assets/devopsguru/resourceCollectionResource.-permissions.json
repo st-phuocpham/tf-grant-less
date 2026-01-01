@@ -1,0 +1,14 @@
+{
+    "resourceCollectionResource.": {
+        "create": [
+            "devopsguru:UpdateResourceCollection"
+        ],
+        "delete": [
+            "devopsguru:UpdateResourceCollection"
+        ],
+        "read": [
+            "devopsguru:GetResourceCollection"
+        ],
+        "update": []
+    }
+}

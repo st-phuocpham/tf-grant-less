@@ -1,0 +1,10 @@
+{
+    "dataSourceDomainIdentity": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
+        "update": []
+    }
+}

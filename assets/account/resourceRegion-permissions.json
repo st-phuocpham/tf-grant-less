@@ -1,0 +1,14 @@
+{
+    "resourceRegion": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "account:GetRegionOptStatus"
+        ],
+        "update": [
+            "account:DisableRegion",
+            "account:EnableRegion",
+            "account:GetRegionOptStatus"
+        ]
+    }
+}

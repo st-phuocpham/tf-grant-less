@@ -1,0 +1,18 @@
+{
+    "resourceConfigurationProfile": {
+        "create": [
+            "appconfig:CreateConfigurationProfile",
+            "appconfig:GetConfigurationProfile"
+        ],
+        "delete": [
+            "appconfig:DeleteConfigurationProfile"
+        ],
+        "read": [
+            "appconfig:GetConfigurationProfile"
+        ],
+        "update": [
+            "appconfig:GetConfigurationProfile",
+            "appconfig:UpdateConfigurationProfile"
+        ]
+    }
+}

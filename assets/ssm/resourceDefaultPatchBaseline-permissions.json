@@ -1,0 +1,17 @@
+{
+    "resourceDefaultPatchBaseline": {
+        "create": [
+            "ssm:GetDefaultPatchBaseline",
+            "ssm:GetPatchBaseline",
+            "ssm:RegisterDefaultPatchBaseline"
+        ],
+        "delete": [
+            "ssm:DescribePatchBaselines",
+            "ssm:RegisterDefaultPatchBaseline"
+        ],
+        "read": [
+            "ssm:GetDefaultPatchBaseline"
+        ],
+        "update": []
+    }
+}

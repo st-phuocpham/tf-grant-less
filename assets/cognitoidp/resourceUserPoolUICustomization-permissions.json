@@ -1,0 +1,12 @@
+{
+    "resourceUserPoolUICustomization": {
+        "create": [],
+        "delete": [
+            "cognitoidp:SetUICustomization"
+        ],
+        "read": [
+            "cognitoidp:GetUICustomization"
+        ],
+        "update": []
+    }
+}

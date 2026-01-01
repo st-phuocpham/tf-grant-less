@@ -1,0 +1,26 @@
+{
+    "resourceAccessPoint": {
+        "create": [
+            "s3control:CreateAccessPoint",
+            "s3control:GetAccessPoint",
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus",
+            "s3control:PutAccessPointPolicy"
+        ],
+        "delete": [
+            "s3control:DeleteAccessPoint"
+        ],
+        "read": [
+            "s3control:GetAccessPoint",
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus"
+        ],
+        "update": [
+            "s3control:DeleteAccessPointPolicy",
+            "s3control:GetAccessPoint",
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus",
+            "s3control:PutAccessPointPolicy"
+        ]
+    }
+}

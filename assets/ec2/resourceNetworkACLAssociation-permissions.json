@@ -1,0 +1,16 @@
+{
+    "resourceNetworkACLAssociation": {
+        "create": [
+            "ec2:DescribeNetworkAcls",
+            "ec2:ReplaceNetworkAclAssociation"
+        ],
+        "delete": [
+            "ec2:DescribeNetworkAcls",
+            "ec2:ReplaceNetworkAclAssociation"
+        ],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

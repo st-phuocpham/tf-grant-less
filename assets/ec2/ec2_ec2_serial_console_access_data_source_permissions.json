@@ -1,8 +1,0 @@
-{
-  "ec2_serial_console_access_data_source": {
-    "create": [],
-    "read": ["GetSerialConsoleAccessStatus"],
-    "update": [],
-    "delete": []
-  }
-}

@@ -1,0 +1,16 @@
+{
+    "resourceQueryLogConfigAssociation": {
+        "create": [
+            "route53resolver:AssociateResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "delete": [
+            "route53resolver:DisassociateResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "read": [
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "update": []
+    }
+}

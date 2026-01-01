@@ -1,0 +1,20 @@
+{
+    "resourceDiskAttachment": {
+        "create": [
+            "lightsail:AttachDisk",
+            "lightsail:GetDisk",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DetachDisk",
+            "lightsail:GetInstanceState",
+            "lightsail:GetOperation",
+            "lightsail:StartInstance",
+            "lightsail:StopInstance"
+        ],
+        "read": [
+            "lightsail:GetDisk"
+        ],
+        "update": []
+    }
+}

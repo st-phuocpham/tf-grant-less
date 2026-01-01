@@ -1,0 +1,11 @@
+{
+    "dataSourceCachePolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetCachePolicy",
+            "cloudfront:ListCachePolicies"
+        ],
+        "update": []
+    }
+}

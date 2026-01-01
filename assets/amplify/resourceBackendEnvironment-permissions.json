@@ -1,0 +1,15 @@
+{
+    "resourceBackendEnvironment": {
+        "create": [
+            "amplify:CreateBackendEnvironment",
+            "amplify:GetBackendEnvironment"
+        ],
+        "delete": [
+            "amplify:DeleteBackendEnvironment"
+        ],
+        "read": [
+            "amplify:GetBackendEnvironment"
+        ],
+        "update": []
+    }
+}

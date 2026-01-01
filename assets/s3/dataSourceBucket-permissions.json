@@ -1,0 +1,12 @@
+{
+    "dataSourceBucket": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:GetBucketWebsite",
+            "s3:HeadBucket",
+            "s3:Options"
+        ],
+        "update": []
+    }
+}

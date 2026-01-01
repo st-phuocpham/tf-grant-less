@@ -1,0 +1,24 @@
+{
+    "resourceRestAPI": {
+        "create": [
+            "apigateway:CreateRestApi",
+            "apigateway:GetResources",
+            "apigateway:GetRestApi",
+            "apigateway:PutRestApi",
+            "apigateway:UpdateRestApi"
+        ],
+        "delete": [
+            "apigateway:DeleteRestApi"
+        ],
+        "read": [
+            "apigateway:GetResources",
+            "apigateway:GetRestApi"
+        ],
+        "update": [
+            "apigateway:GetResources",
+            "apigateway:GetRestApi",
+            "apigateway:PutRestApi",
+            "apigateway:UpdateRestApi"
+        ]
+    }
+}

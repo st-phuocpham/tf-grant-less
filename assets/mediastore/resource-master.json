@@ -1,0 +1,4 @@
+{
+    "resourceContainer": "/assets/mediastore/resourceContainer-permissions.json",
+    "resourceContainerPolicy": "/assets/mediastore/resourceContainerPolicy-permissions.json"
+}

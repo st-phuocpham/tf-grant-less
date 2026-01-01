@@ -1,0 +1,10 @@
+{
+    "resourceProxyDefaultTargetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBProxyTargetGroups"
+        ],
+        "update": []
+    }
+}

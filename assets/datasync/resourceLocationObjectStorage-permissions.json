@@ -1,0 +1,18 @@
+{
+    "resourceLocationObjectStorage": {
+        "create": [
+            "datasync:CreateLocationObjectStorage",
+            "datasync:DescribeLocationObjectStorage"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationObjectStorage"
+        ],
+        "update": [
+            "datasync:DescribeLocationObjectStorage",
+            "datasync:UpdateLocationObjectStorage"
+        ]
+    }
+}

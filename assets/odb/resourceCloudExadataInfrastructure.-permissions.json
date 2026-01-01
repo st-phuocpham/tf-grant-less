@@ -1,0 +1,19 @@
+{
+    "resourceCloudExadataInfrastructure.": {
+        "create": [
+            "odb:CreateCloudExadataInfrastructure",
+            "odb:GetCloudExadataInfrastructure"
+        ],
+        "delete": [
+            "odb:DeleteCloudExadataInfrastructure",
+            "odb:GetCloudExadataInfrastructure"
+        ],
+        "read": [
+            "odb:GetCloudExadataInfrastructure"
+        ],
+        "update": [
+            "odb:GetCloudExadataInfrastructure",
+            "odb:UpdateCloudExadataInfrastructure"
+        ]
+    }
+}

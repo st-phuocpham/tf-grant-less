@@ -1,0 +1,18 @@
+{
+    "resourceIdentityProviderConfig": {
+        "create": [
+            "eks:AssociateIdentityProviderConfig",
+            "eks:DescribeIdentityProviderConfig"
+        ],
+        "delete": [
+            "eks:DescribeIdentityProviderConfig",
+            "eks:DisassociateIdentityProviderConfig"
+        ],
+        "read": [
+            "eks:DescribeIdentityProviderConfig"
+        ],
+        "update": [
+            "eks:DescribeIdentityProviderConfig"
+        ]
+    }
+}

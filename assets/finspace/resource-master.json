@@ -1,0 +1,9 @@
+{
+    "resourceKxCluster": "/assets/finspace/resourceKxCluster-permissions.json",
+    "resourceKxDatabase": "/assets/finspace/resourceKxDatabase-permissions.json",
+    "resourceKxDataview": "/assets/finspace/resourceKxDataview-permissions.json",
+    "resourceKxEnvironment": "/assets/finspace/resourceKxEnvironment-permissions.json",
+    "resourceKxScalingGroup": "/assets/finspace/resourceKxScalingGroup-permissions.json",
+    "resourceKxUser": "/assets/finspace/resourceKxUser-permissions.json",
+    "resourceKxVolume": "/assets/finspace/resourceKxVolume-permissions.json"
+}

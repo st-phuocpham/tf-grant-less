@@ -1,0 +1,12 @@
+{
+    "dataSourceInstance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute",
+            "connect:ListInstances"
+        ],
+        "update": []
+    }
+}

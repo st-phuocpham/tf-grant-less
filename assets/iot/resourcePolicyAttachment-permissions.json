@@ -1,0 +1,15 @@
+{
+    "resourcePolicyAttachment": {
+        "create": [
+            "iot:AttachPolicy",
+            "iot:ListAttachedPolicies"
+        ],
+        "delete": [
+            "iot:DetachPolicy"
+        ],
+        "read": [
+            "iot:ListAttachedPolicies"
+        ],
+        "update": []
+    }
+}

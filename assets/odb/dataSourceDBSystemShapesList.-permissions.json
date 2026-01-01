@@ -1,0 +1,10 @@
+{
+    "dataSourceDBSystemShapesList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListDbSystemShapes"
+        ],
+        "update": []
+    }
+}

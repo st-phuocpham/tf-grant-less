@@ -1,0 +1,18 @@
+{
+    "resourceFirewallRule": {
+        "create": [
+            "route53resolver:CreateFirewallRule",
+            "route53resolver:ListFirewallRules"
+        ],
+        "delete": [
+            "route53resolver:DeleteFirewallRule"
+        ],
+        "read": [
+            "route53resolver:ListFirewallRules"
+        ],
+        "update": [
+            "route53resolver:ListFirewallRules",
+            "route53resolver:UpdateFirewallRule"
+        ]
+    }
+}

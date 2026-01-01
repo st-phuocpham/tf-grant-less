@@ -1,0 +1,11 @@
+{
+    "resource": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": [
+            "deploy:GetApplication",
+            "deploy:UpdateApplication"
+        ]
+    }
+}

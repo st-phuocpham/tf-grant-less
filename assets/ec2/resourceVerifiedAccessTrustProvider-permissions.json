@@ -1,0 +1,18 @@
+{
+    "resourceVerifiedAccessTrustProvider": {
+        "create": [
+            "ec2:CreateVerifiedAccessTrustProvider",
+            "ec2:DescribeVerifiedAccessTrustProviders"
+        ],
+        "delete": [
+            "ec2:DeleteVerifiedAccessTrustProvider"
+        ],
+        "read": [
+            "ec2:DescribeVerifiedAccessTrustProviders"
+        ],
+        "update": [
+            "ec2:DescribeVerifiedAccessTrustProviders",
+            "ec2:ModifyVerifiedAccessTrustProvider"
+        ]
+    }
+}

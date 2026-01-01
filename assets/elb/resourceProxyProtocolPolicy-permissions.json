@@ -1,0 +1,21 @@
+{
+    "resourceProxyProtocolPolicy": {
+        "create": [
+            "elb:CreateLoadBalancerPolicy",
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesForBackendServer"
+        ],
+        "delete": [
+            "elb:DeleteLoadBalancerPolicy",
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesForBackendServer"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": [
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesForBackendServer"
+        ]
+    }
+}

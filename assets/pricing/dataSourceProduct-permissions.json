@@ -1,0 +1,10 @@
+{
+    "dataSourceProduct": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "pricing:GetProducts"
+        ],
+        "update": []
+    }
+}

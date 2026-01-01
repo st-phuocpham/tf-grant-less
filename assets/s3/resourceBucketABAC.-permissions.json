@@ -1,0 +1,16 @@
+{
+    "resourceBucketABAC.": {
+        "create": [
+            "s3:PutBucketAbac"
+        ],
+        "delete": [
+            "s3:PutBucketAbac"
+        ],
+        "read": [
+            "s3:GetBucketAbac"
+        ],
+        "update": [
+            "s3:PutBucketAbac"
+        ]
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "resourceDelegatedAdminAccount": "/assets/inspector2/resourceDelegatedAdminAccount-permissions.json",
+    "resourceEnabler": "/assets/inspector2/resourceEnabler-permissions.json",
+    "resourceMemberAssociation": "/assets/inspector2/resourceMemberAssociation-permissions.json",
+    "resourceOrganizationConfiguration": "/assets/inspector2/resourceOrganizationConfiguration-permissions.json"
+}

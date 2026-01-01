@@ -1,0 +1,12 @@
+{
+    "resourceRiskConfiguration": {
+        "create": [],
+        "delete": [
+            "cognitoidp:SetRiskConfiguration"
+        ],
+        "read": [
+            "cognitoidp:DescribeRiskConfiguration"
+        ],
+        "update": []
+    }
+}

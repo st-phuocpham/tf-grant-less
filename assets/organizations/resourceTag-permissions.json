@@ -1,0 +1,21 @@
+{
+    "resourceTag": {
+        "create": [
+            "organizations:ListTagsForResource",
+            "organizations:TagResource",
+            "organizations:UntagResource"
+        ],
+        "delete": [
+            "organizations:TagResource",
+            "organizations:UntagResource"
+        ],
+        "read": [
+            "organizations:ListTagsForResource"
+        ],
+        "update": [
+            "organizations:ListTagsForResource",
+            "organizations:TagResource",
+            "organizations:UntagResource"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceOutposts": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "outposts:ListOutposts"
+        ],
+        "update": []
+    }
+}

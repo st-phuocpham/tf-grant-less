@@ -1,0 +1,20 @@
+{
+    "resourceNetworkProfile": {
+        "create": [
+            "devicefarm:CreateNetworkProfile",
+            "devicefarm:GetNetworkProfile",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteNetworkProfile"
+        ],
+        "read": [
+            "devicefarm:GetNetworkProfile"
+        ],
+        "update": [
+            "devicefarm:GetNetworkProfile",
+            "devicefarm:UpdateNetworkProfile"
+        ]
+    }
+}

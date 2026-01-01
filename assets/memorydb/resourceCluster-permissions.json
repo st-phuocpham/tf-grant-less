@@ -1,0 +1,20 @@
+{
+    "resourceCluster": {
+        "create": [
+            "memorydb:CreateCluster",
+            "memorydb:DescribeClusters",
+            "memorydb:DescribeMultiRegionClusters"
+        ],
+        "delete": [
+            "memorydb:DeleteCluster",
+            "memorydb:DescribeClusters"
+        ],
+        "read": [
+            "memorydb:DescribeClusters"
+        ],
+        "update": [
+            "memorydb:DescribeClusters",
+            "memorydb:UpdateCluster"
+        ]
+    }
+}

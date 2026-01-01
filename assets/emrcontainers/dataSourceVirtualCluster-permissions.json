@@ -1,0 +1,10 @@
+{
+    "dataSourceVirtualCluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "emrcontainers:DescribeVirtualCluster"
+        ],
+        "update": []
+    }
+}

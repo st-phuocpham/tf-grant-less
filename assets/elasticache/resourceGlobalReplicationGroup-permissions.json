@@ -1,0 +1,24 @@
+{
+    "resourceGlobalReplicationGroup": {
+        "create": [
+            "elasticache:CreateGlobalReplicationGroup",
+            "elasticache:DecreaseNodeGroupsInGlobalReplicationGroup",
+            "elasticache:DescribeGlobalReplicationGroups",
+            "elasticache:IncreaseNodeGroupsInGlobalReplicationGroup",
+            "elasticache:ModifyGlobalReplicationGroup"
+        ],
+        "delete": [
+            "elasticache:DeleteGlobalReplicationGroup",
+            "elasticache:DescribeGlobalReplicationGroups"
+        ],
+        "read": [
+            "elasticache:DescribeGlobalReplicationGroups"
+        ],
+        "update": [
+            "elasticache:DecreaseNodeGroupsInGlobalReplicationGroup",
+            "elasticache:DescribeGlobalReplicationGroups",
+            "elasticache:IncreaseNodeGroupsInGlobalReplicationGroup",
+            "elasticache:ModifyGlobalReplicationGroup"
+        ]
+    }
+}

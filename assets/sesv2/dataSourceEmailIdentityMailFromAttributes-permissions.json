@@ -1,0 +1,10 @@
+{
+    "dataSourceEmailIdentityMailFromAttributes": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetEmailIdentity"
+        ],
+        "update": []
+    }
+}

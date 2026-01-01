@@ -1,0 +1,11 @@
+{
+    "dataSourceReleaseLabels": "/assets/emr/dataSourceReleaseLabels-permissions.json",
+    "resourceBlockPublicAccessConfiguration": "/assets/emr/resourceBlockPublicAccessConfiguration-permissions.json",
+    "resourceCluster": "/assets/emr/resourceCluster-permissions.json",
+    "resourceInstanceFleet": "/assets/emr/resourceInstanceFleet-permissions.json",
+    "resourceInstanceGroup": "/assets/emr/resourceInstanceGroup-permissions.json",
+    "resourceManagedScalingPolicy": "/assets/emr/resourceManagedScalingPolicy-permissions.json",
+    "resourceSecurityConfiguration": "/assets/emr/resourceSecurityConfiguration-permissions.json",
+    "resourceStudio": "/assets/emr/resourceStudio-permissions.json",
+    "resourceStudioSessionMapping": "/assets/emr/resourceStudioSessionMapping-permissions.json"
+}

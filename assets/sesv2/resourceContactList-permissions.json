@@ -1,0 +1,18 @@
+{
+    "resourceContactList": {
+        "create": [
+            "sesv2:CreateContactList",
+            "sesv2:GetContactList"
+        ],
+        "delete": [
+            "sesv2:DeleteContactList"
+        ],
+        "read": [
+            "sesv2:GetContactList"
+        ],
+        "update": [
+            "sesv2:GetContactList",
+            "sesv2:UpdateContactList"
+        ]
+    }
+}

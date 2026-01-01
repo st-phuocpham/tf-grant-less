@@ -1,0 +1,10 @@
+{
+    "dataSourceAlias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetAlias"
+        ],
+        "update": []
+    }
+}

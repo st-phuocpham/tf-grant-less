@@ -1,0 +1,6 @@
+{
+    "resourceDiscoverer": "/assets/schemas/resourceDiscoverer-permissions.json",
+    "resourceRegistry": "/assets/schemas/resourceRegistry-permissions.json",
+    "resourceRegistryPolicy": "/assets/schemas/resourceRegistryPolicy-permissions.json",
+    "resourceSchema": "/assets/schemas/resourceSchema-permissions.json"
+}

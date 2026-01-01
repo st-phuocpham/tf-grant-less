@@ -1,0 +1,15 @@
+{
+    "resourceBotAssociation": {
+        "create": [
+            "connect:AssociateBot",
+            "connect:ListBots"
+        ],
+        "delete": [
+            "connect:DisassociateBot"
+        ],
+        "read": [
+            "connect:ListBots"
+        ],
+        "update": []
+    }
+}

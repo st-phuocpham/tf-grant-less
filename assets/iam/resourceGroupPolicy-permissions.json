@@ -1,0 +1,12 @@
+{
+    "resourceGroupPolicy": {
+        "create": [],
+        "delete": [
+            "iam:DeleteGroupPolicy"
+        ],
+        "read": [
+            "iam:GetGroupPolicy"
+        ],
+        "update": []
+    }
+}

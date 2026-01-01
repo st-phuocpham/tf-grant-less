@@ -1,0 +1,18 @@
+{
+    "resourceDataQualityRuleset": {
+        "create": [
+            "glue:CreateDataQualityRuleset",
+            "glue:GetDataQualityRuleset"
+        ],
+        "delete": [
+            "glue:DeleteDataQualityRuleset"
+        ],
+        "read": [
+            "glue:GetDataQualityRuleset"
+        ],
+        "update": [
+            "glue:GetDataQualityRuleset",
+            "glue:UpdateDataQualityRuleset"
+        ]
+    }
+}

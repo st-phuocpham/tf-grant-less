@@ -1,0 +1,21 @@
+{
+    "resourceApplication": {
+        "create": [
+            "elasticbeanstalk:CreateApplication",
+            "elasticbeanstalk:DescribeApplications",
+            "elasticbeanstalk:UpdateApplicationResourceLifecycle"
+        ],
+        "delete": [
+            "elasticbeanstalk:DeleteApplication",
+            "elasticbeanstalk:DescribeApplications"
+        ],
+        "read": [
+            "elasticbeanstalk:DescribeApplications"
+        ],
+        "update": [
+            "elasticbeanstalk:DescribeApplications",
+            "elasticbeanstalk:UpdateApplication",
+            "elasticbeanstalk:UpdateApplicationResourceLifecycle"
+        ]
+    }
+}

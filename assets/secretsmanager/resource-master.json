@@ -1,0 +1,11 @@
+{
+    "dataSourceRandomPassword": "/assets/secretsmanager/dataSourceRandomPassword-permissions.json",
+    "dataSourceSecret": "/assets/secretsmanager/dataSourceSecret-permissions.json",
+    "dataSourceSecretRotation": "/assets/secretsmanager/dataSourceSecretRotation-permissions.json",
+    "dataSourceSecretVersion": "/assets/secretsmanager/dataSourceSecretVersion-permissions.json",
+    "dataSourceSecrets": "/assets/secretsmanager/dataSourceSecrets-permissions.json",
+    "resourceSecret": "/assets/secretsmanager/resourceSecret-permissions.json",
+    "resourceSecretPolicy": "/assets/secretsmanager/resourceSecretPolicy-permissions.json",
+    "resourceSecretRotation": "/assets/secretsmanager/resourceSecretRotation-permissions.json",
+    "resourceSecretVersion": "/assets/secretsmanager/resourceSecretVersion-permissions.json"
+}

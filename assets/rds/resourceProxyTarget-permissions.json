@@ -1,0 +1,15 @@
+{
+    "resourceProxyTarget": {
+        "create": [
+            "rds:DescribeDBProxyTargets",
+            "rds:RegisterDBProxyTargets"
+        ],
+        "delete": [
+            "rds:DeregisterDBProxyTargets"
+        ],
+        "read": [
+            "rds:DescribeDBProxyTargets"
+        ],
+        "update": []
+    }
+}

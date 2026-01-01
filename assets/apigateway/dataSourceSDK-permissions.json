@@ -1,0 +1,10 @@
+{
+    "dataSourceSDK": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetSdk"
+        ],
+        "update": []
+    }
+}

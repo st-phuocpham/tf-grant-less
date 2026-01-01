@@ -1,0 +1,15 @@
+{
+    "dataSourceGeofenceCollection": "/assets/location/dataSourceGeofenceCollection-permissions.json",
+    "dataSourceMap": "/assets/location/dataSourceMap-permissions.json",
+    "dataSourcePlaceIndex": "/assets/location/dataSourcePlaceIndex-permissions.json",
+    "dataSourceRouteCalculator": "/assets/location/dataSourceRouteCalculator-permissions.json",
+    "dataSourceTracker": "/assets/location/dataSourceTracker-permissions.json",
+    "dataSourceTrackerAssociation": "/assets/location/dataSourceTrackerAssociation-permissions.json",
+    "dataSourceTrackerAssociations": "/assets/location/dataSourceTrackerAssociations-permissions.json",
+    "resourceGeofenceCollection": "/assets/location/resourceGeofenceCollection-permissions.json",
+    "resourceMap": "/assets/location/resourceMap-permissions.json",
+    "resourcePlaceIndex": "/assets/location/resourcePlaceIndex-permissions.json",
+    "resourceRouteCalculator": "/assets/location/resourceRouteCalculator-permissions.json",
+    "resourceTracker": "/assets/location/resourceTracker-permissions.json",
+    "resourceTrackerAssociation": "/assets/location/resourceTrackerAssociation-permissions.json"
+}

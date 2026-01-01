@@ -1,0 +1,4 @@
+{
+    "dataSourceSecurityPolicy": "/assets/opensearchserverless/dataSourceSecurityPolicy-permissions.json",
+    "dataSourceVPCEndpoint": "/assets/opensearchserverless/dataSourceVPCEndpoint-permissions.json"
+}

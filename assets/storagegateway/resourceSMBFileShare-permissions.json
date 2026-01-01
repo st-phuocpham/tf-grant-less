@@ -1,0 +1,19 @@
+{
+    "resourceSMBFileShare": {
+        "create": [
+            "storagegateway:CreateSMBFileShare",
+            "storagegateway:DescribeSMBFileShares"
+        ],
+        "delete": [
+            "storagegateway:DeleteFileShare",
+            "storagegateway:DescribeSMBFileShares"
+        ],
+        "read": [
+            "storagegateway:DescribeSMBFileShares"
+        ],
+        "update": [
+            "storagegateway:DescribeSMBFileShares",
+            "storagegateway:UpdateSMBFileShare"
+        ]
+    }
+}

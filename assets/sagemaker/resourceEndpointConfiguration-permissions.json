@@ -1,0 +1,17 @@
+{
+    "resourceEndpointConfiguration": {
+        "create": [
+            "sagemaker:CreateEndpointConfig",
+            "sagemaker:DescribeEndpointConfig"
+        ],
+        "delete": [
+            "sagemaker:DeleteEndpointConfig"
+        ],
+        "read": [
+            "sagemaker:DescribeEndpointConfig"
+        ],
+        "update": [
+            "sagemaker:DescribeEndpointConfig"
+        ]
+    }
+}

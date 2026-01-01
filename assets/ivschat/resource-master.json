@@ -1,0 +1,4 @@
+{
+    "resourceLoggingConfiguration": "/assets/ivschat/resourceLoggingConfiguration-permissions.json",
+    "resourceRoom": "/assets/ivschat/resourceRoom-permissions.json"
+}

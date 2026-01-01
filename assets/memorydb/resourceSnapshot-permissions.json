@@ -1,0 +1,18 @@
+{
+    "resourceSnapshot": {
+        "create": [
+            "memorydb:CreateSnapshot",
+            "memorydb:DescribeSnapshots"
+        ],
+        "delete": [
+            "memorydb:DeleteSnapshot",
+            "memorydb:DescribeSnapshots"
+        ],
+        "read": [
+            "memorydb:DescribeSnapshots"
+        ],
+        "update": [
+            "memorydb:DescribeSnapshots"
+        ]
+    }
+}

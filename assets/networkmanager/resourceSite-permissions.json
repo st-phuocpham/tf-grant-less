@@ -1,0 +1,19 @@
+{
+    "resourceSite": {
+        "create": [
+            "networkmanager:CreateSite",
+            "networkmanager:GetSites"
+        ],
+        "delete": [
+            "networkmanager:DeleteSite",
+            "networkmanager:GetSites"
+        ],
+        "read": [
+            "networkmanager:GetSites"
+        ],
+        "update": [
+            "networkmanager:GetSites",
+            "networkmanager:UpdateSite"
+        ]
+    }
+}

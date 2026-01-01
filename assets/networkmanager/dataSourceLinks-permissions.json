@@ -1,0 +1,10 @@
+{
+    "dataSourceLinks": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetLinks"
+        ],
+        "update": []
+    }
+}

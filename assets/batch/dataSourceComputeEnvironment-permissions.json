@@ -1,0 +1,10 @@
+{
+    "dataSourceComputeEnvironment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "batch:DescribeComputeEnvironments"
+        ],
+        "update": []
+    }
+}

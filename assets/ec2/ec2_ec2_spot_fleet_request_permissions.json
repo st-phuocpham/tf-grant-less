@@ -1,8 +1,0 @@
-{
-  "ec2_spot_fleet_request": {
-    "create": ["RequestSpotFleet"],
-    "read": ["DescribeSpotFleetRequests"],
-    "update": ["ModifySpotFleetRequest"],
-    "delete": ["CancelSpotFleetRequests"]
-  }
-}

@@ -1,0 +1,24 @@
+{
+    "resourceEndpoint": {
+        "create": [
+            "dms:CreateEndpoint",
+            "dms:DescribeEndpoints"
+        ],
+        "delete": [
+            "dms:DeleteEndpoint",
+            "dms:DescribeEndpoints"
+        ],
+        "read": [
+            "dms:DescribeEndpoints"
+        ],
+        "update": [
+            "dms:DescribeConnections",
+            "dms:DescribeEndpoints",
+            "dms:DescribeReplicationTasks",
+            "dms:ModifyEndpoint",
+            "dms:StartReplicationTask",
+            "dms:StopReplicationTask",
+            "dms:TestConnection"
+        ]
+    }
+}

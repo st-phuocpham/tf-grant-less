@@ -1,0 +1,9 @@
+{
+    "dataSourceLink": "/assets/oam/dataSourceLink-permissions.json",
+    "dataSourceLinks": "/assets/oam/dataSourceLinks-permissions.json",
+    "dataSourceSink": "/assets/oam/dataSourceSink-permissions.json",
+    "dataSourceSinks": "/assets/oam/dataSourceSinks-permissions.json",
+    "resourceLink": "/assets/oam/resourceLink-permissions.json",
+    "resourceSink": "/assets/oam/resourceSink-permissions.json",
+    "resourceSinkPolicy": "/assets/oam/resourceSinkPolicy-permissions.json"
+}

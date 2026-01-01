@@ -1,0 +1,44 @@
+{
+    "resourceAMI": {
+        "create": [
+            "ec2:CreateTags",
+            "ec2:DeleteTags",
+            "ec2:DescribeImages",
+            "ec2:DescribeInstanceAttribute",
+            "ec2:DescribeInstanceCreditSpecifications",
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeInstances",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeSpotInstanceRequests",
+            "ec2:DescribeSubnets",
+            "ec2:DescribeTags",
+            "ec2:DescribeVolumes",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcs",
+            "ec2:EnableImageDeprecation",
+            "ec2:GetInstanceUefiData",
+            "ec2:GetPasswordData",
+            "ec2:RegisterImage"
+        ],
+        "delete": [
+            "ec2:DeleteSnapshot",
+            "ec2:DeregisterImage",
+            "ec2:DescribeImages"
+        ],
+        "read": [
+            "ec2:DescribeImages",
+            "ec2:GetInstanceUefiData"
+        ],
+        "update": [
+            "ec2:DescribeImages",
+            "ec2:DisableImageDeprecation",
+            "ec2:EnableImageDeprecation",
+            "ec2:GetInstanceUefiData",
+            "ec2:ModifyImageAttribute"
+        ]
+    }
+}

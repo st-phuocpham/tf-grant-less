@@ -1,0 +1,6 @@
+{
+    "dataSourcePipeline": "/assets/datapipeline/dataSourcePipeline-permissions.json",
+    "dataSourcePipelineDefinition": "/assets/datapipeline/dataSourcePipelineDefinition-permissions.json",
+    "resourcePipeline": "/assets/datapipeline/resourcePipeline-permissions.json",
+    "resourcePipelineDefinition": "/assets/datapipeline/resourcePipelineDefinition-permissions.json"
+}

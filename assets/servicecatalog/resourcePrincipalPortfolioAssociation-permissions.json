@@ -1,0 +1,16 @@
+{
+    "resourcePrincipalPortfolioAssociation": {
+        "create": [
+            "servicecatalog:AssociatePrincipalWithPortfolio",
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "delete": [
+            "servicecatalog:DisassociatePrincipalFromPortfolio",
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "read": [
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "update": []
+    }
+}

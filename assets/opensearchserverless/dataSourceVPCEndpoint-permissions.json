@@ -1,0 +1,10 @@
+{
+    "dataSourceVPCEndpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "opensearchserverless:BatchGetVpcEndpoint"
+        ],
+        "update": []
+    }
+}

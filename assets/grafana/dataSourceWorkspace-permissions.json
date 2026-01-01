@@ -1,0 +1,10 @@
+{
+    "dataSourceWorkspace": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "grafana:DescribeWorkspace"
+        ],
+        "update": []
+    }
+}

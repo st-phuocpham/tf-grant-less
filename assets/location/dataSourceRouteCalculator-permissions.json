@@ -1,0 +1,10 @@
+{
+    "dataSourceRouteCalculator": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeRouteCalculator"
+        ],
+        "update": []
+    }
+}

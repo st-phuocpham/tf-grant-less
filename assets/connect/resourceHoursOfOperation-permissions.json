@@ -1,0 +1,18 @@
+{
+    "resourceHoursOfOperation": {
+        "create": [
+            "connect:CreateHoursOfOperation",
+            "connect:DescribeHoursOfOperation"
+        ],
+        "delete": [
+            "connect:DeleteHoursOfOperation"
+        ],
+        "read": [
+            "connect:DescribeHoursOfOperation"
+        ],
+        "update": [
+            "connect:DescribeHoursOfOperation",
+            "connect:UpdateHoursOfOperation"
+        ]
+    }
+}

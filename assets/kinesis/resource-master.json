@@ -1,0 +1,7 @@
+{
+    "dataSourceStream": "/assets/kinesis/dataSourceStream-permissions.json",
+    "dataSourceStreamConsumer": "/assets/kinesis/dataSourceStreamConsumer-permissions.json",
+    "resourcePolicyResource.": "/assets/kinesis/resourcePolicyResource.-permissions.json",
+    "resourceStream": "/assets/kinesis/resourceStream-permissions.json",
+    "resourceStreamConsumer": "/assets/kinesis/resourceStreamConsumer-permissions.json"
+}

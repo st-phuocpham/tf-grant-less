@@ -1,0 +1,10 @@
+{
+    "dataSourceVPCPeeringConnections": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeVpcPeeringConnections"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "resourceSinkPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:GetSinkPolicy"
+        ],
+        "update": []
+    }
+}

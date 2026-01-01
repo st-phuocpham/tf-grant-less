@@ -1,0 +1,9 @@
+{
+    "resourceAutoScalingConfiguration": "/assets/apprunner/resourceAutoScalingConfiguration-permissions.json",
+    "resourceConnection": "/assets/apprunner/resourceConnection-permissions.json",
+    "resourceCustomDomainAssociation": "/assets/apprunner/resourceCustomDomainAssociation-permissions.json",
+    "resourceObservabilityConfiguration": "/assets/apprunner/resourceObservabilityConfiguration-permissions.json",
+    "resourceService": "/assets/apprunner/resourceService-permissions.json",
+    "resourceVPCConnector": "/assets/apprunner/resourceVPCConnector-permissions.json",
+    "resourceVPCIngressConnection": "/assets/apprunner/resourceVPCIngressConnection-permissions.json"
+}

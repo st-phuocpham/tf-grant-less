@@ -1,0 +1,11 @@
+{
+    "dataSourceIPSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:GetIPSet",
+            "wafv2:ListIPSets"
+        ],
+        "update": []
+    }
+}

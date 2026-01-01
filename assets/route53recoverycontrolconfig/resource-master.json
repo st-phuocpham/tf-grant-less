@@ -1,0 +1,6 @@
+{
+    "resourceCluster": "/assets/route53recoverycontrolconfig/resourceCluster-permissions.json",
+    "resourceControlPanel": "/assets/route53recoverycontrolconfig/resourceControlPanel-permissions.json",
+    "resourceRoutingControl": "/assets/route53recoverycontrolconfig/resourceRoutingControl-permissions.json",
+    "resourceSafetyRule": "/assets/route53recoverycontrolconfig/resourceSafetyRule-permissions.json"
+}

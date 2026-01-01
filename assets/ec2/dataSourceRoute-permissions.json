@@ -1,0 +1,10 @@
+{
+    "dataSourceRoute": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeRouteTables"
+        ],
+        "update": []
+    }
+}

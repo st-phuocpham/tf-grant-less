@@ -1,0 +1,14 @@
+{
+    "resourceRoute": {
+        "create": [
+            "ec2:CreateRoute"
+        ],
+        "delete": [
+            "ec2:DeleteRoute"
+        ],
+        "read": [],
+        "update": [
+            "ec2:ReplaceRoute"
+        ]
+    }
+}

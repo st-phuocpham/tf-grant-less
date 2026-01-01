@@ -1,0 +1,12 @@
+{
+    "resourceVPCDHCPOptionsAssociation": {
+        "create": [],
+        "delete": [
+            "ec2:AssociateDhcpOptions"
+        ],
+        "read": [
+            "ec2:DescribeVpcs"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "resourceBusPolicy": {
+        "create": [],
+        "delete": [
+            "events:RemovePermission"
+        ],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": []
+    }
+}

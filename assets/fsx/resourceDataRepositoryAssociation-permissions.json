@@ -1,0 +1,19 @@
+{
+    "resourceDataRepositoryAssociation": {
+        "create": [
+            "fsx:CreateDataRepositoryAssociation",
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "delete": [
+            "fsx:DeleteDataRepositoryAssociation",
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "read": [
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "update": [
+            "fsx:DescribeDataRepositoryAssociations",
+            "fsx:UpdateDataRepositoryAssociation"
+        ]
+    }
+}

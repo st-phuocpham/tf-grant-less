@@ -1,0 +1,14 @@
+{
+    "resourceCache": {
+        "create": [
+            "storagegateway:AddCache",
+            "storagegateway:DescribeCache",
+            "storagegateway:ListLocalDisks"
+        ],
+        "delete": [],
+        "read": [
+            "storagegateway:DescribeCache"
+        ],
+        "update": []
+    }
+}

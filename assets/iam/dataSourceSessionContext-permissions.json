@@ -1,0 +1,10 @@
+{
+    "dataSourceSessionContext": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetRole"
+        ],
+        "update": []
+    }
+}

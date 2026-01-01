@@ -1,0 +1,14 @@
+{
+    "dataSourceHostedZoneID": "/assets/elb/dataSourceHostedZoneID-permissions.json",
+    "dataSourceLoadBalancer": "/assets/elb/dataSourceLoadBalancer-permissions.json",
+    "dataSourceServiceAccount": "/assets/elb/dataSourceServiceAccount-permissions.json",
+    "resourceAppCookieStickinessPolicy": "/assets/elb/resourceAppCookieStickinessPolicy-permissions.json",
+    "resourceAttachment": "/assets/elb/resourceAttachment-permissions.json",
+    "resourceBackendServerPolicy": "/assets/elb/resourceBackendServerPolicy-permissions.json",
+    "resourceCookieStickinessPolicy": "/assets/elb/resourceCookieStickinessPolicy-permissions.json",
+    "resourceListenerPolicy": "/assets/elb/resourceListenerPolicy-permissions.json",
+    "resourceLoadBalancer": "/assets/elb/resourceLoadBalancer-permissions.json",
+    "resourcePolicy": "/assets/elb/resourcePolicy-permissions.json",
+    "resourceProxyProtocolPolicy": "/assets/elb/resourceProxyProtocolPolicy-permissions.json",
+    "resourceSSLNegotiationPolicy": "/assets/elb/resourceSSLNegotiationPolicy-permissions.json"
+}

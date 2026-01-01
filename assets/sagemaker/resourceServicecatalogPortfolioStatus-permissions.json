@@ -1,0 +1,10 @@
+{
+    "resourceServicecatalogPortfolioStatus": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sagemaker:GetSagemakerServicecatalogPortfolioStatus"
+        ],
+        "update": []
+    }
+}

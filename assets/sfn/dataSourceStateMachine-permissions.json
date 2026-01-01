@@ -1,0 +1,11 @@
+{
+    "dataSourceStateMachine": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachines"
+        ],
+        "update": []
+    }
+}

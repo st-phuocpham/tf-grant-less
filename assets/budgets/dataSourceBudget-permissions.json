@@ -1,0 +1,10 @@
+{
+    "dataSourceBudget": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "budgets:DescribeBudget"
+        ],
+        "update": []
+    }
+}

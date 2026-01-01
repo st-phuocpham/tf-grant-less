@@ -1,0 +1,20 @@
+{
+    "resourceTestGridProject": {
+        "create": [
+            "devicefarm:CreateTestGridProject",
+            "devicefarm:GetTestGridProject",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteTestGridProject"
+        ],
+        "read": [
+            "devicefarm:GetTestGridProject"
+        ],
+        "update": [
+            "devicefarm:GetTestGridProject",
+            "devicefarm:UpdateTestGridProject"
+        ]
+    }
+}

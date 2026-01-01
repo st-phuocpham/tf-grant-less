@@ -1,0 +1,11 @@
+{
+    "dataSourceOpenZFSSnapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "fsx:DescribeSnapshots",
+            "fsx:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

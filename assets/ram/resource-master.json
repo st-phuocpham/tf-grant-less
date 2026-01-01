@@ -1,0 +1,8 @@
+{
+    "dataSourceResourceShare": "/assets/ram/dataSourceResourceShare-permissions.json",
+    "resourcePrincipalAssociation": "/assets/ram/resourcePrincipalAssociation-permissions.json",
+    "resourceResourceAssociation": "/assets/ram/resourceResourceAssociation-permissions.json",
+    "resourceResourceShare": "/assets/ram/resourceResourceShare-permissions.json",
+    "resourceResourceShareAccepter": "/assets/ram/resourceResourceShareAccepter-permissions.json",
+    "resourceSharingWithOrganization": "/assets/ram/resourceSharingWithOrganization-permissions.json"
+}

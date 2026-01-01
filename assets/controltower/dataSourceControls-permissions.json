@@ -1,0 +1,10 @@
+{
+    "dataSourceControls": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "controltower:ListEnabledControls"
+        ],
+        "update": []
+    }
+}

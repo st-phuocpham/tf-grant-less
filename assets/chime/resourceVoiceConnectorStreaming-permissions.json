@@ -1,0 +1,18 @@
+{
+    "resourceVoiceConnectorStreaming": {
+        "create": [
+            "chime:GetVoiceConnectorStreamingConfiguration",
+            "chime:PutVoiceConnectorStreamingConfiguration"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorStreamingConfiguration"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorStreamingConfiguration"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorStreamingConfiguration",
+            "chime:PutVoiceConnectorStreamingConfiguration"
+        ]
+    }
+}

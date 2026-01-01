@@ -1,0 +1,10 @@
+{
+    "dataSourceReplicationGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeReplicationGroups"
+        ],
+        "update": []
+    }
+}

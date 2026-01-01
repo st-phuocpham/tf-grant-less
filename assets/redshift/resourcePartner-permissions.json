@@ -1,0 +1,15 @@
+{
+    "resourcePartner": {
+        "create": [
+            "redshift:AddPartner",
+            "redshift:DescribePartners"
+        ],
+        "delete": [
+            "redshift:DeletePartner"
+        ],
+        "read": [
+            "redshift:DescribePartners"
+        ],
+        "update": []
+    }
+}

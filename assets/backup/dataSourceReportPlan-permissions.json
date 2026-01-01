@@ -1,0 +1,10 @@
+{
+    "dataSourceReportPlan": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeReportPlan"
+        ],
+        "update": []
+    }
+}

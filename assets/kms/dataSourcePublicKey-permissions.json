@@ -1,0 +1,10 @@
+{
+    "dataSourcePublicKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:GetPublicKey"
+        ],
+        "update": []
+    }
+}

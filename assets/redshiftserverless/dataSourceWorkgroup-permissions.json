@@ -1,0 +1,10 @@
+{
+    "dataSourceWorkgroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshiftserverless:GetWorkgroup"
+        ],
+        "update": []
+    }
+}

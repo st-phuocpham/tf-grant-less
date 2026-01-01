@@ -1,0 +1,14 @@
+{
+    "dataSourceBus": "/assets/events/dataSourceBus-permissions.json",
+    "dataSourceConnection": "/assets/events/dataSourceConnection-permissions.json",
+    "dataSourceSource": "/assets/events/dataSourceSource-permissions.json",
+    "resourceAPIDestination": "/assets/events/resourceAPIDestination-permissions.json",
+    "resourceArchive": "/assets/events/resourceArchive-permissions.json",
+    "resourceBus": "/assets/events/resourceBus-permissions.json",
+    "resourceBusPolicy": "/assets/events/resourceBusPolicy-permissions.json",
+    "resourceConnection": "/assets/events/resourceConnection-permissions.json",
+    "resourceEndpoint": "/assets/events/resourceEndpoint-permissions.json",
+    "resourcePermission": "/assets/events/resourcePermission-permissions.json",
+    "resourceRule": "/assets/events/resourceRule-permissions.json",
+    "resourceTarget": "/assets/events/resourceTarget-permissions.json"
+}

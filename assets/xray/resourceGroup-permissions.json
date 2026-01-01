@@ -1,0 +1,18 @@
+{
+    "resourceGroup": {
+        "create": [
+            "xray:CreateGroup",
+            "xray:GetGroup"
+        ],
+        "delete": [
+            "xray:DeleteGroup"
+        ],
+        "read": [
+            "xray:GetGroup"
+        ],
+        "update": [
+            "xray:GetGroup",
+            "xray:UpdateGroup"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceAMIIDs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeImages"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceContactChannel": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmcontacts:GetContactChannel"
+        ],
+        "update": []
+    }
+}

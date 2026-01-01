@@ -1,0 +1,8 @@
+{
+    "dataSourceDirectory": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

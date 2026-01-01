@@ -1,0 +1,18 @@
+{
+    "resourcePoolProviderPrincipalTag": {
+        "create": [
+            "cognitoidentity:GetPrincipalTagAttributeMap",
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ],
+        "delete": [
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ],
+        "read": [
+            "cognitoidentity:GetPrincipalTagAttributeMap"
+        ],
+        "update": [
+            "cognitoidentity:GetPrincipalTagAttributeMap",
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ]
+    }
+}

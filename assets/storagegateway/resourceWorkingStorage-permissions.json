@@ -1,0 +1,13 @@
+{
+    "resourceWorkingStorage": {
+        "create": [
+            "storagegateway:AddWorkingStorage",
+            "storagegateway:DescribeWorkingStorage"
+        ],
+        "delete": [],
+        "read": [
+            "storagegateway:DescribeWorkingStorage"
+        ],
+        "update": []
+    }
+}

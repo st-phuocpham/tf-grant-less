@@ -1,0 +1,18 @@
+{
+    "resourceKeyGroup": {
+        "create": [
+            "cloudfront:CreateKeyGroup",
+            "cloudfront:GetKeyGroup"
+        ],
+        "delete": [
+            "cloudfront:DeleteKeyGroup"
+        ],
+        "read": [
+            "cloudfront:GetKeyGroup"
+        ],
+        "update": [
+            "cloudfront:GetKeyGroup",
+            "cloudfront:UpdateKeyGroup"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceMediaInsightsPipelineConfiguration": {
+        "create": [
+            "chimesdkmediapipelines:CreateMediaInsightsPipelineConfiguration",
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration"
+        ],
+        "delete": [
+            "chimesdkmediapipelines:DeleteMediaInsightsPipelineConfiguration"
+        ],
+        "read": [
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration"
+        ],
+        "update": [
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration",
+            "chimesdkmediapipelines:UpdateMediaInsightsPipelineConfiguration"
+        ]
+    }
+}

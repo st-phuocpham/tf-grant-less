@@ -1,0 +1,14 @@
+{
+    "resourceRadiusSettings": {
+        "create": [
+            "ds:EnableRadius"
+        ],
+        "delete": [
+            "ds:DisableRadius"
+        ],
+        "read": [],
+        "update": [
+            "ds:UpdateRadius"
+        ]
+    }
+}

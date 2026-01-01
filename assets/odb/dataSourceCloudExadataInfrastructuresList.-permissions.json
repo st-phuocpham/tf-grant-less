@@ -1,0 +1,10 @@
+{
+    "dataSourceCloudExadataInfrastructuresList.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListCloudExadataInfrastructures"
+        ],
+        "update": []
+    }
+}

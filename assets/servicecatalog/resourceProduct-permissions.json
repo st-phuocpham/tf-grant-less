@@ -1,0 +1,19 @@
+{
+    "resourceProduct": {
+        "create": [
+            "servicecatalog:CreateProduct",
+            "servicecatalog:DescribeProductAsAdmin"
+        ],
+        "delete": [
+            "servicecatalog:DeleteProduct",
+            "servicecatalog:DescribeProductAsAdmin"
+        ],
+        "read": [
+            "servicecatalog:DescribeProductAsAdmin"
+        ],
+        "update": [
+            "servicecatalog:DescribeProductAsAdmin",
+            "servicecatalog:UpdateProduct"
+        ]
+    }
+}

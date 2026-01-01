@@ -1,0 +1,12 @@
+{
+    "resourceDeliveryChannel": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteDeliveryChannel"
+        ],
+        "read": [
+            "configservice:DescribeDeliveryChannels"
+        ],
+        "update": []
+    }
+}

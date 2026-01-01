@@ -1,0 +1,6 @@
+{
+    "resourceFeature": "/assets/evidently/resourceFeature-permissions.json",
+    "resourceLaunch": "/assets/evidently/resourceLaunch-permissions.json",
+    "resourceProject": "/assets/evidently/resourceProject-permissions.json",
+    "resourceSegment": "/assets/evidently/resourceSegment-permissions.json"
+}

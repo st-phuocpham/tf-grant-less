@@ -1,0 +1,16 @@
+{
+    "dataSourceDelegationSet": "/assets/route53/dataSourceDelegationSet-permissions.json",
+    "dataSourceTrafficPolicyDocument": "/assets/route53/dataSourceTrafficPolicyDocument-permissions.json",
+    "dataSourceZone": "/assets/route53/dataSourceZone-permissions.json",
+    "resourceDelegationSet": "/assets/route53/resourceDelegationSet-permissions.json",
+    "resourceHealthCheck": "/assets/route53/resourceHealthCheck-permissions.json",
+    "resourceHostedZoneDNSSEC": "/assets/route53/resourceHostedZoneDNSSEC-permissions.json",
+    "resourceKeySigningKey": "/assets/route53/resourceKeySigningKey-permissions.json",
+    "resourceQueryLog": "/assets/route53/resourceQueryLog-permissions.json",
+    "resourceRecord": "/assets/route53/resourceRecord-permissions.json",
+    "resourceTrafficPolicy": "/assets/route53/resourceTrafficPolicy-permissions.json",
+    "resourceTrafficPolicyInstance": "/assets/route53/resourceTrafficPolicyInstance-permissions.json",
+    "resourceVPCAssociationAuthorization": "/assets/route53/resourceVPCAssociationAuthorization-permissions.json",
+    "resourceZone": "/assets/route53/resourceZone-permissions.json",
+    "resourceZoneAssociation": "/assets/route53/resourceZoneAssociation-permissions.json"
+}

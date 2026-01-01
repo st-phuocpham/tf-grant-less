@@ -1,0 +1,20 @@
+{
+    "resourceGeoMatchSet": {
+        "create": [
+            "waf:CreateGeoMatchSet",
+            "waf:GetGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ],
+        "read": [
+            "waf:GetGeoMatchSet"
+        ],
+        "update": [
+            "waf:GetGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ]
+    }
+}

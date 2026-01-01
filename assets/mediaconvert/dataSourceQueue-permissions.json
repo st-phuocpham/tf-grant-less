@@ -1,0 +1,10 @@
+{
+    "dataSourceQueue": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "mediaconvert:GetQueue"
+        ],
+        "update": []
+    }
+}

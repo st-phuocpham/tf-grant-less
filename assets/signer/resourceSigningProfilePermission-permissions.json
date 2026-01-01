@@ -1,0 +1,16 @@
+{
+    "resourceSigningProfilePermission": {
+        "create": [
+            "signer:AddProfilePermission",
+            "signer:ListProfilePermissions"
+        ],
+        "delete": [
+            "signer:ListProfilePermissions",
+            "signer:RemoveProfilePermission"
+        ],
+        "read": [
+            "signer:ListProfilePermissions"
+        ],
+        "update": []
+    }
+}

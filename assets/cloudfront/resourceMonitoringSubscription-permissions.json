@@ -1,0 +1,15 @@
+{
+    "resourceMonitoringSubscription": {
+        "create": [
+            "cloudfront:CreateMonitoringSubscription",
+            "cloudfront:GetMonitoringSubscription"
+        ],
+        "delete": [
+            "cloudfront:DeleteMonitoringSubscription"
+        ],
+        "read": [
+            "cloudfront:GetMonitoringSubscription"
+        ],
+        "update": []
+    }
+}

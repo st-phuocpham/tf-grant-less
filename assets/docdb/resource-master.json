@@ -1,0 +1,11 @@
+{
+    "dataSourceEngineVersion": "/assets/docdb/dataSourceEngineVersion-permissions.json",
+    "dataSourceOrderableDBInstance": "/assets/docdb/dataSourceOrderableDBInstance-permissions.json",
+    "resourceCluster": "/assets/docdb/resourceCluster-permissions.json",
+    "resourceClusterInstance": "/assets/docdb/resourceClusterInstance-permissions.json",
+    "resourceClusterParameterGroup": "/assets/docdb/resourceClusterParameterGroup-permissions.json",
+    "resourceClusterSnapshot": "/assets/docdb/resourceClusterSnapshot-permissions.json",
+    "resourceEventSubscription": "/assets/docdb/resourceEventSubscription-permissions.json",
+    "resourceGlobalCluster": "/assets/docdb/resourceGlobalCluster-permissions.json",
+    "resourceSubnetGroup": "/assets/docdb/resourceSubnetGroup-permissions.json"
+}

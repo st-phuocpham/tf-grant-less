@@ -1,0 +1,10 @@
+{
+    "dataSourceBot": "/assets/lexmodels/dataSourceBot-permissions.json",
+    "dataSourceBotAlias": "/assets/lexmodels/dataSourceBotAlias-permissions.json",
+    "dataSourceIntent": "/assets/lexmodels/dataSourceIntent-permissions.json",
+    "dataSourceSlotType": "/assets/lexmodels/dataSourceSlotType-permissions.json",
+    "resourceBot": "/assets/lexmodels/resourceBot-permissions.json",
+    "resourceBotAlias": "/assets/lexmodels/resourceBotAlias-permissions.json",
+    "resourceIntent": "/assets/lexmodels/resourceIntent-permissions.json",
+    "resourceSlotType": "/assets/lexmodels/resourceSlotType-permissions.json"
+}

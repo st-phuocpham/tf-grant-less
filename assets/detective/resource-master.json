@@ -1,0 +1,7 @@
+{
+    "resourceGraph": "/assets/detective/resourceGraph-permissions.json",
+    "resourceInvitationAccepter": "/assets/detective/resourceInvitationAccepter-permissions.json",
+    "resourceMember": "/assets/detective/resourceMember-permissions.json",
+    "resourceOrganizationAdminAccount": "/assets/detective/resourceOrganizationAdminAccount-permissions.json",
+    "resourceOrganizationConfiguration": "/assets/detective/resourceOrganizationConfiguration-permissions.json"
+}

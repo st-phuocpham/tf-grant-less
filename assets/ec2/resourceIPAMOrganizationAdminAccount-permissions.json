@@ -1,0 +1,12 @@
+{
+    "resourceIPAMOrganizationAdminAccount": {
+        "create": [
+            "ec2:EnableIpamOrganizationAdminAccount"
+        ],
+        "delete": [
+            "ec2:DisableIpamOrganizationAdminAccount"
+        ],
+        "read": [],
+        "update": []
+    }
+}

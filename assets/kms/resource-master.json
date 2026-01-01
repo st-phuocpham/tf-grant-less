@@ -1,0 +1,17 @@
+{
+    "dataSourceAlias": "/assets/kms/dataSourceAlias-permissions.json",
+    "dataSourceCiphertext": "/assets/kms/dataSourceCiphertext-permissions.json",
+    "dataSourceCustomKeyStore": "/assets/kms/dataSourceCustomKeyStore-permissions.json",
+    "dataSourceKey": "/assets/kms/dataSourceKey-permissions.json",
+    "dataSourcePublicKey": "/assets/kms/dataSourcePublicKey-permissions.json",
+    "dataSourceSecrets": "/assets/kms/dataSourceSecrets-permissions.json",
+    "resourceAlias": "/assets/kms/resourceAlias-permissions.json",
+    "resourceCiphertext": "/assets/kms/resourceCiphertext-permissions.json",
+    "resourceCustomKeyStore": "/assets/kms/resourceCustomKeyStore-permissions.json",
+    "resourceExternalKey": "/assets/kms/resourceExternalKey-permissions.json",
+    "resourceGrant": "/assets/kms/resourceGrant-permissions.json",
+    "resourceKey": "/assets/kms/resourceKey-permissions.json",
+    "resourceKeyPolicy": "/assets/kms/resourceKeyPolicy-permissions.json",
+    "resourceReplicaExternalKey": "/assets/kms/resourceReplicaExternalKey-permissions.json",
+    "resourceReplicaKey": "/assets/kms/resourceReplicaKey-permissions.json"
+}

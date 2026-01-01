@@ -1,0 +1,21 @@
+{
+    "resourceUser": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateUser",
+            "elasticache:DescribeUsers",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteUser",
+            "elasticache:DescribeUsers"
+        ],
+        "read": [
+            "elasticache:DescribeUsers"
+        ],
+        "update": [
+            "elasticache:DescribeUsers",
+            "elasticache:ModifyUser"
+        ]
+    }
+}

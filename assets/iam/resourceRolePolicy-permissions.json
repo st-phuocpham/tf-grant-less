@@ -1,0 +1,12 @@
+{
+    "resourceRolePolicy": {
+        "create": [],
+        "delete": [
+            "iam:DeleteRolePolicy"
+        ],
+        "read": [
+            "iam:GetRolePolicy"
+        ],
+        "update": []
+    }
+}

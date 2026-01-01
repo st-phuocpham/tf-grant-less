@@ -1,0 +1,24 @@
+{
+    "resourceVPCEndpointService": {
+        "create": [
+            "ec2:CreateVpcEndpointServiceConfiguration",
+            "ec2:DescribeVpcEndpointServiceConfigurations",
+            "ec2:DescribeVpcEndpointServicePermissions",
+            "ec2:ModifyVpcEndpointServicePermissions"
+        ],
+        "delete": [
+            "ec2:DeleteVpcEndpointServiceConfigurations",
+            "ec2:DescribeVpcEndpointServiceConfigurations"
+        ],
+        "read": [
+            "ec2:DescribeVpcEndpointServiceConfigurations",
+            "ec2:DescribeVpcEndpointServicePermissions"
+        ],
+        "update": [
+            "ec2:DescribeVpcEndpointServiceConfigurations",
+            "ec2:DescribeVpcEndpointServicePermissions",
+            "ec2:ModifyVpcEndpointServiceConfiguration",
+            "ec2:ModifyVpcEndpointServicePermissions"
+        ]
+    }
+}

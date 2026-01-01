@@ -1,0 +1,10 @@
+{
+    "dataSourceDelegatedAdministrators": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListDelegatedAdministrators"
+        ],
+        "update": []
+    }
+}

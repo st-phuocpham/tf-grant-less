@@ -1,0 +1,18 @@
+{
+    "resourceIdentityProvider": {
+        "create": [
+            "cognitoidp:CreateIdentityProvider",
+            "cognitoidp:DescribeIdentityProvider"
+        ],
+        "delete": [
+            "cognitoidp:DeleteIdentityProvider"
+        ],
+        "read": [
+            "cognitoidp:DescribeIdentityProvider"
+        ],
+        "update": [
+            "cognitoidp:DescribeIdentityProvider",
+            "cognitoidp:UpdateIdentityProvider"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "dataSourceFunction": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetFunction",
+            "lambda:GetFunctionCodeSigningConfig",
+            "lambda:GetFunctionConcurrency",
+            "lambda:ListVersionsByFunction"
+        ],
+        "update": []
+    }
+}

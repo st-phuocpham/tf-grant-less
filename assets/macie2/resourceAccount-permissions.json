@@ -1,0 +1,18 @@
+{
+    "resourceAccount": {
+        "create": [
+            "macie2:EnableMacie",
+            "macie2:GetMacieSession"
+        ],
+        "delete": [
+            "macie2:DisableMacie"
+        ],
+        "read": [
+            "macie2:GetMacieSession"
+        ],
+        "update": [
+            "macie2:GetMacieSession",
+            "macie2:UpdateMacieSession"
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "resourceTopicRule": {
+        "create": [
+            "iot:CreateTopicRule",
+            "iot:GetTopicRule",
+            "iot:ListTopicRules"
+        ],
+        "delete": [
+            "iot:DeleteTopicRule"
+        ],
+        "read": [
+            "iot:GetTopicRule",
+            "iot:ListTopicRules"
+        ],
+        "update": [
+            "iot:GetTopicRule",
+            "iot:ListTopicRules",
+            "iot:ReplaceTopicRule"
+        ]
+    }
+}

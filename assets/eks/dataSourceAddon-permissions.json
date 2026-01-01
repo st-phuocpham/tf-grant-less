@@ -1,0 +1,11 @@
+{
+    "dataSourceAddon": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeAddon",
+            "eks:DescribePodIdentityAssociation"
+        ],
+        "update": []
+    }
+}

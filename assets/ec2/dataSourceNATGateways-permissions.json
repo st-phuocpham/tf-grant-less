@@ -1,0 +1,10 @@
+{
+    "dataSourceNATGateways": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNatGateways"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "dataSourceHostedZoneID": "/assets/elbv2/dataSourceHostedZoneID-permissions.json",
+    "dataSourceListener": "/assets/elbv2/dataSourceListener-permissions.json",
+    "dataSourceLoadBalancer": "/assets/elbv2/dataSourceLoadBalancer-permissions.json",
+    "dataSourceLoadBalancers": "/assets/elbv2/dataSourceLoadBalancers-permissions.json",
+    "dataSourceTargetGroup": "/assets/elbv2/dataSourceTargetGroup-permissions.json",
+    "dataSourceTrustStore": "/assets/elbv2/dataSourceTrustStore-permissions.json",
+    "resourceAttachment": "/assets/elbv2/resourceAttachment-permissions.json",
+    "resourceListener": "/assets/elbv2/resourceListener-permissions.json",
+    "resourceListenerCertificate": "/assets/elbv2/resourceListenerCertificate-permissions.json",
+    "resourceListenerRule": "/assets/elbv2/resourceListenerRule-permissions.json",
+    "resourceLoadBalancer": "/assets/elbv2/resourceLoadBalancer-permissions.json",
+    "resourceTargetGroup": "/assets/elbv2/resourceTargetGroup-permissions.json",
+    "resourceTrustStore": "/assets/elbv2/resourceTrustStore-permissions.json",
+    "resourceTrustStoreRevocation": "/assets/elbv2/resourceTrustStoreRevocation-permissions.json"
+}

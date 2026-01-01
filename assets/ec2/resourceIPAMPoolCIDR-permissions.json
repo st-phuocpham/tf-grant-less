@@ -1,0 +1,16 @@
+{
+    "resourceIPAMPoolCIDR": {
+        "create": [
+            "ec2:GetIpamPoolCidrs",
+            "ec2:ProvisionIpamPoolCidr"
+        ],
+        "delete": [
+            "ec2:DeprovisionIpamPoolCidr",
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "read": [
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "update": []
+    }
+}

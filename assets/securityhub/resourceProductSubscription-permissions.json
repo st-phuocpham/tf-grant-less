@@ -1,0 +1,15 @@
+{
+    "resourceProductSubscription": {
+        "create": [
+            "securityhub:EnableImportFindingsForProduct",
+            "securityhub:ListEnabledProductsForImport"
+        ],
+        "delete": [
+            "securityhub:DisableImportFindingsForProduct"
+        ],
+        "read": [
+            "securityhub:ListEnabledProductsForImport"
+        ],
+        "update": []
+    }
+}

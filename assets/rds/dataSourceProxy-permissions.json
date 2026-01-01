@@ -1,0 +1,10 @@
+{
+    "dataSourceProxy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBProxies"
+        ],
+        "update": []
+    }
+}

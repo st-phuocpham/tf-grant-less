@@ -1,0 +1,20 @@
+{
+    "resourceView.": {
+        "create": [
+            "billing:CreateBillingView",
+            "billing:GetBillingView"
+        ],
+        "delete": [
+            "billing:DeleteBillingView",
+            "billing:GetBillingView"
+        ],
+        "read": [
+            "billing:GetBillingView",
+            "billing:ListSourceViewsForBillingView"
+        ],
+        "update": [
+            "billing:GetBillingView",
+            "billing:UpdateBillingView"
+        ]
+    }
+}

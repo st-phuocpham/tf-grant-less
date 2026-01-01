@@ -1,0 +1,15 @@
+{
+    "resourceLayerVersion": {
+        "create": [
+            "lambda:GetLayerVersion",
+            "lambda:PublishLayerVersion"
+        ],
+        "delete": [
+            "lambda:DeleteLayerVersion"
+        ],
+        "read": [
+            "lambda:GetLayerVersion"
+        ],
+        "update": []
+    }
+}

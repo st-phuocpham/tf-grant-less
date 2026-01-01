@@ -1,0 +1,19 @@
+{
+    "resourceONTAPStorageVirtualMachine": {
+        "create": [
+            "fsx:CreateStorageVirtualMachine",
+            "fsx:DescribeStorageVirtualMachines"
+        ],
+        "delete": [
+            "fsx:DeleteStorageVirtualMachine",
+            "fsx:DescribeStorageVirtualMachines"
+        ],
+        "read": [
+            "fsx:DescribeStorageVirtualMachines"
+        ],
+        "update": [
+            "fsx:DescribeStorageVirtualMachines",
+            "fsx:UpdateStorageVirtualMachine"
+        ]
+    }
+}

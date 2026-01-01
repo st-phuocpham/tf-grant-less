@@ -1,0 +1,11 @@
+{
+    "dataSourceVirtualGateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualGateway",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceEmailIdentity": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ses:GetIdentityNotificationAttributes"
+        ],
+        "update": []
+    }
+}

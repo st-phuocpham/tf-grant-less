@@ -1,8 +1,0 @@
-{
-  "transitgateway_route_table_propagation": {
-    "create": ["EnableTransitGatewayRouteTablePropagation"],
-    "read": ["GetTransitGatewayRouteTablePropagations"],
-    "update": [],
-    "delete": ["DisableTransitGatewayRouteTablePropagation"]
-  }
-}

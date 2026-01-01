@@ -1,0 +1,6 @@
+{
+    "resourceGlobalSettings": "/assets/chimesdkvoice/resourceGlobalSettings-permissions.json",
+    "resourceSipMediaApplication": "/assets/chimesdkvoice/resourceSipMediaApplication-permissions.json",
+    "resourceSipRule": "/assets/chimesdkvoice/resourceSipRule-permissions.json",
+    "resourceVoiceProfileDomain": "/assets/chimesdkvoice/resourceVoiceProfileDomain-permissions.json"
+}

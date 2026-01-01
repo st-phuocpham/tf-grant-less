@@ -1,0 +1,20 @@
+{
+    "resourceByteMatchSet": {
+        "create": [
+            "wafregional:CreateByteMatchSet",
+            "wafregional:GetByteMatchSet",
+            "wafregional:UpdateByteMatchSet"
+        ],
+        "delete": [
+            "wafregional:DeleteByteMatchSet",
+            "wafregional:UpdateByteMatchSet"
+        ],
+        "read": [
+            "wafregional:GetByteMatchSet"
+        ],
+        "update": [
+            "wafregional:GetByteMatchSet",
+            "wafregional:UpdateByteMatchSet"
+        ]
+    }
+}

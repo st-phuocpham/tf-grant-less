@@ -1,0 +1,21 @@
+{
+    "resourceUserGroup": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateUserGroup",
+            "elasticache:DescribeUserGroups",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteUserGroup",
+            "elasticache:DescribeUserGroups"
+        ],
+        "read": [
+            "elasticache:DescribeUserGroups"
+        ],
+        "update": [
+            "elasticache:DescribeUserGroups",
+            "elasticache:ModifyUserGroup"
+        ]
+    }
+}

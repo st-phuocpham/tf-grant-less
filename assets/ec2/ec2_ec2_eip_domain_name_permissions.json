@@ -1,8 +1,0 @@
-{
-    "ec2_eip_domain_name": {
-        "create": ["ModifyAddressAttribute"],
-        "read": ["DescribeAddressesAttribute"],
-        "update": ["ModifyAddressAttribute"],
-        "delete": ["ResetAddressAttribute"]
-    }
-}

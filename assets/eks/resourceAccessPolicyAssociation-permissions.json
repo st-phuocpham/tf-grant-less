@@ -1,0 +1,15 @@
+{
+    "resourceAccessPolicyAssociation": {
+        "create": [
+            "eks:AssociateAccessPolicy",
+            "eks:ListAssociatedAccessPolicies"
+        ],
+        "delete": [
+            "eks:DisassociateAccessPolicy"
+        ],
+        "read": [
+            "eks:ListAssociatedAccessPolicies"
+        ],
+        "update": []
+    }
+}

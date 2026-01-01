@@ -1,0 +1,18 @@
+{
+    "resourceBackup": {
+        "create": [
+            "fsx:CreateBackup",
+            "fsx:DescribeBackups"
+        ],
+        "delete": [
+            "fsx:DeleteBackup",
+            "fsx:DescribeBackups"
+        ],
+        "read": [
+            "fsx:DescribeBackups"
+        ],
+        "update": [
+            "fsx:DescribeBackups"
+        ]
+    }
+}

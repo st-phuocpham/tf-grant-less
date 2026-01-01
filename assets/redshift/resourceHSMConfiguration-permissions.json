@@ -1,0 +1,17 @@
+{
+    "resourceHSMConfiguration": {
+        "create": [
+            "redshift:CreateHsmConfiguration",
+            "redshift:DescribeHsmConfigurations"
+        ],
+        "delete": [
+            "redshift:DeleteHsmConfiguration"
+        ],
+        "read": [
+            "redshift:DescribeHsmConfigurations"
+        ],
+        "update": [
+            "redshift:DescribeHsmConfigurations"
+        ]
+    }
+}

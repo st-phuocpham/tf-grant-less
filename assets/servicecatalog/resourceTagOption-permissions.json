@@ -1,0 +1,20 @@
+{
+    "resourceTagOption": {
+        "create": [
+            "servicecatalog:CreateTagOption",
+            "servicecatalog:DescribeTagOption",
+            "servicecatalog:UpdateTagOption"
+        ],
+        "delete": [
+            "servicecatalog:DeleteTagOption",
+            "servicecatalog:DescribeTagOption"
+        ],
+        "read": [
+            "servicecatalog:DescribeTagOption"
+        ],
+        "update": [
+            "servicecatalog:DescribeTagOption",
+            "servicecatalog:UpdateTagOption"
+        ]
+    }
+}

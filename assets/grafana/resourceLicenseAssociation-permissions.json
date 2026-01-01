@@ -1,0 +1,16 @@
+{
+    "resourceLicenseAssociation": {
+        "create": [
+            "grafana:AssociateLicense",
+            "grafana:DescribeWorkspace"
+        ],
+        "delete": [
+            "grafana:DescribeWorkspace",
+            "grafana:DisassociateLicense"
+        ],
+        "read": [
+            "grafana:DescribeWorkspace"
+        ],
+        "update": []
+    }
+}

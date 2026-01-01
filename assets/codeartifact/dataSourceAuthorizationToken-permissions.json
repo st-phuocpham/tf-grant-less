@@ -1,0 +1,10 @@
+{
+    "dataSourceAuthorizationToken": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codeartifact:GetAuthorizationToken"
+        ],
+        "update": []
+    }
+}

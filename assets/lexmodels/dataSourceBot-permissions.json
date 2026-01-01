@@ -1,0 +1,10 @@
+{
+    "dataSourceBot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetBot"
+        ],
+        "update": []
+    }
+}

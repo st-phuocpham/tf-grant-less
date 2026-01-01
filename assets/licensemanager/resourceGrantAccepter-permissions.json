@@ -1,0 +1,15 @@
+{
+    "resourceGrantAccepter": {
+        "create": [
+            "licensemanager:AcceptGrant",
+            "licensemanager:ListReceivedGrants"
+        ],
+        "delete": [
+            "licensemanager:RejectGrant"
+        ],
+        "read": [
+            "licensemanager:ListReceivedGrants"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "dataSourceCertificate": "/assets/dms/dataSourceCertificate-permissions.json",
+    "dataSourceEndpoint": "/assets/dms/dataSourceEndpoint-permissions.json",
+    "dataSourceReplicationInstance": "/assets/dms/dataSourceReplicationInstance-permissions.json",
+    "dataSourceReplicationSubnetGroup": "/assets/dms/dataSourceReplicationSubnetGroup-permissions.json",
+    "dataSourceReplicationTask": "/assets/dms/dataSourceReplicationTask-permissions.json",
+    "resourceCertificate": "/assets/dms/resourceCertificate-permissions.json",
+    "resourceEndpoint": "/assets/dms/resourceEndpoint-permissions.json",
+    "resourceEventSubscription": "/assets/dms/resourceEventSubscription-permissions.json",
+    "resourceReplicationConfig": "/assets/dms/resourceReplicationConfig-permissions.json",
+    "resourceReplicationInstance": "/assets/dms/resourceReplicationInstance-permissions.json",
+    "resourceReplicationSubnetGroup": "/assets/dms/resourceReplicationSubnetGroup-permissions.json",
+    "resourceReplicationTask": "/assets/dms/resourceReplicationTask-permissions.json",
+    "resourceS3Endpoint": "/assets/dms/resourceS3Endpoint-permissions.json"
+}

@@ -1,0 +1,13 @@
+{
+    "resourceStatement": {
+        "create": [
+            "redshiftdata:DescribeStatement",
+            "redshiftdata:ExecuteStatement"
+        ],
+        "delete": [],
+        "read": [
+            "redshiftdata:DescribeStatement"
+        ],
+        "update": []
+    }
+}

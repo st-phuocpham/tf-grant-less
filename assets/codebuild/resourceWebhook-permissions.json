@@ -1,0 +1,20 @@
+{
+    "resourceWebhook": {
+        "create": [
+            "codebuild:BatchGetProjects",
+            "codebuild:CreateWebhook",
+            "codebuild:ListProjects"
+        ],
+        "delete": [
+            "codebuild:DeleteWebhook"
+        ],
+        "read": [
+            "codebuild:BatchGetProjects"
+        ],
+        "update": [
+            "codebuild:BatchGetProjects",
+            "codebuild:ListProjects",
+            "codebuild:UpdateWebhook"
+        ]
+    }
+}

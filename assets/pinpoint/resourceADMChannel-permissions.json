@@ -1,0 +1,12 @@
+{
+    "resourceADMChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteAdmChannel"
+        ],
+        "read": [
+            "pinpoint:GetAdmChannel"
+        ],
+        "update": []
+    }
+}

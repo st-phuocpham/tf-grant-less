@@ -1,0 +1,18 @@
+{
+    "resourceLocationNFS": {
+        "create": [
+            "datasync:CreateLocationNfs",
+            "datasync:DescribeLocationNfs"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationNfs"
+        ],
+        "update": [
+            "datasync:DescribeLocationNfs",
+            "datasync:UpdateLocationNfs"
+        ]
+    }
+}

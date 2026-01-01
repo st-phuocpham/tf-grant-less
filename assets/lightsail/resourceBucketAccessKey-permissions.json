@@ -1,0 +1,17 @@
+{
+    "resourceBucketAccessKey": {
+        "create": [
+            "lightsail:CreateBucketAccessKey",
+            "lightsail:GetBucketAccessKeys",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteBucketAccessKey",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetBucketAccessKeys"
+        ],
+        "update": []
+    }
+}

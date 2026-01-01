@@ -1,0 +1,13 @@
+{
+    "resourceOrganizationConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "detective:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "detective:DescribeOrganizationConfiguration",
+            "detective:UpdateOrganizationConfiguration"
+        ]
+    }
+}

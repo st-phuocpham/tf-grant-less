@@ -1,0 +1,56 @@
+{
+    "resourceGroup": {
+        "create": [
+            "autoscaling:CreateAutoScalingGroup",
+            "autoscaling:DescribeAutoScalingGroups",
+            "autoscaling:DescribeInstanceHealth",
+            "autoscaling:DescribeScalingActivities",
+            "autoscaling:DescribeTargetHealth",
+            "autoscaling:EnableMetricsCollection",
+            "autoscaling:PutLifecycleHook",
+            "autoscaling:PutWarmPool",
+            "autoscaling:SuspendProcesses",
+            "autoscaling:UpdateAutoScalingGroup"
+        ],
+        "delete": [
+            "autoscaling:DeleteAutoScalingGroup",
+            "autoscaling:DeleteWarmPool",
+            "autoscaling:DescribeAutoScalingGroups",
+            "autoscaling:DescribeWarmPool",
+            "autoscaling:PutWarmPool",
+            "autoscaling:SetInstanceProtection",
+            "autoscaling:UpdateAutoScalingGroup"
+        ],
+        "read": [
+            "autoscaling:DescribeAutoScalingGroups"
+        ],
+        "update": [
+            "autoscaling:AttachLoadBalancerTargetGroups",
+            "autoscaling:AttachLoadBalancers",
+            "autoscaling:AttachTrafficSources",
+            "autoscaling:CancelInstanceRefresh",
+            "autoscaling:CreateOrUpdateTags",
+            "autoscaling:DeleteTags",
+            "autoscaling:DeleteWarmPool",
+            "autoscaling:DescribeAutoScalingGroups",
+            "autoscaling:DescribeInstanceHealth",
+            "autoscaling:DescribeInstanceRefreshes",
+            "autoscaling:DescribeLoadBalancerTargetGroups",
+            "autoscaling:DescribeLoadBalancers",
+            "autoscaling:DescribeScalingActivities",
+            "autoscaling:DescribeTargetHealth",
+            "autoscaling:DescribeTrafficSources",
+            "autoscaling:DescribeWarmPool",
+            "autoscaling:DetachLoadBalancerTargetGroups",
+            "autoscaling:DetachLoadBalancers",
+            "autoscaling:DetachTrafficSources",
+            "autoscaling:DisableMetricsCollection",
+            "autoscaling:EnableMetricsCollection",
+            "autoscaling:PutWarmPool",
+            "autoscaling:ResumeProcesses",
+            "autoscaling:StartInstanceRefresh",
+            "autoscaling:SuspendProcesses",
+            "autoscaling:UpdateAutoScalingGroup"
+        ]
+    }
+}

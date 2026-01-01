@@ -1,0 +1,19 @@
+{
+    "resourceDevice": {
+        "create": [
+            "networkmanager:CreateDevice",
+            "networkmanager:GetDevices"
+        ],
+        "delete": [
+            "networkmanager:DeleteDevice",
+            "networkmanager:GetDevices"
+        ],
+        "read": [
+            "networkmanager:GetDevices"
+        ],
+        "update": [
+            "networkmanager:GetDevices",
+            "networkmanager:UpdateDevice"
+        ]
+    }
+}

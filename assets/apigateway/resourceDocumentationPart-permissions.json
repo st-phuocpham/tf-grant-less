@@ -1,0 +1,18 @@
+{
+    "resourceDocumentationPart": {
+        "create": [
+            "apigateway:CreateDocumentationPart",
+            "apigateway:GetDocumentationPart"
+        ],
+        "delete": [
+            "apigateway:DeleteDocumentationPart"
+        ],
+        "read": [
+            "apigateway:GetDocumentationPart"
+        ],
+        "update": [
+            "apigateway:GetDocumentationPart",
+            "apigateway:UpdateDocumentationPart"
+        ]
+    }
+}

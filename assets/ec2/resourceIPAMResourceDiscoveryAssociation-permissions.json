@@ -1,0 +1,18 @@
+{
+    "resourceIPAMResourceDiscoveryAssociation": {
+        "create": [
+            "ec2:AssociateIpamResourceDiscovery",
+            "ec2:DescribeIpamResourceDiscoveryAssociations"
+        ],
+        "delete": [
+            "ec2:DescribeIpamResourceDiscoveryAssociations",
+            "ec2:DisassociateIpamResourceDiscovery"
+        ],
+        "read": [
+            "ec2:DescribeIpamResourceDiscoveryAssociations"
+        ],
+        "update": [
+            "ec2:DescribeIpamResourceDiscoveryAssociations"
+        ]
+    }
+}

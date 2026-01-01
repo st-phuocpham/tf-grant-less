@@ -1,0 +1,4 @@
+{
+    "resourceDatabase": "/assets/timestreamwrite/resourceDatabase-permissions.json",
+    "resourceTable": "/assets/timestreamwrite/resourceTable-permissions.json"
+}

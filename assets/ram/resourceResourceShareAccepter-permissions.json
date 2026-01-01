@@ -1,0 +1,20 @@
+{
+    "resourceResourceShareAccepter": {
+        "create": [
+            "ram:AcceptResourceShareInvitation",
+            "ram:GetResourceShareInvitations",
+            "ram:GetResourceShares",
+            "ram:ListResources"
+        ],
+        "delete": [
+            "ram:DisassociateResourceShare",
+            "ram:GetResourceShares"
+        ],
+        "read": [
+            "ram:GetResourceShareInvitations",
+            "ram:GetResourceShares",
+            "ram:ListResources"
+        ],
+        "update": []
+    }
+}

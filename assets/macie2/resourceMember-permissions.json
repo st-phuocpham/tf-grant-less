@@ -1,0 +1,23 @@
+{
+    "resourceMember": {
+        "create": [
+            "macie2:CreateInvitations",
+            "macie2:CreateMember",
+            "macie2:GetMember",
+            "macie2:ListMembers"
+        ],
+        "delete": [
+            "macie2:DeleteMember"
+        ],
+        "read": [
+            "macie2:GetMember"
+        ],
+        "update": [
+            "macie2:CreateInvitations",
+            "macie2:DisassociateMember",
+            "macie2:GetMember",
+            "macie2:ListMembers",
+            "macie2:UpdateMemberSession"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceUserSSHKey": {
+        "create": [
+            "iam:GetSSHPublicKey",
+            "iam:UpdateSSHPublicKey",
+            "iam:UploadSSHPublicKey"
+        ],
+        "delete": [
+            "iam:DeleteSSHPublicKey"
+        ],
+        "read": [
+            "iam:GetSSHPublicKey"
+        ],
+        "update": [
+            "iam:GetSSHPublicKey",
+            "iam:UpdateSSHPublicKey"
+        ]
+    }
+}

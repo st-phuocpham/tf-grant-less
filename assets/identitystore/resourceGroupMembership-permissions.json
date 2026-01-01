@@ -1,0 +1,15 @@
+{
+    "resourceGroupMembership": {
+        "create": [
+            "identitystore:CreateGroupMembership",
+            "identitystore:DescribeGroupMembership"
+        ],
+        "delete": [
+            "identitystore:DeleteGroupMembership"
+        ],
+        "read": [
+            "identitystore:DescribeGroupMembership"
+        ],
+        "update": []
+    }
+}

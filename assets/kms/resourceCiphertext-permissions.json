@@ -1,0 +1,10 @@
+{
+    "resourceCiphertext": {
+        "create": [
+            "kms:Encrypt"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "dataSourceAnalysis": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeAnalysis",
+            "quicksight:DescribeAnalysisDefinition",
+            "quicksight:DescribeAnalysisPermissions"
+        ],
+        "update": []
+    }
+}

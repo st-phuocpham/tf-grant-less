@@ -1,0 +1,12 @@
+{
+    "resourceResourcePolicy": {
+        "create": [],
+        "delete": [
+            "vpclattice:DeleteResourcePolicy"
+        ],
+        "read": [
+            "vpclattice:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

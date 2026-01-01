@@ -1,0 +1,11 @@
+{
+    "dataSourceConnection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeConnections",
+            "directconnect:DescribeTags"
+        ],
+        "update": []
+    }
+}

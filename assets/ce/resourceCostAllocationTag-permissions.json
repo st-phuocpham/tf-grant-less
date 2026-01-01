@@ -1,0 +1,15 @@
+{
+    "resourceCostAllocationTag": {
+        "create": [],
+        "delete": [
+            "ce:UpdateCostAllocationTagsStatus"
+        ],
+        "read": [
+            "ce:ListCostAllocationTags"
+        ],
+        "update": [
+            "ce:ListCostAllocationTags",
+            "ce:UpdateCostAllocationTagsStatus"
+        ]
+    }
+}

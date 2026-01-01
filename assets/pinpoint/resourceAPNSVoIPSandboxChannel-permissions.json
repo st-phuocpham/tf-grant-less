@@ -1,0 +1,12 @@
+{
+    "resourceAPNSVoIPSandboxChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsVoipSandboxChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsVoipSandboxChannel"
+        ],
+        "update": []
+    }
+}

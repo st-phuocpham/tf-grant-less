@@ -1,0 +1,21 @@
+{
+    "resourceEBSEncryptionByDefault": {
+        "create": [
+            "ec2:DisableEbsEncryptionByDefault",
+            "ec2:EnableEbsEncryptionByDefault",
+            "ec2:GetEbsEncryptionByDefault"
+        ],
+        "delete": [
+            "ec2:DisableEbsEncryptionByDefault",
+            "ec2:EnableEbsEncryptionByDefault"
+        ],
+        "read": [
+            "ec2:GetEbsEncryptionByDefault"
+        ],
+        "update": [
+            "ec2:DisableEbsEncryptionByDefault",
+            "ec2:EnableEbsEncryptionByDefault",
+            "ec2:GetEbsEncryptionByDefault"
+        ]
+    }
+}

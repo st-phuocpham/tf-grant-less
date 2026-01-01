@@ -1,0 +1,19 @@
+{
+    "resourceEmailIdentity": {
+        "create": [
+            "sesv2:CreateEmailIdentity",
+            "sesv2:GetEmailIdentity"
+        ],
+        "delete": [
+            "sesv2:DeleteEmailIdentity"
+        ],
+        "read": [
+            "sesv2:GetEmailIdentity"
+        ],
+        "update": [
+            "sesv2:GetEmailIdentity",
+            "sesv2:PutEmailIdentityConfigurationSetAttributes",
+            "sesv2:PutEmailIdentityDkimSigningAttributes"
+        ]
+    }
+}

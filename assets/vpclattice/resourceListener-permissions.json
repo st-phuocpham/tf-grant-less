@@ -1,0 +1,18 @@
+{
+    "resourceListener": {
+        "create": [
+            "vpclattice:CreateListener",
+            "vpclattice:GetListener"
+        ],
+        "delete": [
+            "vpclattice:DeleteListener"
+        ],
+        "read": [
+            "vpclattice:GetListener"
+        ],
+        "update": [
+            "vpclattice:GetListener",
+            "vpclattice:UpdateListener"
+        ]
+    }
+}

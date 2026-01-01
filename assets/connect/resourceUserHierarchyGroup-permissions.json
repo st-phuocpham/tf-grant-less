@@ -1,0 +1,18 @@
+{
+    "resourceUserHierarchyGroup": {
+        "create": [
+            "connect:CreateUserHierarchyGroup",
+            "connect:DescribeUserHierarchyGroup"
+        ],
+        "delete": [
+            "connect:DeleteUserHierarchyGroup"
+        ],
+        "read": [
+            "connect:DescribeUserHierarchyGroup"
+        ],
+        "update": [
+            "connect:DescribeUserHierarchyGroup",
+            "connect:UpdateUserHierarchyGroupName"
+        ]
+    }
+}

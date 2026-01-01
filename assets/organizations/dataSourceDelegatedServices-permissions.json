@@ -1,0 +1,10 @@
+{
+    "dataSourceDelegatedServices": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListDelegatedServicesForAccount"
+        ],
+        "update": []
+    }
+}

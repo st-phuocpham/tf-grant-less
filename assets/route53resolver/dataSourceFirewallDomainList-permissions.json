@@ -1,0 +1,10 @@
+{
+    "dataSourceFirewallDomainList": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallDomainList"
+        ],
+        "update": []
+    }
+}

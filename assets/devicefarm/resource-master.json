@@ -1,0 +1,8 @@
+{
+    "resourceDevicePool": "/assets/devicefarm/resourceDevicePool-permissions.json",
+    "resourceInstanceProfile": "/assets/devicefarm/resourceInstanceProfile-permissions.json",
+    "resourceNetworkProfile": "/assets/devicefarm/resourceNetworkProfile-permissions.json",
+    "resourceProject": "/assets/devicefarm/resourceProject-permissions.json",
+    "resourceTestGridProject": "/assets/devicefarm/resourceTestGridProject-permissions.json",
+    "resourceUpload": "/assets/devicefarm/resourceUpload-permissions.json"
+}

@@ -1,0 +1,17 @@
+{
+    "resourceConnection": {
+        "create": [
+            "codestarconnections:CreateConnection",
+            "codestarconnections:GetConnection"
+        ],
+        "delete": [
+            "codestarconnections:DeleteConnection"
+        ],
+        "read": [
+            "codestarconnections:GetConnection"
+        ],
+        "update": [
+            "codestarconnections:GetConnection"
+        ]
+    }
+}

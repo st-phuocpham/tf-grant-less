@@ -1,0 +1,16 @@
+{
+    "resourceKinesisStreamingDestination": {
+        "create": [
+            "dynamodb:DescribeKinesisStreamingDestination",
+            "dynamodb:EnableKinesisStreamingDestination"
+        ],
+        "delete": [
+            "dynamodb:DescribeKinesisStreamingDestination",
+            "dynamodb:DisableKinesisStreamingDestination"
+        ],
+        "read": [
+            "dynamodb:DescribeKinesisStreamingDestination"
+        ],
+        "update": []
+    }
+}

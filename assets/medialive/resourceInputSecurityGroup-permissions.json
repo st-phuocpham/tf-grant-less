@@ -1,0 +1,19 @@
+{
+    "resourceInputSecurityGroup": {
+        "create": [
+            "medialive:CreateInputSecurityGroup",
+            "medialive:DescribeInputSecurityGroup"
+        ],
+        "delete": [
+            "medialive:DeleteInputSecurityGroup",
+            "medialive:DescribeInputSecurityGroup"
+        ],
+        "read": [
+            "medialive:DescribeInputSecurityGroup"
+        ],
+        "update": [
+            "medialive:DescribeInputSecurityGroup",
+            "medialive:UpdateInputSecurityGroup"
+        ]
+    }
+}

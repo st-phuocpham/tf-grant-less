@@ -1,0 +1,11 @@
+{
+    "dataSourceHoursOfOperation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeHoursOfOperation",
+            "connect:ListHoursOfOperations"
+        ],
+        "update": []
+    }
+}

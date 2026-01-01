@@ -1,0 +1,10 @@
+{
+    "dataSourceLocalGatewayRouteTables": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeLocalGatewayRouteTables"
+        ],
+        "update": []
+    }
+}

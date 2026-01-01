@@ -1,8 +1,0 @@
-{
-  "transitgateway_route_table": {
-    "create": ["CreateTransitGatewayRouteTable"],
-    "read": ["DescribeTransitGatewayRouteTables"],
-    "update": [],
-    "delete": ["DeleteTransitGatewayRouteTable"]
-  }
-}

@@ -1,0 +1,19 @@
+{
+    "resourceSnapshot": {
+        "create": [
+            "redshiftserverless:CreateSnapshot",
+            "redshiftserverless:GetSnapshot"
+        ],
+        "delete": [
+            "redshiftserverless:DeleteSnapshot",
+            "redshiftserverless:GetSnapshot"
+        ],
+        "read": [
+            "redshiftserverless:GetSnapshot"
+        ],
+        "update": [
+            "redshiftserverless:GetSnapshot",
+            "redshiftserverless:UpdateSnapshot"
+        ]
+    }
+}

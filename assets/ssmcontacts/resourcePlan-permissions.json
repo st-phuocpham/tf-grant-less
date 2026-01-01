@@ -1,0 +1,18 @@
+{
+    "resourcePlan": {
+        "create": [
+            "ssmcontacts:GetContact",
+            "ssmcontacts:UpdateContact"
+        ],
+        "delete": [
+            "ssmcontacts:UpdateContact"
+        ],
+        "read": [
+            "ssmcontacts:GetContact"
+        ],
+        "update": [
+            "ssmcontacts:GetContact",
+            "ssmcontacts:UpdateContact"
+        ]
+    }
+}

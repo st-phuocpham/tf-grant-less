@@ -1,0 +1,19 @@
+{
+    "resourceReplicator": {
+        "create": [
+            "kafka:CreateReplicator",
+            "kafka:DescribeReplicator"
+        ],
+        "delete": [
+            "kafka:DeleteReplicator",
+            "kafka:DescribeReplicator"
+        ],
+        "read": [
+            "kafka:DescribeReplicator"
+        ],
+        "update": [
+            "kafka:DescribeReplicator",
+            "kafka:UpdateReplicationInfo"
+        ]
+    }
+}

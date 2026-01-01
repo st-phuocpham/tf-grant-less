@@ -1,0 +1,18 @@
+{
+    "resourcePipeline": {
+        "create": [
+            "elastictranscoder:CreatePipeline",
+            "elastictranscoder:ReadPipeline"
+        ],
+        "delete": [
+            "elastictranscoder:DeletePipeline"
+        ],
+        "read": [
+            "elastictranscoder:ReadPipeline"
+        ],
+        "update": [
+            "elastictranscoder:ReadPipeline",
+            "elastictranscoder:UpdatePipeline"
+        ]
+    }
+}

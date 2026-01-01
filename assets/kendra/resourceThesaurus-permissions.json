@@ -1,0 +1,19 @@
+{
+    "resourceThesaurus": {
+        "create": [
+            "kendra:CreateThesaurus",
+            "kendra:DescribeThesaurus"
+        ],
+        "delete": [
+            "kendra:DeleteThesaurus",
+            "kendra:DescribeThesaurus"
+        ],
+        "read": [
+            "kendra:DescribeThesaurus"
+        ],
+        "update": [
+            "kendra:DescribeThesaurus",
+            "kendra:UpdateThesaurus"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "resourceNetworkPerformanceMetricSubscription": {
+        "create": [
+            "ec2:DescribeAwsNetworkPerformanceMetricSubscriptions",
+            "ec2:EnableAwsNetworkPerformanceMetricSubscription"
+        ],
+        "delete": [
+            "ec2:DisableAwsNetworkPerformanceMetricSubscription"
+        ],
+        "read": [
+            "ec2:DescribeAwsNetworkPerformanceMetricSubscriptions"
+        ],
+        "update": []
+    }
+}

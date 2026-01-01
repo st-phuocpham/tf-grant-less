@@ -1,0 +1,10 @@
+{
+    "dataSourceDistributedGrants": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "licensemanager:ListDistributedGrants"
+        ],
+        "update": []
+    }
+}

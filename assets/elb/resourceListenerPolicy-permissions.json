@@ -1,0 +1,12 @@
+{
+    "resourceListenerPolicy": {
+        "create": [],
+        "delete": [
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

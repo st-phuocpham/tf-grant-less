@@ -1,0 +1,10 @@
+{
+    "resourceOrganizationConfigurationFeature": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "guardduty:DescribeOrganizationConfiguration"
+        ],
+        "update": []
+    }
+}

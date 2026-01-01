@@ -1,0 +1,19 @@
+{
+    "resourceHostedTransitVirtualInterfaceAccepter": {
+        "create": [
+            "directconnect:ConfirmTransitVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces",
+            "directconnect:TagResource",
+            "directconnect:UntagResource",
+            "directconnect:UpdateVirtualInterfaceAttributes"
+        ],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "update": [
+            "directconnect:DescribeVirtualInterfaces",
+            "directconnect:UpdateVirtualInterfaceAttributes"
+        ]
+    }
+}

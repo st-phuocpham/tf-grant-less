@@ -1,0 +1,13 @@
+{
+    "resourceCertificateAuthorityCertificate": {
+        "create": [
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:ImportCertificateAuthorityCertificate"
+        ],
+        "delete": [],
+        "read": [
+            "acmpca:GetCertificateAuthorityCertificate"
+        ],
+        "update": []
+    }
+}

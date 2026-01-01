@@ -1,0 +1,10 @@
+{
+    "resourceEncryptionConfig": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "xray:GetEncryptionConfig"
+        ],
+        "update": []
+    }
+}

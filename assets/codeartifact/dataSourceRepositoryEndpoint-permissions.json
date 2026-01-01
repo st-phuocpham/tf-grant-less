@@ -1,0 +1,10 @@
+{
+    "dataSourceRepositoryEndpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codeartifact:GetRepositoryEndpoint"
+        ],
+        "update": []
+    }
+}

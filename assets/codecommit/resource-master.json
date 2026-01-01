@@ -1,0 +1,8 @@
+{
+    "dataSourceApprovalRuleTemplate": "/assets/codecommit/dataSourceApprovalRuleTemplate-permissions.json",
+    "dataSourceRepository": "/assets/codecommit/dataSourceRepository-permissions.json",
+    "resourceApprovalRuleTemplate": "/assets/codecommit/resourceApprovalRuleTemplate-permissions.json",
+    "resourceApprovalRuleTemplateAssociation": "/assets/codecommit/resourceApprovalRuleTemplateAssociation-permissions.json",
+    "resourceRepository": "/assets/codecommit/resourceRepository-permissions.json",
+    "resourceTrigger": "/assets/codecommit/resourceTrigger-permissions.json"
+}

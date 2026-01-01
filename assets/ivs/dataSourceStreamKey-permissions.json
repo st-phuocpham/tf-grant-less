@@ -1,0 +1,11 @@
+{
+    "dataSourceStreamKey": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ivs:GetStreamKey",
+            "ivs:ListStreamKeys"
+        ],
+        "update": []
+    }
+}

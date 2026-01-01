@@ -1,0 +1,20 @@
+{
+    "resourceVoiceConnectorGroup": {
+        "create": [
+            "chime:CreateVoiceConnectorGroup",
+            "chime:GetVoiceConnectorGroup"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorGroup",
+            "chime:GetVoiceConnectorGroup",
+            "chime:UpdateVoiceConnectorGroup"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorGroup"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorGroup",
+            "chime:UpdateVoiceConnectorGroup"
+        ]
+    }
+}

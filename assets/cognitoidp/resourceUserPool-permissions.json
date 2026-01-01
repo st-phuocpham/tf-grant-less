@@ -1,0 +1,24 @@
+{
+    "resourceUserPool": {
+        "create": [
+            "cognitoidp:CreateUserPool",
+            "cognitoidp:DescribeUserPool",
+            "cognitoidp:GetUserPoolMfaConfig",
+            "cognitoidp:SetUserPoolMfaConfig"
+        ],
+        "delete": [
+            "cognitoidp:DeleteUserPool"
+        ],
+        "read": [
+            "cognitoidp:DescribeUserPool",
+            "cognitoidp:GetUserPoolMfaConfig"
+        ],
+        "update": [
+            "cognitoidp:AddCustomAttributes",
+            "cognitoidp:DescribeUserPool",
+            "cognitoidp:GetUserPoolMfaConfig",
+            "cognitoidp:SetUserPoolMfaConfig",
+            "cognitoidp:UpdateUserPool"
+        ]
+    }
+}

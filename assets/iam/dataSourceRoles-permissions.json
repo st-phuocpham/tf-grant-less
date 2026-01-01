@@ -1,0 +1,10 @@
+{
+    "dataSourceRoles": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListRoles"
+        ],
+        "update": []
+    }
+}

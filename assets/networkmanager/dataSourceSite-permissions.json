@@ -1,0 +1,10 @@
+{
+    "dataSourceSite": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetSites"
+        ],
+        "update": []
+    }
+}

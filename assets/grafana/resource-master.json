@@ -1,0 +1,8 @@
+{
+    "dataSourceWorkspace": "/assets/grafana/dataSourceWorkspace-permissions.json",
+    "resourceLicenseAssociation": "/assets/grafana/resourceLicenseAssociation-permissions.json",
+    "resourceRoleAssociation": "/assets/grafana/resourceRoleAssociation-permissions.json",
+    "resourceWorkspace": "/assets/grafana/resourceWorkspace-permissions.json",
+    "resourceWorkspaceAPIKey": "/assets/grafana/resourceWorkspaceAPIKey-permissions.json",
+    "resourceWorkspaceSAMLConfiguration": "/assets/grafana/resourceWorkspaceSAMLConfiguration-permissions.json"
+}

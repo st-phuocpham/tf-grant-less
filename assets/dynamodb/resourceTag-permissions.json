@@ -1,0 +1,22 @@
+{
+    "resourceTag": {
+        "create": [
+            "dynamodb:ListTagsOfResource",
+            "dynamodb:TagResource",
+            "dynamodb:UntagResource"
+        ],
+        "delete": [
+            "dynamodb:ListTagsOfResource",
+            "dynamodb:TagResource",
+            "dynamodb:UntagResource"
+        ],
+        "read": [
+            "dynamodb:ListTagsOfResource"
+        ],
+        "update": [
+            "dynamodb:ListTagsOfResource",
+            "dynamodb:TagResource",
+            "dynamodb:UntagResource"
+        ]
+    }
+}

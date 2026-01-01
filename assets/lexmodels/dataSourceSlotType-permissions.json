@@ -1,0 +1,10 @@
+{
+    "dataSourceSlotType": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetSlotType"
+        ],
+        "update": []
+    }
+}

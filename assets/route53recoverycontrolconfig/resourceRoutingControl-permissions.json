@@ -1,0 +1,19 @@
+{
+    "resourceRoutingControl": {
+        "create": [
+            "route53recoverycontrolconfig:CreateRoutingControl",
+            "route53recoverycontrolconfig:DescribeRoutingControl"
+        ],
+        "delete": [
+            "route53recoverycontrolconfig:DeleteRoutingControl",
+            "route53recoverycontrolconfig:DescribeRoutingControl"
+        ],
+        "read": [
+            "route53recoverycontrolconfig:DescribeRoutingControl"
+        ],
+        "update": [
+            "route53recoverycontrolconfig:DescribeRoutingControl",
+            "route53recoverycontrolconfig:UpdateRoutingControl"
+        ]
+    }
+}

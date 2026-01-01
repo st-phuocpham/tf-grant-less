@@ -1,0 +1,11 @@
+{
+    "dataSourceTheme": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeTheme",
+            "quicksight:DescribeThemePermissions"
+        ],
+        "update": []
+    }
+}

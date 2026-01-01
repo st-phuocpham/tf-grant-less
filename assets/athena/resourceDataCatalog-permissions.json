@@ -1,0 +1,18 @@
+{
+    "resourceDataCatalog": {
+        "create": [
+            "athena:CreateDataCatalog",
+            "athena:GetDataCatalog"
+        ],
+        "delete": [
+            "athena:DeleteDataCatalog"
+        ],
+        "read": [
+            "athena:GetDataCatalog"
+        ],
+        "update": [
+            "athena:GetDataCatalog",
+            "athena:UpdateDataCatalog"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "resourceRateBasedRule": {
+        "create": [
+            "wafregional:CreateRateBasedRule",
+            "wafregional:GetRateBasedRule",
+            "wafregional:UpdateRateBasedRule"
+        ],
+        "delete": [
+            "wafregional:DeleteRateBasedRule",
+            "wafregional:UpdateRateBasedRule"
+        ],
+        "read": [
+            "wafregional:GetRateBasedRule"
+        ],
+        "update": [
+            "wafregional:GetRateBasedRule",
+            "wafregional:UpdateRateBasedRule"
+        ]
+    }
+}

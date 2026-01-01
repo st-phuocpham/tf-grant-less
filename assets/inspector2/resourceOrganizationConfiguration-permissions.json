@@ -1,0 +1,19 @@
+{
+    "resourceOrganizationConfiguration": {
+        "create": [
+            "inspector2:DescribeOrganizationConfiguration",
+            "inspector2:UpdateOrganizationConfiguration"
+        ],
+        "delete": [
+            "inspector2:DescribeOrganizationConfiguration",
+            "inspector2:UpdateOrganizationConfiguration"
+        ],
+        "read": [
+            "inspector2:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "inspector2:DescribeOrganizationConfiguration",
+            "inspector2:UpdateOrganizationConfiguration"
+        ]
+    }
+}

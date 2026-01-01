@@ -1,0 +1,11 @@
+{
+    "dataSourceCatalogTable": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:GetPartitionIndexes",
+            "glue:GetTable"
+        ],
+        "update": []
+    }
+}

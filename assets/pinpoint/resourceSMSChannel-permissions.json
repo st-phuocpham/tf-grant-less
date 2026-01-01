@@ -1,0 +1,12 @@
+{
+    "resourceSMSChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteSmsChannel"
+        ],
+        "read": [
+            "pinpoint:GetSmsChannel"
+        ],
+        "update": []
+    }
+}

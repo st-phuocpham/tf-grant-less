@@ -1,0 +1,18 @@
+{
+    "resourceFieldLevelEncryptionConfig": {
+        "create": [
+            "cloudfront:CreateFieldLevelEncryptionConfig",
+            "cloudfront:GetFieldLevelEncryptionConfig"
+        ],
+        "delete": [
+            "cloudfront:DeleteFieldLevelEncryptionConfig"
+        ],
+        "read": [
+            "cloudfront:GetFieldLevelEncryptionConfig"
+        ],
+        "update": [
+            "cloudfront:GetFieldLevelEncryptionConfig",
+            "cloudfront:UpdateFieldLevelEncryptionConfig"
+        ]
+    }
+}

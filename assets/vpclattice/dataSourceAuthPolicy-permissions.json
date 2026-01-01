@@ -1,0 +1,10 @@
+{
+    "dataSourceAuthPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetAuthPolicy"
+        ],
+        "update": []
+    }
+}

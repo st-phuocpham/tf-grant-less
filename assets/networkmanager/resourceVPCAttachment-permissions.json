@@ -1,0 +1,25 @@
+{
+    "resourceVPCAttachment": {
+        "create": [
+            "networkmanager:CreateVpcAttachment",
+            "networkmanager:GetVpcAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetVpcAttachment",
+            "networkmanager:RejectAttachment"
+        ],
+        "read": [
+            "networkmanager:GetVpcAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetVpcAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations",
+            "networkmanager:PutAttachmentRoutingPolicyLabel",
+            "networkmanager:RemoveAttachmentRoutingPolicyLabel",
+            "networkmanager:UpdateVpcAttachment"
+        ]
+    }
+}

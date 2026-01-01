@@ -1,0 +1,10 @@
+{
+    "dataSourceTags": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ce:GetTags"
+        ],
+        "update": []
+    }
+}

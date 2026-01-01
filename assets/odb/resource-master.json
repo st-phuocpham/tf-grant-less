@@ -1,0 +1,23 @@
+{
+    "dataSourceCloudAutonomousVmCluster.": "/assets/odb/dataSourceCloudAutonomousVmCluster.-permissions.json",
+    "dataSourceCloudAutonomousVmClustersList.": "/assets/odb/dataSourceCloudAutonomousVmClustersList.-permissions.json",
+    "dataSourceCloudExadataInfrastructure.": "/assets/odb/dataSourceCloudExadataInfrastructure.-permissions.json",
+    "dataSourceCloudExadataInfrastructuresList.": "/assets/odb/dataSourceCloudExadataInfrastructuresList.-permissions.json",
+    "dataSourceCloudVmCluster.": "/assets/odb/dataSourceCloudVmCluster.-permissions.json",
+    "dataSourceCloudVmClustersList.": "/assets/odb/dataSourceCloudVmClustersList.-permissions.json",
+    "dataSourceDBSystemShapesList.": "/assets/odb/dataSourceDBSystemShapesList.-permissions.json",
+    "dataSourceDbNode.": "/assets/odb/dataSourceDbNode.-permissions.json",
+    "dataSourceDbNodesList.": "/assets/odb/dataSourceDbNodesList.-permissions.json",
+    "dataSourceDbServer.": "/assets/odb/dataSourceDbServer.-permissions.json",
+    "dataSourceDbServersList.": "/assets/odb/dataSourceDbServersList.-permissions.json",
+    "dataSourceGiVersionsList.": "/assets/odb/dataSourceGiVersionsList.-permissions.json",
+    "dataSourceNetwork.": "/assets/odb/dataSourceNetwork.-permissions.json",
+    "dataSourceNetworkPeeringConnection.": "/assets/odb/dataSourceNetworkPeeringConnection.-permissions.json",
+    "dataSourceNetworkPeeringConnectionsList.": "/assets/odb/dataSourceNetworkPeeringConnectionsList.-permissions.json",
+    "dataSourceNetworksList.": "/assets/odb/dataSourceNetworksList.-permissions.json",
+    "resourceCloudAutonomousVmCluster.": "/assets/odb/resourceCloudAutonomousVmCluster.-permissions.json",
+    "resourceCloudExadataInfrastructure.": "/assets/odb/resourceCloudExadataInfrastructure.-permissions.json",
+    "resourceCloudVmCluster.": "/assets/odb/resourceCloudVmCluster.-permissions.json",
+    "resourceNetwork.": "/assets/odb/resourceNetwork.-permissions.json",
+    "resourceNetworkPeeringConnection.": "/assets/odb/resourceNetworkPeeringConnection.-permissions.json"
+}

@@ -1,0 +1,12 @@
+{
+    "dataSourceTransitGatewayMulticastDomain": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayMulticastDomains",
+            "ec2:GetTransitGatewayMulticastDomainAssociations",
+            "ec2:SearchTransitGatewayMulticastGroups"
+        ],
+        "update": []
+    }
+}

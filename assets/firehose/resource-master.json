@@ -1,0 +1,4 @@
+{
+    "dataSourceDeliveryStream": "/assets/firehose/dataSourceDeliveryStream-permissions.json",
+    "resourceDeliveryStream": "/assets/firehose/resourceDeliveryStream-permissions.json"
+}

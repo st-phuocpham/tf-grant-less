@@ -1,0 +1,18 @@
+{
+    "resourceDirectoryConfig": {
+        "create": [
+            "appstream:CreateDirectoryConfig",
+            "appstream:DescribeDirectoryConfigs"
+        ],
+        "delete": [
+            "appstream:DeleteDirectoryConfig"
+        ],
+        "read": [
+            "appstream:DescribeDirectoryConfigs"
+        ],
+        "update": [
+            "appstream:DescribeDirectoryConfigs",
+            "appstream:UpdateDirectoryConfig"
+        ]
+    }
+}

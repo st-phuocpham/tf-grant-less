@@ -1,0 +1,22 @@
+{
+    "resourceSchedulingPolicy": {
+        "create": [
+            "batch:CreateSchedulingPolicy",
+            "batch:DescribeJobDefinitions",
+            "batch:DescribeJobQueues",
+            "batch:DescribeSchedulingPolicies"
+        ],
+        "delete": [
+            "batch:DeleteSchedulingPolicy"
+        ],
+        "read": [
+            "batch:DescribeSchedulingPolicies"
+        ],
+        "update": [
+            "batch:DescribeJobDefinitions",
+            "batch:DescribeJobQueues",
+            "batch:DescribeSchedulingPolicies",
+            "batch:UpdateSchedulingPolicy"
+        ]
+    }
+}

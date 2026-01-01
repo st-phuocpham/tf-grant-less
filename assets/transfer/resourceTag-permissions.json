@@ -1,0 +1,21 @@
+{
+    "resourceTag": {
+        "create": [
+            "transfer:ListTagsForResource",
+            "transfer:TagResource",
+            "transfer:UntagResource"
+        ],
+        "delete": [
+            "transfer:TagResource",
+            "transfer:UntagResource"
+        ],
+        "read": [
+            "transfer:ListTagsForResource"
+        ],
+        "update": [
+            "transfer:ListTagsForResource",
+            "transfer:TagResource",
+            "transfer:UntagResource"
+        ]
+    }
+}

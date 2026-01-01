@@ -1,0 +1,19 @@
+{
+    "resourceProvisioningTemplate": {
+        "create": [
+            "iot:CreateProvisioningTemplate",
+            "iot:DescribeProvisioningTemplate"
+        ],
+        "delete": [
+            "iot:DeleteProvisioningTemplate"
+        ],
+        "read": [
+            "iot:DescribeProvisioningTemplate"
+        ],
+        "update": [
+            "iot:CreateProvisioningTemplateVersion",
+            "iot:DescribeProvisioningTemplate",
+            "iot:UpdateProvisioningTemplate"
+        ]
+    }
+}

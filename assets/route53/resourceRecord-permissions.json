@@ -1,0 +1,26 @@
+{
+    "resourceRecord": {
+        "create": [
+            "route53:ChangeResourceRecordSets",
+            "route53:GetChange",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ],
+        "delete": [
+            "route53:ChangeResourceRecordSets",
+            "route53:GetChange",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ],
+        "read": [
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ],
+        "update": [
+            "route53:ChangeResourceRecordSets",
+            "route53:GetChange",
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ]
+    }
+}

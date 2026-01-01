@@ -1,0 +1,12 @@
+{
+    "resourceGatewayResponse": {
+        "create": [],
+        "delete": [
+            "apigateway:DeleteGatewayResponse"
+        ],
+        "read": [
+            "apigateway:GetGatewayResponse"
+        ],
+        "update": []
+    }
+}

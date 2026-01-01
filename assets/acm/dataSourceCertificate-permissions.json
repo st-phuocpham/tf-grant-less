@@ -1,0 +1,13 @@
+{
+    "dataSourceCertificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "acm:DescribeCertificate",
+            "acm:GetCertificate",
+            "acm:ListCertificates",
+            "acm:ListTagsForCertificate"
+        ],
+        "update": []
+    }
+}

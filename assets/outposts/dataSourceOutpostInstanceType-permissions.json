@@ -1,0 +1,10 @@
+{
+    "dataSourceOutpostInstanceType": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "outposts:GetOutpostInstanceTypes"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceDocumentationVersion": {
+        "create": [
+            "apigateway:CreateDocumentationVersion",
+            "apigateway:GetDocumentationVersion"
+        ],
+        "delete": [
+            "apigateway:DeleteDocumentationVersion"
+        ],
+        "read": [
+            "apigateway:GetDocumentationVersion"
+        ],
+        "update": [
+            "apigateway:GetDocumentationVersion",
+            "apigateway:UpdateDocumentationVersion"
+        ]
+    }
+}

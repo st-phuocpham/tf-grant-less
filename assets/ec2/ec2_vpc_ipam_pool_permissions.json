@@ -1,8 +1,0 @@
-{
-    "vpc_ipam_pool": {
-        "create": ["CreateIpamPool"],
-        "read": ["DescribeIpamPools"],
-        "update": ["ModifyIpamPool"],
-        "delete": ["DeleteIpamPool"]
-    }
-}

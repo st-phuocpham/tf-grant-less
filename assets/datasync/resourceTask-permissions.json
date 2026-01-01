@@ -1,0 +1,18 @@
+{
+    "resourceTask": {
+        "create": [
+            "datasync:CreateTask",
+            "datasync:DescribeTask"
+        ],
+        "delete": [
+            "datasync:DeleteTask"
+        ],
+        "read": [
+            "datasync:DescribeTask"
+        ],
+        "update": [
+            "datasync:DescribeTask",
+            "datasync:UpdateTask"
+        ]
+    }
+}

@@ -3,9 +3,11 @@ const ContentViewer = ({ data }) => {
     return (
       <div className="content-viewer">
         <div className="placeholder">
-          <h2>AWS Permissions Viewer</h2>
-          <p>Select a service from the navigation panel to get started.</p>
-          <p>Then choose a resource to view its permission details.</p>
+          <h2>TF Grant Less</h2>
+          <p>This site will help you identify the permissions required for your Terraform resources</p>
+          <p>No more AdministratorAccess.</p>
+          <p>Least privilege principle applied.</p>
+          <p>Choose a resource to view its permission details.</p>
         </div>
       </div>
     )
@@ -41,7 +43,7 @@ const ContentViewer = ({ data }) => {
       <div className="content-body">
         {Object.entries(data).map(([resourceKey, resourceData]) => (
           <div key={resourceKey} className="resource-section">
-            <h3 className="resource-title">{resourceKey.replace(/_/g, ' ').toUpperCase()}</h3>
+            <h3 className="resource-title">{resourceKey.replace(/_/g, ' ')}</h3>
             {typeof resourceData === 'object' && resourceData !== null ? (
               <div className="permissions-grid">
                 {Object.entries(resourceData).map(([operation, permissions]) => (

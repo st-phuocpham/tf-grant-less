@@ -1,0 +1,10 @@
+{
+    "dataSourceDevice": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetDevices"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "resourceInboundConnectionAccepter": {
+        "create": [
+            "opensearch:AcceptInboundConnection",
+            "opensearch:DescribeInboundConnections"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

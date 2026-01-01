@@ -1,0 +1,15 @@
+{
+    "resourceVPCEndpointConnectionAccepter": {
+        "create": [
+            "ec2:AcceptVpcEndpointConnections",
+            "ec2:DescribeVpcEndpointConnections"
+        ],
+        "delete": [
+            "ec2:RejectVpcEndpointConnections"
+        ],
+        "read": [
+            "ec2:DescribeVpcEndpointConnections"
+        ],
+        "update": []
+    }
+}

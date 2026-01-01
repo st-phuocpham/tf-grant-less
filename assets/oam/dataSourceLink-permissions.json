@@ -1,0 +1,11 @@
+{
+    "dataSourceLink": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:GetLink",
+            "oam:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

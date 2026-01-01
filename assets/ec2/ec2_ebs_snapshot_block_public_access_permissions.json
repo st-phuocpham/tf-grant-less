@@ -1,8 +1,0 @@
-{
-    "ebs_snapshot_block_public_access": {
-        "create": ["EnableSnapshotBlockPublicAccess"],
-        "read": ["GetSnapshotBlockPublicAccessState"],
-        "update": ["EnableSnapshotBlockPublicAccess"],
-        "delete": ["DisableSnapshotBlockPublicAccess"]
-    }
-}

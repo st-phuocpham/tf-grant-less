@@ -1,0 +1,21 @@
+{
+    "resourceEventDataStore": {
+        "create": [
+            "cloudtrail:CreateEventDataStore",
+            "cloudtrail:GetEventDataStore"
+        ],
+        "delete": [
+            "cloudtrail:DeleteEventDataStore",
+            "cloudtrail:GetEventDataStore"
+        ],
+        "read": [
+            "cloudtrail:GetEventDataStore"
+        ],
+        "update": [
+            "cloudtrail:GetEventDataStore",
+            "cloudtrail:StartEventDataStoreIngestion",
+            "cloudtrail:StopEventDataStoreIngestion",
+            "cloudtrail:UpdateEventDataStore"
+        ]
+    }
+}

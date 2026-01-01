@@ -1,0 +1,12 @@
+{
+    "dataSourceCustomRoutingAccelerator": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "globalaccelerator:DescribeCustomRoutingAcceleratorAttributes",
+            "globalaccelerator:ListCustomRoutingAccelerators",
+            "globalaccelerator:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

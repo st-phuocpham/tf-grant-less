@@ -1,0 +1,10 @@
+{
+    "dataSourceSchedulingPolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "batch:DescribeSchedulingPolicies"
+        ],
+        "update": []
+    }
+}

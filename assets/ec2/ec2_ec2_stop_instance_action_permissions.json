@@ -1,8 +1,0 @@
-{
-  "ec2_stop_instance_action": {
-    "create": [],
-    "read": [],
-    "update": ["StopInstances"],
-    "delete": []
-  }
-}

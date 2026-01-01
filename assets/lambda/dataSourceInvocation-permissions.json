@@ -1,0 +1,10 @@
+{
+    "dataSourceInvocation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:Invoke"
+        ],
+        "update": []
+    }
+}

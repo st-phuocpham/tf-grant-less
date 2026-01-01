@@ -1,0 +1,10 @@
+{
+    "dataSourceCustomerGateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeCustomerGateways"
+        ],
+        "update": []
+    }
+}

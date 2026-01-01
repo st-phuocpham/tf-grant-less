@@ -1,0 +1,15 @@
+{
+    "resourceUserStackAssociation": {
+        "create": [
+            "appstream:BatchAssociateUserStack",
+            "appstream:DescribeUserStackAssociations"
+        ],
+        "delete": [
+            "appstream:BatchDisassociateUserStack"
+        ],
+        "read": [
+            "appstream:DescribeUserStackAssociations"
+        ],
+        "update": []
+    }
+}

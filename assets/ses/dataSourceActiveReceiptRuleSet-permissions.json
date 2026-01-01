@@ -1,0 +1,10 @@
+{
+    "dataSourceActiveReceiptRuleSet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ses:DescribeActiveReceiptRuleSet"
+        ],
+        "update": []
+    }
+}

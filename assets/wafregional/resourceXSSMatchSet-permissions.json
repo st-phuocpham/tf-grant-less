@@ -1,0 +1,20 @@
+{
+    "resourceXSSMatchSet": {
+        "create": [
+            "wafregional:CreateXssMatchSet",
+            "wafregional:GetXssMatchSet",
+            "wafregional:UpdateXssMatchSet"
+        ],
+        "delete": [
+            "wafregional:DeleteXssMatchSet",
+            "wafregional:UpdateXssMatchSet"
+        ],
+        "read": [
+            "wafregional:GetXssMatchSet"
+        ],
+        "update": [
+            "wafregional:GetXssMatchSet",
+            "wafregional:UpdateXssMatchSet"
+        ]
+    }
+}

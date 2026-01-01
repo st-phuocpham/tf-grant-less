@@ -1,0 +1,19 @@
+{
+    "resourceAccount": {
+        "create": [
+            "securityhub:DescribeHub",
+            "securityhub:EnableSecurityHub",
+            "securityhub:UpdateSecurityHubConfiguration"
+        ],
+        "delete": [
+            "securityhub:DisableSecurityHub"
+        ],
+        "read": [
+            "securityhub:DescribeHub"
+        ],
+        "update": [
+            "securityhub:DescribeHub",
+            "securityhub:UpdateSecurityHubConfiguration"
+        ]
+    }
+}

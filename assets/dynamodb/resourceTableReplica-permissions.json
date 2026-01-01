@@ -1,0 +1,27 @@
+{
+    "resourceTableReplica": {
+        "create": [
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeTable",
+            "dynamodb:ListTagsOfResource",
+            "dynamodb:TagResource",
+            "dynamodb:UntagResource",
+            "dynamodb:UpdateContinuousBackups",
+            "dynamodb:UpdateTable"
+        ],
+        "delete": [
+            "dynamodb:DescribeTable",
+            "dynamodb:UpdateTable"
+        ],
+        "read": [
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeTable"
+        ],
+        "update": [
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeTable",
+            "dynamodb:UpdateContinuousBackups",
+            "dynamodb:UpdateTable"
+        ]
+    }
+}

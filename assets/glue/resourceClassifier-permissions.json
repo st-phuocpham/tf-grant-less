@@ -1,0 +1,17 @@
+{
+    "resourceClassifier": {
+        "create": [
+            "glue:CreateClassifier",
+            "glue:GetClassifier"
+        ],
+        "delete": [
+            "glue:DeleteClassifier"
+        ],
+        "read": [
+            "glue:GetClassifier"
+        ],
+        "update": [
+            "glue:UpdateClassifier"
+        ]
+    }
+}

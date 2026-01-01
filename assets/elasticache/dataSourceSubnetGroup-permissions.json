@@ -1,0 +1,11 @@
+{
+    "dataSourceSubnetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeCacheSubnetGroups",
+            "elasticache:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

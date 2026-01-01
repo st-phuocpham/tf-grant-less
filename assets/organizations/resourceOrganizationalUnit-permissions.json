@@ -1,0 +1,21 @@
+{
+    "resourceOrganizationalUnit": {
+        "create": [
+            "organizations:CreateOrganizationalUnit",
+            "organizations:DescribeOrganizationalUnit",
+            "organizations:ListAccountsForParent",
+            "organizations:ListParents"
+        ],
+        "delete": [
+            "organizations:DeleteOrganizationalUnit"
+        ],
+        "read": [
+            "organizations:DescribeOrganizationalUnit",
+            "organizations:ListAccountsForParent",
+            "organizations:ListParents"
+        ],
+        "update": [
+            "organizations:UpdateOrganizationalUnit"
+        ]
+    }
+}

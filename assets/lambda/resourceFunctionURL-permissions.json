@@ -1,0 +1,19 @@
+{
+    "resourceFunctionURL": {
+        "create": [
+            "lambda:AddPermission",
+            "lambda:CreateFunctionUrlConfig",
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "delete": [
+            "lambda:DeleteFunctionUrlConfig"
+        ],
+        "read": [
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "update": [
+            "lambda:GetFunctionUrlConfig",
+            "lambda:UpdateFunctionUrlConfig"
+        ]
+    }
+}

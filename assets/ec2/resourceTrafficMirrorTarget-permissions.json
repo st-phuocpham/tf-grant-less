@@ -1,0 +1,17 @@
+{
+    "resourceTrafficMirrorTarget": {
+        "create": [
+            "ec2:CreateTrafficMirrorTarget",
+            "ec2:DescribeTrafficMirrorTargets"
+        ],
+        "delete": [
+            "ec2:DeleteTrafficMirrorTarget"
+        ],
+        "read": [
+            "ec2:DescribeTrafficMirrorTargets"
+        ],
+        "update": [
+            "ec2:DescribeTrafficMirrorTargets"
+        ]
+    }
+}

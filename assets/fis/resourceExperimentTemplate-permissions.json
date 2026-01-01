@@ -1,0 +1,18 @@
+{
+    "resourceExperimentTemplate": {
+        "create": [
+            "fis:CreateExperimentTemplate",
+            "fis:GetExperimentTemplate"
+        ],
+        "delete": [
+            "fis:DeleteExperimentTemplate"
+        ],
+        "read": [
+            "fis:GetExperimentTemplate"
+        ],
+        "update": [
+            "fis:GetExperimentTemplate",
+            "fis:UpdateExperimentTemplate"
+        ]
+    }
+}

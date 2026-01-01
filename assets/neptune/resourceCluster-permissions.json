@@ -1,0 +1,30 @@
+{
+    "resourceCluster": {
+        "create": [
+            "neptune:AddRoleToDBCluster",
+            "neptune:CreateDBCluster",
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters",
+            "neptune:ModifyDBCluster",
+            "neptune:RestoreDBClusterFromSnapshot"
+        ],
+        "delete": [
+            "neptune:DeleteDBCluster",
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters",
+            "neptune:RemoveFromGlobalCluster"
+        ],
+        "read": [
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters"
+        ],
+        "update": [
+            "neptune:AddRoleToDBCluster",
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters",
+            "neptune:ModifyDBCluster",
+            "neptune:RemoveFromGlobalCluster",
+            "neptune:RemoveRoleFromDBCluster"
+        ]
+    }
+}

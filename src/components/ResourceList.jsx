@@ -52,7 +52,7 @@ const ResourceList = ({ service, onResourceSelect, onContentLoad, selectedResour
 
   if (!service) return null
   if (loading) return <div className="loading">Loading resources...</div>
-  if (error) return <div className="error">Error: {error}</div>
+  if (error) return null
 
   return (
     <div className="resource-list">

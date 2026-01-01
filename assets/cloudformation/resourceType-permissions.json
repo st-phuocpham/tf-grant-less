@@ -1,0 +1,18 @@
+{
+    "resourceType": {
+        "create": [
+            "cloudformation:DescribeType",
+            "cloudformation:DescribeTypeRegistration",
+            "cloudformation:RegisterType",
+            "cloudformation:SetTypeDefaultVersion"
+        ],
+        "delete": [
+            "cloudformation:DeregisterType",
+            "cloudformation:ListTypeVersions"
+        ],
+        "read": [
+            "cloudformation:DescribeType"
+        ],
+        "update": []
+    }
+}

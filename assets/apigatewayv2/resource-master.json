@@ -1,0 +1,18 @@
+{
+    "dataSourceAPI": "/assets/apigatewayv2/dataSourceAPI-permissions.json",
+    "dataSourceAPIs": "/assets/apigatewayv2/dataSourceAPIs-permissions.json",
+    "dataSourceExport": "/assets/apigatewayv2/dataSourceExport-permissions.json",
+    "dataSourceVPCLink": "/assets/apigatewayv2/dataSourceVPCLink-permissions.json",
+    "resourceAPI": "/assets/apigatewayv2/resourceAPI-permissions.json",
+    "resourceAPIMapping": "/assets/apigatewayv2/resourceAPIMapping-permissions.json",
+    "resourceAuthorizer": "/assets/apigatewayv2/resourceAuthorizer-permissions.json",
+    "resourceDeployment": "/assets/apigatewayv2/resourceDeployment-permissions.json",
+    "resourceDomainName": "/assets/apigatewayv2/resourceDomainName-permissions.json",
+    "resourceIntegration": "/assets/apigatewayv2/resourceIntegration-permissions.json",
+    "resourceIntegrationResponse": "/assets/apigatewayv2/resourceIntegrationResponse-permissions.json",
+    "resourceModel": "/assets/apigatewayv2/resourceModel-permissions.json",
+    "resourceRoute": "/assets/apigatewayv2/resourceRoute-permissions.json",
+    "resourceRouteResponse": "/assets/apigatewayv2/resourceRouteResponse-permissions.json",
+    "resourceStage": "/assets/apigatewayv2/resourceStage-permissions.json",
+    "resourceVPCLink": "/assets/apigatewayv2/resourceVPCLink-permissions.json"
+}

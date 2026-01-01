@@ -1,0 +1,24 @@
+{
+    "resourceClusterParameterGroup": {
+        "create": [
+            "rds:CreateDBClusterParameterGroup",
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters",
+            "rds:ModifyDBClusterParameterGroup",
+            "rds:ResetDBClusterParameterGroup"
+        ],
+        "delete": [
+            "rds:DeleteDBClusterParameterGroup"
+        ],
+        "read": [
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters"
+        ],
+        "update": [
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters",
+            "rds:ModifyDBClusterParameterGroup",
+            "rds:ResetDBClusterParameterGroup"
+        ]
+    }
+}

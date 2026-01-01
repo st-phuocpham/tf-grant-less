@@ -1,0 +1,20 @@
+{
+    "resourceByteMatchSet": {
+        "create": [
+            "waf:CreateByteMatchSet",
+            "waf:GetByteMatchSet",
+            "waf:UpdateByteMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteByteMatchSet",
+            "waf:UpdateByteMatchSet"
+        ],
+        "read": [
+            "waf:GetByteMatchSet"
+        ],
+        "update": [
+            "waf:GetByteMatchSet",
+            "waf:UpdateByteMatchSet"
+        ]
+    }
+}

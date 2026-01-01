@@ -1,0 +1,18 @@
+{
+    "resourceMultiRegionAccessPointPolicy": {
+        "create": [
+            "s3control:DescribeMultiRegionAccessPointOperation",
+            "s3control:GetMultiRegionAccessPointPolicy",
+            "s3control:PutMultiRegionAccessPointPolicy"
+        ],
+        "delete": [],
+        "read": [
+            "s3control:GetMultiRegionAccessPointPolicy"
+        ],
+        "update": [
+            "s3control:DescribeMultiRegionAccessPointOperation",
+            "s3control:GetMultiRegionAccessPointPolicy",
+            "s3control:PutMultiRegionAccessPointPolicy"
+        ]
+    }
+}

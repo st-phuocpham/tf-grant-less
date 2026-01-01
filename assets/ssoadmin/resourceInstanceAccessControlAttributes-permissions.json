@@ -1,0 +1,18 @@
+{
+    "resourceInstanceAccessControlAttributes": {
+        "create": [
+            "ssoadmin:CreateInstanceAccessControlAttributeConfiguration",
+            "ssoadmin:DescribeInstanceAccessControlAttributeConfiguration"
+        ],
+        "delete": [
+            "ssoadmin:DeleteInstanceAccessControlAttributeConfiguration"
+        ],
+        "read": [
+            "ssoadmin:DescribeInstanceAccessControlAttributeConfiguration"
+        ],
+        "update": [
+            "ssoadmin:DescribeInstanceAccessControlAttributeConfiguration",
+            "ssoadmin:UpdateInstanceAccessControlAttributeConfiguration"
+        ]
+    }
+}

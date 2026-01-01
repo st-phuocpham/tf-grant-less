@@ -1,0 +1,12 @@
+{
+    "resourceAPNSVoIPChannel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsVoipChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsVoipChannel"
+        ],
+        "update": []
+    }
+}

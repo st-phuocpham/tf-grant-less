@@ -1,0 +1,8 @@
+{
+    "dataSourceNamedQuery": "/assets/athena/dataSourceNamedQuery-permissions.json",
+    "resourceDataCatalog": "/assets/athena/resourceDataCatalog-permissions.json",
+    "resourceDatabase": "/assets/athena/resourceDatabase-permissions.json",
+    "resourceNamedQuery": "/assets/athena/resourceNamedQuery-permissions.json",
+    "resourcePreparedStatement": "/assets/athena/resourcePreparedStatement-permissions.json",
+    "resourceWorkGroup": "/assets/athena/resourceWorkGroup-permissions.json"
+}

@@ -1,0 +1,15 @@
+{
+    "resourceSecurityConfiguration": {
+        "create": [
+            "glue:CreateSecurityConfiguration",
+            "glue:GetSecurityConfiguration"
+        ],
+        "delete": [
+            "glue:DeleteSecurityConfiguration"
+        ],
+        "read": [
+            "glue:GetSecurityConfiguration"
+        ],
+        "update": []
+    }
+}

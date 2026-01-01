@@ -1,0 +1,11 @@
+{
+    "dataSourceTargetGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elbv2:DescribeTags",
+            "elbv2:DescribeTargetGroupAttributes"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "resourceSigningJob": {
+        "create": [
+            "signer:DescribeSigningJob",
+            "signer:StartSigningJob"
+        ],
+        "delete": [],
+        "read": [
+            "signer:DescribeSigningJob"
+        ],
+        "update": []
+    }
+}

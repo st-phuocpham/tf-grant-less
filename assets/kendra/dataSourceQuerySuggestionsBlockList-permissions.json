@@ -1,0 +1,11 @@
+{
+    "dataSourceQuerySuggestionsBlockList": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeQuerySuggestionsBlockList",
+            "kendra:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

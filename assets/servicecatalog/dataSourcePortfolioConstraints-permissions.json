@@ -1,0 +1,10 @@
+{
+    "dataSourcePortfolioConstraints": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:ListConstraintsForPortfolio"
+        ],
+        "update": []
+    }
+}

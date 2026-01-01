@@ -1,0 +1,12 @@
+{
+    "resourceResourcePolicy": {
+        "create": [],
+        "delete": [
+            "networkfirewall:DeleteResourcePolicy"
+        ],
+        "read": [
+            "networkfirewall:DescribeResourcePolicy"
+        ],
+        "update": []
+    }
+}

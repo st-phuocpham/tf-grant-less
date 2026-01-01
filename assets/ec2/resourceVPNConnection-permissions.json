@@ -1,0 +1,56 @@
+{
+    "resourceVPNConnection": {
+        "create": [
+            "ec2:CreateVpnConnection",
+            "ec2:DescribeInstanceAttribute",
+            "ec2:DescribeInstanceCreditSpecifications",
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeInstances",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeSpotInstanceRequests",
+            "ec2:DescribeSubnets",
+            "ec2:DescribeTags",
+            "ec2:DescribeTransitGatewayAttachments",
+            "ec2:DescribeVolumes",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcs",
+            "ec2:DescribeVpnConnections",
+            "ec2:GetPasswordData"
+        ],
+        "delete": [
+            "ec2:DeleteVpnConnection",
+            "ec2:DescribeVpnConnections"
+        ],
+        "read": [
+            "ec2:DescribeTransitGatewayAttachments",
+            "ec2:DescribeVpnConnections"
+        ],
+        "update": [
+            "ec2:DescribeInstanceAttribute",
+            "ec2:DescribeInstanceCreditSpecifications",
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeInstances",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeSpotInstanceRequests",
+            "ec2:DescribeSubnets",
+            "ec2:DescribeTags",
+            "ec2:DescribeTransitGatewayAttachments",
+            "ec2:DescribeVolumes",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcs",
+            "ec2:DescribeVpnConnections",
+            "ec2:GetPasswordData",
+            "ec2:ModifyVpnConnection",
+            "ec2:ModifyVpnConnectionOptions",
+            "ec2:ModifyVpnTunnelOptions"
+        ]
+    }
+}

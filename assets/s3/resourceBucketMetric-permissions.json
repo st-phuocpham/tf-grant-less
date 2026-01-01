@@ -1,0 +1,13 @@
+{
+    "resourceBucketMetric": {
+        "create": [],
+        "delete": [
+            "s3:DeleteBucketMetricsConfiguration",
+            "s3:GetBucketMetricsConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketMetricsConfiguration"
+        ],
+        "update": []
+    }
+}

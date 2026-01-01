@@ -1,8 +1,0 @@
-{
-  "ec2_placement_group": {
-    "create": ["CreatePlacementGroup"],
-    "read": ["DescribePlacementGroups"],
-    "update": [],
-    "delete": ["DeletePlacementGroup"]
-  }
-}

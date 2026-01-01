@@ -1,8 +1,0 @@
-{
-    "policy": {
-        "create": ["PutScalingPolicy", "DescribePolicies"],
-        "read": ["DescribePolicies"],
-        "update": ["PutScalingPolicy", "DescribePolicies"],
-        "delete": ["DeletePolicy"]
-    }
-}

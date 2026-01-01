@@ -1,0 +1,18 @@
+{
+    "resourcePermission": {
+        "create": [
+            "events:DescribeEventBus",
+            "events:PutPermission"
+        ],
+        "delete": [
+            "events:RemovePermission"
+        ],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": [
+            "events:DescribeEventBus",
+            "events:PutPermission"
+        ]
+    }
+}

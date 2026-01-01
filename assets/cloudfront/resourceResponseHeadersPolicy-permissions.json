@@ -1,0 +1,18 @@
+{
+    "resourceResponseHeadersPolicy": {
+        "create": [
+            "cloudfront:CreateResponseHeadersPolicy",
+            "cloudfront:GetResponseHeadersPolicy"
+        ],
+        "delete": [
+            "cloudfront:DeleteResponseHeadersPolicy"
+        ],
+        "read": [
+            "cloudfront:GetResponseHeadersPolicy"
+        ],
+        "update": [
+            "cloudfront:GetResponseHeadersPolicy",
+            "cloudfront:UpdateResponseHeadersPolicy"
+        ]
+    }
+}

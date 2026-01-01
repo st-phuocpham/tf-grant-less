@@ -1,8 +1,0 @@
-{
-    "vpc_nat_gateway": {
-        "create": ["CreateNatGateway"],
-        "read": ["DescribeNatGateways"],
-        "update": [],
-        "delete": ["DeleteNatGateway"]
-    }
-}

@@ -1,0 +1,16 @@
+{
+    "resourceVPCIPv4CIDRBlockAssociation": {
+        "create": [
+            "ec2:AssociateVpcCidrBlock",
+            "ec2:DescribeVpcs"
+        ],
+        "delete": [
+            "ec2:DescribeVpcs",
+            "ec2:DisassociateVpcCidrBlock"
+        ],
+        "read": [
+            "ec2:DescribeVpcs"
+        ],
+        "update": []
+    }
+}

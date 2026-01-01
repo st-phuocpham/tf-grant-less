@@ -1,0 +1,15 @@
+{
+    "resourceThingGroupMembership": {
+        "create": [
+            "iot:AddThingToThingGroup",
+            "iot:ListThingGroupsForThing"
+        ],
+        "delete": [
+            "iot:RemoveThingFromThingGroup"
+        ],
+        "read": [
+            "iot:ListThingGroupsForThing"
+        ],
+        "update": []
+    }
+}

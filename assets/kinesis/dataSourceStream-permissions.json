@@ -1,0 +1,11 @@
+{
+    "dataSourceStream": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kinesis:DescribeStreamSummary",
+            "kinesis:ListShards"
+        ],
+        "update": []
+    }
+}

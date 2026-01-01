@@ -1,0 +1,16 @@
+{
+    "resourceSnapshotScheduleAssociation": {
+        "create": [
+            "redshift:DescribeSnapshotSchedules",
+            "redshift:ModifyClusterSnapshotSchedule"
+        ],
+        "delete": [
+            "redshift:DescribeSnapshotSchedules",
+            "redshift:ModifyClusterSnapshotSchedule"
+        ],
+        "read": [
+            "redshift:DescribeSnapshotSchedules"
+        ],
+        "update": []
+    }
+}

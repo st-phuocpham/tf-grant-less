@@ -1,0 +1,10 @@
+{
+    "dataSourceContact": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmcontacts:GetContact"
+        ],
+        "update": []
+    }
+}

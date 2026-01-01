@@ -1,0 +1,18 @@
+{
+    "resourceAnomalyMonitor": {
+        "create": [
+            "ce:CreateAnomalyMonitor",
+            "ce:GetAnomalyMonitors"
+        ],
+        "delete": [
+            "ce:DeleteAnomalyMonitor"
+        ],
+        "read": [
+            "ce:GetAnomalyMonitors"
+        ],
+        "update": [
+            "ce:GetAnomalyMonitors",
+            "ce:UpdateAnomalyMonitor"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "resourceAPICache": {
+        "create": [
+            "appsync:CreateApiCache",
+            "appsync:GetApiCache"
+        ],
+        "delete": [
+            "appsync:DeleteApiCache",
+            "appsync:GetApiCache"
+        ],
+        "read": [
+            "appsync:GetApiCache"
+        ],
+        "update": [
+            "appsync:GetApiCache",
+            "appsync:UpdateApiCache"
+        ]
+    }
+}

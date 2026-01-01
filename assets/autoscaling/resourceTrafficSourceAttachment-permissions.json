@@ -1,0 +1,16 @@
+{
+    "resourceTrafficSourceAttachment": {
+        "create": [
+            "autoscaling:AttachTrafficSources",
+            "autoscaling:DescribeTrafficSources"
+        ],
+        "delete": [
+            "autoscaling:DescribeTrafficSources",
+            "autoscaling:DetachTrafficSources"
+        ],
+        "read": [
+            "autoscaling:DescribeTrafficSources"
+        ],
+        "update": []
+    }
+}

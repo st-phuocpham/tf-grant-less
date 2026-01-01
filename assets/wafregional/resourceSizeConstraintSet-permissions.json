@@ -1,0 +1,20 @@
+{
+    "resourceSizeConstraintSet": {
+        "create": [
+            "wafregional:CreateSizeConstraintSet",
+            "wafregional:GetSizeConstraintSet",
+            "wafregional:UpdateSizeConstraintSet"
+        ],
+        "delete": [
+            "wafregional:DeleteSizeConstraintSet",
+            "wafregional:UpdateSizeConstraintSet"
+        ],
+        "read": [
+            "wafregional:GetSizeConstraintSet"
+        ],
+        "update": [
+            "wafregional:GetSizeConstraintSet",
+            "wafregional:UpdateSizeConstraintSet"
+        ]
+    }
+}

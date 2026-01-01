@@ -1,0 +1,10 @@
+{
+    "dataSourceResourcePolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

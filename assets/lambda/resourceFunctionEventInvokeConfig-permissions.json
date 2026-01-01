@@ -1,0 +1,18 @@
+{
+    "resourceFunctionEventInvokeConfig": {
+        "create": [
+            "lambda:GetFunctionEventInvokeConfig",
+            "lambda:PutFunctionEventInvokeConfig"
+        ],
+        "delete": [
+            "lambda:DeleteFunctionEventInvokeConfig"
+        ],
+        "read": [
+            "lambda:GetFunctionEventInvokeConfig"
+        ],
+        "update": [
+            "lambda:GetFunctionEventInvokeConfig",
+            "lambda:PutFunctionEventInvokeConfig"
+        ]
+    }
+}

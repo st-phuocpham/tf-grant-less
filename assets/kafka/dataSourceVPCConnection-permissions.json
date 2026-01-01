@@ -1,0 +1,10 @@
+{
+    "dataSourceVPCConnection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:DescribeVpcConnection"
+        ],
+        "update": []
+    }
+}

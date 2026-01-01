@@ -1,0 +1,20 @@
+{
+    "resourceGeoMatchSet": {
+        "create": [
+            "wafregional:CreateGeoMatchSet",
+            "wafregional:GetGeoMatchSet",
+            "wafregional:UpdateGeoMatchSet"
+        ],
+        "delete": [
+            "wafregional:DeleteGeoMatchSet",
+            "wafregional:UpdateGeoMatchSet"
+        ],
+        "read": [
+            "wafregional:GetGeoMatchSet"
+        ],
+        "update": [
+            "wafregional:GetGeoMatchSet",
+            "wafregional:UpdateGeoMatchSet"
+        ]
+    }
+}

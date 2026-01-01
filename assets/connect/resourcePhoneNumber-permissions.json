@@ -1,0 +1,20 @@
+{
+    "resourcePhoneNumber": {
+        "create": [
+            "connect:ClaimPhoneNumber",
+            "connect:DescribePhoneNumber",
+            "connect:SearchAvailablePhoneNumbers"
+        ],
+        "delete": [
+            "connect:DescribePhoneNumber",
+            "connect:ReleasePhoneNumber"
+        ],
+        "read": [
+            "connect:DescribePhoneNumber"
+        ],
+        "update": [
+            "connect:DescribePhoneNumber",
+            "connect:UpdatePhoneNumber"
+        ]
+    }
+}

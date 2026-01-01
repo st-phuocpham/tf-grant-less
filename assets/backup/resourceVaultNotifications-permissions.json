@@ -1,0 +1,15 @@
+{
+    "resourceVaultNotifications": {
+        "create": [
+            "backup:GetBackupVaultNotifications",
+            "backup:PutBackupVaultNotifications"
+        ],
+        "delete": [
+            "backup:DeleteBackupVaultNotifications"
+        ],
+        "read": [
+            "backup:GetBackupVaultNotifications"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceNodeGroups": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:ListNodegroups"
+        ],
+        "update": []
+    }
+}

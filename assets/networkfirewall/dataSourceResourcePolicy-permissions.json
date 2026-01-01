@@ -1,0 +1,10 @@
+{
+    "dataSourceResourcePolicy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkfirewall:DescribeResourcePolicy"
+        ],
+        "update": []
+    }
+}

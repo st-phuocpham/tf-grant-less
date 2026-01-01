@@ -1,0 +1,18 @@
+{
+    "resourceAlias": {
+        "create": [
+            "gamelift:CreateAlias",
+            "gamelift:DescribeAlias"
+        ],
+        "delete": [
+            "gamelift:DeleteAlias"
+        ],
+        "read": [
+            "gamelift:DescribeAlias"
+        ],
+        "update": [
+            "gamelift:DescribeAlias",
+            "gamelift:UpdateAlias"
+        ]
+    }
+}

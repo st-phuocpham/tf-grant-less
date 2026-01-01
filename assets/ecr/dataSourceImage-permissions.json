@@ -1,0 +1,11 @@
+{
+    "dataSourceImage": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:DescribeImages",
+            "ecr:DescribeRepositories"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "resourceConfigurationTemplate": {
+        "create": [
+            "elasticbeanstalk:CreateConfigurationTemplate",
+            "elasticbeanstalk:DescribeConfigurationSettings"
+        ],
+        "delete": [
+            "elasticbeanstalk:DeleteConfigurationTemplate"
+        ],
+        "read": [
+            "elasticbeanstalk:DescribeConfigurationSettings"
+        ],
+        "update": [
+            "elasticbeanstalk:DescribeConfigurationSettings",
+            "elasticbeanstalk:UpdateConfigurationTemplate"
+        ]
+    }
+}

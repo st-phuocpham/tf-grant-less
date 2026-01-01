@@ -1,8 +1,0 @@
-{
-    "vpnsite_gateway": {
-        "create": ["CreateVpnGateway"],
-        "read": ["DescribeVpnGateways"],
-        "update": [],
-        "delete": ["DeleteVpnGateway"]
-    }
-}

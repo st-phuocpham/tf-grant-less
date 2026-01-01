@@ -1,0 +1,15 @@
+{
+    "resourceUserPolicyAttachment": {
+        "create": [
+            "iam:AttachUserPolicy",
+            "iam:ListAttachedUserPolicies"
+        ],
+        "delete": [
+            "iam:DetachUserPolicy"
+        ],
+        "read": [
+            "iam:ListAttachedUserPolicies"
+        ],
+        "update": []
+    }
+}

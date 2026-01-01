@@ -1,0 +1,20 @@
+{
+    "resourceRouteTableAssociation": {
+        "create": [
+            "ec2:AssociateRouteTable",
+            "ec2:DescribeRouteTables"
+        ],
+        "delete": [
+            "ec2:DescribeRouteTables",
+            "ec2:DisassociateRouteTable"
+        ],
+        "read": [
+            "ec2:DescribeRouteTables"
+        ],
+        "update": [
+            "ec2:AssociateRouteTable",
+            "ec2:DescribeRouteTables",
+            "ec2:ReplaceRouteTableAssociation"
+        ]
+    }
+}

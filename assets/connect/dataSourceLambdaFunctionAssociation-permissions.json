@@ -1,0 +1,10 @@
+{
+    "dataSourceLambdaFunctionAssociation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListLambdaFunctions"
+        ],
+        "update": []
+    }
+}

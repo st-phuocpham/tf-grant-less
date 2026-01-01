@@ -1,0 +1,11 @@
+{
+    "dataSourceAlias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:DescribeStateMachineAlias",
+            "sfn:ListStateMachineAliases"
+        ],
+        "update": []
+    }
+}

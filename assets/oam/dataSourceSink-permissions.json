@@ -1,0 +1,11 @@
+{
+    "dataSourceSink": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:GetSink",
+            "oam:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "dataSourceService": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicequotas:ListServices"
+        ],
+        "update": []
+    }
+}

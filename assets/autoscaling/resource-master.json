@@ -1,0 +1,14 @@
+{
+    "dataSourceGroup": "/assets/autoscaling/dataSourceGroup-permissions.json",
+    "dataSourceGroups": "/assets/autoscaling/dataSourceGroups-permissions.json",
+    "dataSourceLaunchConfiguration": "/assets/autoscaling/dataSourceLaunchConfiguration-permissions.json",
+    "resourceAttachment": "/assets/autoscaling/resourceAttachment-permissions.json",
+    "resourceGroup": "/assets/autoscaling/resourceGroup-permissions.json",
+    "resourceGroupTag": "/assets/autoscaling/resourceGroupTag-permissions.json",
+    "resourceLaunchConfiguration": "/assets/autoscaling/resourceLaunchConfiguration-permissions.json",
+    "resourceLifecycleHook": "/assets/autoscaling/resourceLifecycleHook-permissions.json",
+    "resourceNotification": "/assets/autoscaling/resourceNotification-permissions.json",
+    "resourcePolicy": "/assets/autoscaling/resourcePolicy-permissions.json",
+    "resourceSchedule": "/assets/autoscaling/resourceSchedule-permissions.json",
+    "resourceTrafficSourceAttachment": "/assets/autoscaling/resourceTrafficSourceAttachment-permissions.json"
+}

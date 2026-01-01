@@ -1,0 +1,18 @@
+{
+    "resourceMap": {
+        "create": [
+            "location:CreateMap",
+            "location:DescribeMap"
+        ],
+        "delete": [
+            "location:DeleteMap"
+        ],
+        "read": [
+            "location:DescribeMap"
+        ],
+        "update": [
+            "location:DescribeMap",
+            "location:UpdateMap"
+        ]
+    }
+}

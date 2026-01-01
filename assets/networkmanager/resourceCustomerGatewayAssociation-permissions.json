@@ -1,0 +1,16 @@
+{
+    "resourceCustomerGatewayAssociation": {
+        "create": [
+            "networkmanager:AssociateCustomerGateway",
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "delete": [
+            "networkmanager:DisassociateCustomerGateway",
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "read": [
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "update": []
+    }
+}

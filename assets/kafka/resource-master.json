@@ -1,0 +1,15 @@
+{
+    "dataSourceBootstrapBrokers": "/assets/kafka/dataSourceBootstrapBrokers-permissions.json",
+    "dataSourceBrokerNodes": "/assets/kafka/dataSourceBrokerNodes-permissions.json",
+    "dataSourceCluster": "/assets/kafka/dataSourceCluster-permissions.json",
+    "dataSourceConfiguration": "/assets/kafka/dataSourceConfiguration-permissions.json",
+    "dataSourceKafkaVersion": "/assets/kafka/dataSourceKafkaVersion-permissions.json",
+    "dataSourceVPCConnection": "/assets/kafka/dataSourceVPCConnection-permissions.json",
+    "resourceCluster": "/assets/kafka/resourceCluster-permissions.json",
+    "resourceClusterPolicy": "/assets/kafka/resourceClusterPolicy-permissions.json",
+    "resourceConfiguration": "/assets/kafka/resourceConfiguration-permissions.json",
+    "resourceReplicator": "/assets/kafka/resourceReplicator-permissions.json",
+    "resourceSCRAMSecretAssociation": "/assets/kafka/resourceSCRAMSecretAssociation-permissions.json",
+    "resourceServerlessCluster": "/assets/kafka/resourceServerlessCluster-permissions.json",
+    "resourceVPCConnection": "/assets/kafka/resourceVPCConnection-permissions.json"
+}

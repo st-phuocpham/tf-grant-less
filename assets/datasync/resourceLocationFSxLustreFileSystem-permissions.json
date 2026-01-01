@@ -1,0 +1,17 @@
+{
+    "resourceLocationFSxLustreFileSystem": {
+        "create": [
+            "datasync:CreateLocationFsxLustre",
+            "datasync:DescribeLocationFsxLustre"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxLustre"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxLustre"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "resourceProject": {
+        "create": [
+            "evidently:CreateProject",
+            "evidently:GetProject"
+        ],
+        "delete": [
+            "evidently:DeleteProject",
+            "evidently:GetProject"
+        ],
+        "read": [
+            "evidently:GetProject"
+        ],
+        "update": [
+            "evidently:GetProject",
+            "evidently:UpdateProject",
+            "evidently:UpdateProjectDataDelivery"
+        ]
+    }
+}

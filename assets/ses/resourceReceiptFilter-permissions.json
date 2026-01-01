@@ -1,0 +1,15 @@
+{
+    "resourceReceiptFilter": {
+        "create": [
+            "ses:CreateReceiptFilter",
+            "ses:ListReceiptFilters"
+        ],
+        "delete": [
+            "ses:DeleteReceiptFilter"
+        ],
+        "read": [
+            "ses:ListReceiptFilters"
+        ],
+        "update": []
+    }
+}

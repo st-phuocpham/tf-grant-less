@@ -1,0 +1,10 @@
+{
+    "dataSourceConstraint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribeConstraint"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceConfiguration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:DescribeConfigurationRevision",
+            "kafka:ListConfigurations"
+        ],
+        "update": []
+    }
+}

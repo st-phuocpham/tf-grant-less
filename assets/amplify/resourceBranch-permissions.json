@@ -1,0 +1,18 @@
+{
+    "resourceBranch": {
+        "create": [
+            "amplify:CreateBranch",
+            "amplify:GetBranch"
+        ],
+        "delete": [
+            "amplify:DeleteBranch"
+        ],
+        "read": [
+            "amplify:GetBranch"
+        ],
+        "update": [
+            "amplify:GetBranch",
+            "amplify:UpdateBranch"
+        ]
+    }
+}

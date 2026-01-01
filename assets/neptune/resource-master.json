@@ -1,0 +1,13 @@
+{
+    "dataSourceEngineVersion": "/assets/neptune/dataSourceEngineVersion-permissions.json",
+    "dataSourceOrderableDBInstance": "/assets/neptune/dataSourceOrderableDBInstance-permissions.json",
+    "resourceCluster": "/assets/neptune/resourceCluster-permissions.json",
+    "resourceClusterEndpoint": "/assets/neptune/resourceClusterEndpoint-permissions.json",
+    "resourceClusterInstance": "/assets/neptune/resourceClusterInstance-permissions.json",
+    "resourceClusterParameterGroup": "/assets/neptune/resourceClusterParameterGroup-permissions.json",
+    "resourceClusterSnapshot": "/assets/neptune/resourceClusterSnapshot-permissions.json",
+    "resourceEventSubscription": "/assets/neptune/resourceEventSubscription-permissions.json",
+    "resourceGlobalCluster": "/assets/neptune/resourceGlobalCluster-permissions.json",
+    "resourceParameterGroup": "/assets/neptune/resourceParameterGroup-permissions.json",
+    "resourceSubnetGroup": "/assets/neptune/resourceSubnetGroup-permissions.json"
+}

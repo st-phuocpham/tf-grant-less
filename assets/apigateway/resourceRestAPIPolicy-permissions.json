@@ -1,0 +1,12 @@
+{
+    "resourceRestAPIPolicy": {
+        "create": [],
+        "delete": [
+            "apigateway:UpdateRestApi"
+        ],
+        "read": [
+            "apigateway:GetRestApi"
+        ],
+        "update": []
+    }
+}

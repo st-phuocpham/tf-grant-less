@@ -1,0 +1,11 @@
+{
+    "dataSourceCluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeCacheClusters",
+            "elasticache:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

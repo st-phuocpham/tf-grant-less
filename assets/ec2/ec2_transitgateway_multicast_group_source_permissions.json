@@ -1,8 +1,0 @@
-{
-  "transitgateway_multicast_group_source": {
-    "create": ["RegisterTransitGatewayMulticastGroupSources"],
-    "read": ["SearchTransitGatewayMulticastGroups"],
-    "update": [],
-    "delete": ["DeregisterTransitGatewayMulticastGroupSources"]
-  }
-}

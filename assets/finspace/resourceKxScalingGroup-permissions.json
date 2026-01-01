@@ -1,0 +1,18 @@
+{
+    "resourceKxScalingGroup": {
+        "create": [
+            "finspace:CreateKxScalingGroup",
+            "finspace:GetKxScalingGroup"
+        ],
+        "delete": [
+            "finspace:DeleteKxScalingGroup",
+            "finspace:GetKxScalingGroup"
+        ],
+        "read": [
+            "finspace:GetKxScalingGroup"
+        ],
+        "update": [
+            "finspace:GetKxScalingGroup"
+        ]
+    }
+}

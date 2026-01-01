@@ -1,0 +1,15 @@
+{
+    "resourceClusterCapacityProviders": {
+        "create": [],
+        "delete": [
+            "ecs:DescribeClusters",
+            "ecs:Options",
+            "ecs:PutClusterCapacityProviders"
+        ],
+        "read": [
+            "ecs:DescribeClusters",
+            "ecs:Options"
+        ],
+        "update": []
+    }
+}

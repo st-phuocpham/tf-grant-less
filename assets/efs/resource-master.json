@@ -1,0 +1,12 @@
+{
+    "dataSourceAccessPoint": "/assets/efs/dataSourceAccessPoint-permissions.json",
+    "dataSourceAccessPoints": "/assets/efs/dataSourceAccessPoints-permissions.json",
+    "dataSourceFileSystem": "/assets/efs/dataSourceFileSystem-permissions.json",
+    "dataSourceMountTarget": "/assets/efs/dataSourceMountTarget-permissions.json",
+    "resourceAccessPoint": "/assets/efs/resourceAccessPoint-permissions.json",
+    "resourceBackupPolicy": "/assets/efs/resourceBackupPolicy-permissions.json",
+    "resourceFileSystem": "/assets/efs/resourceFileSystem-permissions.json",
+    "resourceFileSystemPolicy": "/assets/efs/resourceFileSystemPolicy-permissions.json",
+    "resourceMountTarget": "/assets/efs/resourceMountTarget-permissions.json",
+    "resourceReplicationConfiguration": "/assets/efs/resourceReplicationConfiguration-permissions.json"
+}

@@ -1,0 +1,9 @@
+{
+    "resourceVoiceConnector": "/assets/chime/resourceVoiceConnector-permissions.json",
+    "resourceVoiceConnectorGroup": "/assets/chime/resourceVoiceConnectorGroup-permissions.json",
+    "resourceVoiceConnectorLogging": "/assets/chime/resourceVoiceConnectorLogging-permissions.json",
+    "resourceVoiceConnectorOrigination": "/assets/chime/resourceVoiceConnectorOrigination-permissions.json",
+    "resourceVoiceConnectorStreaming": "/assets/chime/resourceVoiceConnectorStreaming-permissions.json",
+    "resourceVoiceConnectorTermination": "/assets/chime/resourceVoiceConnectorTermination-permissions.json",
+    "resourceVoiceConnectorTerminationCredentials": "/assets/chime/resourceVoiceConnectorTerminationCredentials-permissions.json"
+}

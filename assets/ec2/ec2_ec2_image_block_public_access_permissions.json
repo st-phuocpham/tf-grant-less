@@ -1,8 +1,0 @@
-{
-    "ec2_image_block_public_access": {
-        "create": ["EnableImageBlockPublicAccess"],
-        "read": ["GetImageBlockPublicAccessState"],
-        "update": ["EnableImageBlockPublicAccess", "DisableImageBlockPublicAccess"],
-        "delete": ["DisableImageBlockPublicAccess"]
-    }
-}

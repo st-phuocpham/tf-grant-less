@@ -1,0 +1,5 @@
+{
+    "dataSourceBudget": "/assets/budgets/dataSourceBudget-permissions.json",
+    "resourceBudget": "/assets/budgets/resourceBudget-permissions.json",
+    "resourceBudgetAction": "/assets/budgets/resourceBudgetAction-permissions.json"
+}

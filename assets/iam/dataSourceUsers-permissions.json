@@ -1,0 +1,10 @@
+{
+    "dataSourceUsers": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListUsers"
+        ],
+        "update": []
+    }
+}

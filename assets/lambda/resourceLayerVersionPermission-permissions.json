@@ -1,0 +1,15 @@
+{
+    "resourceLayerVersionPermission": {
+        "create": [
+            "lambda:AddLayerVersionPermission",
+            "lambda:GetLayerVersionPolicy"
+        ],
+        "delete": [
+            "lambda:RemoveLayerVersionPermission"
+        ],
+        "read": [
+            "lambda:GetLayerVersionPolicy"
+        ],
+        "update": []
+    }
+}

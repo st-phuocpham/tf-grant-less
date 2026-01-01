@@ -1,0 +1,11 @@
+{
+    "dataSourceUser": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "identitystore:DescribeUser",
+            "identitystore:GetUserId"
+        ],
+        "update": []
+    }
+}

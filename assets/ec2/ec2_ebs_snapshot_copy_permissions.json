@@ -1,8 +1,0 @@
-{
-    "ebs_snapshot_copy": {
-        "create": ["CopySnapshot", "ModifySnapshotTier"],
-        "read": ["DescribeSnapshots"],
-        "update": [],
-        "delete": ["DeleteSnapshot"]
-    }
-}

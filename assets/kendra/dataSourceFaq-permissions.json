@@ -1,0 +1,11 @@
+{
+    "dataSourceFaq": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeFaq",
+            "kendra:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

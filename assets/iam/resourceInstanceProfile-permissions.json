@@ -1,0 +1,28 @@
+{
+    "resourceInstanceProfile": {
+        "create": [
+            "iam:AddRoleToInstanceProfile",
+            "iam:CreateInstanceProfile",
+            "iam:GetInstanceProfile",
+            "iam:GetRole",
+            "iam:RemoveRoleFromInstanceProfile",
+            "iam:TagInstanceProfile",
+            "iam:UntagInstanceProfile"
+        ],
+        "delete": [
+            "iam:DeleteInstanceProfile",
+            "iam:RemoveRoleFromInstanceProfile"
+        ],
+        "read": [
+            "iam:GetInstanceProfile",
+            "iam:GetRole",
+            "iam:RemoveRoleFromInstanceProfile"
+        ],
+        "update": [
+            "iam:AddRoleToInstanceProfile",
+            "iam:GetInstanceProfile",
+            "iam:GetRole",
+            "iam:RemoveRoleFromInstanceProfile"
+        ]
+    }
+}

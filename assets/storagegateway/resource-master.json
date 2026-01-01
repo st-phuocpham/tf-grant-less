@@ -1,0 +1,13 @@
+{
+    "dataSourceLocalDisk": "/assets/storagegateway/dataSourceLocalDisk-permissions.json",
+    "resourceCache": "/assets/storagegateway/resourceCache-permissions.json",
+    "resourceCachediSCSIVolume": "/assets/storagegateway/resourceCachediSCSIVolume-permissions.json",
+    "resourceFileSystemAssociation": "/assets/storagegateway/resourceFileSystemAssociation-permissions.json",
+    "resourceGateway": "/assets/storagegateway/resourceGateway-permissions.json",
+    "resourceNFSFileShare": "/assets/storagegateway/resourceNFSFileShare-permissions.json",
+    "resourceSMBFileShare": "/assets/storagegateway/resourceSMBFileShare-permissions.json",
+    "resourceStorediSCSIVolume": "/assets/storagegateway/resourceStorediSCSIVolume-permissions.json",
+    "resourceTapePool": "/assets/storagegateway/resourceTapePool-permissions.json",
+    "resourceUploadBuffer": "/assets/storagegateway/resourceUploadBuffer-permissions.json",
+    "resourceWorkingStorage": "/assets/storagegateway/resourceWorkingStorage-permissions.json"
+}

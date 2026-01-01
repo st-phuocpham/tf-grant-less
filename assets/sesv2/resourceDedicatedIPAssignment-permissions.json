@@ -1,0 +1,15 @@
+{
+    "resourceDedicatedIPAssignment": {
+        "create": [
+            "sesv2:GetDedicatedIp",
+            "sesv2:PutDedicatedIpInPool"
+        ],
+        "delete": [
+            "sesv2:PutDedicatedIpInPool"
+        ],
+        "read": [
+            "sesv2:GetDedicatedIp"
+        ],
+        "update": []
+    }
+}

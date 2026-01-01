@@ -1,0 +1,6 @@
+{
+    "resourceCompositeAlarm": "/assets/cloudwatch/resourceCompositeAlarm-permissions.json",
+    "resourceDashboard": "/assets/cloudwatch/resourceDashboard-permissions.json",
+    "resourceMetricAlarm": "/assets/cloudwatch/resourceMetricAlarm-permissions.json",
+    "resourceMetricStream": "/assets/cloudwatch/resourceMetricStream-permissions.json"
+}

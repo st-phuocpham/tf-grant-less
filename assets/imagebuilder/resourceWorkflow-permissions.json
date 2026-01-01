@@ -1,0 +1,17 @@
+{
+    "resourceWorkflow": {
+        "create": [
+            "imagebuilder:CreateWorkflow",
+            "imagebuilder:GetWorkflow"
+        ],
+        "delete": [
+            "imagebuilder:DeleteWorkflow"
+        ],
+        "read": [
+            "imagebuilder:GetWorkflow"
+        ],
+        "update": [
+            "imagebuilder:GetWorkflow"
+        ]
+    }
+}

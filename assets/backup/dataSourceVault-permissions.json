@@ -1,0 +1,10 @@
+{
+    "dataSourceVault": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeBackupVault"
+        ],
+        "update": []
+    }
+}

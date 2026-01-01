@@ -1,0 +1,8 @@
+{
+    "dataSourceComputeEnvironment": "/assets/batch/dataSourceComputeEnvironment-permissions.json",
+    "dataSourceJobQueue": "/assets/batch/dataSourceJobQueue-permissions.json",
+    "dataSourceSchedulingPolicy": "/assets/batch/dataSourceSchedulingPolicy-permissions.json",
+    "resourceComputeEnvironment": "/assets/batch/resourceComputeEnvironment-permissions.json",
+    "resourceJobDefinition": "/assets/batch/resourceJobDefinition-permissions.json",
+    "resourceSchedulingPolicy": "/assets/batch/resourceSchedulingPolicy-permissions.json"
+}

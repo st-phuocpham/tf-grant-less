@@ -1,0 +1,14 @@
+{
+    "resourceTarget": {
+        "create": [
+            "appautoscaling:RegisterScalableTarget"
+        ],
+        "delete": [
+            "appautoscaling:DeregisterScalableTarget"
+        ],
+        "read": [],
+        "update": [
+            "appautoscaling:RegisterScalableTarget"
+        ]
+    }
+}

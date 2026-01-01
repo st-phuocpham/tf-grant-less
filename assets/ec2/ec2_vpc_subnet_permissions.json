@@ -1,8 +1,0 @@
-{
-    "vpc_subnet": {
-        "create": ["CreateSubnet"],
-        "read": ["DescribeSubnets"],
-        "update": ["ModifySubnetAttribute"],
-        "delete": ["DeleteSubnet"]
-    }
-}

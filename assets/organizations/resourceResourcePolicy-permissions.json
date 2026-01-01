@@ -1,0 +1,18 @@
+{
+    "resourceResourcePolicy": {
+        "create": [
+            "organizations:DescribeResourcePolicy",
+            "organizations:PutResourcePolicy"
+        ],
+        "delete": [
+            "organizations:DeleteResourcePolicy"
+        ],
+        "read": [
+            "organizations:DescribeResourcePolicy"
+        ],
+        "update": [
+            "organizations:DescribeResourcePolicy",
+            "organizations:PutResourcePolicy"
+        ]
+    }
+}

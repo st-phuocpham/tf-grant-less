@@ -1,8 +1,0 @@
-{
-    "groups_data_source": {
-        "create": [],
-        "read": ["DescribeAutoScalingGroups"], 
-        "update": [],
-        "delete": []
-    }
-}

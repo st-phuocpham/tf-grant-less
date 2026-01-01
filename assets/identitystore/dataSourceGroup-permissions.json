@@ -1,0 +1,11 @@
+{
+    "dataSourceGroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "identitystore:DescribeGroup",
+            "identitystore:GetGroupId"
+        ],
+        "update": []
+    }
+}

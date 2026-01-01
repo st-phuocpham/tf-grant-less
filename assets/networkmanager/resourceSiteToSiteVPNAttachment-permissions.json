@@ -1,0 +1,21 @@
+{
+    "resourceSiteToSiteVPNAttachment": {
+        "create": [
+            "networkmanager:CreateSiteToSiteVpnAttachment",
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetSiteToSiteVpnAttachment"
+        ],
+        "read": [
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ]
+    }
+}

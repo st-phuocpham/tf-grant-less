@@ -1,0 +1,7 @@
+{
+    "dataSourceDomain": "/assets/elasticsearch/dataSourceDomain-permissions.json",
+    "resourceDomain": "/assets/elasticsearch/resourceDomain-permissions.json",
+    "resourceDomainPolicy": "/assets/elasticsearch/resourceDomainPolicy-permissions.json",
+    "resourceDomainSAMLOptions": "/assets/elasticsearch/resourceDomainSAMLOptions-permissions.json",
+    "resourceVPCEndpoint": "/assets/elasticsearch/resourceVPCEndpoint-permissions.json"
+}

@@ -1,0 +1,11 @@
+{
+    "dataSourceInstances": "/assets/ssoadmin/dataSourceInstances-permissions.json",
+    "dataSourcePermissionSet": "/assets/ssoadmin/dataSourcePermissionSet-permissions.json",
+    "resourceAccountAssignment": "/assets/ssoadmin/resourceAccountAssignment-permissions.json",
+    "resourceCustomerManagedPolicyAttachment": "/assets/ssoadmin/resourceCustomerManagedPolicyAttachment-permissions.json",
+    "resourceInstanceAccessControlAttributes": "/assets/ssoadmin/resourceInstanceAccessControlAttributes-permissions.json",
+    "resourceManagedPolicyAttachment": "/assets/ssoadmin/resourceManagedPolicyAttachment-permissions.json",
+    "resourcePermissionSet": "/assets/ssoadmin/resourcePermissionSet-permissions.json",
+    "resourcePermissionSetInlinePolicy": "/assets/ssoadmin/resourcePermissionSetInlinePolicy-permissions.json",
+    "resourcePermissionsBoundaryAttachment": "/assets/ssoadmin/resourcePermissionsBoundaryAttachment-permissions.json"
+}
