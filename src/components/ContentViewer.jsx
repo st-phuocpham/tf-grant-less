@@ -38,7 +38,7 @@ const ContentViewer = ({ data }) => {
   return (
     <div className="content-viewer">
       <div className="content-header">
-        <h2>Resource Permissions</h2>
+        <h2>Required Permissions</h2>
       </div>
       <div className="content-body">
         {Object.entries(data).map(([resourceKey, resourceData]) => (
