@@ -8,7 +8,7 @@ function App() {
   const [selectedService, setSelectedService] = useState(null)
   const [selectedResource, setSelectedResource] = useState(null)
   const [contentData, setContentData] = useState(null)
-  const [isDarkMode, setIsDarkMode] = useState(true)
+  const [isDarkMode, setIsDarkMode] = useState(false)
 
   useEffect(() => {
     // Apply dark mode class to body
