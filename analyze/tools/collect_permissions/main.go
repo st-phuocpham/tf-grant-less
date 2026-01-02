@@ -77,10 +77,20 @@ func main() {
 	})
 
 	for _, raw := range prefixes {
-		p := strings.TrimSpace(raw)
-		if p == "" {
+		originalPrefix := strings.TrimSpace(raw)
+		if originalPrefix == "" {
 			continue
 		}
+
+		// Remove "resource" prefix if it exists for output formatting
+		processedPrefix := originalPrefix
+		if strings.HasPrefix(processedPrefix, "resource") {
+			processedPrefix = strings.TrimPrefix(processedPrefix, "resource")
+		}
+
+		// Convert camelCase to snake_case and prepend aws_<service>_
+		snakePrefix := camelToSnakeCase(processedPrefix)
+		formattedPrefix := fmt.Sprintf("aws_%s_%s", *service, snakePrefix)
 
 		res := map[string][]string{
 			"read":   {},
@@ -89,7 +99,7 @@ func main() {
 			"delete": {},
 		}
 
-		if acts, ok := index[p]; ok {
+		if acts, ok := index[originalPrefix]; ok {
 			for a, paths := range acts {
 				set := map[string]struct{}{}
 				for _, fp := range paths {
@@ -121,7 +131,7 @@ func main() {
 			}
 		}
 
-		outPath := filepath.Join(*outDir, fmt.Sprintf("%s-permissions.json", p))
+		outPath := filepath.Join(*outDir, fmt.Sprintf("%s-permissions.json", formattedPrefix))
 		f, err := os.Create(outPath)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "failed to create %s: %s\n", outPath, err)
@@ -129,7 +139,7 @@ func main() {
 		}
 		enc := json.NewEncoder(f)
 		enc.SetIndent("", "    ")
-		if err := enc.Encode(map[string]map[string][]string{p: res}); err != nil {
+		if err := enc.Encode(map[string]map[string][]string{formattedPrefix: res}); err != nil {
 			fmt.Fprintf(os.Stderr, "failed to write %s: %s\n", outPath, err)
 			f.Close()
 			continue
@@ -139,10 +149,23 @@ func main() {
 
 		// update resource-master.json in output directory
 		masterPath := filepath.Join(*outDir, "resource-master.json")
-		if err := upsertResourceMaster(masterPath, p, *service); err != nil {
+		if err := upsertResourceMaster(masterPath, formattedPrefix, *service); err != nil {
 			fmt.Fprintf(os.Stderr, "warning: failed to update %s: %s\n", masterPath, err)
 		}
 	}
+}
+
+func camelToSnakeCase(s string) string {
+	var result strings.Builder
+
+	for i, r := range s {
+		if i > 0 && r >= 'A' && r <= 'Z' {
+			result.WriteByte('_')
+		}
+		result.WriteRune(r)
+	}
+
+	return strings.ToLower(result.String())
 }
 
 func readLines(path string) ([]string, error) {
