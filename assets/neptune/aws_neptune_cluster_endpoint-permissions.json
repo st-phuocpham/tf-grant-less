@@ -1,0 +1,19 @@
+{
+    "aws_neptune_cluster_endpoint": {
+        "create": [
+            "neptune:CreateDBClusterEndpoint",
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "delete": [
+            "neptune:DeleteDBClusterEndpoint",
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "read": [
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "update": [
+            "neptune:DescribeDBClusterEndpoints",
+            "neptune:ModifyDBClusterEndpoint"
+        ]
+    }
+}

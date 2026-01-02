@@ -1,0 +1,18 @@
+{
+    "aws_glue_data_quality_ruleset": {
+        "create": [
+            "glue:CreateDataQualityRuleset",
+            "glue:GetDataQualityRuleset"
+        ],
+        "delete": [
+            "glue:DeleteDataQualityRuleset"
+        ],
+        "read": [
+            "glue:GetDataQualityRuleset"
+        ],
+        "update": [
+            "glue:GetDataQualityRuleset",
+            "glue:UpdateDataQualityRuleset"
+        ]
+    }
+}

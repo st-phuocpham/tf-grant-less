@@ -1,0 +1,21 @@
+{
+    "aws_cloudtrail_event_data_store": {
+        "create": [
+            "cloudtrail:CreateEventDataStore",
+            "cloudtrail:GetEventDataStore"
+        ],
+        "delete": [
+            "cloudtrail:DeleteEventDataStore",
+            "cloudtrail:GetEventDataStore"
+        ],
+        "read": [
+            "cloudtrail:GetEventDataStore"
+        ],
+        "update": [
+            "cloudtrail:GetEventDataStore",
+            "cloudtrail:StartEventDataStoreIngestion",
+            "cloudtrail:StopEventDataStoreIngestion",
+            "cloudtrail:UpdateEventDataStore"
+        ]
+    }
+}

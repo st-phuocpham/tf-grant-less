@@ -1,0 +1,10 @@
+{
+    "aws_odb_data_source_network.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:GetOdbNetwork"
+        ],
+        "update": []
+    }
+}

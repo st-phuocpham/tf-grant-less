@@ -1,0 +1,17 @@
+{
+    "aws_sagemaker_studio_lifecycle_config": {
+        "create": [
+            "sagemaker:CreateStudioLifecycleConfig",
+            "sagemaker:DescribeStudioLifecycleConfig"
+        ],
+        "delete": [
+            "sagemaker:DeleteStudioLifecycleConfig"
+        ],
+        "read": [
+            "sagemaker:DescribeStudioLifecycleConfig"
+        ],
+        "update": [
+            "sagemaker:DescribeStudioLifecycleConfig"
+        ]
+    }
+}

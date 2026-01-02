@@ -1,0 +1,17 @@
+{
+    "aws_evidently_segment": {
+        "create": [
+            "evidently:CreateSegment",
+            "evidently:GetSegment"
+        ],
+        "delete": [
+            "evidently:DeleteSegment"
+        ],
+        "read": [
+            "evidently:GetSegment"
+        ],
+        "update": [
+            "evidently:GetSegment"
+        ]
+    }
+}

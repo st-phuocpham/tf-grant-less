@@ -1,0 +1,10 @@
+{
+    "aws_vpclattice_data_source_resource_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

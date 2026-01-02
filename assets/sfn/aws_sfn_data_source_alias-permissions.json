@@ -1,0 +1,11 @@
+{
+    "aws_sfn_data_source_alias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:DescribeStateMachineAlias",
+            "sfn:ListStateMachineAliases"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_cloudfront_field_level_encryption_profile": {
+        "create": [
+            "cloudfront:CreateFieldLevelEncryptionProfile",
+            "cloudfront:GetFieldLevelEncryptionProfile"
+        ],
+        "delete": [
+            "cloudfront:DeleteFieldLevelEncryptionProfile"
+        ],
+        "read": [
+            "cloudfront:GetFieldLevelEncryptionProfile"
+        ],
+        "update": [
+            "cloudfront:GetFieldLevelEncryptionProfile",
+            "cloudfront:UpdateFieldLevelEncryptionProfile"
+        ]
+    }
+}

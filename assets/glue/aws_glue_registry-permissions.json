@@ -1,0 +1,19 @@
+{
+    "aws_glue_registry": {
+        "create": [
+            "glue:CreateRegistry",
+            "glue:GetRegistry"
+        ],
+        "delete": [
+            "glue:DeleteRegistry",
+            "glue:GetRegistry"
+        ],
+        "read": [
+            "glue:GetRegistry"
+        ],
+        "update": [
+            "glue:GetRegistry",
+            "glue:UpdateRegistry"
+        ]
+    }
+}

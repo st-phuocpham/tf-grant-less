@@ -1,4 +1,4 @@
 {
-    "resourceDataSet": "/assets/dataexchange/resourceDataSet-permissions.json",
-    "resourceRevision": "/assets/dataexchange/resourceRevision-permissions.json"
+    "aws_dataexchange_data_set": "/assets/dataexchange/aws_dataexchange_data_set-permissions.json",
+    "aws_dataexchange_revision": "/assets/dataexchange/aws_dataexchange_revision-permissions.json"
 }

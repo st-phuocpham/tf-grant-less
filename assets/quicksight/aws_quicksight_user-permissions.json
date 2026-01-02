@@ -1,0 +1,18 @@
+{
+    "aws_quicksight_user": {
+        "create": [
+            "quicksight:DescribeUser",
+            "quicksight:RegisterUser"
+        ],
+        "delete": [
+            "quicksight:DeleteUser"
+        ],
+        "read": [
+            "quicksight:DescribeUser"
+        ],
+        "update": [
+            "quicksight:DescribeUser",
+            "quicksight:UpdateUser"
+        ]
+    }
+}

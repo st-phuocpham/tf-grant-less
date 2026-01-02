@@ -1,0 +1,22 @@
+{
+    "aws_neptune_global_cluster": {
+        "create": [
+            "neptune:CreateGlobalCluster",
+            "neptune:DescribeGlobalClusters"
+        ],
+        "delete": [
+            "neptune:DeleteGlobalCluster",
+            "neptune:DescribeGlobalClusters",
+            "neptune:RemoveFromGlobalCluster"
+        ],
+        "read": [
+            "neptune:DescribeGlobalClusters"
+        ],
+        "update": [
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters",
+            "neptune:ModifyDBCluster",
+            "neptune:ModifyGlobalCluster"
+        ]
+    }
+}

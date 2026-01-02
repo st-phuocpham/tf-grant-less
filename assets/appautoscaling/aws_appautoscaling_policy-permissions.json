@@ -1,0 +1,10 @@
+{
+    "aws_appautoscaling_policy": {
+        "create": [],
+        "delete": [
+            "appautoscaling:DeleteScalingPolicy"
+        ],
+        "read": [],
+        "update": []
+    }
+}

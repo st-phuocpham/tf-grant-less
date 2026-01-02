@@ -1,4 +1,4 @@
 {
-    "resourceGroup": "/assets/resourcegroups/resourceGroup-permissions.json",
-    "resourceResource": "/assets/resourcegroups/resourceResource-permissions.json"
+    "aws_resourcegroups_group": "/assets/resourcegroups/aws_resourcegroups_group-permissions.json",
+    "aws_resourcegroups_resource": "/assets/resourcegroups/aws_resourcegroups_resource-permissions.json"
 }

@@ -1,0 +1,18 @@
+{
+    "aws_kafka_serverless_cluster": {
+        "create": [
+            "kafka:CreateClusterV2",
+            "kafka:DescribeClusterV2",
+            "kafka:GetBootstrapBrokers"
+        ],
+        "delete": [],
+        "read": [
+            "kafka:DescribeClusterV2",
+            "kafka:GetBootstrapBrokers"
+        ],
+        "update": [
+            "kafka:DescribeClusterV2",
+            "kafka:GetBootstrapBrokers"
+        ]
+    }
+}

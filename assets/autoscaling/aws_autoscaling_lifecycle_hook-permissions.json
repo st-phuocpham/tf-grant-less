@@ -1,0 +1,12 @@
+{
+    "aws_autoscaling_lifecycle_hook": {
+        "create": [],
+        "delete": [
+            "autoscaling:DeleteLifecycleHook"
+        ],
+        "read": [
+            "autoscaling:DescribeLifecycleHooks"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "aws_connect_queue": {
+        "create": [
+            "connect:CreateQueue",
+            "connect:DescribeQueue",
+            "connect:ListQueueQuickConnects"
+        ],
+        "delete": [
+            "connect:DeleteQueue"
+        ],
+        "read": [
+            "connect:DescribeQueue",
+            "connect:ListQueueQuickConnects"
+        ],
+        "update": [
+            "connect:AssociateQueueQuickConnects",
+            "connect:DescribeQueue",
+            "connect:DisassociateQueueQuickConnects",
+            "connect:ListQueueQuickConnects",
+            "connect:UpdateQueueHoursOfOperation",
+            "connect:UpdateQueueMaxContacts",
+            "connect:UpdateQueueName",
+            "connect:UpdateQueueOutboundCallerConfig",
+            "connect:UpdateQueueStatus"
+        ]
+    }
+}

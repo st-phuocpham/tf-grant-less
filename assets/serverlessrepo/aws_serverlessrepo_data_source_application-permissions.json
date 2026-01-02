@@ -1,0 +1,10 @@
+{
+    "aws_serverlessrepo_data_source_application": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "serverlessrepo:GetApplication"
+        ],
+        "update": []
+    }
+}

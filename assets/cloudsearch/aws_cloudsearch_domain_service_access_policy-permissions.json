@@ -1,0 +1,13 @@
+{
+    "aws_cloudsearch_domain_service_access_policy": {
+        "create": [],
+        "delete": [
+            "cloudsearch:DescribeServiceAccessPolicies",
+            "cloudsearch:UpdateServiceAccessPolicies"
+        ],
+        "read": [
+            "cloudsearch:DescribeServiceAccessPolicies"
+        ],
+        "update": []
+    }
+}

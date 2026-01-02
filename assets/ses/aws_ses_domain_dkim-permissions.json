@@ -1,0 +1,13 @@
+{
+    "aws_ses_domain_dkim": {
+        "create": [
+            "ses:GetIdentityDkimAttributes",
+            "ses:VerifyDomainDkim"
+        ],
+        "delete": [],
+        "read": [
+            "ses:GetIdentityDkimAttributes"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_securityhub_configuration_policy": {
+        "create": [
+            "securityhub:CreateConfigurationPolicy",
+            "securityhub:GetConfigurationPolicy"
+        ],
+        "delete": [
+            "securityhub:DeleteConfigurationPolicy"
+        ],
+        "read": [
+            "securityhub:GetConfigurationPolicy"
+        ],
+        "update": [
+            "securityhub:GetConfigurationPolicy",
+            "securityhub:UpdateConfigurationPolicy"
+        ]
+    }
+}

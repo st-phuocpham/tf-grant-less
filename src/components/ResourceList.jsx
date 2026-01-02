@@ -88,7 +88,7 @@ const ResourceList = ({ service, onResourceSelect, onContentLoad, selectedResour
                 className={`resource-item ${selectedResource === resourceName ? 'selected' : ''}`}
                 onClick={() => handleResourceClick(resourceName, resourceUrl)}
               >
-                {resourceName.replace(/_/g, ' ')}
+                {resourceName}
               </li>
             ))}
           </ul>

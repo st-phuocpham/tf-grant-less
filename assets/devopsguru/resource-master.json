@@ -1,4 +1,4 @@
 {
-    "resourceCollectionDataSource.": "/assets/devopsguru/resourceCollectionDataSource.-permissions.json",
-    "resourceCollectionResource.": "/assets/devopsguru/resourceCollectionResource.-permissions.json"
+    "aws_devopsguru_collection_data_source.": "/assets/devopsguru/aws_devopsguru_collection_data_source.-permissions.json",
+    "aws_devopsguru_collection_resource.": "/assets/devopsguru/aws_devopsguru_collection_resource.-permissions.json"
 }

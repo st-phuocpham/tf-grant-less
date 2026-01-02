@@ -1,0 +1,15 @@
+{
+    "aws_ec2_verified_access_instance_trust_provider_attachment": {
+        "create": [
+            "ec2:AttachVerifiedAccessTrustProvider",
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "delete": [
+            "ec2:DetachVerifiedAccessTrustProvider"
+        ],
+        "read": [
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "update": []
+    }
+}

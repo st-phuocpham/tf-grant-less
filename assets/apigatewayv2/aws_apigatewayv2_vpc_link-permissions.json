@@ -1,0 +1,19 @@
+{
+    "aws_apigatewayv2_vpc_link": {
+        "create": [
+            "apigatewayv2:CreateVpcLink",
+            "apigatewayv2:GetVpcLink"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteVpcLink",
+            "apigatewayv2:GetVpcLink"
+        ],
+        "read": [
+            "apigatewayv2:GetVpcLink"
+        ],
+        "update": [
+            "apigatewayv2:GetVpcLink",
+            "apigatewayv2:UpdateVpcLink"
+        ]
+    }
+}

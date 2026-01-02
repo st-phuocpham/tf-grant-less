@@ -1,0 +1,21 @@
+{
+    "aws_autoscaling_group_tag": {
+        "create": [
+            "autoscaling:CreateOrUpdateTags",
+            "autoscaling:DeleteTags",
+            "autoscaling:DescribeTags"
+        ],
+        "delete": [
+            "autoscaling:CreateOrUpdateTags",
+            "autoscaling:DeleteTags"
+        ],
+        "read": [
+            "autoscaling:DescribeTags"
+        ],
+        "update": [
+            "autoscaling:CreateOrUpdateTags",
+            "autoscaling:DeleteTags",
+            "autoscaling:DescribeTags"
+        ]
+    }
+}

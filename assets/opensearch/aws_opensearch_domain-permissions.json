@@ -1,0 +1,26 @@
+{
+    "aws_opensearch_domain": {
+        "create": [
+            "opensearch:CreateDomain",
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig",
+            "opensearch:UpdateDomainConfig"
+        ],
+        "delete": [
+            "opensearch:DeleteDomain",
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig"
+        ],
+        "read": [
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig"
+        ],
+        "update": [
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig",
+            "opensearch:GetUpgradeStatus",
+            "opensearch:UpdateDomainConfig",
+            "opensearch:UpgradeDomain"
+        ]
+    }
+}

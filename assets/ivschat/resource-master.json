@@ -1,4 +1,4 @@
 {
-    "resourceLoggingConfiguration": "/assets/ivschat/resourceLoggingConfiguration-permissions.json",
-    "resourceRoom": "/assets/ivschat/resourceRoom-permissions.json"
+    "aws_ivschat_logging_configuration": "/assets/ivschat/aws_ivschat_logging_configuration-permissions.json",
+    "aws_ivschat_room": "/assets/ivschat/aws_ivschat_room-permissions.json"
 }

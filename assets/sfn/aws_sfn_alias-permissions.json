@@ -1,0 +1,18 @@
+{
+    "aws_sfn_alias": {
+        "create": [
+            "sfn:CreateStateMachineAlias",
+            "sfn:DescribeStateMachineAlias"
+        ],
+        "delete": [
+            "sfn:DeleteStateMachineAlias"
+        ],
+        "read": [
+            "sfn:DescribeStateMachineAlias"
+        ],
+        "update": [
+            "sfn:DescribeStateMachineAlias",
+            "sfn:UpdateStateMachineAlias"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_ssm_service_setting": {
+        "create": [],
+        "delete": [
+            "ssm:GetServiceSetting",
+            "ssm:ResetServiceSetting"
+        ],
+        "read": [
+            "ssm:GetServiceSetting"
+        ],
+        "update": [
+            "ssm:GetServiceSetting",
+            "ssm:UpdateServiceSetting"
+        ]
+    }
+}

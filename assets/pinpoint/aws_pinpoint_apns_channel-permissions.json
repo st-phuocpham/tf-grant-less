@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_apns_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsChannel"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_lambda_code_signing_config": {
+        "create": [
+            "lambda:CreateCodeSigningConfig",
+            "lambda:GetCodeSigningConfig"
+        ],
+        "delete": [
+            "lambda:DeleteCodeSigningConfig"
+        ],
+        "read": [
+            "lambda:GetCodeSigningConfig"
+        ],
+        "update": [
+            "lambda:GetCodeSigningConfig",
+            "lambda:UpdateCodeSigningConfig"
+        ]
+    }
+}

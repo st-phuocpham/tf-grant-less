@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_instance_profiles": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListInstanceProfilesForRole"
+        ],
+        "update": []
+    }
+}

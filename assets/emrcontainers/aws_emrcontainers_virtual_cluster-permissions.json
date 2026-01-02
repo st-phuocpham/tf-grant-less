@@ -1,0 +1,18 @@
+{
+    "aws_emrcontainers_virtual_cluster": {
+        "create": [
+            "emrcontainers:CreateVirtualCluster",
+            "emrcontainers:DescribeVirtualCluster"
+        ],
+        "delete": [
+            "emrcontainers:DeleteVirtualCluster",
+            "emrcontainers:DescribeVirtualCluster"
+        ],
+        "read": [
+            "emrcontainers:DescribeVirtualCluster"
+        ],
+        "update": [
+            "emrcontainers:DescribeVirtualCluster"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_redshift_snapshot_copy_grant": {
+        "create": [
+            "redshift:CreateSnapshotCopyGrant",
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "delete": [
+            "redshift:DeleteSnapshotCopyGrant",
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "read": [
+            "redshift:DescribeSnapshotCopyGrants"
+        ],
+        "update": [
+            "redshift:DescribeSnapshotCopyGrants"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_lambda_capacity_provider.": {
+        "create": [
+            "lambda:CreateCapacityProvider",
+            "lambda:GetCapacityProvider"
+        ],
+        "delete": [
+            "lambda:DeleteCapacityProvider",
+            "lambda:GetCapacityProvider"
+        ],
+        "read": [
+            "lambda:GetCapacityProvider"
+        ],
+        "update": [
+            "lambda:GetCapacityProvider",
+            "lambda:UpdateCapacityProvider"
+        ]
+    }
+}

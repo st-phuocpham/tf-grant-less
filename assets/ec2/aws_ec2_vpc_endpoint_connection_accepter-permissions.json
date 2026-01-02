@@ -1,0 +1,15 @@
+{
+    "aws_ec2_vpc_endpoint_connection_accepter": {
+        "create": [
+            "ec2:AcceptVpcEndpointConnections",
+            "ec2:DescribeVpcEndpointConnections"
+        ],
+        "delete": [
+            "ec2:RejectVpcEndpointConnections"
+        ],
+        "read": [
+            "ec2:DescribeVpcEndpointConnections"
+        ],
+        "update": []
+    }
+}

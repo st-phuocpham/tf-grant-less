@@ -1,0 +1,20 @@
+{
+    "aws_waf_rate_based_rule": {
+        "create": [
+            "waf:CreateRateBasedRule",
+            "waf:GetRateBasedRule",
+            "waf:UpdateRateBasedRule"
+        ],
+        "delete": [
+            "waf:DeleteRateBasedRule",
+            "waf:UpdateRateBasedRule"
+        ],
+        "read": [
+            "waf:GetRateBasedRule"
+        ],
+        "update": [
+            "waf:GetRateBasedRule",
+            "waf:UpdateRateBasedRule"
+        ]
+    }
+}

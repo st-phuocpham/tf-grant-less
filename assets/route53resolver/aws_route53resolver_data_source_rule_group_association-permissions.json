@@ -1,0 +1,10 @@
+{
+    "aws_route53resolver_data_source_rule_group_association": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallRuleGroupAssociation"
+        ],
+        "update": []
+    }
+}

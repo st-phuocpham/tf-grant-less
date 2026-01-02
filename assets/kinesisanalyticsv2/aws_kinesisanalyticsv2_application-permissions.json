@@ -1,0 +1,35 @@
+{
+    "aws_kinesisanalyticsv2_application": {
+        "create": [
+            "kinesisanalyticsv2:CreateApplication",
+            "kinesisanalyticsv2:DescribeApplication",
+            "kinesisanalyticsv2:DescribeApplicationOperation",
+            "kinesisanalyticsv2:StartApplication"
+        ],
+        "delete": [
+            "kinesisanalyticsv2:DeleteApplication",
+            "kinesisanalyticsv2:DescribeApplication"
+        ],
+        "read": [
+            "kinesisanalyticsv2:DescribeApplication"
+        ],
+        "update": [
+            "kinesisanalyticsv2:AddApplicationCloudWatchLoggingOption",
+            "kinesisanalyticsv2:AddApplicationInput",
+            "kinesisanalyticsv2:AddApplicationInputProcessingConfiguration",
+            "kinesisanalyticsv2:AddApplicationOutput",
+            "kinesisanalyticsv2:AddApplicationReferenceDataSource",
+            "kinesisanalyticsv2:AddApplicationVpcConfiguration",
+            "kinesisanalyticsv2:DeleteApplicationCloudWatchLoggingOption",
+            "kinesisanalyticsv2:DeleteApplicationInputProcessingConfiguration",
+            "kinesisanalyticsv2:DeleteApplicationOutput",
+            "kinesisanalyticsv2:DeleteApplicationReferenceDataSource",
+            "kinesisanalyticsv2:DeleteApplicationVpcConfiguration",
+            "kinesisanalyticsv2:DescribeApplication",
+            "kinesisanalyticsv2:DescribeApplicationOperation",
+            "kinesisanalyticsv2:StartApplication",
+            "kinesisanalyticsv2:StopApplication",
+            "kinesisanalyticsv2:UpdateApplication"
+        ]
+    }
+}

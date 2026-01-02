@@ -1,4 +1,4 @@
 {
-    "resourceDomain": "/assets/cloudsearch/resourceDomain-permissions.json",
-    "resourceDomainServiceAccessPolicy": "/assets/cloudsearch/resourceDomainServiceAccessPolicy-permissions.json"
+    "aws_cloudsearch_domain": "/assets/cloudsearch/aws_cloudsearch_domain-permissions.json",
+    "aws_cloudsearch_domain_service_access_policy": "/assets/cloudsearch/aws_cloudsearch_domain_service_access_policy-permissions.json"
 }

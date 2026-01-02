@@ -1,0 +1,10 @@
+{
+    "aws_codecatalyst_data_source_dev_environment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codecatalyst:GetDevEnvironment"
+        ],
+        "update": []
+    }
+}

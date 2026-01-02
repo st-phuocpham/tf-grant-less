@@ -1,4 +1,4 @@
 {
-    "dataSourceApplication": "/assets/serverlessrepo/dataSourceApplication-permissions.json",
-    "resourceCloudFormationStack": "/assets/serverlessrepo/resourceCloudFormationStack-permissions.json"
+    "aws_serverlessrepo_cloud_formation_stack": "/assets/serverlessrepo/aws_serverlessrepo_cloud_formation_stack-permissions.json",
+    "aws_serverlessrepo_data_source_application": "/assets/serverlessrepo/aws_serverlessrepo_data_source_application-permissions.json"
 }

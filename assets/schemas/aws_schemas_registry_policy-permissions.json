@@ -1,0 +1,18 @@
+{
+    "aws_schemas_registry_policy": {
+        "create": [
+            "schemas:GetResourcePolicy",
+            "schemas:PutResourcePolicy"
+        ],
+        "delete": [
+            "schemas:DeleteResourcePolicy"
+        ],
+        "read": [
+            "schemas:GetResourcePolicy"
+        ],
+        "update": [
+            "schemas:GetResourcePolicy",
+            "schemas:PutResourcePolicy"
+        ]
+    }
+}

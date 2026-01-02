@@ -1,0 +1,18 @@
+{
+    "aws_guardduty_detector": {
+        "create": [
+            "guardduty:CreateDetector",
+            "guardduty:GetDetector"
+        ],
+        "delete": [
+            "guardduty:DeleteDetector"
+        ],
+        "read": [
+            "guardduty:GetDetector"
+        ],
+        "update": [
+            "guardduty:GetDetector",
+            "guardduty:UpdateDetector"
+        ]
+    }
+}

@@ -1,4 +1,4 @@
 {
-    "resourceAnalyzer": "/assets/accessanalyzer/resourceAnalyzer-permissions.json",
-    "resourceArchiveRule": "/assets/accessanalyzer/resourceArchiveRule-permissions.json"
+    "aws_accessanalyzer_analyzer": "/assets/accessanalyzer/aws_accessanalyzer_analyzer-permissions.json",
+    "aws_accessanalyzer_archive_rule": "/assets/accessanalyzer/aws_accessanalyzer_archive_rule-permissions.json"
 }

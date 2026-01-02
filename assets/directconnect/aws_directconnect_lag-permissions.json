@@ -1,0 +1,22 @@
+{
+    "aws_directconnect_lag": {
+        "create": [
+            "directconnect:CreateLag",
+            "directconnect:DeleteConnection",
+            "directconnect:DescribeLags"
+        ],
+        "delete": [
+            "directconnect:DeleteConnection",
+            "directconnect:DeleteLag",
+            "directconnect:DescribeLags",
+            "directconnect:DisassociateConnectionFromLag"
+        ],
+        "read": [
+            "directconnect:DescribeLags"
+        ],
+        "update": [
+            "directconnect:DescribeLags",
+            "directconnect:UpdateLag"
+        ]
+    }
+}

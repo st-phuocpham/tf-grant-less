@@ -1,0 +1,25 @@
+{
+    "aws_elb_policy": {
+        "create": [
+            "elb:CreateLoadBalancerPolicy",
+            "elb:DescribeLoadBalancerPolicies"
+        ],
+        "delete": [
+            "elb:DeleteLoadBalancerPolicy",
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesForBackendServer",
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancerPolicies"
+        ],
+        "update": [
+            "elb:CreateLoadBalancerPolicy",
+            "elb:DeleteLoadBalancerPolicy",
+            "elb:DescribeLoadBalancerPolicies",
+            "elb:DescribeLoadBalancers",
+            "elb:SetLoadBalancerPoliciesForBackendServer",
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ]
+    }
+}

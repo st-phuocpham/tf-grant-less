@@ -1,0 +1,26 @@
+{
+    "aws_ec2_subnet": {
+        "create": [
+            "ec2:AssociateSubnetCidrBlock",
+            "ec2:CreateSubnet",
+            "ec2:DescribeSubnets",
+            "ec2:DisassociateSubnetCidrBlock",
+            "ec2:ModifySubnetAttribute"
+        ],
+        "delete": [
+            "ec2:DeleteNetworkInterface",
+            "ec2:DeleteSubnet",
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:DetachNetworkInterface"
+        ],
+        "read": [
+            "ec2:DescribeSubnets"
+        ],
+        "update": [
+            "ec2:AssociateSubnetCidrBlock",
+            "ec2:DescribeSubnets",
+            "ec2:DisassociateSubnetCidrBlock",
+            "ec2:ModifySubnetAttribute"
+        ]
+    }
+}

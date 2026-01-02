@@ -1,0 +1,10 @@
+{
+    "aws_wafregional_data_source_rule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafregional:ListRules"
+        ],
+        "update": []
+    }
+}

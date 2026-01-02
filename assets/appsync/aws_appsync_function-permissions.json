@@ -1,0 +1,18 @@
+{
+    "aws_appsync_function": {
+        "create": [
+            "appsync:CreateFunction",
+            "appsync:GetFunction"
+        ],
+        "delete": [
+            "appsync:DeleteFunction"
+        ],
+        "read": [
+            "appsync:GetFunction"
+        ],
+        "update": [
+            "appsync:GetFunction",
+            "appsync:UpdateFunction"
+        ]
+    }
+}

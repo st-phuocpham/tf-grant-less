@@ -1,0 +1,15 @@
+{
+    "aws_ec2_ebs_default_kms_key": {
+        "create": [
+            "ec2:GetEbsDefaultKmsKeyId",
+            "ec2:ModifyEbsDefaultKmsKeyId"
+        ],
+        "delete": [
+            "ec2:ResetEbsDefaultKmsKeyId"
+        ],
+        "read": [
+            "ec2:GetEbsDefaultKmsKeyId"
+        ],
+        "update": []
+    }
+}

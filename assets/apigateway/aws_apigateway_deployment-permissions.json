@@ -1,0 +1,18 @@
+{
+    "aws_apigateway_deployment": {
+        "create": [
+            "apigateway:CreateDeployment",
+            "apigateway:GetDeployment"
+        ],
+        "delete": [
+            "apigateway:DeleteDeployment"
+        ],
+        "read": [
+            "apigateway:GetDeployment"
+        ],
+        "update": [
+            "apigateway:GetDeployment",
+            "apigateway:UpdateDeployment"
+        ]
+    }
+}

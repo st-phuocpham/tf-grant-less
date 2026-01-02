@@ -1,0 +1,18 @@
+{
+    "aws_ssm_association": {
+        "create": [
+            "ssm:CreateAssociation",
+            "ssm:DescribeAssociation"
+        ],
+        "delete": [
+            "ssm:DeleteAssociation"
+        ],
+        "read": [
+            "ssm:DescribeAssociation"
+        ],
+        "update": [
+            "ssm:DescribeAssociation",
+            "ssm:UpdateAssociation"
+        ]
+    }
+}

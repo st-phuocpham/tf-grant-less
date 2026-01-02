@@ -1,0 +1,15 @@
+{
+    "aws_ses_event_destination": {
+        "create": [
+            "ses:CreateConfigurationSetEventDestination",
+            "ses:DescribeConfigurationSet"
+        ],
+        "delete": [
+            "ses:DeleteConfigurationSetEventDestination"
+        ],
+        "read": [
+            "ses:DescribeConfigurationSet"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_cloudwatch_dashboard": {
+        "create": [],
+        "delete": [
+            "cloudwatch:DeleteDashboards"
+        ],
+        "read": [
+            "cloudwatch:GetDashboard"
+        ],
+        "update": []
+    }
+}

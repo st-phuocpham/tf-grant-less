@@ -1,0 +1,16 @@
+{
+    "aws_ec2_availability_zone_group": {
+        "create": [
+            "ec2:DescribeAvailabilityZones",
+            "ec2:ModifyAvailabilityZoneGroup"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeAvailabilityZones"
+        ],
+        "update": [
+            "ec2:DescribeAvailabilityZones",
+            "ec2:ModifyAvailabilityZoneGroup"
+        ]
+    }
+}

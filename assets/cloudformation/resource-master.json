@@ -1,10 +1,10 @@
 {
-    "dataSourceExport": "/assets/cloudformation/dataSourceExport-permissions.json",
-    "dataSourceStack": "/assets/cloudformation/dataSourceStack-permissions.json",
-    "dataSourceType": "/assets/cloudformation/dataSourceType-permissions.json",
-    "resourceStack": "/assets/cloudformation/resourceStack-permissions.json",
-    "resourceStackInstances": "/assets/cloudformation/resourceStackInstances-permissions.json",
-    "resourceStackSet": "/assets/cloudformation/resourceStackSet-permissions.json",
-    "resourceStackSetInstance": "/assets/cloudformation/resourceStackSetInstance-permissions.json",
-    "resourceType": "/assets/cloudformation/resourceType-permissions.json"
+    "aws_cloudformation_data_source_export": "/assets/cloudformation/aws_cloudformation_data_source_export-permissions.json",
+    "aws_cloudformation_data_source_stack": "/assets/cloudformation/aws_cloudformation_data_source_stack-permissions.json",
+    "aws_cloudformation_data_source_type": "/assets/cloudformation/aws_cloudformation_data_source_type-permissions.json",
+    "aws_cloudformation_stack": "/assets/cloudformation/aws_cloudformation_stack-permissions.json",
+    "aws_cloudformation_stack_instances": "/assets/cloudformation/aws_cloudformation_stack_instances-permissions.json",
+    "aws_cloudformation_stack_set": "/assets/cloudformation/aws_cloudformation_stack_set-permissions.json",
+    "aws_cloudformation_stack_set_instance": "/assets/cloudformation/aws_cloudformation_stack_set_instance-permissions.json",
+    "aws_cloudformation_type": "/assets/cloudformation/aws_cloudformation_type-permissions.json"
 }

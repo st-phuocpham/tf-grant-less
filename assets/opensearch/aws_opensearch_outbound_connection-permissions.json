@@ -1,0 +1,18 @@
+{
+    "aws_opensearch_outbound_connection": {
+        "create": [
+            "opensearch:AcceptInboundConnection",
+            "opensearch:CreateOutboundConnection",
+            "opensearch:DescribeInboundConnections",
+            "opensearch:DescribeOutboundConnections"
+        ],
+        "delete": [
+            "opensearch:DeleteOutboundConnection",
+            "opensearch:DescribeOutboundConnections"
+        ],
+        "read": [
+            "opensearch:DescribeOutboundConnections"
+        ],
+        "update": []
+    }
+}

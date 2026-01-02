@@ -1,0 +1,10 @@
+{
+    "aws_apigatewayv2_data_source_vpc_link": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigatewayv2:GetVpcLink"
+        ],
+        "update": []
+    }
+}

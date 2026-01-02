@@ -1,0 +1,11 @@
+{
+    "aws_cloudformation_data_source_stack": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudformation:DescribeStacks",
+            "cloudformation:GetTemplate"
+        ],
+        "update": []
+    }
+}

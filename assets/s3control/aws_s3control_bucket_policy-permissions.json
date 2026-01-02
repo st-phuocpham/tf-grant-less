@@ -1,0 +1,18 @@
+{
+    "aws_s3control_bucket_policy": {
+        "create": [
+            "s3control:GetBucketPolicy",
+            "s3control:PutBucketPolicy"
+        ],
+        "delete": [
+            "s3control:DeleteBucketPolicy"
+        ],
+        "read": [
+            "s3control:GetBucketPolicy"
+        ],
+        "update": [
+            "s3control:GetBucketPolicy",
+            "s3control:PutBucketPolicy"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_cur_report_definition": {
+        "create": [
+            "cur:DescribeReportDefinitions",
+            "cur:PutReportDefinition"
+        ],
+        "delete": [
+            "cur:DeleteReportDefinition"
+        ],
+        "read": [
+            "cur:DescribeReportDefinitions"
+        ],
+        "update": [
+            "cur:DescribeReportDefinitions",
+            "cur:ModifyReportDefinition"
+        ]
+    }
+}

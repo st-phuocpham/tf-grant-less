@@ -1,5 +1,5 @@
 {
-    "resourcePolicy": "/assets/appautoscaling/resourcePolicy-permissions.json",
-    "resourceScheduledAction": "/assets/appautoscaling/resourceScheduledAction-permissions.json",
-    "resourceTarget": "/assets/appautoscaling/resourceTarget-permissions.json"
+    "aws_appautoscaling_policy": "/assets/appautoscaling/aws_appautoscaling_policy-permissions.json",
+    "aws_appautoscaling_scheduled_action": "/assets/appautoscaling/aws_appautoscaling_scheduled_action-permissions.json",
+    "aws_appautoscaling_target": "/assets/appautoscaling/aws_appautoscaling_target-permissions.json"
 }

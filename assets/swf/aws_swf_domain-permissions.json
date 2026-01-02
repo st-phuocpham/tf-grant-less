@@ -1,0 +1,17 @@
+{
+    "aws_swf_domain": {
+        "create": [
+            "swf:DescribeDomain",
+            "swf:RegisterDomain"
+        ],
+        "delete": [
+            "swf:DeprecateDomain"
+        ],
+        "read": [
+            "swf:DescribeDomain"
+        ],
+        "update": [
+            "swf:DescribeDomain"
+        ]
+    }
+}

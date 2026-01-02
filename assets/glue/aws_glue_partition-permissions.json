@@ -1,0 +1,18 @@
+{
+    "aws_glue_partition": {
+        "create": [
+            "glue:CreatePartition",
+            "glue:GetPartition"
+        ],
+        "delete": [
+            "glue:DeletePartition"
+        ],
+        "read": [
+            "glue:GetPartition"
+        ],
+        "update": [
+            "glue:GetPartition",
+            "glue:UpdatePartition"
+        ]
+    }
+}

@@ -1,13 +1,13 @@
 {
-    "dataSourceEngineVersion": "/assets/neptune/dataSourceEngineVersion-permissions.json",
-    "dataSourceOrderableDBInstance": "/assets/neptune/dataSourceOrderableDBInstance-permissions.json",
-    "resourceCluster": "/assets/neptune/resourceCluster-permissions.json",
-    "resourceClusterEndpoint": "/assets/neptune/resourceClusterEndpoint-permissions.json",
-    "resourceClusterInstance": "/assets/neptune/resourceClusterInstance-permissions.json",
-    "resourceClusterParameterGroup": "/assets/neptune/resourceClusterParameterGroup-permissions.json",
-    "resourceClusterSnapshot": "/assets/neptune/resourceClusterSnapshot-permissions.json",
-    "resourceEventSubscription": "/assets/neptune/resourceEventSubscription-permissions.json",
-    "resourceGlobalCluster": "/assets/neptune/resourceGlobalCluster-permissions.json",
-    "resourceParameterGroup": "/assets/neptune/resourceParameterGroup-permissions.json",
-    "resourceSubnetGroup": "/assets/neptune/resourceSubnetGroup-permissions.json"
+    "aws_neptune_cluster": "/assets/neptune/aws_neptune_cluster-permissions.json",
+    "aws_neptune_cluster_endpoint": "/assets/neptune/aws_neptune_cluster_endpoint-permissions.json",
+    "aws_neptune_cluster_instance": "/assets/neptune/aws_neptune_cluster_instance-permissions.json",
+    "aws_neptune_cluster_parameter_group": "/assets/neptune/aws_neptune_cluster_parameter_group-permissions.json",
+    "aws_neptune_cluster_snapshot": "/assets/neptune/aws_neptune_cluster_snapshot-permissions.json",
+    "aws_neptune_data_source_engine_version": "/assets/neptune/aws_neptune_data_source_engine_version-permissions.json",
+    "aws_neptune_data_source_orderable_db_instance": "/assets/neptune/aws_neptune_data_source_orderable_db_instance-permissions.json",
+    "aws_neptune_event_subscription": "/assets/neptune/aws_neptune_event_subscription-permissions.json",
+    "aws_neptune_global_cluster": "/assets/neptune/aws_neptune_global_cluster-permissions.json",
+    "aws_neptune_parameter_group": "/assets/neptune/aws_neptune_parameter_group-permissions.json",
+    "aws_neptune_subnet_group": "/assets/neptune/aws_neptune_subnet_group-permissions.json"
 }

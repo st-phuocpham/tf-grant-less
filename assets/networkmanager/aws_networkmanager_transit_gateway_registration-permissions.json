@@ -1,0 +1,16 @@
+{
+    "aws_networkmanager_transit_gateway_registration": {
+        "create": [
+            "networkmanager:GetTransitGatewayRegistrations",
+            "networkmanager:RegisterTransitGateway"
+        ],
+        "delete": [
+            "networkmanager:DeregisterTransitGateway",
+            "networkmanager:GetTransitGatewayRegistrations"
+        ],
+        "read": [
+            "networkmanager:GetTransitGatewayRegistrations"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_odb_cloud_autonomous_vm_cluster.": {
+        "create": [
+            "odb:CreateCloudAutonomousVmCluster",
+            "odb:GetCloudAutonomousVmCluster"
+        ],
+        "delete": [
+            "odb:DeleteCloudAutonomousVmCluster",
+            "odb:GetCloudAutonomousVmCluster"
+        ],
+        "read": [
+            "odb:GetCloudAutonomousVmCluster"
+        ],
+        "update": []
+    }
+}

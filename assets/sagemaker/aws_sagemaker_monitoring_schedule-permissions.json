@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_monitoring_schedule": {
+        "create": [
+            "sagemaker:CreateMonitoringSchedule",
+            "sagemaker:DescribeMonitoringSchedule"
+        ],
+        "delete": [
+            "sagemaker:DeleteMonitoringSchedule",
+            "sagemaker:DescribeMonitoringSchedule"
+        ],
+        "read": [
+            "sagemaker:DescribeMonitoringSchedule"
+        ],
+        "update": [
+            "sagemaker:DescribeMonitoringSchedule",
+            "sagemaker:UpdateMonitoringSchedule"
+        ]
+    }
+}

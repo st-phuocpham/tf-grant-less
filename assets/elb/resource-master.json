@@ -1,14 +1,14 @@
 {
-    "dataSourceHostedZoneID": "/assets/elb/dataSourceHostedZoneID-permissions.json",
-    "dataSourceLoadBalancer": "/assets/elb/dataSourceLoadBalancer-permissions.json",
-    "dataSourceServiceAccount": "/assets/elb/dataSourceServiceAccount-permissions.json",
-    "resourceAppCookieStickinessPolicy": "/assets/elb/resourceAppCookieStickinessPolicy-permissions.json",
-    "resourceAttachment": "/assets/elb/resourceAttachment-permissions.json",
-    "resourceBackendServerPolicy": "/assets/elb/resourceBackendServerPolicy-permissions.json",
-    "resourceCookieStickinessPolicy": "/assets/elb/resourceCookieStickinessPolicy-permissions.json",
-    "resourceListenerPolicy": "/assets/elb/resourceListenerPolicy-permissions.json",
-    "resourceLoadBalancer": "/assets/elb/resourceLoadBalancer-permissions.json",
-    "resourcePolicy": "/assets/elb/resourcePolicy-permissions.json",
-    "resourceProxyProtocolPolicy": "/assets/elb/resourceProxyProtocolPolicy-permissions.json",
-    "resourceSSLNegotiationPolicy": "/assets/elb/resourceSSLNegotiationPolicy-permissions.json"
+    "aws_elb_app_cookie_stickiness_policy": "/assets/elb/aws_elb_app_cookie_stickiness_policy-permissions.json",
+    "aws_elb_attachment": "/assets/elb/aws_elb_attachment-permissions.json",
+    "aws_elb_backend_server_policy": "/assets/elb/aws_elb_backend_server_policy-permissions.json",
+    "aws_elb_cookie_stickiness_policy": "/assets/elb/aws_elb_cookie_stickiness_policy-permissions.json",
+    "aws_elb_data_source_hosted_zone_id": "/assets/elb/aws_elb_data_source_hosted_zone_id-permissions.json",
+    "aws_elb_data_source_load_balancer": "/assets/elb/aws_elb_data_source_load_balancer-permissions.json",
+    "aws_elb_data_source_service_account": "/assets/elb/aws_elb_data_source_service_account-permissions.json",
+    "aws_elb_listener_policy": "/assets/elb/aws_elb_listener_policy-permissions.json",
+    "aws_elb_load_balancer": "/assets/elb/aws_elb_load_balancer-permissions.json",
+    "aws_elb_policy": "/assets/elb/aws_elb_policy-permissions.json",
+    "aws_elb_proxy_protocol_policy": "/assets/elb/aws_elb_proxy_protocol_policy-permissions.json",
+    "aws_elb_ssl_negotiation_policy": "/assets/elb/aws_elb_ssl_negotiation_policy-permissions.json"
 }

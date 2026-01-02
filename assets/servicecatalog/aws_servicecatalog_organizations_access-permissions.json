@@ -1,0 +1,17 @@
+{
+    "aws_servicecatalog_organizations_access": {
+        "create": [
+            "servicecatalog:DisableAWSOrganizationsAccess",
+            "servicecatalog:EnableAWSOrganizationsAccess",
+            "servicecatalog:GetAWSOrganizationsAccessStatus"
+        ],
+        "delete": [
+            "servicecatalog:DisableAWSOrganizationsAccess",
+            "servicecatalog:EnableAWSOrganizationsAccess"
+        ],
+        "read": [
+            "servicecatalog:GetAWSOrganizationsAccessStatus"
+        ],
+        "update": []
+    }
+}

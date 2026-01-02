@@ -1,0 +1,12 @@
+{
+    "aws_route53resolver_data_source_rule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetResolverRule",
+            "route53resolver:ListResolverRules",
+            "route53resolver:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

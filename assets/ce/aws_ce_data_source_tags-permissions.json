@@ -1,0 +1,10 @@
+{
+    "aws_ce_data_source_tags": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ce:GetTags"
+        ],
+        "update": []
+    }
+}

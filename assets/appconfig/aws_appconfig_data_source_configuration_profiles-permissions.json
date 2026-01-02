@@ -1,0 +1,10 @@
+{
+    "aws_appconfig_data_source_configuration_profiles": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appconfig:ListConfigurationProfiles"
+        ],
+        "update": []
+    }
+}

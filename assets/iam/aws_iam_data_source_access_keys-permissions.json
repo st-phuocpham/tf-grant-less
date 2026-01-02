@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_access_keys": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListAccessKeys"
+        ],
+        "update": []
+    }
+}

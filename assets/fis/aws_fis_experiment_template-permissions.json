@@ -1,0 +1,18 @@
+{
+    "aws_fis_experiment_template": {
+        "create": [
+            "fis:CreateExperimentTemplate",
+            "fis:GetExperimentTemplate"
+        ],
+        "delete": [
+            "fis:DeleteExperimentTemplate"
+        ],
+        "read": [
+            "fis:GetExperimentTemplate"
+        ],
+        "update": [
+            "fis:GetExperimentTemplate",
+            "fis:UpdateExperimentTemplate"
+        ]
+    }
+}

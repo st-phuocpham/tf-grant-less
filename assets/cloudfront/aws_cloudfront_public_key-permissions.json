@@ -1,0 +1,18 @@
+{
+    "aws_cloudfront_public_key": {
+        "create": [
+            "cloudfront:CreatePublicKey",
+            "cloudfront:GetPublicKey"
+        ],
+        "delete": [
+            "cloudfront:DeletePublicKey"
+        ],
+        "read": [
+            "cloudfront:GetPublicKey"
+        ],
+        "update": [
+            "cloudfront:GetPublicKey",
+            "cloudfront:UpdatePublicKey"
+        ]
+    }
+}

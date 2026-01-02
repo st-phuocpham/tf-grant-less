@@ -1,5 +1,5 @@
 {
-    "dataSourceBudget": "/assets/budgets/dataSourceBudget-permissions.json",
-    "resourceBudget": "/assets/budgets/resourceBudget-permissions.json",
-    "resourceBudgetAction": "/assets/budgets/resourceBudgetAction-permissions.json"
+    "aws_budgets_budget": "/assets/budgets/aws_budgets_budget-permissions.json",
+    "aws_budgets_budget_action": "/assets/budgets/aws_budgets_budget_action-permissions.json",
+    "aws_budgets_data_source_budget": "/assets/budgets/aws_budgets_data_source_budget-permissions.json"
 }

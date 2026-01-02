@@ -1,0 +1,18 @@
+{
+    "aws_ce_cost_category": {
+        "create": [
+            "ce:CreateCostCategoryDefinition",
+            "ce:DescribeCostCategoryDefinition"
+        ],
+        "delete": [
+            "ce:DeleteCostCategoryDefinition"
+        ],
+        "read": [
+            "ce:DescribeCostCategoryDefinition"
+        ],
+        "update": [
+            "ce:DescribeCostCategoryDefinition",
+            "ce:UpdateCostCategoryDefinition"
+        ]
+    }
+}

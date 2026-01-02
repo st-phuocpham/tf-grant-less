@@ -1,0 +1,24 @@
+{
+    "aws_synthetics_canary": {
+        "create": [
+            "synthetics:CreateCanary",
+            "synthetics:DeleteCanary",
+            "synthetics:GetCanary",
+            "synthetics:StartCanary"
+        ],
+        "delete": [
+            "synthetics:DeleteCanary",
+            "synthetics:GetCanary",
+            "synthetics:StopCanary"
+        ],
+        "read": [
+            "synthetics:GetCanary"
+        ],
+        "update": [
+            "synthetics:GetCanary",
+            "synthetics:StartCanary",
+            "synthetics:StopCanary",
+            "synthetics:UpdateCanary"
+        ]
+    }
+}

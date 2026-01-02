@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_account_alias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListAccountAliases"
+        ],
+        "update": []
+    }
+}

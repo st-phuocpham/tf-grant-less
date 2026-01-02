@@ -1,0 +1,19 @@
+{
+    "aws_mwaa_environment": {
+        "create": [
+            "mwaa:CreateEnvironment",
+            "mwaa:GetEnvironment"
+        ],
+        "delete": [
+            "mwaa:DeleteEnvironment",
+            "mwaa:GetEnvironment"
+        ],
+        "read": [
+            "mwaa:GetEnvironment"
+        ],
+        "update": [
+            "mwaa:GetEnvironment",
+            "mwaa:UpdateEnvironment"
+        ]
+    }
+}

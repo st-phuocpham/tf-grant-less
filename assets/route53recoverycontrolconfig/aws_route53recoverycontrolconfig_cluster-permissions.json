@@ -1,0 +1,21 @@
+{
+    "aws_route53recoverycontrolconfig_cluster": {
+        "create": [
+            "route53recoverycontrolconfig:CreateCluster",
+            "route53recoverycontrolconfig:DescribeCluster",
+            "route53recoverycontrolconfig:TagResource",
+            "route53recoverycontrolconfig:UntagResource"
+        ],
+        "delete": [
+            "route53recoverycontrolconfig:DeleteCluster",
+            "route53recoverycontrolconfig:DescribeCluster"
+        ],
+        "read": [
+            "route53recoverycontrolconfig:DescribeCluster"
+        ],
+        "update": [
+            "route53recoverycontrolconfig:DescribeCluster",
+            "route53recoverycontrolconfig:UpdateCluster"
+        ]
+    }
+}

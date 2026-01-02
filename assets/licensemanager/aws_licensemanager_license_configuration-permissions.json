@@ -1,0 +1,18 @@
+{
+    "aws_licensemanager_license_configuration": {
+        "create": [
+            "licensemanager:CreateLicenseConfiguration",
+            "licensemanager:GetLicenseConfiguration"
+        ],
+        "delete": [
+            "licensemanager:DeleteLicenseConfiguration"
+        ],
+        "read": [
+            "licensemanager:GetLicenseConfiguration"
+        ],
+        "update": [
+            "licensemanager:GetLicenseConfiguration",
+            "licensemanager:UpdateLicenseConfiguration"
+        ]
+    }
+}

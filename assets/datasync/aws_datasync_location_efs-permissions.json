@@ -1,0 +1,17 @@
+{
+    "aws_datasync_location_efs": {
+        "create": [
+            "datasync:CreateLocationEfs",
+            "datasync:DescribeLocationEfs"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationEfs"
+        ],
+        "update": [
+            "datasync:DescribeLocationEfs"
+        ]
+    }
+}

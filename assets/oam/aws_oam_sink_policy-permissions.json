@@ -1,0 +1,10 @@
+{
+    "aws_oam_sink_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:GetSinkPolicy"
+        ],
+        "update": []
+    }
+}

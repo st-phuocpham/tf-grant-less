@@ -1,0 +1,10 @@
+{
+    "aws_dms_data_source_replication_subnet_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeReplicationSubnetGroups"
+        ],
+        "update": []
+    }
+}

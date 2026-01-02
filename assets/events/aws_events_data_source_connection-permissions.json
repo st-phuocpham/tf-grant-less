@@ -1,0 +1,10 @@
+{
+    "aws_events_data_source_connection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:DescribeConnection"
+        ],
+        "update": []
+    }
+}

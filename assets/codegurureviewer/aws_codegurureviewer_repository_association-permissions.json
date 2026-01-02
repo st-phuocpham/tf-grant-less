@@ -1,0 +1,18 @@
+{
+    "aws_codegurureviewer_repository_association": {
+        "create": [
+            "codegurureviewer:AssociateRepository",
+            "codegurureviewer:DescribeRepositoryAssociation"
+        ],
+        "delete": [
+            "codegurureviewer:DescribeRepositoryAssociation",
+            "codegurureviewer:DisassociateRepository"
+        ],
+        "read": [
+            "codegurureviewer:DescribeRepositoryAssociation"
+        ],
+        "update": [
+            "codegurureviewer:DescribeRepositoryAssociation"
+        ]
+    }
+}

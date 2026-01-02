@@ -1,0 +1,16 @@
+{
+    "aws_ivs_playback_key_pair": {
+        "create": [
+            "ivs:GetPlaybackKeyPair",
+            "ivs:ImportPlaybackKeyPair"
+        ],
+        "delete": [
+            "ivs:DeletePlaybackKeyPair",
+            "ivs:GetPlaybackKeyPair"
+        ],
+        "read": [
+            "ivs:GetPlaybackKeyPair"
+        ],
+        "update": []
+    }
+}

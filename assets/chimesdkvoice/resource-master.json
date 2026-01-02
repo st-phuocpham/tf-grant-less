@@ -1,6 +1,6 @@
 {
-    "resourceGlobalSettings": "/assets/chimesdkvoice/resourceGlobalSettings-permissions.json",
-    "resourceSipMediaApplication": "/assets/chimesdkvoice/resourceSipMediaApplication-permissions.json",
-    "resourceSipRule": "/assets/chimesdkvoice/resourceSipRule-permissions.json",
-    "resourceVoiceProfileDomain": "/assets/chimesdkvoice/resourceVoiceProfileDomain-permissions.json"
+    "aws_chimesdkvoice_global_settings": "/assets/chimesdkvoice/aws_chimesdkvoice_global_settings-permissions.json",
+    "aws_chimesdkvoice_sip_media_application": "/assets/chimesdkvoice/aws_chimesdkvoice_sip_media_application-permissions.json",
+    "aws_chimesdkvoice_sip_rule": "/assets/chimesdkvoice/aws_chimesdkvoice_sip_rule-permissions.json",
+    "aws_chimesdkvoice_voice_profile_domain": "/assets/chimesdkvoice/aws_chimesdkvoice_voice_profile_domain-permissions.json"
 }

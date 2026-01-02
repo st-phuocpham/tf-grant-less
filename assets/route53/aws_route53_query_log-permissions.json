@@ -1,0 +1,15 @@
+{
+    "aws_route53_query_log": {
+        "create": [
+            "route53:CreateQueryLoggingConfig",
+            "route53:GetQueryLoggingConfig"
+        ],
+        "delete": [
+            "route53:DeleteQueryLoggingConfig"
+        ],
+        "read": [
+            "route53:GetQueryLoggingConfig"
+        ],
+        "update": []
+    }
+}

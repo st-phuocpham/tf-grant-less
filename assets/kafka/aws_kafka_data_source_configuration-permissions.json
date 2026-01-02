@@ -1,0 +1,11 @@
+{
+    "aws_kafka_data_source_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:DescribeConfigurationRevision",
+            "kafka:ListConfigurations"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_ec2_data_source_vpc_endpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribePrefixLists",
+            "ec2:DescribeVpcEndpoints"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_iam_user_policy": {
+        "create": [],
+        "delete": [
+            "iam:DeleteUserPolicy"
+        ],
+        "read": [
+            "iam:GetUserPolicy"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_signer_data_source_signing_job": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "signer:DescribeSigningJob"
+        ],
+        "update": []
+    }
+}

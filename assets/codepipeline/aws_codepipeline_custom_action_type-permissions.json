@@ -1,0 +1,17 @@
+{
+    "aws_codepipeline_custom_action_type": {
+        "create": [
+            "codepipeline:CreateCustomActionType",
+            "codepipeline:ListActionTypes"
+        ],
+        "delete": [
+            "codepipeline:DeleteCustomActionType"
+        ],
+        "read": [
+            "codepipeline:ListActionTypes"
+        ],
+        "update": [
+            "codepipeline:ListActionTypes"
+        ]
+    }
+}

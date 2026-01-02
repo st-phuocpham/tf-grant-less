@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_gcm_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteGcmChannel"
+        ],
+        "read": [
+            "pinpoint:GetGcmChannel"
+        ],
+        "update": []
+    }
+}

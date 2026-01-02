@@ -1,5 +1,5 @@
 {
-    "dataSourceCertificate": "/assets/acm/dataSourceCertificate-permissions.json",
-    "resourceCertificate": "/assets/acm/resourceCertificate-permissions.json",
-    "resourceCertificateValidation": "/assets/acm/resourceCertificateValidation-permissions.json"
+    "aws_acm_certificate": "/assets/acm/aws_acm_certificate-permissions.json",
+    "aws_acm_certificate_validation": "/assets/acm/aws_acm_certificate_validation-permissions.json",
+    "aws_acm_data_source_certificate": "/assets/acm/aws_acm_data_source_certificate-permissions.json"
 }

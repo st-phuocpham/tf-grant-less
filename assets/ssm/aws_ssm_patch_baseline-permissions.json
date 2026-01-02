@@ -1,0 +1,20 @@
+{
+    "aws_ssm_patch_baseline": {
+        "create": [
+            "ssm:CreatePatchBaseline",
+            "ssm:GetPatchBaseline"
+        ],
+        "delete": [
+            "ssm:DeletePatchBaseline",
+            "ssm:DescribePatchBaselines",
+            "ssm:RegisterDefaultPatchBaseline"
+        ],
+        "read": [
+            "ssm:GetPatchBaseline"
+        ],
+        "update": [
+            "ssm:GetPatchBaseline",
+            "ssm:UpdatePatchBaseline"
+        ]
+    }
+}

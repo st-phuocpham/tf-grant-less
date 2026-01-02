@@ -1,0 +1,21 @@
+{
+    "aws_iam_service_linked_role": {
+        "create": [
+            "iam:CreateServiceLinkedRole",
+            "iam:GetRole",
+            "iam:TagRole",
+            "iam:UntagRole"
+        ],
+        "delete": [
+            "iam:DeleteServiceLinkedRole",
+            "iam:GetServiceLinkedRoleDeletionStatus"
+        ],
+        "read": [
+            "iam:GetRole"
+        ],
+        "update": [
+            "iam:GetRole",
+            "iam:UpdateRole"
+        ]
+    }
+}

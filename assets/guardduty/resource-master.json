@@ -1,14 +1,14 @@
 {
-    "dataSourceDetector": "/assets/guardduty/dataSourceDetector-permissions.json",
-    "resourceDetector": "/assets/guardduty/resourceDetector-permissions.json",
-    "resourceDetectorFeature": "/assets/guardduty/resourceDetectorFeature-permissions.json",
-    "resourceFilter": "/assets/guardduty/resourceFilter-permissions.json",
-    "resourceIPSet": "/assets/guardduty/resourceIPSet-permissions.json",
-    "resourceInviteAccepter": "/assets/guardduty/resourceInviteAccepter-permissions.json",
-    "resourceMember": "/assets/guardduty/resourceMember-permissions.json",
-    "resourceOrganizationAdminAccount": "/assets/guardduty/resourceOrganizationAdminAccount-permissions.json",
-    "resourceOrganizationConfiguration": "/assets/guardduty/resourceOrganizationConfiguration-permissions.json",
-    "resourceOrganizationConfigurationFeature": "/assets/guardduty/resourceOrganizationConfigurationFeature-permissions.json",
-    "resourcePublishingDestination": "/assets/guardduty/resourcePublishingDestination-permissions.json",
-    "resourceThreatIntelSet": "/assets/guardduty/resourceThreatIntelSet-permissions.json"
+    "aws_guardduty_data_source_detector": "/assets/guardduty/aws_guardduty_data_source_detector-permissions.json",
+    "aws_guardduty_detector": "/assets/guardduty/aws_guardduty_detector-permissions.json",
+    "aws_guardduty_detector_feature": "/assets/guardduty/aws_guardduty_detector_feature-permissions.json",
+    "aws_guardduty_filter": "/assets/guardduty/aws_guardduty_filter-permissions.json",
+    "aws_guardduty_invite_accepter": "/assets/guardduty/aws_guardduty_invite_accepter-permissions.json",
+    "aws_guardduty_ip_set": "/assets/guardduty/aws_guardduty_ip_set-permissions.json",
+    "aws_guardduty_member": "/assets/guardduty/aws_guardduty_member-permissions.json",
+    "aws_guardduty_organization_admin_account": "/assets/guardduty/aws_guardduty_organization_admin_account-permissions.json",
+    "aws_guardduty_organization_configuration": "/assets/guardduty/aws_guardduty_organization_configuration-permissions.json",
+    "aws_guardduty_organization_configuration_feature": "/assets/guardduty/aws_guardduty_organization_configuration_feature-permissions.json",
+    "aws_guardduty_publishing_destination": "/assets/guardduty/aws_guardduty_publishing_destination-permissions.json",
+    "aws_guardduty_threat_intel_set": "/assets/guardduty/aws_guardduty_threat_intel_set-permissions.json"
 }

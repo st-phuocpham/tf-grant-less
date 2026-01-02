@@ -1,0 +1,25 @@
+{
+    "aws_dms_replication_config": {
+        "create": [
+            "dms:CreateReplicationConfig",
+            "dms:DescribeReplicationConfigs",
+            "dms:DescribeReplications",
+            "dms:StartReplication"
+        ],
+        "delete": [
+            "dms:DeleteReplicationConfig",
+            "dms:DescribeReplications",
+            "dms:StopReplication"
+        ],
+        "read": [
+            "dms:DescribeReplicationConfigs"
+        ],
+        "update": [
+            "dms:DescribeReplicationConfigs",
+            "dms:DescribeReplications",
+            "dms:ModifyReplicationConfig",
+            "dms:StartReplication",
+            "dms:StopReplication"
+        ]
+    }
+}

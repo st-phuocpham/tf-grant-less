@@ -1,0 +1,13 @@
+{
+    "aws_storagegateway_working_storage": {
+        "create": [
+            "storagegateway:AddWorkingStorage",
+            "storagegateway:DescribeWorkingStorage"
+        ],
+        "delete": [],
+        "read": [
+            "storagegateway:DescribeWorkingStorage"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_sagemaker_human_task_ui": {
+        "create": [
+            "sagemaker:CreateHumanTaskUi",
+            "sagemaker:DescribeHumanTaskUi"
+        ],
+        "delete": [
+            "sagemaker:DeleteHumanTaskUi"
+        ],
+        "read": [
+            "sagemaker:DescribeHumanTaskUi"
+        ],
+        "update": [
+            "sagemaker:DescribeHumanTaskUi"
+        ]
+    }
+}

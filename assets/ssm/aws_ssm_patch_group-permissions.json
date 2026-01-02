@@ -1,0 +1,15 @@
+{
+    "aws_ssm_patch_group": {
+        "create": [
+            "ssm:DescribePatchGroups",
+            "ssm:RegisterPatchBaselineForPatchGroup"
+        ],
+        "delete": [
+            "ssm:DeregisterPatchBaselineForPatchGroup"
+        ],
+        "read": [
+            "ssm:DescribePatchGroups"
+        ],
+        "update": []
+    }
+}

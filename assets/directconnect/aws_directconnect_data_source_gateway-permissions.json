@@ -1,0 +1,10 @@
+{
+    "aws_directconnect_data_source_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "update": []
+    }
+}

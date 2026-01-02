@@ -1,0 +1,18 @@
+{
+    "aws_amplify_branch": {
+        "create": [
+            "amplify:CreateBranch",
+            "amplify:GetBranch"
+        ],
+        "delete": [
+            "amplify:DeleteBranch"
+        ],
+        "read": [
+            "amplify:GetBranch"
+        ],
+        "update": [
+            "amplify:GetBranch",
+            "amplify:UpdateBranch"
+        ]
+    }
+}

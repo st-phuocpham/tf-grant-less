@@ -1,0 +1,20 @@
+{
+    "aws_evidently_project": {
+        "create": [
+            "evidently:CreateProject",
+            "evidently:GetProject"
+        ],
+        "delete": [
+            "evidently:DeleteProject",
+            "evidently:GetProject"
+        ],
+        "read": [
+            "evidently:GetProject"
+        ],
+        "update": [
+            "evidently:GetProject",
+            "evidently:UpdateProject",
+            "evidently:UpdateProjectDataDelivery"
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "aws_fsx_file_cache": {
+        "create": [
+            "fsx:CreateFileCache",
+            "fsx:DescribeDataRepositoryAssociations",
+            "fsx:DescribeFileCaches"
+        ],
+        "delete": [
+            "fsx:DeleteFileCache",
+            "fsx:DescribeFileCaches"
+        ],
+        "read": [
+            "fsx:DescribeDataRepositoryAssociations",
+            "fsx:DescribeFileCaches"
+        ],
+        "update": [
+            "fsx:DescribeDataRepositoryAssociations",
+            "fsx:DescribeFileCaches",
+            "fsx:UpdateFileCache"
+        ]
+    }
+}

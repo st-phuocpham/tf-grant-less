@@ -1,0 +1,13 @@
+{
+    "aws_backup_global_settings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeGlobalSettings"
+        ],
+        "update": [
+            "backup:DescribeGlobalSettings",
+            "backup:UpdateGlobalSettings"
+        ]
+    }
+}

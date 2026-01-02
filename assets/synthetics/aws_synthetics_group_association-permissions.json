@@ -1,0 +1,15 @@
+{
+    "aws_synthetics_group_association": {
+        "create": [
+            "synthetics:AssociateResource",
+            "synthetics:ListAssociatedGroups"
+        ],
+        "delete": [
+            "synthetics:DisassociateResource"
+        ],
+        "read": [
+            "synthetics:ListAssociatedGroups"
+        ],
+        "update": []
+    }
+}

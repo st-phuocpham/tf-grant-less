@@ -1,0 +1,21 @@
+{
+    "aws_elasticache_cluster": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateCacheCluster",
+            "elasticache:DescribeCacheClusters",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteCacheCluster",
+            "elasticache:DescribeCacheClusters"
+        ],
+        "read": [
+            "elasticache:DescribeCacheClusters"
+        ],
+        "update": [
+            "elasticache:DescribeCacheClusters",
+            "elasticache:ModifyCacheCluster"
+        ]
+    }
+}

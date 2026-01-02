@@ -1,0 +1,12 @@
+{
+    "aws_iam_role_policy": {
+        "create": [],
+        "delete": [
+            "iam:DeleteRolePolicy"
+        ],
+        "read": [
+            "iam:GetRolePolicy"
+        ],
+        "update": []
+    }
+}

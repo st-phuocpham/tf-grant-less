@@ -1,0 +1,8 @@
+{
+    "aws_elbv2_data_source_trust_store": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

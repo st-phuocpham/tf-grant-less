@@ -1,0 +1,18 @@
+{
+    "aws_kms_alias": {
+        "create": [
+            "kms:CreateAlias",
+            "kms:ListAliases"
+        ],
+        "delete": [
+            "kms:DeleteAlias"
+        ],
+        "read": [
+            "kms:ListAliases"
+        ],
+        "update": [
+            "kms:ListAliases",
+            "kms:UpdateAlias"
+        ]
+    }
+}

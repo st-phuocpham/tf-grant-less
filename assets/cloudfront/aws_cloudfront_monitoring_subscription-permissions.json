@@ -1,0 +1,15 @@
+{
+    "aws_cloudfront_monitoring_subscription": {
+        "create": [
+            "cloudfront:CreateMonitoringSubscription",
+            "cloudfront:GetMonitoringSubscription"
+        ],
+        "delete": [
+            "cloudfront:DeleteMonitoringSubscription"
+        ],
+        "read": [
+            "cloudfront:GetMonitoringSubscription"
+        ],
+        "update": []
+    }
+}

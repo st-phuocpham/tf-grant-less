@@ -1,13 +1,13 @@
 {
-    "dataSourceTable": "/assets/dynamodb/dataSourceTable-permissions.json",
-    "dataSourceTableItem": "/assets/dynamodb/dataSourceTableItem-permissions.json",
-    "resourceContributorInsights": "/assets/dynamodb/resourceContributorInsights-permissions.json",
-    "resourceGlobalTable": "/assets/dynamodb/resourceGlobalTable-permissions.json",
-    "resourceKinesisStreamingDestination": "/assets/dynamodb/resourceKinesisStreamingDestination-permissions.json",
-    "resourcePolicyResource.": "/assets/dynamodb/resourcePolicyResource.-permissions.json",
-    "resourceTable": "/assets/dynamodb/resourceTable-permissions.json",
-    "resourceTableExport": "/assets/dynamodb/resourceTableExport-permissions.json",
-    "resourceTableItem": "/assets/dynamodb/resourceTableItem-permissions.json",
-    "resourceTableReplica": "/assets/dynamodb/resourceTableReplica-permissions.json",
-    "resourceTag": "/assets/dynamodb/resourceTag-permissions.json"
+    "aws_dynamodb_contributor_insights": "/assets/dynamodb/aws_dynamodb_contributor_insights-permissions.json",
+    "aws_dynamodb_data_source_table": "/assets/dynamodb/aws_dynamodb_data_source_table-permissions.json",
+    "aws_dynamodb_data_source_table_item": "/assets/dynamodb/aws_dynamodb_data_source_table_item-permissions.json",
+    "aws_dynamodb_global_table": "/assets/dynamodb/aws_dynamodb_global_table-permissions.json",
+    "aws_dynamodb_kinesis_streaming_destination": "/assets/dynamodb/aws_dynamodb_kinesis_streaming_destination-permissions.json",
+    "aws_dynamodb_policy_resource.": "/assets/dynamodb/aws_dynamodb_policy_resource.-permissions.json",
+    "aws_dynamodb_table": "/assets/dynamodb/aws_dynamodb_table-permissions.json",
+    "aws_dynamodb_table_export": "/assets/dynamodb/aws_dynamodb_table_export-permissions.json",
+    "aws_dynamodb_table_item": "/assets/dynamodb/aws_dynamodb_table_item-permissions.json",
+    "aws_dynamodb_table_replica": "/assets/dynamodb/aws_dynamodb_table_replica-permissions.json",
+    "aws_dynamodb_tag": "/assets/dynamodb/aws_dynamodb_tag-permissions.json"
 }

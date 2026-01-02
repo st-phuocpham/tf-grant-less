@@ -1,0 +1,16 @@
+{
+    "aws_ec2_network_interface_sg_attachment": {
+        "create": [
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:ModifyNetworkInterfaceAttribute"
+        ],
+        "delete": [
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:ModifyNetworkInterfaceAttribute"
+        ],
+        "read": [
+            "ec2:DescribeNetworkInterfaces"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_appintegrations_data_integration": {
+        "create": [
+            "appintegrations:CreateDataIntegration",
+            "appintegrations:GetDataIntegration"
+        ],
+        "delete": [
+            "appintegrations:DeleteDataIntegration"
+        ],
+        "read": [
+            "appintegrations:GetDataIntegration"
+        ],
+        "update": [
+            "appintegrations:GetDataIntegration",
+            "appintegrations:UpdateDataIntegration"
+        ]
+    }
+}

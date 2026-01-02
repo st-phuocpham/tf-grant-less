@@ -1,0 +1,16 @@
+{
+    "aws_vpclattice_target_group_attachment": {
+        "create": [
+            "vpclattice:ListTargets",
+            "vpclattice:RegisterTargets"
+        ],
+        "delete": [
+            "vpclattice:DeregisterTargets",
+            "vpclattice:ListTargets"
+        ],
+        "read": [
+            "vpclattice:ListTargets"
+        ],
+        "update": []
+    }
+}

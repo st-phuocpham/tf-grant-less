@@ -1,0 +1,19 @@
+{
+    "aws_memorydb_acl": {
+        "create": [
+            "memorydb:CreateACL",
+            "memorydb:DescribeACLs"
+        ],
+        "delete": [
+            "memorydb:DeleteACL",
+            "memorydb:DescribeACLs"
+        ],
+        "read": [
+            "memorydb:DescribeACLs"
+        ],
+        "update": [
+            "memorydb:DescribeACLs",
+            "memorydb:UpdateACL"
+        ]
+    }
+}

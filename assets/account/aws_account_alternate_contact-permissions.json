@@ -1,0 +1,19 @@
+{
+    "aws_account_alternate_contact": {
+        "create": [
+            "account:GetAlternateContact",
+            "account:PutAlternateContact"
+        ],
+        "delete": [
+            "account:DeleteAlternateContact",
+            "account:GetAlternateContact"
+        ],
+        "read": [
+            "account:GetAlternateContact"
+        ],
+        "update": [
+            "account:GetAlternateContact",
+            "account:PutAlternateContact"
+        ]
+    }
+}

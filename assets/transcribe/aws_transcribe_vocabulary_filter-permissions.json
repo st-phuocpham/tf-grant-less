@@ -1,0 +1,18 @@
+{
+    "aws_transcribe_vocabulary_filter": {
+        "create": [
+            "transcribe:CreateVocabularyFilter",
+            "transcribe:GetVocabularyFilter"
+        ],
+        "delete": [
+            "transcribe:DeleteVocabularyFilter"
+        ],
+        "read": [
+            "transcribe:GetVocabularyFilter"
+        ],
+        "update": [
+            "transcribe:GetVocabularyFilter",
+            "transcribe:UpdateVocabularyFilter"
+        ]
+    }
+}

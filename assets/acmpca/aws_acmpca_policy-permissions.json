@@ -1,0 +1,12 @@
+{
+    "aws_acmpca_policy": {
+        "create": [],
+        "delete": [
+            "acmpca:DeletePolicy"
+        ],
+        "read": [
+            "acmpca:GetPolicy"
+        ],
+        "update": []
+    }
+}

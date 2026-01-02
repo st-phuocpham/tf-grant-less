@@ -1,0 +1,15 @@
+{
+    "aws_lightsail_static_ip_attachment": {
+        "create": [
+            "lightsail:AttachStaticIp",
+            "lightsail:GetStaticIp"
+        ],
+        "delete": [
+            "lightsail:DetachStaticIp"
+        ],
+        "read": [
+            "lightsail:GetStaticIp"
+        ],
+        "update": []
+    }
+}

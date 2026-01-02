@@ -1,13 +1,13 @@
 {
-    "dataSourceExperience": "/assets/kendra/dataSourceExperience-permissions.json",
-    "dataSourceFaq": "/assets/kendra/dataSourceFaq-permissions.json",
-    "dataSourceIndex": "/assets/kendra/dataSourceIndex-permissions.json",
-    "dataSourceQuerySuggestionsBlockList": "/assets/kendra/dataSourceQuerySuggestionsBlockList-permissions.json",
-    "dataSourceThesaurus": "/assets/kendra/dataSourceThesaurus-permissions.json",
-    "resourceDataSource": "/assets/kendra/resourceDataSource-permissions.json",
-    "resourceExperience": "/assets/kendra/resourceExperience-permissions.json",
-    "resourceFaq": "/assets/kendra/resourceFaq-permissions.json",
-    "resourceIndex": "/assets/kendra/resourceIndex-permissions.json",
-    "resourceQuerySuggestionsBlockList": "/assets/kendra/resourceQuerySuggestionsBlockList-permissions.json",
-    "resourceThesaurus": "/assets/kendra/resourceThesaurus-permissions.json"
+    "aws_kendra_data_source": "/assets/kendra/aws_kendra_data_source-permissions.json",
+    "aws_kendra_data_source_experience": "/assets/kendra/aws_kendra_data_source_experience-permissions.json",
+    "aws_kendra_data_source_faq": "/assets/kendra/aws_kendra_data_source_faq-permissions.json",
+    "aws_kendra_data_source_index": "/assets/kendra/aws_kendra_data_source_index-permissions.json",
+    "aws_kendra_data_source_query_suggestions_block_list": "/assets/kendra/aws_kendra_data_source_query_suggestions_block_list-permissions.json",
+    "aws_kendra_data_source_thesaurus": "/assets/kendra/aws_kendra_data_source_thesaurus-permissions.json",
+    "aws_kendra_experience": "/assets/kendra/aws_kendra_experience-permissions.json",
+    "aws_kendra_faq": "/assets/kendra/aws_kendra_faq-permissions.json",
+    "aws_kendra_index": "/assets/kendra/aws_kendra_index-permissions.json",
+    "aws_kendra_query_suggestions_block_list": "/assets/kendra/aws_kendra_query_suggestions_block_list-permissions.json",
+    "aws_kendra_thesaurus": "/assets/kendra/aws_kendra_thesaurus-permissions.json"
 }

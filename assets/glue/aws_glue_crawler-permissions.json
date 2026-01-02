@@ -1,0 +1,14 @@
+{
+    "aws_glue_crawler": {
+        "create": [
+            "glue:GetCrawler"
+        ],
+        "delete": [],
+        "read": [
+            "glue:GetCrawler"
+        ],
+        "update": [
+            "glue:GetCrawler"
+        ]
+    }
+}

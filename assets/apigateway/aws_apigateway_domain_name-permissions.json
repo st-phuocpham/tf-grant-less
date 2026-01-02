@@ -1,0 +1,18 @@
+{
+    "aws_apigateway_domain_name": {
+        "create": [
+            "apigateway:CreateDomainName",
+            "apigateway:GetDomainName"
+        ],
+        "delete": [
+            "apigateway:DeleteDomainName"
+        ],
+        "read": [
+            "apigateway:GetDomainName"
+        ],
+        "update": [
+            "apigateway:GetDomainName",
+            "apigateway:UpdateDomainName"
+        ]
+    }
+}

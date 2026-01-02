@@ -1,0 +1,12 @@
+{
+    "aws_rum_metrics_destination": {
+        "create": [],
+        "delete": [
+            "rum:DeleteRumMetricsDestination"
+        ],
+        "read": [
+            "rum:ListRumMetricsDestinations"
+        ],
+        "update": []
+    }
+}

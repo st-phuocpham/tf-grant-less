@@ -1,8 +1,8 @@
 {
-    "dataSourceWorkspace": "/assets/amp/dataSourceWorkspace-permissions.json",
-    "dataSourceWorkspaces": "/assets/amp/dataSourceWorkspaces-permissions.json",
-    "resourceAlertManagerDefinition": "/assets/amp/resourceAlertManagerDefinition-permissions.json",
-    "resourcePolicyResource.": "/assets/amp/resourcePolicyResource.-permissions.json",
-    "resourceRuleGroupNamespace": "/assets/amp/resourceRuleGroupNamespace-permissions.json",
-    "resourceWorkspace": "/assets/amp/resourceWorkspace-permissions.json"
+    "aws_amp_alert_manager_definition": "/assets/amp/aws_amp_alert_manager_definition-permissions.json",
+    "aws_amp_data_source_workspace": "/assets/amp/aws_amp_data_source_workspace-permissions.json",
+    "aws_amp_data_source_workspaces": "/assets/amp/aws_amp_data_source_workspaces-permissions.json",
+    "aws_amp_policy_resource.": "/assets/amp/aws_amp_policy_resource.-permissions.json",
+    "aws_amp_rule_group_namespace": "/assets/amp/aws_amp_rule_group_namespace-permissions.json",
+    "aws_amp_workspace": "/assets/amp/aws_amp_workspace-permissions.json"
 }

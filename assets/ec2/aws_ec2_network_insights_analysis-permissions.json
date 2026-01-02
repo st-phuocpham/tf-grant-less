@@ -1,0 +1,17 @@
+{
+    "aws_ec2_network_insights_analysis": {
+        "create": [
+            "ec2:DescribeNetworkInsightsAnalyses",
+            "ec2:StartNetworkInsightsAnalysis"
+        ],
+        "delete": [
+            "ec2:DeleteNetworkInsightsAnalysis"
+        ],
+        "read": [
+            "ec2:DescribeNetworkInsightsAnalyses"
+        ],
+        "update": [
+            "ec2:DescribeNetworkInsightsAnalyses"
+        ]
+    }
+}

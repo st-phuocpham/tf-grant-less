@@ -1,0 +1,12 @@
+{
+    "aws_grafana_role_association": {
+        "create": [],
+        "delete": [
+            "grafana:UpdatePermissions"
+        ],
+        "read": [
+            "grafana:ListPermissions"
+        ],
+        "update": []
+    }
+}

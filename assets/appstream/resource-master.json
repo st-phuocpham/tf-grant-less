@@ -1,9 +1,9 @@
 {
-    "resourceDirectoryConfig": "/assets/appstream/resourceDirectoryConfig-permissions.json",
-    "resourceFleet": "/assets/appstream/resourceFleet-permissions.json",
-    "resourceFleetStackAssociation": "/assets/appstream/resourceFleetStackAssociation-permissions.json",
-    "resourceImageBuilder": "/assets/appstream/resourceImageBuilder-permissions.json",
-    "resourceStack": "/assets/appstream/resourceStack-permissions.json",
-    "resourceUser": "/assets/appstream/resourceUser-permissions.json",
-    "resourceUserStackAssociation": "/assets/appstream/resourceUserStackAssociation-permissions.json"
+    "aws_appstream_directory_config": "/assets/appstream/aws_appstream_directory_config-permissions.json",
+    "aws_appstream_fleet": "/assets/appstream/aws_appstream_fleet-permissions.json",
+    "aws_appstream_fleet_stack_association": "/assets/appstream/aws_appstream_fleet_stack_association-permissions.json",
+    "aws_appstream_image_builder": "/assets/appstream/aws_appstream_image_builder-permissions.json",
+    "aws_appstream_stack": "/assets/appstream/aws_appstream_stack-permissions.json",
+    "aws_appstream_user": "/assets/appstream/aws_appstream_user-permissions.json",
+    "aws_appstream_user_stack_association": "/assets/appstream/aws_appstream_user_stack_association-permissions.json"
 }

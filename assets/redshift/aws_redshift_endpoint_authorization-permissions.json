@@ -1,0 +1,19 @@
+{
+    "aws_redshift_endpoint_authorization": {
+        "create": [
+            "redshift:AuthorizeEndpointAccess",
+            "redshift:DescribeEndpointAuthorization"
+        ],
+        "delete": [
+            "redshift:RevokeEndpointAccess"
+        ],
+        "read": [
+            "redshift:DescribeEndpointAuthorization"
+        ],
+        "update": [
+            "redshift:AuthorizeEndpointAccess",
+            "redshift:DescribeEndpointAuthorization",
+            "redshift:RevokeEndpointAccess"
+        ]
+    }
+}

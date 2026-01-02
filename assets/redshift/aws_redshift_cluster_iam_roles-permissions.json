@@ -1,0 +1,19 @@
+{
+    "aws_redshift_cluster_iam_roles": {
+        "create": [
+            "redshift:DescribeClusters",
+            "redshift:ModifyClusterIamRoles"
+        ],
+        "delete": [
+            "redshift:DescribeClusters",
+            "redshift:ModifyClusterIamRoles"
+        ],
+        "read": [
+            "redshift:DescribeClusters"
+        ],
+        "update": [
+            "redshift:DescribeClusters",
+            "redshift:ModifyClusterIamRoles"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_ram_resource_association": {
+        "create": [
+            "ram:AssociateResourceShare",
+            "ram:GetResourceShareAssociations"
+        ],
+        "delete": [
+            "ram:DisassociateResourceShare",
+            "ram:GetResourceShareAssociations"
+        ],
+        "read": [
+            "ram:GetResourceShareAssociations"
+        ],
+        "update": []
+    }
+}

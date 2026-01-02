@@ -1,0 +1,10 @@
+{
+    "aws_lambda_data_source_code_signing_config": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetCodeSigningConfig"
+        ],
+        "update": []
+    }
+}

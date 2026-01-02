@@ -1,0 +1,27 @@
+{
+    "aws_connect_routing_profile": {
+        "create": [
+            "connect:AssociateRoutingProfileQueues",
+            "connect:CreateRoutingProfile",
+            "connect:DescribeRoutingProfile",
+            "connect:DisassociateRoutingProfileQueues",
+            "connect:ListRoutingProfileQueues"
+        ],
+        "delete": [
+            "connect:DeleteRoutingProfile"
+        ],
+        "read": [
+            "connect:DescribeRoutingProfile",
+            "connect:ListRoutingProfileQueues"
+        ],
+        "update": [
+            "connect:AssociateRoutingProfileQueues",
+            "connect:DescribeRoutingProfile",
+            "connect:DisassociateRoutingProfileQueues",
+            "connect:ListRoutingProfileQueues",
+            "connect:UpdateRoutingProfileConcurrency",
+            "connect:UpdateRoutingProfileDefaultOutboundQueue",
+            "connect:UpdateRoutingProfileName"
+        ]
+    }
+}

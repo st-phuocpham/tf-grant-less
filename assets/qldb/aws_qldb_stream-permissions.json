@@ -1,0 +1,18 @@
+{
+    "aws_qldb_stream": {
+        "create": [
+            "qldb:DescribeJournalKinesisStream",
+            "qldb:StreamJournalToKinesis"
+        ],
+        "delete": [
+            "qldb:CancelJournalKinesisStream",
+            "qldb:DescribeJournalKinesisStream"
+        ],
+        "read": [
+            "qldb:DescribeJournalKinesisStream"
+        ],
+        "update": [
+            "qldb:DescribeJournalKinesisStream"
+        ]
+    }
+}

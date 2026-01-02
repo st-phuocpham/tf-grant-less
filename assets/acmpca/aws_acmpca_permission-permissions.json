@@ -1,0 +1,15 @@
+{
+    "aws_acmpca_permission": {
+        "create": [
+            "acmpca:CreatePermission",
+            "acmpca:ListPermissions"
+        ],
+        "delete": [
+            "acmpca:DeletePermission"
+        ],
+        "read": [
+            "acmpca:ListPermissions"
+        ],
+        "update": []
+    }
+}

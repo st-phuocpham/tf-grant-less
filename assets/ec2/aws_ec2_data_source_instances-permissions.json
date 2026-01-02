@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_instances": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInstances"
+        ],
+        "update": []
+    }
+}

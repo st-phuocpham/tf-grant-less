@@ -1,0 +1,18 @@
+{
+    "aws_amplify_app": {
+        "create": [
+            "amplify:CreateApp",
+            "amplify:GetApp"
+        ],
+        "delete": [
+            "amplify:DeleteApp"
+        ],
+        "read": [
+            "amplify:GetApp"
+        ],
+        "update": [
+            "amplify:GetApp",
+            "amplify:UpdateApp"
+        ]
+    }
+}

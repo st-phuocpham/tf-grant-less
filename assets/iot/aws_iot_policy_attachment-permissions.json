@@ -1,0 +1,15 @@
+{
+    "aws_iot_policy_attachment": {
+        "create": [
+            "iot:AttachPolicy",
+            "iot:ListAttachedPolicies"
+        ],
+        "delete": [
+            "iot:DetachPolicy"
+        ],
+        "read": [
+            "iot:ListAttachedPolicies"
+        ],
+        "update": []
+    }
+}

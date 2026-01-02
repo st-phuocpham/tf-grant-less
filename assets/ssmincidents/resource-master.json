@@ -1,6 +1,6 @@
 {
-    "dataSourceReplicationSet": "/assets/ssmincidents/dataSourceReplicationSet-permissions.json",
-    "dataSourceResponsePlan": "/assets/ssmincidents/dataSourceResponsePlan-permissions.json",
-    "resourceReplicationSet": "/assets/ssmincidents/resourceReplicationSet-permissions.json",
-    "resourceResponsePlan": "/assets/ssmincidents/resourceResponsePlan-permissions.json"
+    "aws_ssmincidents_data_source_replication_set": "/assets/ssmincidents/aws_ssmincidents_data_source_replication_set-permissions.json",
+    "aws_ssmincidents_data_source_response_plan": "/assets/ssmincidents/aws_ssmincidents_data_source_response_plan-permissions.json",
+    "aws_ssmincidents_replication_set": "/assets/ssmincidents/aws_ssmincidents_replication_set-permissions.json",
+    "aws_ssmincidents_response_plan": "/assets/ssmincidents/aws_ssmincidents_response_plan-permissions.json"
 }

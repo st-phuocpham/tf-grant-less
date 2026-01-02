@@ -1,0 +1,13 @@
+{
+    "aws_iam_data_source_policy_document": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetPolicyVersion",
+            "iam:ListAttachedRolePolicies",
+            "iam:ListPolicies",
+            "iam:ListRoles"
+        ],
+        "update": []
+    }
+}

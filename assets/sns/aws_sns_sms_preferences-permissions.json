@@ -1,0 +1,10 @@
+{
+    "aws_sns_sms_preferences": {
+        "create": [],
+        "delete": [
+            "sns:SetSMSAttributes"
+        ],
+        "read": [],
+        "update": []
+    }
+}

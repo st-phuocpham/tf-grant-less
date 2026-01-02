@@ -1,0 +1,20 @@
+{
+    "aws_elasticache_subnet_group": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateCacheSubnetGroup",
+            "elasticache:DescribeCacheSubnetGroups",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteCacheSubnetGroup"
+        ],
+        "read": [
+            "elasticache:DescribeCacheSubnetGroups"
+        ],
+        "update": [
+            "elasticache:DescribeCacheSubnetGroups",
+            "elasticache:ModifyCacheSubnetGroup"
+        ]
+    }
+}

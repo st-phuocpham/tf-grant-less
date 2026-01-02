@@ -1,0 +1,19 @@
+{
+    "aws_fsx_data_repository_association": {
+        "create": [
+            "fsx:CreateDataRepositoryAssociation",
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "delete": [
+            "fsx:DeleteDataRepositoryAssociation",
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "read": [
+            "fsx:DescribeDataRepositoryAssociations"
+        ],
+        "update": [
+            "fsx:DescribeDataRepositoryAssociations",
+            "fsx:UpdateDataRepositoryAssociation"
+        ]
+    }
+}

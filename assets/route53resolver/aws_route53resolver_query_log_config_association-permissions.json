@@ -1,0 +1,16 @@
+{
+    "aws_route53resolver_query_log_config_association": {
+        "create": [
+            "route53resolver:AssociateResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "delete": [
+            "route53resolver:DisassociateResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "read": [
+            "route53resolver:GetResolverQueryLogConfigAssociation"
+        ],
+        "update": []
+    }
+}

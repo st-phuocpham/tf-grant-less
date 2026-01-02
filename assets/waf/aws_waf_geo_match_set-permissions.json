@@ -1,0 +1,20 @@
+{
+    "aws_waf_geo_match_set": {
+        "create": [
+            "waf:CreateGeoMatchSet",
+            "waf:GetGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ],
+        "read": [
+            "waf:GetGeoMatchSet"
+        ],
+        "update": [
+            "waf:GetGeoMatchSet",
+            "waf:UpdateGeoMatchSet"
+        ]
+    }
+}

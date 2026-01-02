@@ -1,0 +1,10 @@
+{
+    "aws_elasticache_data_source_user": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeUsers"
+        ],
+        "update": []
+    }
+}

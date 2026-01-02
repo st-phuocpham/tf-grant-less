@@ -1,0 +1,19 @@
+{
+    "aws_iot_domain_configuration": {
+        "create": [
+            "iot:CreateDomainConfiguration",
+            "iot:DescribeDomainConfiguration"
+        ],
+        "delete": [
+            "iot:DeleteDomainConfiguration",
+            "iot:UpdateDomainConfiguration"
+        ],
+        "read": [
+            "iot:DescribeDomainConfiguration"
+        ],
+        "update": [
+            "iot:DescribeDomainConfiguration",
+            "iot:UpdateDomainConfiguration"
+        ]
+    }
+}

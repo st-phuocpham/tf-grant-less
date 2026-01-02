@@ -1,0 +1,17 @@
+{
+    "aws_imagebuilder_container_recipe": {
+        "create": [
+            "imagebuilder:CreateContainerRecipe",
+            "imagebuilder:GetContainerRecipe"
+        ],
+        "delete": [
+            "imagebuilder:DeleteContainerRecipe"
+        ],
+        "read": [
+            "imagebuilder:GetContainerRecipe"
+        ],
+        "update": [
+            "imagebuilder:GetContainerRecipe"
+        ]
+    }
+}

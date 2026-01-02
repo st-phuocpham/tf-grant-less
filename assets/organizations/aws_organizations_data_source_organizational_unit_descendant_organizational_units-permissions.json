@@ -1,0 +1,10 @@
+{
+    "aws_organizations_data_source_organizational_unit_descendant_organizational_units": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
+        "update": []
+    }
+}

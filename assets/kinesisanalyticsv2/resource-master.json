@@ -1,4 +1,4 @@
 {
-    "resourceApplication": "/assets/kinesisanalyticsv2/resourceApplication-permissions.json",
-    "resourceApplicationSnapshot": "/assets/kinesisanalyticsv2/resourceApplicationSnapshot-permissions.json"
+    "aws_kinesisanalyticsv2_application": "/assets/kinesisanalyticsv2/aws_kinesisanalyticsv2_application-permissions.json",
+    "aws_kinesisanalyticsv2_application_snapshot": "/assets/kinesisanalyticsv2/aws_kinesisanalyticsv2_application_snapshot-permissions.json"
 }

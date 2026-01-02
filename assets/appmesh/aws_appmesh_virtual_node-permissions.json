@@ -1,0 +1,18 @@
+{
+    "aws_appmesh_virtual_node": {
+        "create": [
+            "appmesh:CreateVirtualNode",
+            "appmesh:DescribeVirtualNode"
+        ],
+        "delete": [
+            "appmesh:DeleteVirtualNode"
+        ],
+        "read": [
+            "appmesh:DescribeVirtualNode"
+        ],
+        "update": [
+            "appmesh:DescribeVirtualNode",
+            "appmesh:UpdateVirtualNode"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_ssoadmin_permissions_boundary_attachment": {
+        "create": [
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:GetPermissionsBoundaryForPermissionSet",
+            "ssoadmin:ProvisionPermissionSet",
+            "ssoadmin:PutPermissionsBoundaryToPermissionSet"
+        ],
+        "delete": [
+            "ssoadmin:DeletePermissionsBoundaryFromPermissionSet",
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "read": [
+            "ssoadmin:GetPermissionsBoundaryForPermissionSet"
+        ],
+        "update": []
+    }
+}

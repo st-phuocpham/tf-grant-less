@@ -1,0 +1,18 @@
+{
+    "aws_wafv2_regex_pattern_set": {
+        "create": [
+            "wafv2:CreateRegexPatternSet",
+            "wafv2:GetRegexPatternSet"
+        ],
+        "delete": [
+            "wafv2:DeleteRegexPatternSet"
+        ],
+        "read": [
+            "wafv2:GetRegexPatternSet"
+        ],
+        "update": [
+            "wafv2:GetRegexPatternSet",
+            "wafv2:UpdateRegexPatternSet"
+        ]
+    }
+}

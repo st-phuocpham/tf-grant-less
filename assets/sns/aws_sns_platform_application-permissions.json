@@ -1,0 +1,18 @@
+{
+    "aws_sns_platform_application": {
+        "create": [
+            "sns:CreatePlatformApplication",
+            "sns:GetPlatformApplicationAttributes"
+        ],
+        "delete": [
+            "sns:DeletePlatformApplication"
+        ],
+        "read": [
+            "sns:GetPlatformApplicationAttributes"
+        ],
+        "update": [
+            "sns:GetPlatformApplicationAttributes",
+            "sns:SetPlatformApplicationAttributes"
+        ]
+    }
+}

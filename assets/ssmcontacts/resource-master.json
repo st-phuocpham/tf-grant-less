@@ -1,8 +1,8 @@
 {
-    "dataSourceContact": "/assets/ssmcontacts/dataSourceContact-permissions.json",
-    "dataSourceContactChannel": "/assets/ssmcontacts/dataSourceContactChannel-permissions.json",
-    "dataSourcePlan": "/assets/ssmcontacts/dataSourcePlan-permissions.json",
-    "resourceContact": "/assets/ssmcontacts/resourceContact-permissions.json",
-    "resourceContactChannel": "/assets/ssmcontacts/resourceContactChannel-permissions.json",
-    "resourcePlan": "/assets/ssmcontacts/resourcePlan-permissions.json"
+    "aws_ssmcontacts_contact": "/assets/ssmcontacts/aws_ssmcontacts_contact-permissions.json",
+    "aws_ssmcontacts_contact_channel": "/assets/ssmcontacts/aws_ssmcontacts_contact_channel-permissions.json",
+    "aws_ssmcontacts_data_source_contact": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact-permissions.json",
+    "aws_ssmcontacts_data_source_contact_channel": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact_channel-permissions.json",
+    "aws_ssmcontacts_data_source_plan": "/assets/ssmcontacts/aws_ssmcontacts_data_source_plan-permissions.json",
+    "aws_ssmcontacts_plan": "/assets/ssmcontacts/aws_ssmcontacts_plan-permissions.json"
 }

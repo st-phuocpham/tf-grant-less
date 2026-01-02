@@ -1,0 +1,19 @@
+{
+    "aws_amp_alert_manager_definition": {
+        "create": [
+            "amp:CreateAlertManagerDefinition",
+            "amp:DescribeAlertManagerDefinition"
+        ],
+        "delete": [
+            "amp:DeleteAlertManagerDefinition",
+            "amp:DescribeAlertManagerDefinition"
+        ],
+        "read": [
+            "amp:DescribeAlertManagerDefinition"
+        ],
+        "update": [
+            "amp:DescribeAlertManagerDefinition",
+            "amp:PutAlertManagerDefinition"
+        ]
+    }
+}

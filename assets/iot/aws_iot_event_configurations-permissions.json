@@ -1,0 +1,10 @@
+{
+    "aws_iot_event_configurations": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:DescribeEventConfigurations"
+        ],
+        "update": []
+    }
+}

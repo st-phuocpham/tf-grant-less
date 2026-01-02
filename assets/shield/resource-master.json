@@ -1,4 +1,4 @@
 {
-    "resourceProtection": "/assets/shield/resourceProtection-permissions.json",
-    "resourceProtectionGroup": "/assets/shield/resourceProtectionGroup-permissions.json"
+    "aws_shield_protection": "/assets/shield/aws_shield_protection-permissions.json",
+    "aws_shield_protection_group": "/assets/shield/aws_shield_protection_group-permissions.json"
 }

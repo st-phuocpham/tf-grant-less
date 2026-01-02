@@ -1,0 +1,18 @@
+{
+    "aws_ce_anomaly_subscription": {
+        "create": [
+            "ce:CreateAnomalySubscription",
+            "ce:GetAnomalySubscriptions"
+        ],
+        "delete": [
+            "ce:DeleteAnomalySubscription"
+        ],
+        "read": [
+            "ce:GetAnomalySubscriptions"
+        ],
+        "update": [
+            "ce:GetAnomalySubscriptions",
+            "ce:UpdateAnomalySubscription"
+        ]
+    }
+}

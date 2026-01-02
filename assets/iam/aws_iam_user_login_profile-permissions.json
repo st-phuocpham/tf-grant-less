@@ -1,0 +1,15 @@
+{
+    "aws_iam_user_login_profile": {
+        "create": [
+            "iam:CreateLoginProfile",
+            "iam:GetLoginProfile"
+        ],
+        "delete": [
+            "iam:DeleteLoginProfile"
+        ],
+        "read": [
+            "iam:GetLoginProfile"
+        ],
+        "update": []
+    }
+}

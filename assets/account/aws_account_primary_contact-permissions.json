@@ -1,0 +1,10 @@
+{
+    "aws_account_primary_contact": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "account:GetContactInformation"
+        ],
+        "update": []
+    }
+}

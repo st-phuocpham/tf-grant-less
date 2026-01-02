@@ -1,0 +1,18 @@
+{
+    "aws_connect_user_hierarchy_group": {
+        "create": [
+            "connect:CreateUserHierarchyGroup",
+            "connect:DescribeUserHierarchyGroup"
+        ],
+        "delete": [
+            "connect:DeleteUserHierarchyGroup"
+        ],
+        "read": [
+            "connect:DescribeUserHierarchyGroup"
+        ],
+        "update": [
+            "connect:DescribeUserHierarchyGroup",
+            "connect:UpdateUserHierarchyGroupName"
+        ]
+    }
+}

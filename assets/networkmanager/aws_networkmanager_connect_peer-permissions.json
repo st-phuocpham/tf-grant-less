@@ -1,0 +1,18 @@
+{
+    "aws_networkmanager_connect_peer": {
+        "create": [
+            "networkmanager:CreateConnectPeer",
+            "networkmanager:GetConnectPeer"
+        ],
+        "delete": [
+            "networkmanager:DeleteConnectPeer",
+            "networkmanager:GetConnectPeer"
+        ],
+        "read": [
+            "networkmanager:GetConnectPeer"
+        ],
+        "update": [
+            "networkmanager:GetConnectPeer"
+        ]
+    }
+}

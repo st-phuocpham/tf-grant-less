@@ -1,0 +1,19 @@
+{
+    "aws_redshift_endpoint_access": {
+        "create": [
+            "redshift:CreateEndpointAccess",
+            "redshift:DescribeEndpointAccess"
+        ],
+        "delete": [
+            "redshift:DeleteEndpointAccess",
+            "redshift:DescribeEndpointAccess"
+        ],
+        "read": [
+            "redshift:DescribeEndpointAccess"
+        ],
+        "update": [
+            "redshift:DescribeEndpointAccess",
+            "redshift:ModifyEndpointAccess"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_location_data_source_tracker": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeTracker"
+        ],
+        "update": []
+    }
+}

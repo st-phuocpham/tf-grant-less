@@ -1,0 +1,10 @@
+{
+    "aws_s3control_data_source_multi_region_access_point_block": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3control:GetMultiRegionAccessPoint"
+        ],
+        "update": []
+    }
+}

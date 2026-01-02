@@ -1,0 +1,13 @@
+{
+    "aws_organizations_data_source_organization": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:DescribeOrganization",
+            "organizations:ListAWSServiceAccessForOrganization",
+            "organizations:ListAccounts",
+            "organizations:ListRoots"
+        ],
+        "update": []
+    }
+}

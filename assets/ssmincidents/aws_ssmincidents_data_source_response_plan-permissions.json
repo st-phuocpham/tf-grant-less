@@ -1,0 +1,10 @@
+{
+    "aws_ssmincidents_data_source_response_plan": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmincidents:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

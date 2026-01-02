@@ -1,10 +1,10 @@
 {
-    "dataSourceBot": "/assets/lexmodels/dataSourceBot-permissions.json",
-    "dataSourceBotAlias": "/assets/lexmodels/dataSourceBotAlias-permissions.json",
-    "dataSourceIntent": "/assets/lexmodels/dataSourceIntent-permissions.json",
-    "dataSourceSlotType": "/assets/lexmodels/dataSourceSlotType-permissions.json",
-    "resourceBot": "/assets/lexmodels/resourceBot-permissions.json",
-    "resourceBotAlias": "/assets/lexmodels/resourceBotAlias-permissions.json",
-    "resourceIntent": "/assets/lexmodels/resourceIntent-permissions.json",
-    "resourceSlotType": "/assets/lexmodels/resourceSlotType-permissions.json"
+    "aws_lexmodels_bot": "/assets/lexmodels/aws_lexmodels_bot-permissions.json",
+    "aws_lexmodels_bot_alias": "/assets/lexmodels/aws_lexmodels_bot_alias-permissions.json",
+    "aws_lexmodels_data_source_bot": "/assets/lexmodels/aws_lexmodels_data_source_bot-permissions.json",
+    "aws_lexmodels_data_source_bot_alias": "/assets/lexmodels/aws_lexmodels_data_source_bot_alias-permissions.json",
+    "aws_lexmodels_data_source_intent": "/assets/lexmodels/aws_lexmodels_data_source_intent-permissions.json",
+    "aws_lexmodels_data_source_slot_type": "/assets/lexmodels/aws_lexmodels_data_source_slot_type-permissions.json",
+    "aws_lexmodels_intent": "/assets/lexmodels/aws_lexmodels_intent-permissions.json",
+    "aws_lexmodels_slot_type": "/assets/lexmodels/aws_lexmodels_slot_type-permissions.json"
 }

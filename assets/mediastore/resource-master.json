@@ -1,4 +1,4 @@
 {
-    "resourceContainer": "/assets/mediastore/resourceContainer-permissions.json",
-    "resourceContainerPolicy": "/assets/mediastore/resourceContainerPolicy-permissions.json"
+    "aws_mediastore_container": "/assets/mediastore/aws_mediastore_container-permissions.json",
+    "aws_mediastore_container_policy": "/assets/mediastore/aws_mediastore_container_policy-permissions.json"
 }

@@ -1,4 +1,4 @@
 {
-    "resourceEnvironmentEC2": "/assets/cloud9/resourceEnvironmentEC2-permissions.json",
-    "resourceEnvironmentMembership": "/assets/cloud9/resourceEnvironmentMembership-permissions.json"
+    "aws_cloud9_environment_ec2": "/assets/cloud9/aws_cloud9_environment_ec2-permissions.json",
+    "aws_cloud9_environment_membership": "/assets/cloud9/aws_cloud9_environment_membership-permissions.json"
 }

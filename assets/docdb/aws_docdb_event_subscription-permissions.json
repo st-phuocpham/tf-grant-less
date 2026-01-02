@@ -1,0 +1,21 @@
+{
+    "aws_docdb_event_subscription": {
+        "create": [
+            "docdb:CreateEventSubscription",
+            "docdb:DescribeEventSubscriptions"
+        ],
+        "delete": [
+            "docdb:DeleteEventSubscription",
+            "docdb:DescribeEventSubscriptions"
+        ],
+        "read": [
+            "docdb:DescribeEventSubscriptions"
+        ],
+        "update": [
+            "docdb:AddSourceIdentifierToSubscription",
+            "docdb:DescribeEventSubscriptions",
+            "docdb:ModifyEventSubscription",
+            "docdb:RemoveSourceIdentifierFromSubscription"
+        ]
+    }
+}

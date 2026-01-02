@@ -1,0 +1,13 @@
+{
+    "aws_acm_data_source_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "acm:DescribeCertificate",
+            "acm:GetCertificate",
+            "acm:ListCertificates",
+            "acm:ListTagsForCertificate"
+        ],
+        "update": []
+    }
+}

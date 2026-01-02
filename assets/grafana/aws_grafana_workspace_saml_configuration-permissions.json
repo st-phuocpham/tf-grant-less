@@ -1,0 +1,10 @@
+{
+    "aws_grafana_workspace_saml_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "grafana:DescribeWorkspaceAuthentication"
+        ],
+        "update": []
+    }
+}

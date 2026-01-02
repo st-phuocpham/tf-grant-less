@@ -1,0 +1,13 @@
+{
+    "aws_s3_bucket_metric": {
+        "create": [],
+        "delete": [
+            "s3:DeleteBucketMetricsConfiguration",
+            "s3:GetBucketMetricsConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketMetricsConfiguration"
+        ],
+        "update": []
+    }
+}

@@ -1,6 +1,6 @@
 {
-    "resourceFeature": "/assets/evidently/resourceFeature-permissions.json",
-    "resourceLaunch": "/assets/evidently/resourceLaunch-permissions.json",
-    "resourceProject": "/assets/evidently/resourceProject-permissions.json",
-    "resourceSegment": "/assets/evidently/resourceSegment-permissions.json"
+    "aws_evidently_feature": "/assets/evidently/aws_evidently_feature-permissions.json",
+    "aws_evidently_launch": "/assets/evidently/aws_evidently_launch-permissions.json",
+    "aws_evidently_project": "/assets/evidently/aws_evidently_project-permissions.json",
+    "aws_evidently_segment": "/assets/evidently/aws_evidently_segment-permissions.json"
 }

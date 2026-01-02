@@ -1,0 +1,19 @@
+{
+    "aws_networkmanager_connection": {
+        "create": [
+            "networkmanager:CreateConnection",
+            "networkmanager:GetConnections"
+        ],
+        "delete": [
+            "networkmanager:DeleteConnection",
+            "networkmanager:GetConnections"
+        ],
+        "read": [
+            "networkmanager:GetConnections"
+        ],
+        "update": [
+            "networkmanager:GetConnections",
+            "networkmanager:UpdateConnection"
+        ]
+    }
+}

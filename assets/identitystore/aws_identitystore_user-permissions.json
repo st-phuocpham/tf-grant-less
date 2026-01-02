@@ -1,0 +1,18 @@
+{
+    "aws_identitystore_user": {
+        "create": [
+            "identitystore:CreateUser",
+            "identitystore:DescribeUser"
+        ],
+        "delete": [
+            "identitystore:DeleteUser"
+        ],
+        "read": [
+            "identitystore:DescribeUser"
+        ],
+        "update": [
+            "identitystore:DescribeUser",
+            "identitystore:UpdateUser"
+        ]
+    }
+}

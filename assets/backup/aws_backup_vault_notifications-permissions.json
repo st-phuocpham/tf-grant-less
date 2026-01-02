@@ -1,0 +1,15 @@
+{
+    "aws_backup_vault_notifications": {
+        "create": [
+            "backup:GetBackupVaultNotifications",
+            "backup:PutBackupVaultNotifications"
+        ],
+        "delete": [
+            "backup:DeleteBackupVaultNotifications"
+        ],
+        "read": [
+            "backup:GetBackupVaultNotifications"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_licensemanager_association": {
+        "create": [
+            "licensemanager:ListLicenseSpecificationsForResource",
+            "licensemanager:UpdateLicenseSpecificationsForResource"
+        ],
+        "delete": [
+            "licensemanager:UpdateLicenseSpecificationsForResource"
+        ],
+        "read": [
+            "licensemanager:ListLicenseSpecificationsForResource"
+        ],
+        "update": []
+    }
+}

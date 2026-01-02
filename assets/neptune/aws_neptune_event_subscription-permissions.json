@@ -1,0 +1,21 @@
+{
+    "aws_neptune_event_subscription": {
+        "create": [
+            "neptune:CreateEventSubscription",
+            "neptune:DescribeEventSubscriptions"
+        ],
+        "delete": [
+            "neptune:DeleteEventSubscription",
+            "neptune:DescribeEventSubscriptions"
+        ],
+        "read": [
+            "neptune:DescribeEventSubscriptions"
+        ],
+        "update": [
+            "neptune:AddSourceIdentifierToSubscription",
+            "neptune:DescribeEventSubscriptions",
+            "neptune:ModifyEventSubscription",
+            "neptune:RemoveSourceIdentifierFromSubscription"
+        ]
+    }
+}

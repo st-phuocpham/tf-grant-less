@@ -1,0 +1,15 @@
+{
+    "aws_storagegateway_upload_buffer": {
+        "create": [
+            "storagegateway:AddUploadBuffer",
+            "storagegateway:DescribeUploadBuffer",
+            "storagegateway:ListLocalDisks"
+        ],
+        "delete": [],
+        "read": [
+            "storagegateway:DescribeUploadBuffer",
+            "storagegateway:ListLocalDisks"
+        ],
+        "update": []
+    }
+}

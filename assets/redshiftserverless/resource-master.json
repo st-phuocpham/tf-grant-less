@@ -1,11 +1,11 @@
 {
-    "dataSourceCredentials": "/assets/redshiftserverless/dataSourceCredentials-permissions.json",
-    "dataSourceNamespace": "/assets/redshiftserverless/dataSourceNamespace-permissions.json",
-    "dataSourceWorkgroup": "/assets/redshiftserverless/dataSourceWorkgroup-permissions.json",
-    "resourceEndpointAccess": "/assets/redshiftserverless/resourceEndpointAccess-permissions.json",
-    "resourceNamespace": "/assets/redshiftserverless/resourceNamespace-permissions.json",
-    "resourceResourcePolicy": "/assets/redshiftserverless/resourceResourcePolicy-permissions.json",
-    "resourceSnapshot": "/assets/redshiftserverless/resourceSnapshot-permissions.json",
-    "resourceUsageLimit": "/assets/redshiftserverless/resourceUsageLimit-permissions.json",
-    "resourceWorkgroup": "/assets/redshiftserverless/resourceWorkgroup-permissions.json"
+    "aws_redshiftserverless_data_source_credentials": "/assets/redshiftserverless/aws_redshiftserverless_data_source_credentials-permissions.json",
+    "aws_redshiftserverless_data_source_namespace": "/assets/redshiftserverless/aws_redshiftserverless_data_source_namespace-permissions.json",
+    "aws_redshiftserverless_data_source_workgroup": "/assets/redshiftserverless/aws_redshiftserverless_data_source_workgroup-permissions.json",
+    "aws_redshiftserverless_endpoint_access": "/assets/redshiftserverless/aws_redshiftserverless_endpoint_access-permissions.json",
+    "aws_redshiftserverless_namespace": "/assets/redshiftserverless/aws_redshiftserverless_namespace-permissions.json",
+    "aws_redshiftserverless_resource_policy": "/assets/redshiftserverless/aws_redshiftserverless_resource_policy-permissions.json",
+    "aws_redshiftserverless_snapshot": "/assets/redshiftserverless/aws_redshiftserverless_snapshot-permissions.json",
+    "aws_redshiftserverless_usage_limit": "/assets/redshiftserverless/aws_redshiftserverless_usage_limit-permissions.json",
+    "aws_redshiftserverless_workgroup": "/assets/redshiftserverless/aws_redshiftserverless_workgroup-permissions.json"
 }

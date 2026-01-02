@@ -1,0 +1,18 @@
+{
+    "aws_datasync_agent": {
+        "create": [
+            "datasync:CreateAgent",
+            "datasync:DescribeAgent"
+        ],
+        "delete": [
+            "datasync:DeleteAgent"
+        ],
+        "read": [
+            "datasync:DescribeAgent"
+        ],
+        "update": [
+            "datasync:DescribeAgent",
+            "datasync:UpdateAgent"
+        ]
+    }
+}

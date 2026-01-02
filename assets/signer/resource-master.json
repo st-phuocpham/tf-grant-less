@@ -1,7 +1,7 @@
 {
-    "dataSourceSigningJob": "/assets/signer/dataSourceSigningJob-permissions.json",
-    "dataSourceSigningProfile": "/assets/signer/dataSourceSigningProfile-permissions.json",
-    "resourceSigningJob": "/assets/signer/resourceSigningJob-permissions.json",
-    "resourceSigningProfile": "/assets/signer/resourceSigningProfile-permissions.json",
-    "resourceSigningProfilePermission": "/assets/signer/resourceSigningProfilePermission-permissions.json"
+    "aws_signer_data_source_signing_job": "/assets/signer/aws_signer_data_source_signing_job-permissions.json",
+    "aws_signer_data_source_signing_profile": "/assets/signer/aws_signer_data_source_signing_profile-permissions.json",
+    "aws_signer_signing_job": "/assets/signer/aws_signer_signing_job-permissions.json",
+    "aws_signer_signing_profile": "/assets/signer/aws_signer_signing_profile-permissions.json",
+    "aws_signer_signing_profile_permission": "/assets/signer/aws_signer_signing_profile_permission-permissions.json"
 }

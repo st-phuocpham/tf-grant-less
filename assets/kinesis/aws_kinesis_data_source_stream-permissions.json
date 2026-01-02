@@ -1,0 +1,11 @@
+{
+    "aws_kinesis_data_source_stream": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kinesis:DescribeStreamSummary",
+            "kinesis:ListShards"
+        ],
+        "update": []
+    }
+}

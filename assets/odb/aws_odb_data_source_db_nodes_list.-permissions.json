@@ -1,0 +1,10 @@
+{
+    "aws_odb_data_source_db_nodes_list.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListDbNodes"
+        ],
+        "update": []
+    }
+}

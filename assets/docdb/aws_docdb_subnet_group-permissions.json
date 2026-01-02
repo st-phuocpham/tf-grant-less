@@ -1,0 +1,19 @@
+{
+    "aws_docdb_subnet_group": {
+        "create": [
+            "docdb:CreateDBSubnetGroup",
+            "docdb:DescribeDBSubnetGroups"
+        ],
+        "delete": [
+            "docdb:DeleteDBSubnetGroup",
+            "docdb:DescribeDBSubnetGroups"
+        ],
+        "read": [
+            "docdb:DescribeDBSubnetGroups"
+        ],
+        "update": [
+            "docdb:DescribeDBSubnetGroups",
+            "docdb:ModifyDBSubnetGroup"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_neptune_data_source_engine_version": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "neptune:DescribeDBEngineVersions"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_ec2_transit_gateway_policy_table": {
+        "create": [
+            "ec2:CreateTransitGatewayPolicyTable",
+            "ec2:DescribeTransitGatewayPolicyTables"
+        ],
+        "delete": [
+            "ec2:DeleteTransitGatewayPolicyTable",
+            "ec2:DescribeTransitGatewayPolicyTables"
+        ],
+        "read": [
+            "ec2:DescribeTransitGatewayPolicyTables"
+        ],
+        "update": [
+            "ec2:DescribeTransitGatewayPolicyTables"
+        ]
+    }
+}

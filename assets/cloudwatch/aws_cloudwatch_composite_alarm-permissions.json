@@ -1,0 +1,20 @@
+{
+    "aws_cloudwatch_composite_alarm": {
+        "create": [
+            "cloudwatch:DescribeAlarms",
+            "cloudwatch:PutCompositeAlarm",
+            "cloudwatch:TagResource",
+            "cloudwatch:UntagResource"
+        ],
+        "delete": [
+            "cloudwatch:DeleteAlarms"
+        ],
+        "read": [
+            "cloudwatch:DescribeAlarms"
+        ],
+        "update": [
+            "cloudwatch:DescribeAlarms",
+            "cloudwatch:PutCompositeAlarm"
+        ]
+    }
+}

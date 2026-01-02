@@ -1,0 +1,10 @@
+{
+    "aws_apigateway_data_source_sdk": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetSdk"
+        ],
+        "update": []
+    }
+}

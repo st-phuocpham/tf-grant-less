@@ -1,0 +1,18 @@
+{
+    "aws_redshift_authentication_profile": {
+        "create": [
+            "redshift:CreateAuthenticationProfile",
+            "redshift:DescribeAuthenticationProfiles"
+        ],
+        "delete": [
+            "redshift:DeleteAuthenticationProfile"
+        ],
+        "read": [
+            "redshift:DescribeAuthenticationProfiles"
+        ],
+        "update": [
+            "redshift:DescribeAuthenticationProfiles",
+            "redshift:ModifyAuthenticationProfile"
+        ]
+    }
+}

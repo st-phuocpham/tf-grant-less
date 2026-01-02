@@ -1,0 +1,18 @@
+{
+    "aws_glue_job": {
+        "create": [
+            "glue:CreateJob",
+            "glue:GetJob"
+        ],
+        "delete": [
+            "glue:DeleteJob"
+        ],
+        "read": [
+            "glue:GetJob"
+        ],
+        "update": [
+            "glue:GetJob",
+            "glue:UpdateJob"
+        ]
+    }
+}

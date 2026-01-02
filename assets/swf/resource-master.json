@@ -1,3 +1,3 @@
 {
-    "resourceDomain": "/assets/swf/resourceDomain-permissions.json"
+    "aws_swf_domain": "/assets/swf/aws_swf_domain-permissions.json"
 }

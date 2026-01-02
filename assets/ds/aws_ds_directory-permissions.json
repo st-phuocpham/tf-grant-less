@@ -1,0 +1,19 @@
+{
+    "aws_ds_directory": {
+        "create": [
+            "ds:CreateAlias",
+            "ds:DeleteDirectory",
+            "ds:EnableSso",
+            "ds:UpdateNumberOfDomainControllers"
+        ],
+        "delete": [
+            "ds:DeleteDirectory"
+        ],
+        "read": [],
+        "update": [
+            "ds:DisableSso",
+            "ds:EnableSso",
+            "ds:UpdateNumberOfDomainControllers"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_codestarconnections_connection": {
+        "create": [
+            "codestarconnections:CreateConnection",
+            "codestarconnections:GetConnection"
+        ],
+        "delete": [
+            "codestarconnections:DeleteConnection"
+        ],
+        "read": [
+            "codestarconnections:GetConnection"
+        ],
+        "update": [
+            "codestarconnections:GetConnection"
+        ]
+    }
+}

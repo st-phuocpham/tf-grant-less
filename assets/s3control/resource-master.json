@@ -1,15 +1,15 @@
 {
-    "dataSourceAccountPublicAccessBlock": "/assets/s3control/dataSourceAccountPublicAccessBlock-permissions.json",
-    "dataSourceMultiRegionAccessPointBlock": "/assets/s3control/dataSourceMultiRegionAccessPointBlock-permissions.json",
-    "resourceAccessPoint": "/assets/s3control/resourceAccessPoint-permissions.json",
-    "resourceAccessPointPolicy": "/assets/s3control/resourceAccessPointPolicy-permissions.json",
-    "resourceAccountPublicAccessBlock": "/assets/s3control/resourceAccountPublicAccessBlock-permissions.json",
-    "resourceBucket": "/assets/s3control/resourceBucket-permissions.json",
-    "resourceBucketLifecycleConfiguration": "/assets/s3control/resourceBucketLifecycleConfiguration-permissions.json",
-    "resourceBucketPolicy": "/assets/s3control/resourceBucketPolicy-permissions.json",
-    "resourceMultiRegionAccessPoint": "/assets/s3control/resourceMultiRegionAccessPoint-permissions.json",
-    "resourceMultiRegionAccessPointPolicy": "/assets/s3control/resourceMultiRegionAccessPointPolicy-permissions.json",
-    "resourceObjectLambdaAccessPoint": "/assets/s3control/resourceObjectLambdaAccessPoint-permissions.json",
-    "resourceObjectLambdaAccessPointPolicy": "/assets/s3control/resourceObjectLambdaAccessPointPolicy-permissions.json",
-    "resourceStorageLensConfiguration": "/assets/s3control/resourceStorageLensConfiguration-permissions.json"
+    "aws_s3control_access_point": "/assets/s3control/aws_s3control_access_point-permissions.json",
+    "aws_s3control_access_point_policy": "/assets/s3control/aws_s3control_access_point_policy-permissions.json",
+    "aws_s3control_account_public_access_block": "/assets/s3control/aws_s3control_account_public_access_block-permissions.json",
+    "aws_s3control_bucket": "/assets/s3control/aws_s3control_bucket-permissions.json",
+    "aws_s3control_bucket_lifecycle_configuration": "/assets/s3control/aws_s3control_bucket_lifecycle_configuration-permissions.json",
+    "aws_s3control_bucket_policy": "/assets/s3control/aws_s3control_bucket_policy-permissions.json",
+    "aws_s3control_data_source_account_public_access_block": "/assets/s3control/aws_s3control_data_source_account_public_access_block-permissions.json",
+    "aws_s3control_data_source_multi_region_access_point_block": "/assets/s3control/aws_s3control_data_source_multi_region_access_point_block-permissions.json",
+    "aws_s3control_multi_region_access_point": "/assets/s3control/aws_s3control_multi_region_access_point-permissions.json",
+    "aws_s3control_multi_region_access_point_policy": "/assets/s3control/aws_s3control_multi_region_access_point_policy-permissions.json",
+    "aws_s3control_object_lambda_access_point": "/assets/s3control/aws_s3control_object_lambda_access_point-permissions.json",
+    "aws_s3control_object_lambda_access_point_policy": "/assets/s3control/aws_s3control_object_lambda_access_point_policy-permissions.json",
+    "aws_s3control_storage_lens_configuration": "/assets/s3control/aws_s3control_storage_lens_configuration-permissions.json"
 }

@@ -1,0 +1,18 @@
+{
+    "aws_eks_fargate_profile": {
+        "create": [
+            "eks:CreateFargateProfile",
+            "eks:DescribeFargateProfile"
+        ],
+        "delete": [
+            "eks:DeleteFargateProfile",
+            "eks:DescribeFargateProfile"
+        ],
+        "read": [
+            "eks:DescribeFargateProfile"
+        ],
+        "update": [
+            "eks:DescribeFargateProfile"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_imagebuilder_data_source_image_recipes": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:ListImageRecipes"
+        ],
+        "update": []
+    }
+}

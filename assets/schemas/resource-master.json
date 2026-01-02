@@ -1,6 +1,6 @@
 {
-    "resourceDiscoverer": "/assets/schemas/resourceDiscoverer-permissions.json",
-    "resourceRegistry": "/assets/schemas/resourceRegistry-permissions.json",
-    "resourceRegistryPolicy": "/assets/schemas/resourceRegistryPolicy-permissions.json",
-    "resourceSchema": "/assets/schemas/resourceSchema-permissions.json"
+    "aws_schemas_discoverer": "/assets/schemas/aws_schemas_discoverer-permissions.json",
+    "aws_schemas_registry": "/assets/schemas/aws_schemas_registry-permissions.json",
+    "aws_schemas_registry_policy": "/assets/schemas/aws_schemas_registry_policy-permissions.json",
+    "aws_schemas_schema": "/assets/schemas/aws_schemas_schema-permissions.json"
 }

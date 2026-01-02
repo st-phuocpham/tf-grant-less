@@ -1,0 +1,18 @@
+{
+    "aws_apprunner_observability_configuration": {
+        "create": [
+            "apprunner:CreateObservabilityConfiguration",
+            "apprunner:DescribeObservabilityConfiguration"
+        ],
+        "delete": [
+            "apprunner:DeleteObservabilityConfiguration",
+            "apprunner:DescribeObservabilityConfiguration"
+        ],
+        "read": [
+            "apprunner:DescribeObservabilityConfiguration"
+        ],
+        "update": [
+            "apprunner:DescribeObservabilityConfiguration"
+        ]
+    }
+}

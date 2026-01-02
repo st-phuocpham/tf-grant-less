@@ -1,0 +1,10 @@
+{
+    "aws_wafv2_data_source_rule_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:ListRuleGroups"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_iot_ca_certificate": {
+        "create": [
+            "iot:DescribeCACertificate",
+            "iot:RegisterCACertificate"
+        ],
+        "delete": [
+            "iot:DeleteCACertificate",
+            "iot:UpdateCACertificate"
+        ],
+        "read": [
+            "iot:DescribeCACertificate"
+        ],
+        "update": [
+            "iot:DescribeCACertificate",
+            "iot:UpdateCACertificate"
+        ]
+    }
+}

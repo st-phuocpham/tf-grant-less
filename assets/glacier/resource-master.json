@@ -1,4 +1,4 @@
 {
-    "resourceVault": "/assets/glacier/resourceVault-permissions.json",
-    "resourceVaultLock": "/assets/glacier/resourceVaultLock-permissions.json"
+    "aws_glacier_vault": "/assets/glacier/aws_glacier_vault-permissions.json",
+    "aws_glacier_vault_lock": "/assets/glacier/aws_glacier_vault_lock-permissions.json"
 }

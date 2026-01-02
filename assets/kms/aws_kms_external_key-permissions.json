@@ -1,0 +1,37 @@
+{
+    "aws_kms_external_key": {
+        "create": [
+            "kms:CreateKey",
+            "kms:DescribeKey",
+            "kms:DisableKey",
+            "kms:EnableKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:GetParametersForImport",
+            "kms:ImportKeyMaterial",
+            "kms:ListResourceTags"
+        ],
+        "delete": [
+            "kms:DescribeKey",
+            "kms:ScheduleKeyDeletion"
+        ],
+        "read": [
+            "kms:DescribeKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:ListResourceTags"
+        ],
+        "update": [
+            "kms:DescribeKey",
+            "kms:DisableKey",
+            "kms:EnableKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:GetParametersForImport",
+            "kms:ImportKeyMaterial",
+            "kms:ListResourceTags",
+            "kms:PutKeyPolicy",
+            "kms:UpdateKeyDescription"
+        ]
+    }
+}

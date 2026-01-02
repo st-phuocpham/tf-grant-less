@@ -1,0 +1,18 @@
+{
+    "aws_timestreamwrite_table": {
+        "create": [
+            "timestreamwrite:CreateTable",
+            "timestreamwrite:DescribeTable"
+        ],
+        "delete": [
+            "timestreamwrite:DeleteTable"
+        ],
+        "read": [
+            "timestreamwrite:DescribeTable"
+        ],
+        "update": [
+            "timestreamwrite:DescribeTable",
+            "timestreamwrite:UpdateTable"
+        ]
+    }
+}

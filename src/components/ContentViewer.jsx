@@ -43,13 +43,13 @@ const ContentViewer = ({ data }) => {
       <div className="content-body">
         {Object.entries(data).map(([resourceKey, resourceData]) => (
           <div key={resourceKey} className="resource-section">
-            <h3 className="resource-title">{resourceKey.replace(/_/g, ' ')}</h3>
+            <h3 className="resource-title">{resourceKey}</h3>
             {typeof resourceData === 'object' && resourceData !== null ? (
               <div className="permissions-grid">
                 {Object.entries(resourceData).map(([operation, permissions]) => (
                   <div key={operation} className="permission-row">
                     <div className="operation-label">
-                      <strong>{operation.toUpperCase()}</strong>
+                      <strong>{operation}</strong>
                     </div>
                     <div className="permissions-list">
                       {Array.isArray(permissions) && permissions.length > 0 

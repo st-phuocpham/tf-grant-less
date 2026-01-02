@@ -1,0 +1,10 @@
+{
+    "aws_connect_data_source_prompt": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListPrompts"
+        ],
+        "update": []
+    }
+}

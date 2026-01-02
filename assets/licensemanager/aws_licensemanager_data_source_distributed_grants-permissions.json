@@ -1,0 +1,10 @@
+{
+    "aws_licensemanager_data_source_distributed_grants": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "licensemanager:ListDistributedGrants"
+        ],
+        "update": []
+    }
+}

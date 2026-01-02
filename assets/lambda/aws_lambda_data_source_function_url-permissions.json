@@ -1,0 +1,10 @@
+{
+    "aws_lambda_data_source_function_url": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "update": []
+    }
+}

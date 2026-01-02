@@ -1,0 +1,10 @@
+{
+    "aws_connect_data_source_user_hierarchy_structure": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeUserHierarchyStructure"
+        ],
+        "update": []
+    }
+}

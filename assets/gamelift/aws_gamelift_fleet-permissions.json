@@ -1,0 +1,26 @@
+{
+    "aws_gamelift_fleet": {
+        "create": [
+            "gamelift:CreateFleet",
+            "gamelift:DescribeFleetAttributes",
+            "gamelift:DescribeFleetEvents",
+            "gamelift:DescribeFleetPortSettings"
+        ],
+        "delete": [
+            "gamelift:DeleteFleet",
+            "gamelift:DescribeFleetAttributes",
+            "gamelift:DescribeFleetEvents"
+        ],
+        "read": [
+            "gamelift:DescribeFleetAttributes",
+            "gamelift:DescribeFleetPortSettings"
+        ],
+        "update": [
+            "gamelift:DescribeFleetAttributes",
+            "gamelift:DescribeFleetPortSettings",
+            "gamelift:UpdateFleetAttributes",
+            "gamelift:UpdateFleetPortSettings",
+            "gamelift:UpdateRuntimeConfiguration"
+        ]
+    }
+}

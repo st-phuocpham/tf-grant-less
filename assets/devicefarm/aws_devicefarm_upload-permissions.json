@@ -1,0 +1,18 @@
+{
+    "aws_devicefarm_upload": {
+        "create": [
+            "devicefarm:CreateUpload",
+            "devicefarm:GetUpload"
+        ],
+        "delete": [
+            "devicefarm:DeleteUpload"
+        ],
+        "read": [
+            "devicefarm:GetUpload"
+        ],
+        "update": [
+            "devicefarm:GetUpload",
+            "devicefarm:UpdateUpload"
+        ]
+    }
+}

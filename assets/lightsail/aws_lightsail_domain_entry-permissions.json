@@ -1,0 +1,17 @@
+{
+    "aws_lightsail_domain_entry": {
+        "create": [
+            "lightsail:CreateDomainEntry",
+            "lightsail:GetDomain",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteDomainEntry",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetDomain"
+        ],
+        "update": []
+    }
+}

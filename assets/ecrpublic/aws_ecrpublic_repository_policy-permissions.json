@@ -1,0 +1,12 @@
+{
+    "aws_ecrpublic_repository_policy": {
+        "create": [],
+        "delete": [
+            "ecrpublic:DeleteRepositoryPolicy"
+        ],
+        "read": [
+            "ecrpublic:GetRepositoryPolicy"
+        ],
+        "update": []
+    }
+}

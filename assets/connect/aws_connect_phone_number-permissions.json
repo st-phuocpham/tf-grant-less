@@ -1,0 +1,20 @@
+{
+    "aws_connect_phone_number": {
+        "create": [
+            "connect:ClaimPhoneNumber",
+            "connect:DescribePhoneNumber",
+            "connect:SearchAvailablePhoneNumbers"
+        ],
+        "delete": [
+            "connect:DescribePhoneNumber",
+            "connect:ReleasePhoneNumber"
+        ],
+        "read": [
+            "connect:DescribePhoneNumber"
+        ],
+        "update": [
+            "connect:DescribePhoneNumber",
+            "connect:UpdatePhoneNumber"
+        ]
+    }
+}

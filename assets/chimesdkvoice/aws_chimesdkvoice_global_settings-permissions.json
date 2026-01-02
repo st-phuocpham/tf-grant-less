@@ -1,0 +1,15 @@
+{
+    "aws_chimesdkvoice_global_settings": {
+        "create": [],
+        "delete": [
+            "chimesdkvoice:UpdateGlobalSettings"
+        ],
+        "read": [
+            "chimesdkvoice:GetGlobalSettings"
+        ],
+        "update": [
+            "chimesdkvoice:GetGlobalSettings",
+            "chimesdkvoice:UpdateGlobalSettings"
+        ]
+    }
+}

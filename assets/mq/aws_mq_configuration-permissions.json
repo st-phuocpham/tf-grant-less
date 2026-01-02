@@ -1,0 +1,20 @@
+{
+    "aws_mq_configuration": {
+        "create": [
+            "mq:CreateConfiguration",
+            "mq:DescribeConfiguration",
+            "mq:DescribeConfigurationRevision",
+            "mq:UpdateConfiguration"
+        ],
+        "delete": [],
+        "read": [
+            "mq:DescribeConfiguration",
+            "mq:DescribeConfigurationRevision"
+        ],
+        "update": [
+            "mq:DescribeConfiguration",
+            "mq:DescribeConfigurationRevision",
+            "mq:UpdateConfiguration"
+        ]
+    }
+}

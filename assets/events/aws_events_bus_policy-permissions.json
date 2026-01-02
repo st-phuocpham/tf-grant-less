@@ -1,0 +1,12 @@
+{
+    "aws_events_bus_policy": {
+        "create": [],
+        "delete": [
+            "events:RemovePermission"
+        ],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": []
+    }
+}

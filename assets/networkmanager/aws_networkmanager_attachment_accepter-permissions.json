@@ -1,0 +1,24 @@
+{
+    "aws_networkmanager_attachment_accepter": {
+        "create": [
+            "networkmanager:AcceptAttachment",
+            "networkmanager:GetConnectAttachment",
+            "networkmanager:GetDirectConnectGatewayAttachment",
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:GetTransitGatewayRouteTableAttachment",
+            "networkmanager:GetVpcAttachment"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetVpcAttachment"
+        ],
+        "read": [
+            "networkmanager:GetConnectAttachment",
+            "networkmanager:GetDirectConnectGatewayAttachment",
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:GetTransitGatewayRouteTableAttachment",
+            "networkmanager:GetVpcAttachment"
+        ],
+        "update": []
+    }
+}

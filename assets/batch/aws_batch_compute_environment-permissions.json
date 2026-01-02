@@ -1,0 +1,21 @@
+{
+    "aws_batch_compute_environment": {
+        "create": [
+            "batch:CreateComputeEnvironment",
+            "batch:DescribeComputeEnvironments",
+            "batch:UpdateComputeEnvironment"
+        ],
+        "delete": [
+            "batch:DeleteComputeEnvironment",
+            "batch:DescribeComputeEnvironments",
+            "batch:UpdateComputeEnvironment"
+        ],
+        "read": [
+            "batch:DescribeComputeEnvironments"
+        ],
+        "update": [
+            "batch:DescribeComputeEnvironments",
+            "batch:UpdateComputeEnvironment"
+        ]
+    }
+}

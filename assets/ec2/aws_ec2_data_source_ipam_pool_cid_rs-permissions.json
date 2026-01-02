@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_ipam_pool_cid_rs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_efs_replication_configuration": {
+        "create": [
+            "efs:CreateReplicationConfiguration",
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "delete": [
+            "efs:DeleteReplicationConfiguration",
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "read": [
+            "efs:DescribeReplicationConfigurations"
+        ],
+        "update": []
+    }
+}

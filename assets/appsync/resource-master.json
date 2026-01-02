@@ -1,11 +1,11 @@
 {
-    "resourceAPICache": "/assets/appsync/resourceAPICache-permissions.json",
-    "resourceAPIKey": "/assets/appsync/resourceAPIKey-permissions.json",
-    "resourceDataSource": "/assets/appsync/resourceDataSource-permissions.json",
-    "resourceDomainName": "/assets/appsync/resourceDomainName-permissions.json",
-    "resourceDomainNameAPIAssociation": "/assets/appsync/resourceDomainNameAPIAssociation-permissions.json",
-    "resourceFunction": "/assets/appsync/resourceFunction-permissions.json",
-    "resourceGraphQLAPI": "/assets/appsync/resourceGraphQLAPI-permissions.json",
-    "resourceResolver": "/assets/appsync/resourceResolver-permissions.json",
-    "resourceType": "/assets/appsync/resourceType-permissions.json"
+    "aws_appsync_api_cache": "/assets/appsync/aws_appsync_api_cache-permissions.json",
+    "aws_appsync_api_key": "/assets/appsync/aws_appsync_api_key-permissions.json",
+    "aws_appsync_data_source": "/assets/appsync/aws_appsync_data_source-permissions.json",
+    "aws_appsync_domain_name": "/assets/appsync/aws_appsync_domain_name-permissions.json",
+    "aws_appsync_domain_name_api_association": "/assets/appsync/aws_appsync_domain_name_api_association-permissions.json",
+    "aws_appsync_function": "/assets/appsync/aws_appsync_function-permissions.json",
+    "aws_appsync_graph_qlapi": "/assets/appsync/aws_appsync_graph_qlapi-permissions.json",
+    "aws_appsync_resolver": "/assets/appsync/aws_appsync_resolver-permissions.json",
+    "aws_appsync_type": "/assets/appsync/aws_appsync_type-permissions.json"
 }

@@ -1,0 +1,20 @@
+{
+    "aws_iam_saml_provider": {
+        "create": [
+            "iam:CreateSAMLProvider",
+            "iam:GetSAMLProvider",
+            "iam:TagSAMLProvider",
+            "iam:UntagSAMLProvider"
+        ],
+        "delete": [
+            "iam:DeleteSAMLProvider"
+        ],
+        "read": [
+            "iam:GetSAMLProvider"
+        ],
+        "update": [
+            "iam:GetSAMLProvider",
+            "iam:UpdateSAMLProvider"
+        ]
+    }
+}

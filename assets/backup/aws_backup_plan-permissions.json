@@ -1,0 +1,18 @@
+{
+    "aws_backup_plan": {
+        "create": [
+            "backup:CreateBackupPlan",
+            "backup:GetBackupPlan"
+        ],
+        "delete": [
+            "backup:DeleteBackupPlan"
+        ],
+        "read": [
+            "backup:GetBackupPlan"
+        ],
+        "update": [
+            "backup:GetBackupPlan",
+            "backup:UpdateBackupPlan"
+        ]
+    }
+}

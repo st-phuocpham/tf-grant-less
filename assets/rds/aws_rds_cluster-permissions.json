@@ -1,0 +1,35 @@
+{
+    "aws_rds_cluster": {
+        "create": [
+            "rds:AddRoleToDBCluster",
+            "rds:CreateDBCluster",
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters",
+            "rds:ModifyDBCluster",
+            "rds:RestoreDBClusterFromS3",
+            "rds:RestoreDBClusterFromSnapshot",
+            "rds:RestoreDBClusterToPointInTime"
+        ],
+        "delete": [
+            "rds:DeleteDBCluster",
+            "rds:DescribeDBClusters",
+            "rds:ModifyDBCluster",
+            "rds:RemoveFromGlobalCluster"
+        ],
+        "read": [
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters"
+        ],
+        "update": [
+            "rds:AddRoleToDBCluster",
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters",
+            "rds:DisableHttpEndpoint",
+            "rds:EnableHttpEndpoint",
+            "rds:ModifyDBCluster",
+            "rds:PromoteReadReplicaDBCluster",
+            "rds:RemoveFromGlobalCluster",
+            "rds:RemoveRoleFromDBCluster"
+        ]
+    }
+}

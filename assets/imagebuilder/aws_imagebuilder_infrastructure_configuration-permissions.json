@@ -1,0 +1,18 @@
+{
+    "aws_imagebuilder_infrastructure_configuration": {
+        "create": [
+            "imagebuilder:CreateInfrastructureConfiguration",
+            "imagebuilder:GetInfrastructureConfiguration"
+        ],
+        "delete": [
+            "imagebuilder:DeleteInfrastructureConfiguration"
+        ],
+        "read": [
+            "imagebuilder:GetInfrastructureConfiguration"
+        ],
+        "update": [
+            "imagebuilder:GetInfrastructureConfiguration",
+            "imagebuilder:UpdateInfrastructureConfiguration"
+        ]
+    }
+}

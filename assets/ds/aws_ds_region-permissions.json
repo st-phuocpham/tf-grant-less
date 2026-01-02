@@ -1,0 +1,19 @@
+{
+    "aws_ds_region": {
+        "create": [
+            "ds:AddRegion",
+            "ds:AddTagsToResource",
+            "ds:RemoveTagsFromResource",
+            "ds:UpdateNumberOfDomainControllers"
+        ],
+        "delete": [
+            "ds:RemoveRegion"
+        ],
+        "read": [],
+        "update": [
+            "ds:AddTagsToResource",
+            "ds:RemoveTagsFromResource",
+            "ds:UpdateNumberOfDomainControllers"
+        ]
+    }
+}

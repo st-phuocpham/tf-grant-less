@@ -1,15 +1,15 @@
 {
-    "dataSourceBootstrapBrokers": "/assets/kafka/dataSourceBootstrapBrokers-permissions.json",
-    "dataSourceBrokerNodes": "/assets/kafka/dataSourceBrokerNodes-permissions.json",
-    "dataSourceCluster": "/assets/kafka/dataSourceCluster-permissions.json",
-    "dataSourceConfiguration": "/assets/kafka/dataSourceConfiguration-permissions.json",
-    "dataSourceKafkaVersion": "/assets/kafka/dataSourceKafkaVersion-permissions.json",
-    "dataSourceVPCConnection": "/assets/kafka/dataSourceVPCConnection-permissions.json",
-    "resourceCluster": "/assets/kafka/resourceCluster-permissions.json",
-    "resourceClusterPolicy": "/assets/kafka/resourceClusterPolicy-permissions.json",
-    "resourceConfiguration": "/assets/kafka/resourceConfiguration-permissions.json",
-    "resourceReplicator": "/assets/kafka/resourceReplicator-permissions.json",
-    "resourceSCRAMSecretAssociation": "/assets/kafka/resourceSCRAMSecretAssociation-permissions.json",
-    "resourceServerlessCluster": "/assets/kafka/resourceServerlessCluster-permissions.json",
-    "resourceVPCConnection": "/assets/kafka/resourceVPCConnection-permissions.json"
+    "aws_kafka_cluster": "/assets/kafka/aws_kafka_cluster-permissions.json",
+    "aws_kafka_cluster_policy": "/assets/kafka/aws_kafka_cluster_policy-permissions.json",
+    "aws_kafka_configuration": "/assets/kafka/aws_kafka_configuration-permissions.json",
+    "aws_kafka_data_source_bootstrap_brokers": "/assets/kafka/aws_kafka_data_source_bootstrap_brokers-permissions.json",
+    "aws_kafka_data_source_broker_nodes": "/assets/kafka/aws_kafka_data_source_broker_nodes-permissions.json",
+    "aws_kafka_data_source_cluster": "/assets/kafka/aws_kafka_data_source_cluster-permissions.json",
+    "aws_kafka_data_source_configuration": "/assets/kafka/aws_kafka_data_source_configuration-permissions.json",
+    "aws_kafka_data_source_kafka_version": "/assets/kafka/aws_kafka_data_source_kafka_version-permissions.json",
+    "aws_kafka_data_source_vpc_connection": "/assets/kafka/aws_kafka_data_source_vpc_connection-permissions.json",
+    "aws_kafka_replicator": "/assets/kafka/aws_kafka_replicator-permissions.json",
+    "aws_kafka_scram_secret_association": "/assets/kafka/aws_kafka_scram_secret_association-permissions.json",
+    "aws_kafka_serverless_cluster": "/assets/kafka/aws_kafka_serverless_cluster-permissions.json",
+    "aws_kafka_vpc_connection": "/assets/kafka/aws_kafka_vpc_connection-permissions.json"
 }

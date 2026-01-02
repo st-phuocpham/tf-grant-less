@@ -1,5 +1,5 @@
 {
-    "dataSourceCluster": "/assets/cloudhsmv2/dataSourceCluster-permissions.json",
-    "resourceCluster": "/assets/cloudhsmv2/resourceCluster-permissions.json",
-    "resourceHSM": "/assets/cloudhsmv2/resourceHSM-permissions.json"
+    "aws_cloudhsmv2_cluster": "/assets/cloudhsmv2/aws_cloudhsmv2_cluster-permissions.json",
+    "aws_cloudhsmv2_data_source_cluster": "/assets/cloudhsmv2/aws_cloudhsmv2_data_source_cluster-permissions.json",
+    "aws_cloudhsmv2_hsm": "/assets/cloudhsmv2/aws_cloudhsmv2_hsm-permissions.json"
 }

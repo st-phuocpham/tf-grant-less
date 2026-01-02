@@ -1,0 +1,10 @@
+{
+    "aws_billing_data_source_views.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "billing:ListBillingViews"
+        ],
+        "update": []
+    }
+}

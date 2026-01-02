@@ -1,0 +1,10 @@
+{
+    "aws_ram_sharing_with_organization": {
+        "create": [
+            "ram:EnableSharingWithAwsOrganization"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

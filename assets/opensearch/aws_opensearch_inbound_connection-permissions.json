@@ -1,0 +1,14 @@
+{
+    "aws_opensearch_inbound_connection": {
+        "create": [],
+        "delete": [
+            "opensearch:DeleteInboundConnection",
+            "opensearch:DescribeInboundConnections",
+            "opensearch:RejectInboundConnection"
+        ],
+        "read": [
+            "opensearch:DescribeInboundConnections"
+        ],
+        "update": []
+    }
+}

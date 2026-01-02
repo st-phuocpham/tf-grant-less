@@ -1,6 +1,6 @@
 {
-    "resourceEncryptionConfig": "/assets/xray/resourceEncryptionConfig-permissions.json",
-    "resourceGroup": "/assets/xray/resourceGroup-permissions.json",
-    "resourcePolicyResource.": "/assets/xray/resourcePolicyResource.-permissions.json",
-    "resourceSamplingRule": "/assets/xray/resourceSamplingRule-permissions.json"
+    "aws_xray_encryption_config": "/assets/xray/aws_xray_encryption_config-permissions.json",
+    "aws_xray_group": "/assets/xray/aws_xray_group-permissions.json",
+    "aws_xray_policy_resource.": "/assets/xray/aws_xray_policy_resource.-permissions.json",
+    "aws_xray_sampling_rule": "/assets/xray/aws_xray_sampling_rule-permissions.json"
 }

@@ -1,0 +1,10 @@
+{
+    "aws_networkmanager_data_source_connection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetConnections"
+        ],
+        "update": []
+    }
+}

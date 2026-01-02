@@ -1,0 +1,25 @@
+{
+    "aws_cloudformation_stack": {
+        "create": [
+            "cloudformation:CreateStack",
+            "cloudformation:DescribeStackEvents",
+            "cloudformation:DescribeStacks",
+            "cloudformation:GetTemplate"
+        ],
+        "delete": [
+            "cloudformation:DeleteStack",
+            "cloudformation:DescribeStackEvents",
+            "cloudformation:DescribeStacks"
+        ],
+        "read": [
+            "cloudformation:DescribeStacks",
+            "cloudformation:GetTemplate"
+        ],
+        "update": [
+            "cloudformation:DescribeStackEvents",
+            "cloudformation:DescribeStacks",
+            "cloudformation:GetTemplate",
+            "cloudformation:UpdateStack"
+        ]
+    }
+}

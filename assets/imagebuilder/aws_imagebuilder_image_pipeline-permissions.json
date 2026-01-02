@@ -1,0 +1,18 @@
+{
+    "aws_imagebuilder_image_pipeline": {
+        "create": [
+            "imagebuilder:CreateImagePipeline",
+            "imagebuilder:GetImagePipeline"
+        ],
+        "delete": [
+            "imagebuilder:DeleteImagePipeline"
+        ],
+        "read": [
+            "imagebuilder:GetImagePipeline"
+        ],
+        "update": [
+            "imagebuilder:GetImagePipeline",
+            "imagebuilder:UpdateImagePipeline"
+        ]
+    }
+}

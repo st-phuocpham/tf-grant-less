@@ -1,0 +1,28 @@
+{
+    "aws_quicksight_data_set": {
+        "create": [
+            "quicksight:CreateDataSet",
+            "quicksight:DescribeDataSet",
+            "quicksight:DescribeDataSetPermissions",
+            "quicksight:DescribeDataSetRefreshProperties",
+            "quicksight:PutDataSetRefreshProperties"
+        ],
+        "delete": [
+            "quicksight:DeleteDataSet"
+        ],
+        "read": [
+            "quicksight:DescribeDataSet",
+            "quicksight:DescribeDataSetPermissions",
+            "quicksight:DescribeDataSetRefreshProperties"
+        ],
+        "update": [
+            "quicksight:DeleteDataSetRefreshProperties",
+            "quicksight:DescribeDataSet",
+            "quicksight:DescribeDataSetPermissions",
+            "quicksight:DescribeDataSetRefreshProperties",
+            "quicksight:PutDataSetRefreshProperties",
+            "quicksight:UpdateDataSet",
+            "quicksight:UpdateDataSetPermissions"
+        ]
+    }
+}

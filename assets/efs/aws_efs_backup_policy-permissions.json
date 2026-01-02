@@ -1,0 +1,19 @@
+{
+    "aws_efs_backup_policy": {
+        "create": [
+            "efs:DescribeBackupPolicy",
+            "efs:PutBackupPolicy"
+        ],
+        "delete": [
+            "efs:DescribeBackupPolicy",
+            "efs:PutBackupPolicy"
+        ],
+        "read": [
+            "efs:DescribeBackupPolicy"
+        ],
+        "update": [
+            "efs:DescribeBackupPolicy",
+            "efs:PutBackupPolicy"
+        ]
+    }
+}

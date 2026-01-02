@@ -1,0 +1,18 @@
+{
+    "aws_appsync_api_key": {
+        "create": [
+            "appsync:CreateApiKey",
+            "appsync:ListApiKeys"
+        ],
+        "delete": [
+            "appsync:DeleteApiKey"
+        ],
+        "read": [
+            "appsync:ListApiKeys"
+        ],
+        "update": [
+            "appsync:ListApiKeys",
+            "appsync:UpdateApiKey"
+        ]
+    }
+}

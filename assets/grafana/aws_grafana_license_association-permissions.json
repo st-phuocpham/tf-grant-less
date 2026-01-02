@@ -1,0 +1,16 @@
+{
+    "aws_grafana_license_association": {
+        "create": [
+            "grafana:AssociateLicense",
+            "grafana:DescribeWorkspace"
+        ],
+        "delete": [
+            "grafana:DescribeWorkspace",
+            "grafana:DisassociateLicense"
+        ],
+        "read": [
+            "grafana:DescribeWorkspace"
+        ],
+        "update": []
+    }
+}

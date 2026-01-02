@@ -1,0 +1,17 @@
+{
+    "aws_sfn_activity": {
+        "create": [
+            "sfn:CreateActivity",
+            "sfn:DescribeActivity"
+        ],
+        "delete": [
+            "sfn:DeleteActivity"
+        ],
+        "read": [
+            "sfn:DescribeActivity"
+        ],
+        "update": [
+            "sfn:DescribeActivity"
+        ]
+    }
+}

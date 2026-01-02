@@ -1,0 +1,17 @@
+{
+    "aws_storagegateway_storedi_scsi_volume": {
+        "create": [
+            "storagegateway:CreateStorediSCSIVolume",
+            "storagegateway:DescribeStorediSCSIVolumes"
+        ],
+        "delete": [
+            "storagegateway:DeleteVolume"
+        ],
+        "read": [
+            "storagegateway:DescribeStorediSCSIVolumes"
+        ],
+        "update": [
+            "storagegateway:DescribeStorediSCSIVolumes"
+        ]
+    }
+}

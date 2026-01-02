@@ -1,0 +1,18 @@
+{
+    "aws_globalaccelerator_custom_routing_endpoint_group": {
+        "create": [
+            "globalaccelerator:AddCustomRoutingEndpoints",
+            "globalaccelerator:CreateCustomRoutingEndpointGroup",
+            "globalaccelerator:DescribeCustomRoutingAccelerator",
+            "globalaccelerator:DescribeCustomRoutingEndpointGroup"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteCustomRoutingEndpointGroup",
+            "globalaccelerator:DescribeCustomRoutingAccelerator"
+        ],
+        "read": [
+            "globalaccelerator:DescribeCustomRoutingEndpointGroup"
+        ],
+        "update": []
+    }
+}

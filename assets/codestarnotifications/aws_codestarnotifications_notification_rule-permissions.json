@@ -1,0 +1,20 @@
+{
+    "aws_codestarnotifications_notification_rule": {
+        "create": [
+            "codestarnotifications:CreateNotificationRule",
+            "codestarnotifications:DescribeNotificationRule"
+        ],
+        "delete": [
+            "codestarnotifications:DeleteNotificationRule",
+            "codestarnotifications:DeleteTarget"
+        ],
+        "read": [
+            "codestarnotifications:DescribeNotificationRule"
+        ],
+        "update": [
+            "codestarnotifications:DeleteTarget",
+            "codestarnotifications:DescribeNotificationRule",
+            "codestarnotifications:UpdateNotificationRule"
+        ]
+    }
+}

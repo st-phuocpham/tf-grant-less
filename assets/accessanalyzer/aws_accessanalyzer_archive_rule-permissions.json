@@ -1,0 +1,18 @@
+{
+    "aws_accessanalyzer_archive_rule": {
+        "create": [
+            "accessanalyzer:CreateArchiveRule",
+            "accessanalyzer:GetArchiveRule"
+        ],
+        "delete": [
+            "accessanalyzer:DeleteArchiveRule"
+        ],
+        "read": [
+            "accessanalyzer:GetArchiveRule"
+        ],
+        "update": [
+            "accessanalyzer:GetArchiveRule",
+            "accessanalyzer:UpdateArchiveRule"
+        ]
+    }
+}

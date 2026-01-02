@@ -1,0 +1,18 @@
+{
+    "aws_athena_prepared_statement": {
+        "create": [
+            "athena:CreatePreparedStatement",
+            "athena:GetPreparedStatement"
+        ],
+        "delete": [
+            "athena:DeletePreparedStatement"
+        ],
+        "read": [
+            "athena:GetPreparedStatement"
+        ],
+        "update": [
+            "athena:GetPreparedStatement",
+            "athena:UpdatePreparedStatement"
+        ]
+    }
+}

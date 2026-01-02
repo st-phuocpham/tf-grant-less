@@ -1,0 +1,10 @@
+{
+    "aws_efs_data_source_access_points": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeAccessPoints"
+        ],
+        "update": []
+    }
+}

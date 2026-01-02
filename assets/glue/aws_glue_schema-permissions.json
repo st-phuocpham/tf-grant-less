@@ -1,0 +1,23 @@
+{
+    "aws_glue_schema": {
+        "create": [
+            "glue:CreateSchema",
+            "glue:GetSchema",
+            "glue:GetSchemaVersion"
+        ],
+        "delete": [
+            "glue:DeleteSchema",
+            "glue:GetSchema"
+        ],
+        "read": [
+            "glue:GetSchema",
+            "glue:GetSchemaVersion"
+        ],
+        "update": [
+            "glue:GetSchema",
+            "glue:GetSchemaVersion",
+            "glue:RegisterSchemaVersion",
+            "glue:UpdateSchema"
+        ]
+    }
+}

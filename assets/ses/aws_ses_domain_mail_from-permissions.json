@@ -1,0 +1,12 @@
+{
+    "aws_ses_domain_mail_from": {
+        "create": [],
+        "delete": [
+            "ses:SetIdentityMailFromDomain"
+        ],
+        "read": [
+            "ses:GetIdentityMailFromDomainAttributes"
+        ],
+        "update": []
+    }
+}

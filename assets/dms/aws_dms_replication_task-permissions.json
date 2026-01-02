@@ -1,0 +1,24 @@
+{
+    "aws_dms_replication_task": {
+        "create": [
+            "dms:CreateReplicationTask",
+            "dms:DescribeReplicationTasks",
+            "dms:StartReplicationTask"
+        ],
+        "delete": [
+            "dms:DeleteReplicationTask",
+            "dms:DescribeReplicationTasks",
+            "dms:StopReplicationTask"
+        ],
+        "read": [
+            "dms:DescribeReplicationTasks"
+        ],
+        "update": [
+            "dms:DescribeReplicationTasks",
+            "dms:ModifyReplicationTask",
+            "dms:MoveReplicationTask",
+            "dms:StartReplicationTask",
+            "dms:StopReplicationTask"
+        ]
+    }
+}

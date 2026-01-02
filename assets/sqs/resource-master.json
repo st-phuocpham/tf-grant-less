@@ -1,5 +1,5 @@
 {
-    "dataSourceQueue": "/assets/sqs/dataSourceQueue-permissions.json",
-    "dataSourceQueues": "/assets/sqs/dataSourceQueues-permissions.json",
-    "resourceQueue": "/assets/sqs/resourceQueue-permissions.json"
+    "aws_sqs_data_source_queue": "/assets/sqs/aws_sqs_data_source_queue-permissions.json",
+    "aws_sqs_data_source_queues": "/assets/sqs/aws_sqs_data_source_queues-permissions.json",
+    "aws_sqs_queue": "/assets/sqs/aws_sqs_queue-permissions.json"
 }

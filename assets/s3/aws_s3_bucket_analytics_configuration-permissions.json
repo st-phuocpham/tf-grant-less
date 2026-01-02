@@ -1,0 +1,13 @@
+{
+    "aws_s3_bucket_analytics_configuration": {
+        "create": [],
+        "delete": [
+            "s3:DeleteBucketAnalyticsConfiguration",
+            "s3:GetBucketAnalyticsConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketAnalyticsConfiguration"
+        ],
+        "update": []
+    }
+}

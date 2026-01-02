@@ -1,0 +1,18 @@
+{
+    "aws_directconnect_connection": {
+        "create": [
+            "directconnect:CreateConnection",
+            "directconnect:DescribeConnections"
+        ],
+        "delete": [
+            "directconnect:DeleteConnection"
+        ],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
+        "update": [
+            "directconnect:DescribeConnections",
+            "directconnect:UpdateConnection"
+        ]
+    }
+}

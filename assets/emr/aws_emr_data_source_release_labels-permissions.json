@@ -1,0 +1,10 @@
+{
+    "aws_emr_data_source_release_labels": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "emr:ListReleaseLabels"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_networkmanager_transit_gateway_peering": {
+        "create": [
+            "networkmanager:CreateTransitGatewayPeering",
+            "networkmanager:GetTransitGatewayPeering"
+        ],
+        "delete": [
+            "networkmanager:DeletePeering",
+            "networkmanager:GetTransitGatewayPeering"
+        ],
+        "read": [
+            "networkmanager:GetTransitGatewayPeering"
+        ],
+        "update": [
+            "networkmanager:GetTransitGatewayPeering"
+        ]
+    }
+}

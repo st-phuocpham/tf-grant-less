@@ -1,0 +1,21 @@
+{
+    "aws_codeartifact_repository": {
+        "create": [
+            "codeartifact:AssociateExternalConnection",
+            "codeartifact:CreateRepository",
+            "codeartifact:DescribeRepository"
+        ],
+        "delete": [
+            "codeartifact:DeleteRepository"
+        ],
+        "read": [
+            "codeartifact:DescribeRepository"
+        ],
+        "update": [
+            "codeartifact:AssociateExternalConnection",
+            "codeartifact:DescribeRepository",
+            "codeartifact:DisassociateExternalConnection",
+            "codeartifact:UpdateRepository"
+        ]
+    }
+}

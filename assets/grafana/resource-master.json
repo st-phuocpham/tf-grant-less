@@ -1,8 +1,8 @@
 {
-    "dataSourceWorkspace": "/assets/grafana/dataSourceWorkspace-permissions.json",
-    "resourceLicenseAssociation": "/assets/grafana/resourceLicenseAssociation-permissions.json",
-    "resourceRoleAssociation": "/assets/grafana/resourceRoleAssociation-permissions.json",
-    "resourceWorkspace": "/assets/grafana/resourceWorkspace-permissions.json",
-    "resourceWorkspaceAPIKey": "/assets/grafana/resourceWorkspaceAPIKey-permissions.json",
-    "resourceWorkspaceSAMLConfiguration": "/assets/grafana/resourceWorkspaceSAMLConfiguration-permissions.json"
+    "aws_grafana_data_source_workspace": "/assets/grafana/aws_grafana_data_source_workspace-permissions.json",
+    "aws_grafana_license_association": "/assets/grafana/aws_grafana_license_association-permissions.json",
+    "aws_grafana_role_association": "/assets/grafana/aws_grafana_role_association-permissions.json",
+    "aws_grafana_workspace": "/assets/grafana/aws_grafana_workspace-permissions.json",
+    "aws_grafana_workspace_api_key": "/assets/grafana/aws_grafana_workspace_api_key-permissions.json",
+    "aws_grafana_workspace_saml_configuration": "/assets/grafana/aws_grafana_workspace_saml_configuration-permissions.json"
 }

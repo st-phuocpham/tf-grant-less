@@ -1,0 +1,8 @@
+{
+    "aws_iam_data_source_group_users": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_servicediscovery_data_source_service": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicediscovery:GetService",
+            "servicediscovery:ListServices",
+            "servicediscovery:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

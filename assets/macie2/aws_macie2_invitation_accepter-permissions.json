@@ -1,0 +1,16 @@
+{
+    "aws_macie2_invitation_accepter": {
+        "create": [
+            "macie2:AcceptInvitation",
+            "macie2:GetAdministratorAccount",
+            "macie2:ListInvitations"
+        ],
+        "delete": [
+            "macie2:DisassociateFromAdministratorAccount"
+        ],
+        "read": [
+            "macie2:GetAdministratorAccount"
+        ],
+        "update": []
+    }
+}

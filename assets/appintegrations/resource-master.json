@@ -1,5 +1,5 @@
 {
-    "dataSourceEventIntegration": "/assets/appintegrations/dataSourceEventIntegration-permissions.json",
-    "resourceDataIntegration": "/assets/appintegrations/resourceDataIntegration-permissions.json",
-    "resourceEventIntegration": "/assets/appintegrations/resourceEventIntegration-permissions.json"
+    "aws_appintegrations_data_integration": "/assets/appintegrations/aws_appintegrations_data_integration-permissions.json",
+    "aws_appintegrations_data_source_event_integration": "/assets/appintegrations/aws_appintegrations_data_source_event_integration-permissions.json",
+    "aws_appintegrations_event_integration": "/assets/appintegrations/aws_appintegrations_event_integration-permissions.json"
 }

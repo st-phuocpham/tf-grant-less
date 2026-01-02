@@ -1,0 +1,11 @@
+{
+    "aws_directconnect_mac_sec_key_associatio": {
+        "create": [
+            "directconnect:AssociateMacSecKey",
+            "directconnect:DescribeConnections"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

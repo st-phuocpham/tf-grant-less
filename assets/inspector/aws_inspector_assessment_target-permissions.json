@@ -1,0 +1,18 @@
+{
+    "aws_inspector_assessment_target": {
+        "create": [
+            "inspector:CreateAssessmentTarget",
+            "inspector:DescribeAssessmentTargets"
+        ],
+        "delete": [
+            "inspector:DeleteAssessmentTarget"
+        ],
+        "read": [
+            "inspector:DescribeAssessmentTargets"
+        ],
+        "update": [
+            "inspector:DescribeAssessmentTargets",
+            "inspector:UpdateAssessmentTarget"
+        ]
+    }
+}

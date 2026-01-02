@@ -1,0 +1,10 @@
+{
+    "aws_rds_proxy_default_target_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBProxyTargetGroups"
+        ],
+        "update": []
+    }
+}

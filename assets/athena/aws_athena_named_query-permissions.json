@@ -1,0 +1,15 @@
+{
+    "aws_athena_named_query": {
+        "create": [
+            "athena:CreateNamedQuery",
+            "athena:GetNamedQuery"
+        ],
+        "delete": [
+            "athena:DeleteNamedQuery"
+        ],
+        "read": [
+            "athena:GetNamedQuery"
+        ],
+        "update": []
+    }
+}

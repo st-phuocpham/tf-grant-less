@@ -1,0 +1,15 @@
+{
+    "aws_ec2_spot_data_feed_subscription": {
+        "create": [
+            "ec2:CreateSpotDatafeedSubscription",
+            "ec2:DescribeSpotDatafeedSubscription"
+        ],
+        "delete": [
+            "ec2:DeleteSpotDatafeedSubscription"
+        ],
+        "read": [
+            "ec2:DescribeSpotDatafeedSubscription"
+        ],
+        "update": []
+    }
+}

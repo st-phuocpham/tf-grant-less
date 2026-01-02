@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_ebs_encryption_by_default": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:GetEbsEncryptionByDefault"
+        ],
+        "update": []
+    }
+}

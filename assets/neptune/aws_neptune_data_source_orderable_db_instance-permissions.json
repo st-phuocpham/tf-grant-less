@@ -1,0 +1,10 @@
+{
+    "aws_neptune_data_source_orderable_db_instance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "neptune:DescribeOrderableDBInstanceOptions"
+        ],
+        "update": []
+    }
+}

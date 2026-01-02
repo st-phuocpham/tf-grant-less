@@ -1,0 +1,10 @@
+{
+    "aws_codeartifact_data_source_authorization_token": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codeartifact:GetAuthorizationToken"
+        ],
+        "update": []
+    }
+}

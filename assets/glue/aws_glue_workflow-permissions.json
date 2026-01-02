@@ -1,0 +1,18 @@
+{
+    "aws_glue_workflow": {
+        "create": [
+            "glue:CreateWorkflow",
+            "glue:GetWorkflow"
+        ],
+        "delete": [
+            "glue:DeleteWorkflow"
+        ],
+        "read": [
+            "glue:GetWorkflow"
+        ],
+        "update": [
+            "glue:GetWorkflow",
+            "glue:UpdateWorkflow"
+        ]
+    }
+}

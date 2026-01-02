@@ -1,0 +1,11 @@
+{
+    "aws_s3_data_source_object": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:HeadObject",
+            "s3:Options"
+        ],
+        "update": []
+    }
+}

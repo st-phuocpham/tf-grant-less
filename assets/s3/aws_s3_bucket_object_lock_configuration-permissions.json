@@ -1,0 +1,18 @@
+{
+    "aws_s3_bucket_object_lock_configuration": {
+        "create": [
+            "s3:GetObjectLockConfiguration",
+            "s3:PutObjectLockConfiguration"
+        ],
+        "delete": [
+            "s3:PutObjectLockConfiguration"
+        ],
+        "read": [
+            "s3:GetObjectLockConfiguration"
+        ],
+        "update": [
+            "s3:GetObjectLockConfiguration",
+            "s3:PutObjectLockConfiguration"
+        ]
+    }
+}

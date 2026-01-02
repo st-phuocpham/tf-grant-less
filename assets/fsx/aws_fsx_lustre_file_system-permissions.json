@@ -1,0 +1,20 @@
+{
+    "aws_fsx_lustre_file_system": {
+        "create": [
+            "fsx:CreateFileSystem",
+            "fsx:CreateFileSystemFromBackup",
+            "fsx:DescribeFileSystems"
+        ],
+        "delete": [
+            "fsx:DeleteFileSystem",
+            "fsx:DescribeFileSystems"
+        ],
+        "read": [
+            "fsx:DescribeFileSystems"
+        ],
+        "update": [
+            "fsx:DescribeFileSystems",
+            "fsx:UpdateFileSystem"
+        ]
+    }
+}

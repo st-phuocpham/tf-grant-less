@@ -1,0 +1,13 @@
+{
+    "aws_s3_bucket_intelligent_tiering_configuration": {
+        "create": [],
+        "delete": [
+            "s3:DeleteBucketIntelligentTieringConfiguration",
+            "s3:GetBucketIntelligentTieringConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketIntelligentTieringConfiguration"
+        ],
+        "update": []
+    }
+}

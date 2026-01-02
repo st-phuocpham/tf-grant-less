@@ -1,0 +1,13 @@
+{
+    "aws_detective_organization_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "detective:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "detective:DescribeOrganizationConfiguration",
+            "detective:UpdateOrganizationConfiguration"
+        ]
+    }
+}

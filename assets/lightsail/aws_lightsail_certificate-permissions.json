@@ -1,0 +1,19 @@
+{
+    "aws_lightsail_certificate": {
+        "create": [
+            "lightsail:CreateCertificate",
+            "lightsail:GetCertificates",
+            "lightsail:GetOperation"
+        ],
+        "delete": [
+            "lightsail:DeleteCertificate",
+            "lightsail:GetOperation"
+        ],
+        "read": [
+            "lightsail:GetCertificates"
+        ],
+        "update": [
+            "lightsail:GetCertificates"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_wafv2_data_source_regex_pattern_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:GetRegexPatternSet",
+            "wafv2:ListRegexPatternSets"
+        ],
+        "update": []
+    }
+}

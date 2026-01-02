@@ -1,0 +1,17 @@
+{
+    "aws_imagebuilder_workflow": {
+        "create": [
+            "imagebuilder:CreateWorkflow",
+            "imagebuilder:GetWorkflow"
+        ],
+        "delete": [
+            "imagebuilder:DeleteWorkflow"
+        ],
+        "read": [
+            "imagebuilder:GetWorkflow"
+        ],
+        "update": [
+            "imagebuilder:GetWorkflow"
+        ]
+    }
+}

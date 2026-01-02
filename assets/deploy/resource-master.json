@@ -1,6 +1,6 @@
 {
-    "resource": "/assets/deploy/resource-permissions.json",
-    "resourceApp": "/assets/deploy/resourceApp-permissions.json",
-    "resourceDeploymentConfig": "/assets/deploy/resourceDeploymentConfig-permissions.json",
-    "resourceDeploymentGroup": "/assets/deploy/resourceDeploymentGroup-permissions.json"
+    "aws_deploy_": "/assets/deploy/aws_deploy_-permissions.json",
+    "aws_deploy_app": "/assets/deploy/aws_deploy_app-permissions.json",
+    "aws_deploy_deployment_config": "/assets/deploy/aws_deploy_deployment_config-permissions.json",
+    "aws_deploy_deployment_group": "/assets/deploy/aws_deploy_deployment_group-permissions.json"
 }

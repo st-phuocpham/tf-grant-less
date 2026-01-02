@@ -1,0 +1,24 @@
+{
+    "aws_inspector_assessment_template": {
+        "create": [
+            "inspector:CreateAssessmentTemplate",
+            "inspector:DescribeAssessmentTemplates",
+            "inspector:ListEventSubscriptions",
+            "inspector:SetTagsForResource",
+            "inspector:SubscribeToEvent"
+        ],
+        "delete": [
+            "inspector:DeleteAssessmentTemplate"
+        ],
+        "read": [
+            "inspector:DescribeAssessmentTemplates",
+            "inspector:ListEventSubscriptions"
+        ],
+        "update": [
+            "inspector:DescribeAssessmentTemplates",
+            "inspector:ListEventSubscriptions",
+            "inspector:SubscribeToEvent",
+            "inspector:UnsubscribeFromEvent"
+        ]
+    }
+}

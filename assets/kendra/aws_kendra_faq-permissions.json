@@ -1,0 +1,18 @@
+{
+    "aws_kendra_faq": {
+        "create": [
+            "kendra:CreateFaq",
+            "kendra:DescribeFaq"
+        ],
+        "delete": [
+            "kendra:DeleteFaq",
+            "kendra:DescribeFaq"
+        ],
+        "read": [
+            "kendra:DescribeFaq"
+        ],
+        "update": [
+            "kendra:DescribeFaq"
+        ]
+    }
+}

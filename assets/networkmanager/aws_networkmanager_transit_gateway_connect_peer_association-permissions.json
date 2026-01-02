@@ -1,0 +1,16 @@
+{
+    "aws_networkmanager_transit_gateway_connect_peer_association": {
+        "create": [
+            "networkmanager:AssociateTransitGatewayConnectPeer",
+            "networkmanager:GetTransitGatewayConnectPeerAssociations"
+        ],
+        "delete": [
+            "networkmanager:DisassociateTransitGatewayConnectPeer",
+            "networkmanager:GetTransitGatewayConnectPeerAssociations"
+        ],
+        "read": [
+            "networkmanager:GetTransitGatewayConnectPeerAssociations"
+        ],
+        "update": []
+    }
+}

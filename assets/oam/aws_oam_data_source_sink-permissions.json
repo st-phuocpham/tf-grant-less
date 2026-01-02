@@ -1,0 +1,11 @@
+{
+    "aws_oam_data_source_sink": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:GetSink",
+            "oam:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

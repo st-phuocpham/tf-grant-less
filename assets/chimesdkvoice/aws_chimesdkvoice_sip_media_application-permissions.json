@@ -1,0 +1,18 @@
+{
+    "aws_chimesdkvoice_sip_media_application": {
+        "create": [
+            "chimesdkvoice:CreateSipMediaApplication",
+            "chimesdkvoice:GetSipMediaApplication"
+        ],
+        "delete": [
+            "chimesdkvoice:DeleteSipMediaApplication"
+        ],
+        "read": [
+            "chimesdkvoice:GetSipMediaApplication"
+        ],
+        "update": [
+            "chimesdkvoice:GetSipMediaApplication",
+            "chimesdkvoice:UpdateSipMediaApplication"
+        ]
+    }
+}

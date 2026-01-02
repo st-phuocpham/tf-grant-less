@@ -1,0 +1,18 @@
+{
+    "aws_neptune_subnet_group": {
+        "create": [
+            "neptune:CreateDBSubnetGroup",
+            "neptune:DescribeDBSubnetGroups"
+        ],
+        "delete": [
+            "neptune:DeleteDBSubnetGroup"
+        ],
+        "read": [
+            "neptune:DescribeDBSubnetGroups"
+        ],
+        "update": [
+            "neptune:DescribeDBSubnetGroups",
+            "neptune:ModifyDBSubnetGroup"
+        ]
+    }
+}

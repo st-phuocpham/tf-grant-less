@@ -1,0 +1,26 @@
+{
+    "aws_resourcegroups_group": {
+        "create": [
+            "resourcegroups:CreateGroup",
+            "resourcegroups:GetGroup",
+            "resourcegroups:GetGroupConfiguration",
+            "resourcegroups:GetGroupQuery"
+        ],
+        "delete": [
+            "resourcegroups:DeleteGroup"
+        ],
+        "read": [
+            "resourcegroups:GetGroup",
+            "resourcegroups:GetGroupConfiguration",
+            "resourcegroups:GetGroupQuery"
+        ],
+        "update": [
+            "resourcegroups:GetGroup",
+            "resourcegroups:GetGroupConfiguration",
+            "resourcegroups:GetGroupQuery",
+            "resourcegroups:PutGroupConfiguration",
+            "resourcegroups:UpdateGroup",
+            "resourcegroups:UpdateGroupQuery"
+        ]
+    }
+}

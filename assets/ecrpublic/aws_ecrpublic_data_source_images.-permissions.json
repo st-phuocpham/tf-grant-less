@@ -1,0 +1,10 @@
+{
+    "aws_ecrpublic_data_source_images.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecrpublic:DescribeImages"
+        ],
+        "update": []
+    }
+}

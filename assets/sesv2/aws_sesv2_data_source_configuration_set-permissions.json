@@ -1,0 +1,10 @@
+{
+    "aws_sesv2_data_source_configuration_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetConfigurationSet"
+        ],
+        "update": []
+    }
+}

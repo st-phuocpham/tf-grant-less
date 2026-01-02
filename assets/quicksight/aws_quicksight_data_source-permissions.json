@@ -1,0 +1,22 @@
+{
+    "aws_quicksight_data_source": {
+        "create": [
+            "quicksight:CreateDataSource",
+            "quicksight:DescribeDataSource",
+            "quicksight:DescribeDataSourcePermissions"
+        ],
+        "delete": [
+            "quicksight:DeleteDataSource"
+        ],
+        "read": [
+            "quicksight:DescribeDataSource",
+            "quicksight:DescribeDataSourcePermissions"
+        ],
+        "update": [
+            "quicksight:DescribeDataSource",
+            "quicksight:DescribeDataSourcePermissions",
+            "quicksight:UpdateDataSource",
+            "quicksight:UpdateDataSourcePermissions"
+        ]
+    }
+}

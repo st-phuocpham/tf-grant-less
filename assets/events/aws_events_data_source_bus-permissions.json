@@ -1,0 +1,10 @@
+{
+    "aws_events_data_source_bus": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": []
+    }
+}

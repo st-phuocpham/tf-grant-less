@@ -1,0 +1,18 @@
+{
+    "aws_appintegrations_event_integration": {
+        "create": [
+            "appintegrations:CreateEventIntegration",
+            "appintegrations:GetEventIntegration"
+        ],
+        "delete": [
+            "appintegrations:DeleteEventIntegration"
+        ],
+        "read": [
+            "appintegrations:GetEventIntegration"
+        ],
+        "update": [
+            "appintegrations:GetEventIntegration",
+            "appintegrations:UpdateEventIntegration"
+        ]
+    }
+}

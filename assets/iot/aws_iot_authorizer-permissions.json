@@ -1,0 +1,19 @@
+{
+    "aws_iot_authorizer": {
+        "create": [
+            "iot:CreateAuthorizer",
+            "iot:DescribeAuthorizer"
+        ],
+        "delete": [
+            "iot:DeleteAuthorizer",
+            "iot:UpdateAuthorizer"
+        ],
+        "read": [
+            "iot:DescribeAuthorizer"
+        ],
+        "update": [
+            "iot:DescribeAuthorizer",
+            "iot:UpdateAuthorizer"
+        ]
+    }
+}

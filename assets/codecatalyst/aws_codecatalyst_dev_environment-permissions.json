@@ -1,0 +1,18 @@
+{
+    "aws_codecatalyst_dev_environment": {
+        "create": [
+            "codecatalyst:CreateDevEnvironment",
+            "codecatalyst:GetDevEnvironment"
+        ],
+        "delete": [
+            "codecatalyst:DeleteDevEnvironment"
+        ],
+        "read": [
+            "codecatalyst:GetDevEnvironment"
+        ],
+        "update": [
+            "codecatalyst:GetDevEnvironment",
+            "codecatalyst:UpdateDevEnvironment"
+        ]
+    }
+}

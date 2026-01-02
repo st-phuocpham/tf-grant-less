@@ -1,0 +1,13 @@
+{
+    "aws_configservice_config_rule": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConfigRule",
+            "configservice:DescribeConfigRules"
+        ],
+        "read": [
+            "configservice:DescribeConfigRules"
+        ],
+        "update": []
+    }
+}

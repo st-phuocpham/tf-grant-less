@@ -1,15 +1,15 @@
 {
-    "dataSourceCertificate": "/assets/dms/dataSourceCertificate-permissions.json",
-    "dataSourceEndpoint": "/assets/dms/dataSourceEndpoint-permissions.json",
-    "dataSourceReplicationInstance": "/assets/dms/dataSourceReplicationInstance-permissions.json",
-    "dataSourceReplicationSubnetGroup": "/assets/dms/dataSourceReplicationSubnetGroup-permissions.json",
-    "dataSourceReplicationTask": "/assets/dms/dataSourceReplicationTask-permissions.json",
-    "resourceCertificate": "/assets/dms/resourceCertificate-permissions.json",
-    "resourceEndpoint": "/assets/dms/resourceEndpoint-permissions.json",
-    "resourceEventSubscription": "/assets/dms/resourceEventSubscription-permissions.json",
-    "resourceReplicationConfig": "/assets/dms/resourceReplicationConfig-permissions.json",
-    "resourceReplicationInstance": "/assets/dms/resourceReplicationInstance-permissions.json",
-    "resourceReplicationSubnetGroup": "/assets/dms/resourceReplicationSubnetGroup-permissions.json",
-    "resourceReplicationTask": "/assets/dms/resourceReplicationTask-permissions.json",
-    "resourceS3Endpoint": "/assets/dms/resourceS3Endpoint-permissions.json"
+    "aws_dms_certificate": "/assets/dms/aws_dms_certificate-permissions.json",
+    "aws_dms_data_source_certificate": "/assets/dms/aws_dms_data_source_certificate-permissions.json",
+    "aws_dms_data_source_endpoint": "/assets/dms/aws_dms_data_source_endpoint-permissions.json",
+    "aws_dms_data_source_replication_instance": "/assets/dms/aws_dms_data_source_replication_instance-permissions.json",
+    "aws_dms_data_source_replication_subnet_group": "/assets/dms/aws_dms_data_source_replication_subnet_group-permissions.json",
+    "aws_dms_data_source_replication_task": "/assets/dms/aws_dms_data_source_replication_task-permissions.json",
+    "aws_dms_endpoint": "/assets/dms/aws_dms_endpoint-permissions.json",
+    "aws_dms_event_subscription": "/assets/dms/aws_dms_event_subscription-permissions.json",
+    "aws_dms_replication_config": "/assets/dms/aws_dms_replication_config-permissions.json",
+    "aws_dms_replication_instance": "/assets/dms/aws_dms_replication_instance-permissions.json",
+    "aws_dms_replication_subnet_group": "/assets/dms/aws_dms_replication_subnet_group-permissions.json",
+    "aws_dms_replication_task": "/assets/dms/aws_dms_replication_task-permissions.json",
+    "aws_dms_s3_endpoint": "/assets/dms/aws_dms_s3_endpoint-permissions.json"
 }

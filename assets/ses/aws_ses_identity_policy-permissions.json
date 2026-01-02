@@ -1,0 +1,18 @@
+{
+    "aws_ses_identity_policy": {
+        "create": [
+            "ses:GetIdentityPolicies",
+            "ses:PutIdentityPolicy"
+        ],
+        "delete": [
+            "ses:DeleteIdentityPolicy"
+        ],
+        "read": [
+            "ses:GetIdentityPolicies"
+        ],
+        "update": [
+            "ses:GetIdentityPolicies",
+            "ses:PutIdentityPolicy"
+        ]
+    }
+}

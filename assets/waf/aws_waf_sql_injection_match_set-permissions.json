@@ -1,0 +1,20 @@
+{
+    "aws_waf_sql_injection_match_set": {
+        "create": [
+            "waf:CreateSqlInjectionMatchSet",
+            "waf:GetSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ],
+        "read": [
+            "waf:GetSqlInjectionMatchSet"
+        ],
+        "update": [
+            "waf:GetSqlInjectionMatchSet",
+            "waf:UpdateSqlInjectionMatchSet"
+        ]
+    }
+}

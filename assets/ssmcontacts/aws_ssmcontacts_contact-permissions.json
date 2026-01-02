@@ -1,0 +1,17 @@
+{
+    "aws_ssmcontacts_contact": {
+        "create": [
+            "ssmcontacts:GetContact"
+        ],
+        "delete": [
+            "ssmcontacts:DeleteContact"
+        ],
+        "read": [
+            "ssmcontacts:GetContact"
+        ],
+        "update": [
+            "ssmcontacts:GetContact",
+            "ssmcontacts:UpdateContact"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_ssm_activation": {
+        "create": [
+            "ssm:CreateActivation",
+            "ssm:DescribeActivations"
+        ],
+        "delete": [
+            "ssm:DeleteActivation"
+        ],
+        "read": [
+            "ssm:DescribeActivations"
+        ],
+        "update": []
+    }
+}

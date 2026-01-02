@@ -1,0 +1,17 @@
+{
+    "aws_glue_connection": {
+        "create": [
+            "glue:CreateConnection",
+            "glue:GetConnection"
+        ],
+        "delete": [
+            "glue:DeleteConnection"
+        ],
+        "read": [
+            "glue:GetConnection"
+        ],
+        "update": [
+            "glue:UpdateConnection"
+        ]
+    }
+}

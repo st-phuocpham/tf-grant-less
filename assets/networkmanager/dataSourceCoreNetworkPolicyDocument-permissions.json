@@ -1,8 +1,0 @@
-{
-    "dataSourceCoreNetworkPolicyDocument": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
-    }
-}

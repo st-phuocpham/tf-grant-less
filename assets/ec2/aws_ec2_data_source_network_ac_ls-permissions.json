@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_network_ac_ls": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

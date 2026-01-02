@@ -1,0 +1,15 @@
+{
+    "aws_codecommit_trigger": {
+        "create": [
+            "codecommit:GetRepositoryTriggers",
+            "codecommit:PutRepositoryTriggers"
+        ],
+        "delete": [
+            "codecommit:PutRepositoryTriggers"
+        ],
+        "read": [
+            "codecommit:GetRepositoryTriggers"
+        ],
+        "update": []
+    }
+}

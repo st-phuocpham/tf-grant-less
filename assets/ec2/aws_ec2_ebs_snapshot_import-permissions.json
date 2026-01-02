@@ -1,0 +1,18 @@
+{
+    "aws_ec2_ebs_snapshot_import": {
+        "create": [
+            "ec2:CreateTags",
+            "ec2:DeleteTags",
+            "ec2:DescribeImportSnapshotTasks",
+            "ec2:DescribeSnapshotTierStatus",
+            "ec2:DescribeSnapshots",
+            "ec2:ImportSnapshot",
+            "ec2:ModifySnapshotTier"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSnapshots"
+        ],
+        "update": []
+    }
+}

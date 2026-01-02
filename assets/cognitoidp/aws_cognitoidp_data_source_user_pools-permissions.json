@@ -1,0 +1,8 @@
+{
+    "aws_cognitoidp_data_source_user_pools": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_keyspaces_table": {
+        "create": [
+            "keyspaces:CreateTable",
+            "keyspaces:GetTable"
+        ],
+        "delete": [
+            "keyspaces:DeleteTable",
+            "keyspaces:GetTable"
+        ],
+        "read": [
+            "keyspaces:GetTable"
+        ],
+        "update": [
+            "keyspaces:GetTable",
+            "keyspaces:UpdateTable"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetGroup"
+        ],
+        "update": []
+    }
+}

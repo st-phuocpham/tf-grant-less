@@ -1,0 +1,10 @@
+{
+    "aws_backup_data_source_report_plan": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeReportPlan"
+        ],
+        "update": []
+    }
+}

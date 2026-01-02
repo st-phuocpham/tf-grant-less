@@ -1,0 +1,25 @@
+{
+    "aws_globalaccelerator_accelerator": {
+        "create": [
+            "globalaccelerator:CreateAccelerator",
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:DescribeAcceleratorAttributes",
+            "globalaccelerator:UpdateAcceleratorAttributes"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteAccelerator",
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:UpdateAccelerator"
+        ],
+        "read": [
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:DescribeAcceleratorAttributes"
+        ],
+        "update": [
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:DescribeAcceleratorAttributes",
+            "globalaccelerator:UpdateAccelerator",
+            "globalaccelerator:UpdateAcceleratorAttributes"
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "aws_sagemaker_app": {
+        "create": [
+            "sagemaker:CreateApp",
+            "sagemaker:DescribeApp",
+            "sagemaker:ListApps"
+        ],
+        "delete": [
+            "sagemaker:DeleteApp",
+            "sagemaker:DescribeApp",
+            "sagemaker:ListApps"
+        ],
+        "read": [
+            "sagemaker:DescribeApp",
+            "sagemaker:ListApps"
+        ],
+        "update": [
+            "sagemaker:DescribeApp",
+            "sagemaker:ListApps"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_adm_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteAdmChannel"
+        ],
+        "read": [
+            "pinpoint:GetAdmChannel"
+        ],
+        "update": []
+    }
+}

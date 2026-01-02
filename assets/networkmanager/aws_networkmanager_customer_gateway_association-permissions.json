@@ -1,0 +1,16 @@
+{
+    "aws_networkmanager_customer_gateway_association": {
+        "create": [
+            "networkmanager:AssociateCustomerGateway",
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "delete": [
+            "networkmanager:DisassociateCustomerGateway",
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "read": [
+            "networkmanager:GetCustomerGatewayAssociations"
+        ],
+        "update": []
+    }
+}

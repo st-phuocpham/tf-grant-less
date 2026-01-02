@@ -1,0 +1,22 @@
+{
+    "aws_servicecatalog_provisioned_product": {
+        "create": [
+            "servicecatalog:DescribeProvisionedProduct",
+            "servicecatalog:DescribeRecord",
+            "servicecatalog:ProvisionProduct"
+        ],
+        "delete": [
+            "servicecatalog:DescribeProvisionedProduct",
+            "servicecatalog:TerminateProvisionedProduct"
+        ],
+        "read": [
+            "servicecatalog:DescribeProvisionedProduct",
+            "servicecatalog:DescribeRecord"
+        ],
+        "update": [
+            "servicecatalog:DescribeProvisionedProduct",
+            "servicecatalog:DescribeRecord",
+            "servicecatalog:UpdateProvisionedProduct"
+        ]
+    }
+}

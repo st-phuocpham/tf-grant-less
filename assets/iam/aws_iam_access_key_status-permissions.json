@@ -1,0 +1,10 @@
+{
+    "aws_iam_access_key_status": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": [
+            "iam:UpdateAccessKey"
+        ]
+    }
+}

@@ -156,11 +156,23 @@ func main() {
 }
 
 func camelToSnakeCase(s string) string {
-	var result strings.Builder
+	if s == "" {
+		return s
+	}
 
-	for i, r := range s {
+	var result strings.Builder
+	runes := []rune(s)
+
+	for i, r := range runes {
 		if i > 0 && r >= 'A' && r <= 'Z' {
-			result.WriteByte('_')
+			// Check if the previous character is lowercase or if the next character is lowercase
+			// This handles cases like "APIMapping" -> "api_mapping" instead of "a_p_i_mapping"
+			prevIsLower := i > 0 && runes[i-1] >= 'a' && runes[i-1] <= 'z'
+			nextIsLower := i < len(runes)-1 && runes[i+1] >= 'a' && runes[i+1] <= 'z'
+
+			if prevIsLower || nextIsLower {
+				result.WriteByte('_')
+			}
 		}
 		result.WriteRune(r)
 	}

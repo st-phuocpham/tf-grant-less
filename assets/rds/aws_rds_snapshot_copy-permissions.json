@@ -1,0 +1,23 @@
+{
+    "aws_rds_snapshot_copy": {
+        "create": [
+            "rds:CopyDBSnapshot",
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots",
+            "rds:ModifyDBSnapshotAttribute",
+            "rds:PresignClient"
+        ],
+        "delete": [
+            "rds:DeleteDBSnapshot"
+        ],
+        "read": [
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots"
+        ],
+        "update": [
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots",
+            "rds:ModifyDBSnapshotAttribute"
+        ]
+    }
+}

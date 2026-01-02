@@ -1,0 +1,31 @@
+{
+    "aws_ecs_service": {
+        "create": [
+            "ecs:CreateService",
+            "ecs:DescribeServiceDeployments",
+            "ecs:DescribeServices",
+            "ecs:ListServiceDeployments",
+            "ecs:Options",
+            "ecs:StopServiceDeployment",
+            "ecs:TagResource",
+            "ecs:UntagResource"
+        ],
+        "delete": [
+            "ecs:DeleteService",
+            "ecs:DescribeServices",
+            "ecs:UpdateService"
+        ],
+        "read": [
+            "ecs:DescribeServices",
+            "ecs:Options"
+        ],
+        "update": [
+            "ecs:DescribeServiceDeployments",
+            "ecs:DescribeServices",
+            "ecs:ListServiceDeployments",
+            "ecs:Options",
+            "ecs:StopServiceDeployment",
+            "ecs:UpdateService"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_connect_vocabulary": {
+        "create": [
+            "connect:CreateVocabulary",
+            "connect:DescribeVocabulary"
+        ],
+        "delete": [
+            "connect:DeleteVocabulary",
+            "connect:DescribeVocabulary"
+        ],
+        "read": [
+            "connect:DescribeVocabulary"
+        ],
+        "update": [
+            "connect:DescribeVocabulary"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_wafregional_regex_pattern_set": {
+        "create": [
+            "wafregional:CreateRegexPatternSet",
+            "wafregional:GetRegexPatternSet",
+            "wafregional:UpdateRegexPatternSet"
+        ],
+        "delete": [
+            "wafregional:DeleteRegexPatternSet",
+            "wafregional:UpdateRegexPatternSet"
+        ],
+        "read": [
+            "wafregional:GetRegexPatternSet"
+        ],
+        "update": [
+            "wafregional:GetRegexPatternSet",
+            "wafregional:UpdateRegexPatternSet"
+        ]
+    }
+}

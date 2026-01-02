@@ -1,0 +1,20 @@
+{
+    "aws_ec2_ipam_pool": {
+        "create": [
+            "ec2:CreateIpamPool",
+            "ec2:DescribeIpamPools",
+            "ec2:DescribeIpamScopes"
+        ],
+        "delete": [
+            "ec2:DeleteIpamPool",
+            "ec2:DescribeIpamPools"
+        ],
+        "read": [
+            "ec2:DescribeIpamPools"
+        ],
+        "update": [
+            "ec2:DescribeIpamPools",
+            "ec2:ModifyIpamPool"
+        ]
+    }
+}

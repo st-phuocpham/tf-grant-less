@@ -1,0 +1,8 @@
+{
+    "aws_networkmanager_data_source_core_network_policy_document": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

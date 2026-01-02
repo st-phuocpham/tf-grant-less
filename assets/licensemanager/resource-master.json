@@ -1,9 +1,9 @@
 {
-    "dataSourceDistributedGrants": "/assets/licensemanager/dataSourceDistributedGrants-permissions.json",
-    "dataSourceReceivedLicense": "/assets/licensemanager/dataSourceReceivedLicense-permissions.json",
-    "dataSourceReceivedLicenses": "/assets/licensemanager/dataSourceReceivedLicenses-permissions.json",
-    "resourceAssociation": "/assets/licensemanager/resourceAssociation-permissions.json",
-    "resourceGrant": "/assets/licensemanager/resourceGrant-permissions.json",
-    "resourceGrantAccepter": "/assets/licensemanager/resourceGrantAccepter-permissions.json",
-    "resourceLicenseConfiguration": "/assets/licensemanager/resourceLicenseConfiguration-permissions.json"
+    "aws_licensemanager_association": "/assets/licensemanager/aws_licensemanager_association-permissions.json",
+    "aws_licensemanager_data_source_distributed_grants": "/assets/licensemanager/aws_licensemanager_data_source_distributed_grants-permissions.json",
+    "aws_licensemanager_data_source_received_license": "/assets/licensemanager/aws_licensemanager_data_source_received_license-permissions.json",
+    "aws_licensemanager_data_source_received_licenses": "/assets/licensemanager/aws_licensemanager_data_source_received_licenses-permissions.json",
+    "aws_licensemanager_grant": "/assets/licensemanager/aws_licensemanager_grant-permissions.json",
+    "aws_licensemanager_grant_accepter": "/assets/licensemanager/aws_licensemanager_grant_accepter-permissions.json",
+    "aws_licensemanager_license_configuration": "/assets/licensemanager/aws_licensemanager_license_configuration-permissions.json"
 }

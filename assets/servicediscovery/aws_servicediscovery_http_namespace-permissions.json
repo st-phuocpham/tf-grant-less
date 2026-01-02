@@ -1,0 +1,19 @@
+{
+    "aws_servicediscovery_http_namespace": {
+        "create": [
+            "servicediscovery:CreateHttpNamespace",
+            "servicediscovery:GetNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "delete": [
+            "servicediscovery:DeleteNamespace",
+            "servicediscovery:GetOperation"
+        ],
+        "read": [
+            "servicediscovery:GetNamespace"
+        ],
+        "update": [
+            "servicediscovery:GetNamespace"
+        ]
+    }
+}

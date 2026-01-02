@@ -1,9 +1,9 @@
 {
-    "dataSourceCustomRoutingAccelerator": "/assets/globalaccelerator/dataSourceCustomRoutingAccelerator-permissions.json",
-    "resourceAccelerator": "/assets/globalaccelerator/resourceAccelerator-permissions.json",
-    "resourceCustomRoutingAccelerator": "/assets/globalaccelerator/resourceCustomRoutingAccelerator-permissions.json",
-    "resourceCustomRoutingEndpointGroup": "/assets/globalaccelerator/resourceCustomRoutingEndpointGroup-permissions.json",
-    "resourceCustomRoutingListener": "/assets/globalaccelerator/resourceCustomRoutingListener-permissions.json",
-    "resourceEndpointGroup": "/assets/globalaccelerator/resourceEndpointGroup-permissions.json",
-    "resourceListener": "/assets/globalaccelerator/resourceListener-permissions.json"
+    "aws_globalaccelerator_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_accelerator-permissions.json",
+    "aws_globalaccelerator_custom_routing_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_accelerator-permissions.json",
+    "aws_globalaccelerator_custom_routing_endpoint_group": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_endpoint_group-permissions.json",
+    "aws_globalaccelerator_custom_routing_listener": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_listener-permissions.json",
+    "aws_globalaccelerator_data_source_custom_routing_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_data_source_custom_routing_accelerator-permissions.json",
+    "aws_globalaccelerator_endpoint_group": "/assets/globalaccelerator/aws_globalaccelerator_endpoint_group-permissions.json",
+    "aws_globalaccelerator_listener": "/assets/globalaccelerator/aws_globalaccelerator_listener-permissions.json"
 }

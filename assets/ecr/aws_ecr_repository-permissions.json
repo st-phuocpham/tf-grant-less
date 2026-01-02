@@ -1,0 +1,22 @@
+{
+    "aws_ecr_repository": {
+        "create": [
+            "ecr:CreateRepository",
+            "ecr:DescribeRepositories",
+            "ecr:TagResource",
+            "ecr:UntagResource"
+        ],
+        "delete": [
+            "ecr:DeleteRepository",
+            "ecr:DescribeRepositories"
+        ],
+        "read": [
+            "ecr:DescribeRepositories"
+        ],
+        "update": [
+            "ecr:DescribeRepositories",
+            "ecr:PutImageScanningConfiguration",
+            "ecr:PutImageTagMutability"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_mq_data_source_broker_instance_type_offerings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "mq:DescribeBrokerInstanceOptions"
+        ],
+        "update": []
+    }
+}

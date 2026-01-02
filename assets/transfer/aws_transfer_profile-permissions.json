@@ -1,0 +1,18 @@
+{
+    "aws_transfer_profile": {
+        "create": [
+            "transfer:CreateProfile",
+            "transfer:DescribeProfile"
+        ],
+        "delete": [
+            "transfer:DeleteProfile"
+        ],
+        "read": [
+            "transfer:DescribeProfile"
+        ],
+        "update": [
+            "transfer:DescribeProfile",
+            "transfer:UpdateProfile"
+        ]
+    }
+}

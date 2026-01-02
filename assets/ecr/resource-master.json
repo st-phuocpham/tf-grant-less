@@ -1,15 +1,15 @@
 {
-    "dataSourceAuthorizationToken": "/assets/ecr/dataSourceAuthorizationToken-permissions.json",
-    "dataSourceImage": "/assets/ecr/dataSourceImage-permissions.json",
-    "dataSourcePullThroughCacheRule": "/assets/ecr/dataSourcePullThroughCacheRule-permissions.json",
-    "dataSourceRepository": "/assets/ecr/dataSourceRepository-permissions.json",
-    "dataSourceRepositoryCreationTemplate": "/assets/ecr/dataSourceRepositoryCreationTemplate-permissions.json",
-    "resourceLifecyclePolicy": "/assets/ecr/resourceLifecyclePolicy-permissions.json",
-    "resourcePullThroughCacheRule": "/assets/ecr/resourcePullThroughCacheRule-permissions.json",
-    "resourceRegistryPolicy": "/assets/ecr/resourceRegistryPolicy-permissions.json",
-    "resourceRegistryScanningConfiguration": "/assets/ecr/resourceRegistryScanningConfiguration-permissions.json",
-    "resourceReplicationConfiguration": "/assets/ecr/resourceReplicationConfiguration-permissions.json",
-    "resourceRepository": "/assets/ecr/resourceRepository-permissions.json",
-    "resourceRepositoryCreationTemplate": "/assets/ecr/resourceRepositoryCreationTemplate-permissions.json",
-    "resourceRepositoryPolicy": "/assets/ecr/resourceRepositoryPolicy-permissions.json"
+    "aws_ecr_data_source_authorization_token": "/assets/ecr/aws_ecr_data_source_authorization_token-permissions.json",
+    "aws_ecr_data_source_image": "/assets/ecr/aws_ecr_data_source_image-permissions.json",
+    "aws_ecr_data_source_pull_through_cache_rule": "/assets/ecr/aws_ecr_data_source_pull_through_cache_rule-permissions.json",
+    "aws_ecr_data_source_repository": "/assets/ecr/aws_ecr_data_source_repository-permissions.json",
+    "aws_ecr_data_source_repository_creation_template": "/assets/ecr/aws_ecr_data_source_repository_creation_template-permissions.json",
+    "aws_ecr_lifecycle_policy": "/assets/ecr/aws_ecr_lifecycle_policy-permissions.json",
+    "aws_ecr_pull_through_cache_rule": "/assets/ecr/aws_ecr_pull_through_cache_rule-permissions.json",
+    "aws_ecr_registry_policy": "/assets/ecr/aws_ecr_registry_policy-permissions.json",
+    "aws_ecr_registry_scanning_configuration": "/assets/ecr/aws_ecr_registry_scanning_configuration-permissions.json",
+    "aws_ecr_replication_configuration": "/assets/ecr/aws_ecr_replication_configuration-permissions.json",
+    "aws_ecr_repository": "/assets/ecr/aws_ecr_repository-permissions.json",
+    "aws_ecr_repository_creation_template": "/assets/ecr/aws_ecr_repository_creation_template-permissions.json",
+    "aws_ecr_repository_policy": "/assets/ecr/aws_ecr_repository_policy-permissions.json"
 }

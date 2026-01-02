@@ -1,0 +1,16 @@
+{
+    "aws_securityhub_organization_configuration": {
+        "create": [],
+        "delete": [
+            "securityhub:DescribeOrganizationConfiguration",
+            "securityhub:UpdateOrganizationConfiguration"
+        ],
+        "read": [
+            "securityhub:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "securityhub:DescribeOrganizationConfiguration",
+            "securityhub:UpdateOrganizationConfiguration"
+        ]
+    }
+}

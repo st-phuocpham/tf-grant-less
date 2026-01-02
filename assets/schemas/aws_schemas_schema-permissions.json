@@ -1,0 +1,18 @@
+{
+    "aws_schemas_schema": {
+        "create": [
+            "schemas:CreateSchema",
+            "schemas:DescribeSchema"
+        ],
+        "delete": [
+            "schemas:DeleteSchema"
+        ],
+        "read": [
+            "schemas:DescribeSchema"
+        ],
+        "update": [
+            "schemas:DescribeSchema",
+            "schemas:UpdateSchema"
+        ]
+    }
+}

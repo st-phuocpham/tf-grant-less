@@ -1,0 +1,21 @@
+{
+    "aws_lambda_event_source_mapping": {
+        "create": [
+            "lambda:CreateEventSourceMapping",
+            "lambda:GetEventSourceMapping",
+            "lambda:ListCapacityProviders"
+        ],
+        "delete": [
+            "lambda:DeleteEventSourceMapping",
+            "lambda:GetEventSourceMapping"
+        ],
+        "read": [
+            "lambda:GetEventSourceMapping"
+        ],
+        "update": [
+            "lambda:GetEventSourceMapping",
+            "lambda:ListCapacityProviders",
+            "lambda:UpdateEventSourceMapping"
+        ]
+    }
+}

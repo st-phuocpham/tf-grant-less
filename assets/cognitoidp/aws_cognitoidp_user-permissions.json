@@ -1,0 +1,24 @@
+{
+    "aws_cognitoidp_user": {
+        "create": [
+            "cognitoidp:AdminCreateUser",
+            "cognitoidp:AdminDisableUser",
+            "cognitoidp:AdminGetUser",
+            "cognitoidp:AdminSetUserPassword"
+        ],
+        "delete": [
+            "cognitoidp:AdminDeleteUser"
+        ],
+        "read": [
+            "cognitoidp:AdminGetUser"
+        ],
+        "update": [
+            "cognitoidp:AdminDeleteUserAttributes",
+            "cognitoidp:AdminDisableUser",
+            "cognitoidp:AdminEnableUser",
+            "cognitoidp:AdminGetUser",
+            "cognitoidp:AdminSetUserPassword",
+            "cognitoidp:AdminUpdateUserAttributes"
+        ]
+    }
+}

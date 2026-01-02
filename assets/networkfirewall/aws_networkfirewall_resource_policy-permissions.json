@@ -1,0 +1,12 @@
+{
+    "aws_networkfirewall_resource_policy": {
+        "create": [],
+        "delete": [
+            "networkfirewall:DeleteResourcePolicy"
+        ],
+        "read": [
+            "networkfirewall:DescribeResourcePolicy"
+        ],
+        "update": []
+    }
+}

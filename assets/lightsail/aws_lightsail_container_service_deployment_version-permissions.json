@@ -1,0 +1,13 @@
+{
+    "aws_lightsail_container_service_deployment_version": {
+        "create": [
+            "lightsail:CreateContainerServiceDeployment",
+            "lightsail:GetContainerServiceDeployments"
+        ],
+        "delete": [],
+        "read": [
+            "lightsail:GetContainerServiceDeployments"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_fms_admin_account": {
+        "create": [
+            "fms:AssociateAdminAccount",
+            "fms:GetAdminAccount"
+        ],
+        "delete": [
+            "fms:DisassociateAdminAccount",
+            "fms:GetAdminAccount"
+        ],
+        "read": [
+            "fms:GetAdminAccount"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_securityhub_action_target": {
+        "create": [
+            "securityhub:CreateActionTarget",
+            "securityhub:DescribeActionTargets"
+        ],
+        "delete": [
+            "securityhub:DeleteActionTarget"
+        ],
+        "read": [
+            "securityhub:DescribeActionTargets"
+        ],
+        "update": [
+            "securityhub:UpdateActionTarget"
+        ]
+    }
+}

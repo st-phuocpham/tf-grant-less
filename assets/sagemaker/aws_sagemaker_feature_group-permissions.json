@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_feature_group": {
+        "create": [
+            "sagemaker:CreateFeatureGroup",
+            "sagemaker:DescribeFeatureGroup"
+        ],
+        "delete": [
+            "sagemaker:DeleteFeatureGroup",
+            "sagemaker:DescribeFeatureGroup"
+        ],
+        "read": [
+            "sagemaker:DescribeFeatureGroup"
+        ],
+        "update": [
+            "sagemaker:DescribeFeatureGroup",
+            "sagemaker:UpdateFeatureGroup"
+        ]
+    }
+}

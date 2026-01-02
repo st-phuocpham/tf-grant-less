@@ -1,0 +1,12 @@
+{
+    "aws_ecr_registry_scanning_configuration": {
+        "create": [],
+        "delete": [
+            "ecr:PutRegistryScanningConfiguration"
+        ],
+        "read": [
+            "ecr:GetRegistryScanningConfiguration"
+        ],
+        "update": []
+    }
+}

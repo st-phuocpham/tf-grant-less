@@ -1,0 +1,15 @@
+{
+    "aws_ssm_resource_data_sync": {
+        "create": [
+            "ssm:CreateResourceDataSync",
+            "ssm:ListResourceDataSync"
+        ],
+        "delete": [
+            "ssm:DeleteResourceDataSync"
+        ],
+        "read": [
+            "ssm:ListResourceDataSync"
+        ],
+        "update": []
+    }
+}

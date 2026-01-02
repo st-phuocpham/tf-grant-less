@@ -1,0 +1,19 @@
+{
+    "aws_dynamodb_global_table": {
+        "create": [
+            "dynamodb:CreateGlobalTable",
+            "dynamodb:DescribeGlobalTable"
+        ],
+        "delete": [
+            "dynamodb:DescribeGlobalTable",
+            "dynamodb:UpdateGlobalTable"
+        ],
+        "read": [
+            "dynamodb:DescribeGlobalTable"
+        ],
+        "update": [
+            "dynamodb:DescribeGlobalTable",
+            "dynamodb:UpdateGlobalTable"
+        ]
+    }
+}

@@ -1,12 +1,12 @@
 {
-    "dataSourceDomain": "/assets/opensearch/dataSourceDomain-permissions.json",
-    "resourceDomain": "/assets/opensearch/resourceDomain-permissions.json",
-    "resourceDomainPolicy": "/assets/opensearch/resourceDomainPolicy-permissions.json",
-    "resourceDomainSAMLOptions": "/assets/opensearch/resourceDomainSAMLOptions-permissions.json",
-    "resourceInboundConnection": "/assets/opensearch/resourceInboundConnection-permissions.json",
-    "resourceInboundConnectionAccepter": "/assets/opensearch/resourceInboundConnectionAccepter-permissions.json",
-    "resourceOutboundConnection": "/assets/opensearch/resourceOutboundConnection-permissions.json",
-    "resourcePackage": "/assets/opensearch/resourcePackage-permissions.json",
-    "resourcePackageAssociation": "/assets/opensearch/resourcePackageAssociation-permissions.json",
-    "resourceVPCEndpoint": "/assets/opensearch/resourceVPCEndpoint-permissions.json"
+    "aws_opensearch_data_source_domain": "/assets/opensearch/aws_opensearch_data_source_domain-permissions.json",
+    "aws_opensearch_domain": "/assets/opensearch/aws_opensearch_domain-permissions.json",
+    "aws_opensearch_domain_policy": "/assets/opensearch/aws_opensearch_domain_policy-permissions.json",
+    "aws_opensearch_domain_saml_options": "/assets/opensearch/aws_opensearch_domain_saml_options-permissions.json",
+    "aws_opensearch_inbound_connection": "/assets/opensearch/aws_opensearch_inbound_connection-permissions.json",
+    "aws_opensearch_inbound_connection_accepter": "/assets/opensearch/aws_opensearch_inbound_connection_accepter-permissions.json",
+    "aws_opensearch_outbound_connection": "/assets/opensearch/aws_opensearch_outbound_connection-permissions.json",
+    "aws_opensearch_package": "/assets/opensearch/aws_opensearch_package-permissions.json",
+    "aws_opensearch_package_association": "/assets/opensearch/aws_opensearch_package_association-permissions.json",
+    "aws_opensearch_vpc_endpoint": "/assets/opensearch/aws_opensearch_vpc_endpoint-permissions.json"
 }

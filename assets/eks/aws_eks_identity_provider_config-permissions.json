@@ -1,0 +1,18 @@
+{
+    "aws_eks_identity_provider_config": {
+        "create": [
+            "eks:AssociateIdentityProviderConfig",
+            "eks:DescribeIdentityProviderConfig"
+        ],
+        "delete": [
+            "eks:DescribeIdentityProviderConfig",
+            "eks:DisassociateIdentityProviderConfig"
+        ],
+        "read": [
+            "eks:DescribeIdentityProviderConfig"
+        ],
+        "update": [
+            "eks:DescribeIdentityProviderConfig"
+        ]
+    }
+}

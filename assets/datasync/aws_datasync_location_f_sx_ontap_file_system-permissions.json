@@ -1,0 +1,17 @@
+{
+    "aws_datasync_location_f_sx_ontap_file_system": {
+        "create": [
+            "datasync:CreateLocationFsxOntap",
+            "datasync:DescribeLocationFsxOntap"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxOntap"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxOntap"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_vpclattice_target_group": {
+        "create": [
+            "vpclattice:CreateTargetGroup",
+            "vpclattice:GetTargetGroup"
+        ],
+        "delete": [
+            "vpclattice:DeleteTargetGroup",
+            "vpclattice:GetTargetGroup"
+        ],
+        "read": [
+            "vpclattice:GetTargetGroup"
+        ],
+        "update": [
+            "vpclattice:GetTargetGroup",
+            "vpclattice:UpdateTargetGroup"
+        ]
+    }
+}

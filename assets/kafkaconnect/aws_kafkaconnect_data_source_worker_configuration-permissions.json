@@ -1,0 +1,11 @@
+{
+    "aws_kafkaconnect_data_source_worker_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:DescribeWorkerConfiguration",
+            "kafkaconnect:ListWorkerConfigurations"
+        ],
+        "update": []
+    }
+}

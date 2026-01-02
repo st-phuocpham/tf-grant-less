@@ -1,0 +1,18 @@
+{
+    "aws_apprunner_vpc_connector": {
+        "create": [
+            "apprunner:CreateVpcConnector",
+            "apprunner:DescribeVpcConnector"
+        ],
+        "delete": [
+            "apprunner:DeleteVpcConnector",
+            "apprunner:DescribeVpcConnector"
+        ],
+        "read": [
+            "apprunner:DescribeVpcConnector"
+        ],
+        "update": [
+            "apprunner:DescribeVpcConnector"
+        ]
+    }
+}

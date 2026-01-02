@@ -1,0 +1,14 @@
+{
+    "aws_serverlessrepo_cloud_formation_stack": {
+        "create": [
+            "serverlessrepo:GetApplication"
+        ],
+        "delete": [],
+        "read": [
+            "serverlessrepo:GetApplication"
+        ],
+        "update": [
+            "serverlessrepo:GetApplication"
+        ]
+    }
+}

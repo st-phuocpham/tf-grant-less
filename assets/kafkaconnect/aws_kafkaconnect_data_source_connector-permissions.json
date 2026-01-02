@@ -1,0 +1,10 @@
+{
+    "aws_kafkaconnect_data_source_connector": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListConnectors"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_glue_resource_policy": {
+        "create": [],
+        "delete": [
+            "glue:DeleteResourcePolicy"
+        ],
+        "read": [
+            "glue:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

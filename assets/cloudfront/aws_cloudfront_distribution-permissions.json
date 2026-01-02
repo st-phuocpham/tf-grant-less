@@ -1,0 +1,22 @@
+{
+    "aws_cloudfront_distribution": {
+        "create": [
+            "cloudfront:CreateDistributionWithTags",
+            "cloudfront:GetDistribution"
+        ],
+        "delete": [
+            "cloudfront:DeleteDistribution",
+            "cloudfront:GetContinuousDeploymentPolicy",
+            "cloudfront:GetDistribution",
+            "cloudfront:UpdateContinuousDeploymentPolicy",
+            "cloudfront:UpdateDistribution"
+        ],
+        "read": [
+            "cloudfront:GetDistribution"
+        ],
+        "update": [
+            "cloudfront:GetDistribution",
+            "cloudfront:UpdateDistribution"
+        ]
+    }
+}

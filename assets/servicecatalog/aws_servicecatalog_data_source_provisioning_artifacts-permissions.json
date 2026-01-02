@@ -1,0 +1,10 @@
+{
+    "aws_servicecatalog_data_source_provisioning_artifacts": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:ListProvisioningArtifacts"
+        ],
+        "update": []
+    }
+}

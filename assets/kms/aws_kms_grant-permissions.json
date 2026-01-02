@@ -1,0 +1,17 @@
+{
+    "aws_kms_grant": {
+        "create": [
+            "kms:CreateGrant",
+            "kms:ListGrants"
+        ],
+        "delete": [
+            "kms:ListGrants",
+            "kms:RetireGrant",
+            "kms:RevokeGrant"
+        ],
+        "read": [
+            "kms:ListGrants"
+        ],
+        "update": []
+    }
+}

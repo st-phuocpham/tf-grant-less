@@ -1,0 +1,18 @@
+{
+    "aws_codecatalyst_project": {
+        "create": [
+            "codecatalyst:CreateProject",
+            "codecatalyst:GetProject"
+        ],
+        "delete": [
+            "codecatalyst:DeleteProject"
+        ],
+        "read": [
+            "codecatalyst:GetProject"
+        ],
+        "update": [
+            "codecatalyst:GetDevEnvironment",
+            "codecatalyst:UpdateProject"
+        ]
+    }
+}

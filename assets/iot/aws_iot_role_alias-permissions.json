@@ -1,0 +1,18 @@
+{
+    "aws_iot_role_alias": {
+        "create": [
+            "iot:CreateRoleAlias",
+            "iot:DescribeRoleAlias"
+        ],
+        "delete": [
+            "iot:DeleteRoleAlias"
+        ],
+        "read": [
+            "iot:DescribeRoleAlias"
+        ],
+        "update": [
+            "iot:DescribeRoleAlias",
+            "iot:UpdateRoleAlias"
+        ]
+    }
+}

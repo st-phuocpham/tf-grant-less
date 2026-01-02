@@ -1,0 +1,10 @@
+{
+    "aws_iam_security_token_service_preferences": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetAccountSummary"
+        ],
+        "update": []
+    }
+}

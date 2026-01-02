@@ -1,0 +1,14 @@
+{
+    "aws_emr_managed_scaling_policy": {
+        "create": [
+            "emr:PutManagedScalingPolicy"
+        ],
+        "delete": [
+            "emr:RemoveManagedScalingPolicy"
+        ],
+        "read": [
+            "emr:GetManagedScalingPolicy"
+        ],
+        "update": []
+    }
+}

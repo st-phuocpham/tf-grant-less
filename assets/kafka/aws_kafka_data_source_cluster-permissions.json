@@ -1,0 +1,11 @@
+{
+    "aws_kafka_data_source_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:GetBootstrapBrokers",
+            "kafka:ListClusters"
+        ],
+        "update": []
+    }
+}

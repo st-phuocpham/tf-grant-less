@@ -1,0 +1,18 @@
+{
+    "aws_cognitoidp_resource_server": {
+        "create": [
+            "cognitoidp:CreateResourceServer",
+            "cognitoidp:DescribeResourceServer"
+        ],
+        "delete": [
+            "cognitoidp:DeleteResourceServer"
+        ],
+        "read": [
+            "cognitoidp:DescribeResourceServer"
+        ],
+        "update": [
+            "cognitoidp:DescribeResourceServer",
+            "cognitoidp:UpdateResourceServer"
+        ]
+    }
+}

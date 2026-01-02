@@ -1,0 +1,18 @@
+{
+    "aws_guardduty_publishing_destination": {
+        "create": [
+            "guardduty:CreatePublishingDestination",
+            "guardduty:DescribePublishingDestination"
+        ],
+        "delete": [
+            "guardduty:DeletePublishingDestination"
+        ],
+        "read": [
+            "guardduty:DescribePublishingDestination"
+        ],
+        "update": [
+            "guardduty:DescribePublishingDestination",
+            "guardduty:UpdatePublishingDestination"
+        ]
+    }
+}

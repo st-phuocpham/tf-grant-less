@@ -1,0 +1,16 @@
+{
+    "aws_securityhub_invite_accepter": {
+        "create": [
+            "securityhub:AcceptInvitation",
+            "securityhub:GetMasterAccount",
+            "securityhub:ListInvitations"
+        ],
+        "delete": [
+            "securityhub:DisassociateFromMasterAccount"
+        ],
+        "read": [
+            "securityhub:GetMasterAccount"
+        ],
+        "update": []
+    }
+}

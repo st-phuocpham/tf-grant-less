@@ -1,0 +1,18 @@
+{
+    "aws_ssmcontacts_contact_channel": {
+        "create": [
+            "ssmcontacts:CreateContactChannel",
+            "ssmcontacts:GetContactChannel"
+        ],
+        "delete": [
+            "ssmcontacts:DeleteContactChannel"
+        ],
+        "read": [
+            "ssmcontacts:GetContactChannel"
+        ],
+        "update": [
+            "ssmcontacts:GetContactChannel",
+            "ssmcontacts:UpdateContactChannel"
+        ]
+    }
+}

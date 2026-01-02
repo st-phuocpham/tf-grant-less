@@ -1,0 +1,10 @@
+{
+    "aws_apigateway_data_source_domain_name": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetDomainName"
+        ],
+        "update": []
+    }
+}

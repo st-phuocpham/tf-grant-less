@@ -1,4 +1,4 @@
 {
-    "dataSourceSecurityPolicy": "/assets/opensearchserverless/dataSourceSecurityPolicy-permissions.json",
-    "dataSourceVPCEndpoint": "/assets/opensearchserverless/dataSourceVPCEndpoint-permissions.json"
+    "aws_opensearchserverless_data_source_security_policy": "/assets/opensearchserverless/aws_opensearchserverless_data_source_security_policy-permissions.json",
+    "aws_opensearchserverless_data_source_vpc_endpoint": "/assets/opensearchserverless/aws_opensearchserverless_data_source_vpc_endpoint-permissions.json"
 }

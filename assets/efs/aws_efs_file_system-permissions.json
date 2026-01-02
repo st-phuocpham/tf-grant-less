@@ -1,0 +1,26 @@
+{
+    "aws_efs_file_system": {
+        "create": [
+            "efs:CreateFileSystem",
+            "efs:DescribeFileSystems",
+            "efs:DescribeLifecycleConfiguration",
+            "efs:PutLifecycleConfiguration",
+            "efs:UpdateFileSystemProtection"
+        ],
+        "delete": [
+            "efs:DeleteFileSystem",
+            "efs:DescribeFileSystems"
+        ],
+        "read": [
+            "efs:DescribeFileSystems",
+            "efs:DescribeLifecycleConfiguration"
+        ],
+        "update": [
+            "efs:DescribeFileSystems",
+            "efs:DescribeLifecycleConfiguration",
+            "efs:PutLifecycleConfiguration",
+            "efs:UpdateFileSystem",
+            "efs:UpdateFileSystemProtection"
+        ]
+    }
+}

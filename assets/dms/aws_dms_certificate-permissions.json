@@ -1,0 +1,17 @@
+{
+    "aws_dms_certificate": {
+        "create": [
+            "dms:DescribeCertificates",
+            "dms:ImportCertificate"
+        ],
+        "delete": [
+            "dms:DeleteCertificate"
+        ],
+        "read": [
+            "dms:DescribeCertificates"
+        ],
+        "update": [
+            "dms:DescribeCertificates"
+        ]
+    }
+}

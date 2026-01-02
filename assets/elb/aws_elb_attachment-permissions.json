@@ -1,0 +1,14 @@
+{
+    "aws_elb_attachment": {
+        "create": [
+            "elb:RegisterInstancesWithLoadBalancer"
+        ],
+        "delete": [
+            "elb:DeregisterInstancesFromLoadBalancer"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_sesv2_email_identity_feedback_attributes": {
+        "create": [
+            "sesv2:GetEmailIdentity",
+            "sesv2:PutEmailIdentityFeedbackAttributes"
+        ],
+        "delete": [
+            "sesv2:PutEmailIdentityFeedbackAttributes"
+        ],
+        "read": [
+            "sesv2:GetEmailIdentity"
+        ],
+        "update": [
+            "sesv2:GetEmailIdentity",
+            "sesv2:PutEmailIdentityFeedbackAttributes"
+        ]
+    }
+}

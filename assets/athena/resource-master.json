@@ -1,8 +1,8 @@
 {
-    "dataSourceNamedQuery": "/assets/athena/dataSourceNamedQuery-permissions.json",
-    "resourceDataCatalog": "/assets/athena/resourceDataCatalog-permissions.json",
-    "resourceDatabase": "/assets/athena/resourceDatabase-permissions.json",
-    "resourceNamedQuery": "/assets/athena/resourceNamedQuery-permissions.json",
-    "resourcePreparedStatement": "/assets/athena/resourcePreparedStatement-permissions.json",
-    "resourceWorkGroup": "/assets/athena/resourceWorkGroup-permissions.json"
+    "aws_athena_data_catalog": "/assets/athena/aws_athena_data_catalog-permissions.json",
+    "aws_athena_data_source_named_query": "/assets/athena/aws_athena_data_source_named_query-permissions.json",
+    "aws_athena_database": "/assets/athena/aws_athena_database-permissions.json",
+    "aws_athena_named_query": "/assets/athena/aws_athena_named_query-permissions.json",
+    "aws_athena_prepared_statement": "/assets/athena/aws_athena_prepared_statement-permissions.json",
+    "aws_athena_work_group": "/assets/athena/aws_athena_work_group-permissions.json"
 }

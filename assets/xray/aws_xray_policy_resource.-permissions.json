@@ -1,0 +1,15 @@
+{
+    "aws_xray_policy_resource.": {
+        "create": [
+            "xray:PutResourcePolicy"
+        ],
+        "delete": [
+            "xray:DeleteResourcePolicy",
+            "xray:ListResourcePolicies"
+        ],
+        "read": [
+            "xray:ListResourcePolicies"
+        ],
+        "update": []
+    }
+}

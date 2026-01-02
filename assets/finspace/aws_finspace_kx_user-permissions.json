@@ -1,0 +1,17 @@
+{
+    "aws_finspace_kx_user": {
+        "create": [
+            "finspace:GetKxUser"
+        ],
+        "delete": [
+            "finspace:DeleteKxUser"
+        ],
+        "read": [
+            "finspace:GetKxUser"
+        ],
+        "update": [
+            "finspace:GetKxUser",
+            "finspace:UpdateKxUser"
+        ]
+    }
+}

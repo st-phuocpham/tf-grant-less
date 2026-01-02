@@ -1,0 +1,18 @@
+{
+    "aws_cleanrooms_configured_table": {
+        "create": [
+            "cleanrooms:CreateConfiguredTable",
+            "cleanrooms:GetConfiguredTable"
+        ],
+        "delete": [
+            "cleanrooms:DeleteConfiguredTable"
+        ],
+        "read": [
+            "cleanrooms:GetConfiguredTable"
+        ],
+        "update": [
+            "cleanrooms:GetConfiguredTable",
+            "cleanrooms:UpdateConfiguredTable"
+        ]
+    }
+}

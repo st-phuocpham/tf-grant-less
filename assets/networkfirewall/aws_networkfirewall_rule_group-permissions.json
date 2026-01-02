@@ -1,0 +1,19 @@
+{
+    "aws_networkfirewall_rule_group": {
+        "create": [
+            "networkfirewall:CreateRuleGroup",
+            "networkfirewall:DescribeRuleGroup"
+        ],
+        "delete": [
+            "networkfirewall:DeleteRuleGroup",
+            "networkfirewall:DescribeRuleGroup"
+        ],
+        "read": [
+            "networkfirewall:DescribeRuleGroup"
+        ],
+        "update": [
+            "networkfirewall:DescribeRuleGroup",
+            "networkfirewall:UpdateRuleGroup"
+        ]
+    }
+}

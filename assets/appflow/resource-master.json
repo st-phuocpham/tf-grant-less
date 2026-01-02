@@ -1,4 +1,4 @@
 {
-    "resourceConnectorProfile": "/assets/appflow/resourceConnectorProfile-permissions.json",
-    "resourceFlow": "/assets/appflow/resourceFlow-permissions.json"
+    "aws_appflow_connector_profile": "/assets/appflow/aws_appflow_connector_profile-permissions.json",
+    "aws_appflow_flow": "/assets/appflow/aws_appflow_flow-permissions.json"
 }

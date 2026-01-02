@@ -1,0 +1,21 @@
+{
+    "aws_ec2_serial_console_access": {
+        "create": [
+            "ec2:DisableSerialConsoleAccess",
+            "ec2:EnableSerialConsoleAccess",
+            "ec2:GetSerialConsoleAccessStatus"
+        ],
+        "delete": [
+            "ec2:DisableSerialConsoleAccess",
+            "ec2:EnableSerialConsoleAccess"
+        ],
+        "read": [
+            "ec2:GetSerialConsoleAccessStatus"
+        ],
+        "update": [
+            "ec2:DisableSerialConsoleAccess",
+            "ec2:EnableSerialConsoleAccess",
+            "ec2:GetSerialConsoleAccessStatus"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_autoscalingplans_scaling_plan": {
+        "create": [
+            "autoscalingplans:CreateScalingPlan",
+            "autoscalingplans:DescribeScalingPlans"
+        ],
+        "delete": [
+            "autoscalingplans:DeleteScalingPlan",
+            "autoscalingplans:DescribeScalingPlans"
+        ],
+        "read": [
+            "autoscalingplans:DescribeScalingPlans"
+        ],
+        "update": [
+            "autoscalingplans:DescribeScalingPlans",
+            "autoscalingplans:UpdateScalingPlan"
+        ]
+    }
+}

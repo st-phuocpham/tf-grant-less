@@ -1,0 +1,18 @@
+{
+    "aws_location_tracker": {
+        "create": [
+            "location:CreateTracker",
+            "location:DescribeTracker"
+        ],
+        "delete": [
+            "location:DeleteTracker"
+        ],
+        "read": [
+            "location:DescribeTracker"
+        ],
+        "update": [
+            "location:DescribeTracker",
+            "location:UpdateTracker"
+        ]
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "aws_memorydb_parameter_group": {
+        "create": [
+            "memorydb:CreateParameterGroup",
+            "memorydb:DescribeParameterGroups",
+            "memorydb:DescribeParameters",
+            "memorydb:ResetParameterGroup",
+            "memorydb:UpdateParameterGroup"
+        ],
+        "delete": [
+            "memorydb:DeleteParameterGroup"
+        ],
+        "read": [
+            "memorydb:DescribeParameterGroups",
+            "memorydb:DescribeParameters"
+        ],
+        "update": [
+            "memorydb:DescribeParameterGroups",
+            "memorydb:DescribeParameters",
+            "memorydb:ResetParameterGroup",
+            "memorydb:UpdateParameterGroup"
+        ]
+    }
+}

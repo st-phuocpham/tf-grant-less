@@ -1,0 +1,8 @@
+{
+    "aws_cloudfront_data_source_log_delivery_canonical_user_id": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

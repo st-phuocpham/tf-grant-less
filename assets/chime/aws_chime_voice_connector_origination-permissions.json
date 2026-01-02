@@ -1,0 +1,18 @@
+{
+    "aws_chime_voice_connector_origination": {
+        "create": [
+            "chime:GetVoiceConnectorOrigination",
+            "chime:PutVoiceConnectorOrigination"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorOrigination"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorOrigination"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorOrigination",
+            "chime:PutVoiceConnectorOrigination"
+        ]
+    }
+}

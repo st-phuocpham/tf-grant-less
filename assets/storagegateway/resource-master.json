@@ -1,13 +1,13 @@
 {
-    "dataSourceLocalDisk": "/assets/storagegateway/dataSourceLocalDisk-permissions.json",
-    "resourceCache": "/assets/storagegateway/resourceCache-permissions.json",
-    "resourceCachediSCSIVolume": "/assets/storagegateway/resourceCachediSCSIVolume-permissions.json",
-    "resourceFileSystemAssociation": "/assets/storagegateway/resourceFileSystemAssociation-permissions.json",
-    "resourceGateway": "/assets/storagegateway/resourceGateway-permissions.json",
-    "resourceNFSFileShare": "/assets/storagegateway/resourceNFSFileShare-permissions.json",
-    "resourceSMBFileShare": "/assets/storagegateway/resourceSMBFileShare-permissions.json",
-    "resourceStorediSCSIVolume": "/assets/storagegateway/resourceStorediSCSIVolume-permissions.json",
-    "resourceTapePool": "/assets/storagegateway/resourceTapePool-permissions.json",
-    "resourceUploadBuffer": "/assets/storagegateway/resourceUploadBuffer-permissions.json",
-    "resourceWorkingStorage": "/assets/storagegateway/resourceWorkingStorage-permissions.json"
+    "aws_storagegateway_cache": "/assets/storagegateway/aws_storagegateway_cache-permissions.json",
+    "aws_storagegateway_cachedi_scsi_volume": "/assets/storagegateway/aws_storagegateway_cachedi_scsi_volume-permissions.json",
+    "aws_storagegateway_data_source_local_disk": "/assets/storagegateway/aws_storagegateway_data_source_local_disk-permissions.json",
+    "aws_storagegateway_file_system_association": "/assets/storagegateway/aws_storagegateway_file_system_association-permissions.json",
+    "aws_storagegateway_gateway": "/assets/storagegateway/aws_storagegateway_gateway-permissions.json",
+    "aws_storagegateway_nfs_file_share": "/assets/storagegateway/aws_storagegateway_nfs_file_share-permissions.json",
+    "aws_storagegateway_smb_file_share": "/assets/storagegateway/aws_storagegateway_smb_file_share-permissions.json",
+    "aws_storagegateway_storedi_scsi_volume": "/assets/storagegateway/aws_storagegateway_storedi_scsi_volume-permissions.json",
+    "aws_storagegateway_tape_pool": "/assets/storagegateway/aws_storagegateway_tape_pool-permissions.json",
+    "aws_storagegateway_upload_buffer": "/assets/storagegateway/aws_storagegateway_upload_buffer-permissions.json",
+    "aws_storagegateway_working_storage": "/assets/storagegateway/aws_storagegateway_working_storage-permissions.json"
 }

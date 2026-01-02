@@ -1,0 +1,22 @@
+{
+    "aws_pinpoint_app": {
+        "create": [
+            "pinpoint:CreateApp",
+            "pinpoint:GetApp",
+            "pinpoint:GetApplicationSettings",
+            "pinpoint:UpdateApplicationSettings"
+        ],
+        "delete": [
+            "pinpoint:DeleteApp"
+        ],
+        "read": [
+            "pinpoint:GetApp",
+            "pinpoint:GetApplicationSettings"
+        ],
+        "update": [
+            "pinpoint:GetApp",
+            "pinpoint:GetApplicationSettings",
+            "pinpoint:UpdateApplicationSettings"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_sfn_data_source_state_machine": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachines"
+        ],
+        "update": []
+    }
+}

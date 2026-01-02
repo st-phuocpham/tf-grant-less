@@ -1,0 +1,10 @@
+{
+    "aws_imagebuilder_data_source_component": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetComponent"
+        ],
+        "update": []
+    }
+}

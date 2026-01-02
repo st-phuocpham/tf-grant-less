@@ -1,0 +1,16 @@
+{
+    "aws_servicecatalog_budget_resource_association": {
+        "create": [
+            "servicecatalog:AssociateBudgetWithResource",
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateBudgetFromResource",
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "read": [
+            "servicecatalog:ListBudgetsForResource"
+        ],
+        "update": []
+    }
+}

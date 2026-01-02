@@ -1,0 +1,11 @@
+{
+    "aws_appmesh_data_source_virtual_node": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualNode",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

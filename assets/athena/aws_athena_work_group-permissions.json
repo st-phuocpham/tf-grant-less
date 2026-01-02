@@ -1,0 +1,19 @@
+{
+    "aws_athena_work_group": {
+        "create": [
+            "athena:CreateWorkGroup",
+            "athena:GetWorkGroup",
+            "athena:UpdateWorkGroup"
+        ],
+        "delete": [
+            "athena:DeleteWorkGroup"
+        ],
+        "read": [
+            "athena:GetWorkGroup"
+        ],
+        "update": [
+            "athena:GetWorkGroup",
+            "athena:UpdateWorkGroup"
+        ]
+    }
+}

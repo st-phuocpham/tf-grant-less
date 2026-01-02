@@ -1,0 +1,23 @@
+{
+    "aws_route53_hosted_zone_dnssec": {
+        "create": [
+            "route53:DisableHostedZoneDNSSEC",
+            "route53:EnableHostedZoneDNSSEC",
+            "route53:GetChange",
+            "route53:GetDNSSEC"
+        ],
+        "delete": [
+            "route53:DisableHostedZoneDNSSEC",
+            "route53:GetChange"
+        ],
+        "read": [
+            "route53:GetDNSSEC"
+        ],
+        "update": [
+            "route53:DisableHostedZoneDNSSEC",
+            "route53:EnableHostedZoneDNSSEC",
+            "route53:GetChange",
+            "route53:GetDNSSEC"
+        ]
+    }
+}

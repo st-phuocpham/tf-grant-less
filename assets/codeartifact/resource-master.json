@@ -1,8 +1,8 @@
 {
-    "dataSourceAuthorizationToken": "/assets/codeartifact/dataSourceAuthorizationToken-permissions.json",
-    "dataSourceRepositoryEndpoint": "/assets/codeartifact/dataSourceRepositoryEndpoint-permissions.json",
-    "resourceDomain": "/assets/codeartifact/resourceDomain-permissions.json",
-    "resourceDomainPermissionsPolicy": "/assets/codeartifact/resourceDomainPermissionsPolicy-permissions.json",
-    "resourceRepository": "/assets/codeartifact/resourceRepository-permissions.json",
-    "resourceRepositoryPermissionsPolicy": "/assets/codeartifact/resourceRepositoryPermissionsPolicy-permissions.json"
+    "aws_codeartifact_data_source_authorization_token": "/assets/codeartifact/aws_codeartifact_data_source_authorization_token-permissions.json",
+    "aws_codeartifact_data_source_repository_endpoint": "/assets/codeartifact/aws_codeartifact_data_source_repository_endpoint-permissions.json",
+    "aws_codeartifact_domain": "/assets/codeartifact/aws_codeartifact_domain-permissions.json",
+    "aws_codeartifact_domain_permissions_policy": "/assets/codeartifact/aws_codeartifact_domain_permissions_policy-permissions.json",
+    "aws_codeartifact_repository": "/assets/codeartifact/aws_codeartifact_repository-permissions.json",
+    "aws_codeartifact_repository_permissions_policy": "/assets/codeartifact/aws_codeartifact_repository_permissions_policy-permissions.json"
 }

@@ -1,14 +1,14 @@
 {
-    "dataSourceCluster": "/assets/elasticache/dataSourceCluster-permissions.json",
-    "dataSourceReplicationGroup": "/assets/elasticache/dataSourceReplicationGroup-permissions.json",
-    "dataSourceSubnetGroup": "/assets/elasticache/dataSourceSubnetGroup-permissions.json",
-    "dataSourceUser": "/assets/elasticache/dataSourceUser-permissions.json",
-    "resourceCluster": "/assets/elasticache/resourceCluster-permissions.json",
-    "resourceGlobalReplicationGroup": "/assets/elasticache/resourceGlobalReplicationGroup-permissions.json",
-    "resourceParameterGroup": "/assets/elasticache/resourceParameterGroup-permissions.json",
-    "resourceReplicationGroup": "/assets/elasticache/resourceReplicationGroup-permissions.json",
-    "resourceSubnetGroup": "/assets/elasticache/resourceSubnetGroup-permissions.json",
-    "resourceUser": "/assets/elasticache/resourceUser-permissions.json",
-    "resourceUserGroup": "/assets/elasticache/resourceUserGroup-permissions.json",
-    "resourceUserGroupAssociation": "/assets/elasticache/resourceUserGroupAssociation-permissions.json"
+    "aws_elasticache_cluster": "/assets/elasticache/aws_elasticache_cluster-permissions.json",
+    "aws_elasticache_data_source_cluster": "/assets/elasticache/aws_elasticache_data_source_cluster-permissions.json",
+    "aws_elasticache_data_source_replication_group": "/assets/elasticache/aws_elasticache_data_source_replication_group-permissions.json",
+    "aws_elasticache_data_source_subnet_group": "/assets/elasticache/aws_elasticache_data_source_subnet_group-permissions.json",
+    "aws_elasticache_data_source_user": "/assets/elasticache/aws_elasticache_data_source_user-permissions.json",
+    "aws_elasticache_global_replication_group": "/assets/elasticache/aws_elasticache_global_replication_group-permissions.json",
+    "aws_elasticache_parameter_group": "/assets/elasticache/aws_elasticache_parameter_group-permissions.json",
+    "aws_elasticache_replication_group": "/assets/elasticache/aws_elasticache_replication_group-permissions.json",
+    "aws_elasticache_subnet_group": "/assets/elasticache/aws_elasticache_subnet_group-permissions.json",
+    "aws_elasticache_user": "/assets/elasticache/aws_elasticache_user-permissions.json",
+    "aws_elasticache_user_group": "/assets/elasticache/aws_elasticache_user_group-permissions.json",
+    "aws_elasticache_user_group_association": "/assets/elasticache/aws_elasticache_user_group_association-permissions.json"
 }

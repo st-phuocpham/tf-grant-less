@@ -1,0 +1,10 @@
+{
+    "aws_firehose_data_source_delivery_stream": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "firehose:DescribeDeliveryStream"
+        ],
+        "update": []
+    }
+}

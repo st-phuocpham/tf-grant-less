@@ -1,0 +1,19 @@
+{
+    "aws_ssoadmin_customer_managed_policy_attachment": {
+        "create": [
+            "ssoadmin:AttachCustomerManagedPolicyReferenceToPermissionSet",
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:ListCustomerManagedPolicyReferencesInPermissionSet",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "delete": [
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:DetachCustomerManagedPolicyReferenceFromPermissionSet",
+            "ssoadmin:ProvisionPermissionSet"
+        ],
+        "read": [
+            "ssoadmin:ListCustomerManagedPolicyReferencesInPermissionSet"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_ec2_vpc_peering_connection_options": {
+        "create": [
+            "ec2:DescribeVpcPeeringConnections",
+            "ec2:ModifyVpcPeeringConnectionOptions"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeVpcPeeringConnections"
+        ],
+        "update": [
+            "ec2:DescribeVpcPeeringConnections",
+            "ec2:ModifyVpcPeeringConnectionOptions"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_mlflow_tracking_server": {
+        "create": [
+            "sagemaker:CreateMlflowTrackingServer",
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "delete": [
+            "sagemaker:DeleteMlflowTrackingServer",
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "read": [
+            "sagemaker:DescribeMlflowTrackingServer"
+        ],
+        "update": [
+            "sagemaker:DescribeMlflowTrackingServer",
+            "sagemaker:UpdateMlflowTrackingServer"
+        ]
+    }
+}

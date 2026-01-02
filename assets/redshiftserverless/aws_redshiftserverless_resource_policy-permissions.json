@@ -1,0 +1,12 @@
+{
+    "aws_redshiftserverless_resource_policy": {
+        "create": [],
+        "delete": [
+            "redshiftserverless:DeleteResourcePolicy"
+        ],
+        "read": [
+            "redshiftserverless:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

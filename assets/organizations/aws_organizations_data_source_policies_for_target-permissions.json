@@ -1,0 +1,10 @@
+{
+    "aws_organizations_data_source_policies_for_target": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListPoliciesForTarget"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_transfer_user": {
+        "create": [
+            "transfer:CreateUser",
+            "transfer:DescribeUser"
+        ],
+        "delete": [
+            "transfer:DeleteUser",
+            "transfer:DescribeUser"
+        ],
+        "read": [
+            "transfer:DescribeUser"
+        ],
+        "update": [
+            "transfer:DescribeUser",
+            "transfer:UpdateUser"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_organizations_data_source_account": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:DescribeAccount",
+            "organizations:ListParents"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_servicecatalog_principal_portfolio_association": {
+        "create": [
+            "servicecatalog:AssociatePrincipalWithPortfolio",
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "delete": [
+            "servicecatalog:DisassociatePrincipalFromPortfolio",
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "read": [
+            "servicecatalog:ListPrincipalsForPortfolio"
+        ],
+        "update": []
+    }
+}

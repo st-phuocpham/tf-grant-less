@@ -1,9 +1,9 @@
 {
-    "dataSourceApplication": "/assets/elasticbeanstalk/dataSourceApplication-permissions.json",
-    "dataSourceHostedZone": "/assets/elasticbeanstalk/dataSourceHostedZone-permissions.json",
-    "dataSourceSolutionStack": "/assets/elasticbeanstalk/dataSourceSolutionStack-permissions.json",
-    "resourceApplication": "/assets/elasticbeanstalk/resourceApplication-permissions.json",
-    "resourceApplicationVersion": "/assets/elasticbeanstalk/resourceApplicationVersion-permissions.json",
-    "resourceConfigurationTemplate": "/assets/elasticbeanstalk/resourceConfigurationTemplate-permissions.json",
-    "resourceEnvironment": "/assets/elasticbeanstalk/resourceEnvironment-permissions.json"
+    "aws_elasticbeanstalk_application": "/assets/elasticbeanstalk/aws_elasticbeanstalk_application-permissions.json",
+    "aws_elasticbeanstalk_application_version": "/assets/elasticbeanstalk/aws_elasticbeanstalk_application_version-permissions.json",
+    "aws_elasticbeanstalk_configuration_template": "/assets/elasticbeanstalk/aws_elasticbeanstalk_configuration_template-permissions.json",
+    "aws_elasticbeanstalk_data_source_application": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_application-permissions.json",
+    "aws_elasticbeanstalk_data_source_hosted_zone": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_hosted_zone-permissions.json",
+    "aws_elasticbeanstalk_data_source_solution_stack": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_solution_stack-permissions.json",
+    "aws_elasticbeanstalk_environment": "/assets/elasticbeanstalk/aws_elasticbeanstalk_environment-permissions.json"
 }

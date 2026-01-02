@@ -1,0 +1,18 @@
+{
+    "aws_codepipeline_webhook": {
+        "create": [
+            "codepipeline:ListWebhooks",
+            "codepipeline:PutWebhook"
+        ],
+        "delete": [
+            "codepipeline:DeleteWebhook"
+        ],
+        "read": [
+            "codepipeline:ListWebhooks"
+        ],
+        "update": [
+            "codepipeline:ListWebhooks",
+            "codepipeline:PutWebhook"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_ssoadmin_account_assignment": {
+        "create": [
+            "ssoadmin:CreateAccountAssignment",
+            "ssoadmin:DescribeAccountAssignmentCreationStatus",
+            "ssoadmin:ListAccountAssignments"
+        ],
+        "delete": [
+            "ssoadmin:DeleteAccountAssignment",
+            "ssoadmin:DescribeAccountAssignmentDeletionStatus"
+        ],
+        "read": [
+            "ssoadmin:ListAccountAssignments"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_odb_cloud_vm_cluster.": {
+        "create": [
+            "odb:CreateCloudVmCluster",
+            "odb:GetCloudVmCluster"
+        ],
+        "delete": [
+            "odb:DeleteCloudVmCluster",
+            "odb:GetCloudVmCluster"
+        ],
+        "read": [
+            "odb:GetCloudVmCluster"
+        ],
+        "update": []
+    }
+}

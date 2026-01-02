@@ -1,0 +1,10 @@
+{
+    "aws_iot_indexing_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iot:GetIndexingConfiguration"
+        ],
+        "update": []
+    }
+}

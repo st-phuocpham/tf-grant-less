@@ -1,0 +1,15 @@
+{
+    "aws_location_tracker_association": {
+        "create": [
+            "location:AssociateTrackerConsumer",
+            "location:ListTrackerConsumers"
+        ],
+        "delete": [
+            "location:DisassociateTrackerConsumer"
+        ],
+        "read": [
+            "location:ListTrackerConsumers"
+        ],
+        "update": []
+    }
+}

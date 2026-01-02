@@ -1,0 +1,18 @@
+{
+    "aws_emr_instance_fleet": {
+        "create": [
+            "emr:AddInstanceFleet",
+            "emr:ListInstanceFleets"
+        ],
+        "delete": [
+            "emr:ModifyInstanceFleet"
+        ],
+        "read": [
+            "emr:ListInstanceFleets"
+        ],
+        "update": [
+            "emr:ListInstanceFleets",
+            "emr:ModifyInstanceFleet"
+        ]
+    }
+}

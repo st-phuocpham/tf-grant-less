@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_transit_gateway_vpc_attachment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayVpcAttachments"
+        ],
+        "update": []
+    }
+}

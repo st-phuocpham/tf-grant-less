@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_image": {
+        "create": [
+            "sagemaker:CreateImage",
+            "sagemaker:DescribeImage"
+        ],
+        "delete": [
+            "sagemaker:DeleteImage",
+            "sagemaker:DescribeImage"
+        ],
+        "read": [
+            "sagemaker:DescribeImage"
+        ],
+        "update": [
+            "sagemaker:DescribeImage",
+            "sagemaker:UpdateImage"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_waf_data_source_subscribed_rule_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListSubscribedRuleGroups"
+        ],
+        "update": []
+    }
+}

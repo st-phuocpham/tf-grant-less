@@ -1,0 +1,12 @@
+{
+    "aws_codebuild_resource_policy": {
+        "create": [],
+        "delete": [
+            "codebuild:DeleteResourcePolicy"
+        ],
+        "read": [
+            "codebuild:GetResourcePolicy"
+        ],
+        "update": []
+    }
+}

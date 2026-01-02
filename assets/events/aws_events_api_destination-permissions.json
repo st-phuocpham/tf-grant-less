@@ -1,0 +1,18 @@
+{
+    "aws_events_api_destination": {
+        "create": [
+            "events:CreateApiDestination",
+            "events:DescribeApiDestination"
+        ],
+        "delete": [
+            "events:DeleteApiDestination"
+        ],
+        "read": [
+            "events:DescribeApiDestination"
+        ],
+        "update": [
+            "events:DescribeApiDestination",
+            "events:UpdateApiDestination"
+        ]
+    }
+}

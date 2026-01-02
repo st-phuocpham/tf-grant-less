@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_project": {
+        "create": [
+            "sagemaker:CreateProject",
+            "sagemaker:DescribeProject"
+        ],
+        "delete": [
+            "sagemaker:DeleteProject",
+            "sagemaker:DescribeProject"
+        ],
+        "read": [
+            "sagemaker:DescribeProject"
+        ],
+        "update": [
+            "sagemaker:DescribeProject",
+            "sagemaker:UpdateProject"
+        ]
+    }
+}

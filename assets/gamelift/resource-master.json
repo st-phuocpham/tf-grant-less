@@ -1,8 +1,8 @@
 {
-    "resourceAlias": "/assets/gamelift/resourceAlias-permissions.json",
-    "resourceBuild": "/assets/gamelift/resourceBuild-permissions.json",
-    "resourceFleet": "/assets/gamelift/resourceFleet-permissions.json",
-    "resourceGameServerGroup": "/assets/gamelift/resourceGameServerGroup-permissions.json",
-    "resourceGameSessionQueue": "/assets/gamelift/resourceGameSessionQueue-permissions.json",
-    "resourceScript": "/assets/gamelift/resourceScript-permissions.json"
+    "aws_gamelift_alias": "/assets/gamelift/aws_gamelift_alias-permissions.json",
+    "aws_gamelift_build": "/assets/gamelift/aws_gamelift_build-permissions.json",
+    "aws_gamelift_fleet": "/assets/gamelift/aws_gamelift_fleet-permissions.json",
+    "aws_gamelift_game_server_group": "/assets/gamelift/aws_gamelift_game_server_group-permissions.json",
+    "aws_gamelift_game_session_queue": "/assets/gamelift/aws_gamelift_game_session_queue-permissions.json",
+    "aws_gamelift_script": "/assets/gamelift/aws_gamelift_script-permissions.json"
 }

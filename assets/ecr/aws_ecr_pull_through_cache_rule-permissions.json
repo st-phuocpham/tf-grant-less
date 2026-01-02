@@ -1,0 +1,18 @@
+{
+    "aws_ecr_pull_through_cache_rule": {
+        "create": [
+            "ecr:CreatePullThroughCacheRule",
+            "ecr:DescribePullThroughCacheRules"
+        ],
+        "delete": [
+            "ecr:DeletePullThroughCacheRule"
+        ],
+        "read": [
+            "ecr:DescribePullThroughCacheRules"
+        ],
+        "update": [
+            "ecr:DescribePullThroughCacheRules",
+            "ecr:UpdatePullThroughCacheRule"
+        ]
+    }
+}

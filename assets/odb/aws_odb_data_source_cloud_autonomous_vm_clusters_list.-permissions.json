@@ -1,0 +1,10 @@
+{
+    "aws_odb_data_source_cloud_autonomous_vm_clusters_list.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "odb:ListCloudAutonomousVmClusters"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_imagebuilder_distribution_configuration": {
+        "create": [
+            "imagebuilder:CreateDistributionConfiguration",
+            "imagebuilder:GetDistributionConfiguration"
+        ],
+        "delete": [
+            "imagebuilder:DeleteDistributionConfiguration"
+        ],
+        "read": [
+            "imagebuilder:GetDistributionConfiguration"
+        ],
+        "update": [
+            "imagebuilder:GetDistributionConfiguration",
+            "imagebuilder:UpdateDistributionConfiguration"
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_ssmincidents_response_plan": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

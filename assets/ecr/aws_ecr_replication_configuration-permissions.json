@@ -1,0 +1,12 @@
+{
+    "aws_ecr_replication_configuration": {
+        "create": [],
+        "delete": [
+            "ecr:PutReplicationConfiguration"
+        ],
+        "read": [
+            "ecr:DescribeRegistry"
+        ],
+        "update": []
+    }
+}

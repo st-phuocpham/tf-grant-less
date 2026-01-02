@@ -1,0 +1,10 @@
+{
+    "aws_apigateway_data_source_export": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetExport"
+        ],
+        "update": []
+    }
+}

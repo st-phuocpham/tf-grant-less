@@ -1,0 +1,41 @@
+{
+    "aws_cloudsearch_domain": {
+        "create": [
+            "cloudsearch:CreateDomain",
+            "cloudsearch:DefineIndexField",
+            "cloudsearch:DescribeAvailabilityOptions",
+            "cloudsearch:DescribeDomainEndpointOptions",
+            "cloudsearch:DescribeDomains",
+            "cloudsearch:DescribeIndexFields",
+            "cloudsearch:DescribeScalingParameters",
+            "cloudsearch:IndexDocuments",
+            "cloudsearch:UpdateAvailabilityOptions",
+            "cloudsearch:UpdateDomainEndpointOptions",
+            "cloudsearch:UpdateScalingParameters"
+        ],
+        "delete": [
+            "cloudsearch:DeleteDomain",
+            "cloudsearch:DescribeDomains"
+        ],
+        "read": [
+            "cloudsearch:DescribeAvailabilityOptions",
+            "cloudsearch:DescribeDomainEndpointOptions",
+            "cloudsearch:DescribeDomains",
+            "cloudsearch:DescribeIndexFields",
+            "cloudsearch:DescribeScalingParameters"
+        ],
+        "update": [
+            "cloudsearch:DefineIndexField",
+            "cloudsearch:DeleteIndexField",
+            "cloudsearch:DescribeAvailabilityOptions",
+            "cloudsearch:DescribeDomainEndpointOptions",
+            "cloudsearch:DescribeDomains",
+            "cloudsearch:DescribeIndexFields",
+            "cloudsearch:DescribeScalingParameters",
+            "cloudsearch:IndexDocuments",
+            "cloudsearch:UpdateAvailabilityOptions",
+            "cloudsearch:UpdateDomainEndpointOptions",
+            "cloudsearch:UpdateScalingParameters"
+        ]
+    }
+}

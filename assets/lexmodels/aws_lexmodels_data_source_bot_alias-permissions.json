@@ -1,0 +1,10 @@
+{
+    "aws_lexmodels_data_source_bot_alias": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetBotAlias"
+        ],
+        "update": []
+    }
+}

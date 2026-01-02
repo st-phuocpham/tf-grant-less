@@ -1,0 +1,15 @@
+{
+    "aws_deploy_deployment_config": {
+        "create": [
+            "deploy:CreateDeploymentConfig",
+            "deploy:GetDeploymentConfig"
+        ],
+        "delete": [
+            "deploy:DeleteDeploymentConfig"
+        ],
+        "read": [
+            "deploy:GetDeploymentConfig"
+        ],
+        "update": []
+    }
+}

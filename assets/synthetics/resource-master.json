@@ -1,5 +1,5 @@
 {
-    "resourceCanary": "/assets/synthetics/resourceCanary-permissions.json",
-    "resourceGroup": "/assets/synthetics/resourceGroup-permissions.json",
-    "resourceGroupAssociation": "/assets/synthetics/resourceGroupAssociation-permissions.json"
+    "aws_synthetics_canary": "/assets/synthetics/aws_synthetics_canary-permissions.json",
+    "aws_synthetics_group": "/assets/synthetics/aws_synthetics_group-permissions.json",
+    "aws_synthetics_group_association": "/assets/synthetics/aws_synthetics_group_association-permissions.json"
 }

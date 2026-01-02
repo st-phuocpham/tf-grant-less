@@ -1,0 +1,12 @@
+{
+    "aws_opensearch_data_source_domain": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig",
+            "opensearch:ListTags"
+        ],
+        "update": []
+    }
+}

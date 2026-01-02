@@ -1,0 +1,22 @@
+{
+    "aws_eks_cluster": {
+        "create": [
+            "eks:CreateCluster",
+            "eks:DescribeCluster"
+        ],
+        "delete": [
+            "eks:DeleteCluster",
+            "eks:DescribeCluster"
+        ],
+        "read": [
+            "eks:DescribeCluster"
+        ],
+        "update": [
+            "eks:AssociateEncryptionConfig",
+            "eks:DescribeCluster",
+            "eks:DescribeUpdate",
+            "eks:UpdateClusterConfig",
+            "eks:UpdateClusterVersion"
+        ]
+    }
+}

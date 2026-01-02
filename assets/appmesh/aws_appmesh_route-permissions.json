@@ -1,0 +1,18 @@
+{
+    "aws_appmesh_route": {
+        "create": [
+            "appmesh:CreateRoute",
+            "appmesh:DescribeRoute"
+        ],
+        "delete": [
+            "appmesh:DeleteRoute"
+        ],
+        "read": [
+            "appmesh:DescribeRoute"
+        ],
+        "update": [
+            "appmesh:DescribeRoute",
+            "appmesh:UpdateRoute"
+        ]
+    }
+}

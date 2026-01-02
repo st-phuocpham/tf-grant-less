@@ -1,0 +1,12 @@
+{
+    "aws_vpclattice_auth_policy": {
+        "create": [],
+        "delete": [
+            "vpclattice:DeleteAuthPolicy"
+        ],
+        "read": [
+            "vpclattice:GetAuthPolicy"
+        ],
+        "update": []
+    }
+}

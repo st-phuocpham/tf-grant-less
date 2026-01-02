@@ -1,0 +1,19 @@
+{
+    "aws_guardduty_threat_intel_set": {
+        "create": [
+            "guardduty:CreateThreatIntelSet",
+            "guardduty:GetThreatIntelSet"
+        ],
+        "delete": [
+            "guardduty:DeleteThreatIntelSet",
+            "guardduty:GetThreatIntelSet"
+        ],
+        "read": [
+            "guardduty:GetThreatIntelSet"
+        ],
+        "update": [
+            "guardduty:GetThreatIntelSet",
+            "guardduty:UpdateThreatIntelSet"
+        ]
+    }
+}

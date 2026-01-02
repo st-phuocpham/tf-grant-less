@@ -1,3 +1,3 @@
 {
-    "resourceRegisteredDomain": "/assets/route53domains/resourceRegisteredDomain-permissions.json"
+    "aws_route53domains_registered_domain": "/assets/route53domains/aws_route53domains_registered_domain-permissions.json"
 }

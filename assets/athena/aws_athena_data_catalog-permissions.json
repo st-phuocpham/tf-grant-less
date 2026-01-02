@@ -1,0 +1,18 @@
+{
+    "aws_athena_data_catalog": {
+        "create": [
+            "athena:CreateDataCatalog",
+            "athena:GetDataCatalog"
+        ],
+        "delete": [
+            "athena:DeleteDataCatalog"
+        ],
+        "read": [
+            "athena:GetDataCatalog"
+        ],
+        "update": [
+            "athena:GetDataCatalog",
+            "athena:UpdateDataCatalog"
+        ]
+    }
+}

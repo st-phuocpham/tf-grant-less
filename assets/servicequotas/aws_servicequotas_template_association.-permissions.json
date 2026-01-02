@@ -1,0 +1,14 @@
+{
+    "aws_servicequotas_template_association.": {
+        "create": [
+            "servicequotas:AssociateServiceQuotaTemplate"
+        ],
+        "delete": [
+            "servicequotas:DisassociateServiceQuotaTemplate"
+        ],
+        "read": [
+            "servicequotas:GetAssociationForServiceQuotaTemplate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_connect_lambda_function_association": {
+        "create": [
+            "connect:AssociateLambdaFunction",
+            "connect:ListLambdaFunctions"
+        ],
+        "delete": [
+            "connect:DisassociateLambdaFunction"
+        ],
+        "read": [
+            "connect:ListLambdaFunctions"
+        ],
+        "update": []
+    }
+}

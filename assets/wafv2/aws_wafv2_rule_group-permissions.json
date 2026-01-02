@@ -1,0 +1,18 @@
+{
+    "aws_wafv2_rule_group": {
+        "create": [
+            "wafv2:CreateRuleGroup",
+            "wafv2:GetRuleGroup"
+        ],
+        "delete": [
+            "wafv2:DeleteRuleGroup"
+        ],
+        "read": [
+            "wafv2:GetRuleGroup"
+        ],
+        "update": [
+            "wafv2:GetRuleGroup",
+            "wafv2:UpdateRuleGroup"
+        ]
+    }
+}

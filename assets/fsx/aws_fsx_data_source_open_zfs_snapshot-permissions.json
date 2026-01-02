@@ -1,0 +1,11 @@
+{
+    "aws_fsx_data_source_open_zfs_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "fsx:DescribeSnapshots",
+            "fsx:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_lightsail_container_service": {
+        "create": [
+            "lightsail:CreateContainerService",
+            "lightsail:GetContainerServices",
+            "lightsail:UpdateContainerService"
+        ],
+        "delete": [
+            "lightsail:DeleteContainerService",
+            "lightsail:GetContainerServices"
+        ],
+        "read": [
+            "lightsail:GetContainerServices"
+        ],
+        "update": [
+            "lightsail:GetContainerServices",
+            "lightsail:UpdateContainerService"
+        ]
+    }
+}

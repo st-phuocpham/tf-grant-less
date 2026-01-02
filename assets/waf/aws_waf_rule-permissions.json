@@ -1,0 +1,20 @@
+{
+    "aws_waf_rule": {
+        "create": [
+            "waf:CreateRule",
+            "waf:GetRule",
+            "waf:UpdateRule"
+        ],
+        "delete": [
+            "waf:DeleteRule",
+            "waf:UpdateRule"
+        ],
+        "read": [
+            "waf:GetRule"
+        ],
+        "update": [
+            "waf:GetRule",
+            "waf:UpdateRule"
+        ]
+    }
+}

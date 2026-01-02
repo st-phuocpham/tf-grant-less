@@ -1,0 +1,15 @@
+{
+    "aws_ec2_ipam_pool_cidr_allocation": {
+        "create": [
+            "ec2:AllocateIpamPoolCidr",
+            "ec2:GetIpamPoolAllocations"
+        ],
+        "delete": [
+            "ec2:ReleaseIpamPoolAllocation"
+        ],
+        "read": [
+            "ec2:GetIpamPoolAllocations"
+        ],
+        "update": []
+    }
+}

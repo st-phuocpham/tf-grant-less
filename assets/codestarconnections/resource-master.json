@@ -1,5 +1,5 @@
 {
-    "dataSourceConnection": "/assets/codestarconnections/dataSourceConnection-permissions.json",
-    "resourceConnection": "/assets/codestarconnections/resourceConnection-permissions.json",
-    "resourceHost": "/assets/codestarconnections/resourceHost-permissions.json"
+    "aws_codestarconnections_connection": "/assets/codestarconnections/aws_codestarconnections_connection-permissions.json",
+    "aws_codestarconnections_data_source_connection": "/assets/codestarconnections/aws_codestarconnections_data_source_connection-permissions.json",
+    "aws_codestarconnections_host": "/assets/codestarconnections/aws_codestarconnections_host-permissions.json"
 }

@@ -1,0 +1,26 @@
+{
+    "aws_quicksight_dashboard": {
+        "create": [
+            "quicksight:CreateDashboard",
+            "quicksight:DescribeDashboard",
+            "quicksight:DescribeDashboardDefinition",
+            "quicksight:DescribeDashboardPermissions"
+        ],
+        "delete": [
+            "quicksight:DeleteDashboard"
+        ],
+        "read": [
+            "quicksight:DescribeDashboard",
+            "quicksight:DescribeDashboardDefinition",
+            "quicksight:DescribeDashboardPermissions"
+        ],
+        "update": [
+            "quicksight:DescribeDashboard",
+            "quicksight:DescribeDashboardDefinition",
+            "quicksight:DescribeDashboardPermissions",
+            "quicksight:UpdateDashboard",
+            "quicksight:UpdateDashboardPermissions",
+            "quicksight:UpdateDashboardPublishedVersion"
+        ]
+    }
+}

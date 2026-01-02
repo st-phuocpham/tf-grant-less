@@ -1,0 +1,19 @@
+{
+    "aws_codebuild_report_group": {
+        "create": [
+            "codebuild:BatchGetReportGroups",
+            "codebuild:CreateReportGroup"
+        ],
+        "delete": [
+            "codebuild:BatchGetReportGroups",
+            "codebuild:DeleteReportGroup"
+        ],
+        "read": [
+            "codebuild:BatchGetReportGroups"
+        ],
+        "update": [
+            "codebuild:BatchGetReportGroups",
+            "codebuild:UpdateReportGroup"
+        ]
+    }
+}

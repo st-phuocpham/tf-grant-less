@@ -1,0 +1,16 @@
+{
+    "aws_apprunner_custom_domain_association": {
+        "create": [
+            "apprunner:AssociateCustomDomain",
+            "apprunner:DescribeCustomDomains"
+        ],
+        "delete": [
+            "apprunner:DescribeCustomDomains",
+            "apprunner:DisassociateCustomDomain"
+        ],
+        "read": [
+            "apprunner:DescribeCustomDomains"
+        ],
+        "update": []
+    }
+}

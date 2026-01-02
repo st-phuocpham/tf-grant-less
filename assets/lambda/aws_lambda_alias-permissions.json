@@ -1,0 +1,18 @@
+{
+    "aws_lambda_alias": {
+        "create": [
+            "lambda:CreateAlias",
+            "lambda:GetAlias"
+        ],
+        "delete": [
+            "lambda:DeleteAlias"
+        ],
+        "read": [
+            "lambda:GetAlias"
+        ],
+        "update": [
+            "lambda:GetAlias",
+            "lambda:UpdateAlias"
+        ]
+    }
+}

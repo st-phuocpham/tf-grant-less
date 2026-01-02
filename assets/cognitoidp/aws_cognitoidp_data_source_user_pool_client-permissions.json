@@ -1,0 +1,10 @@
+{
+    "aws_cognitoidp_data_source_user_pool_client": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidp:DescribeUserPoolClient"
+        ],
+        "update": []
+    }
+}

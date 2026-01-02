@@ -1,0 +1,18 @@
+{
+    "aws_appmesh_gateway_route": {
+        "create": [
+            "appmesh:CreateGatewayRoute",
+            "appmesh:DescribeGatewayRoute"
+        ],
+        "delete": [
+            "appmesh:DeleteGatewayRoute"
+        ],
+        "read": [
+            "appmesh:DescribeGatewayRoute"
+        ],
+        "update": [
+            "appmesh:DescribeGatewayRoute",
+            "appmesh:UpdateGatewayRoute"
+        ]
+    }
+}

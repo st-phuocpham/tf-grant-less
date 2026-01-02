@@ -1,0 +1,12 @@
+{
+    "aws_mq_data_source_broker": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "mq:DescribeBroker",
+            "mq:DescribeUser",
+            "mq:ListBrokers"
+        ],
+        "update": []
+    }
+}

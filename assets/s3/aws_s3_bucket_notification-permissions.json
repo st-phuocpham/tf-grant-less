@@ -1,0 +1,12 @@
+{
+    "aws_s3_bucket_notification": {
+        "create": [],
+        "delete": [
+            "s3:PutBucketNotificationConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketNotificationConfiguration"
+        ],
+        "update": []
+    }
+}

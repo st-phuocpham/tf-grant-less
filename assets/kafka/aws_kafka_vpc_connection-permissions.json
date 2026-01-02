@@ -1,0 +1,18 @@
+{
+    "aws_kafka_vpc_connection": {
+        "create": [
+            "kafka:CreateVpcConnection",
+            "kafka:DescribeVpcConnection"
+        ],
+        "delete": [
+            "kafka:DeleteVpcConnection",
+            "kafka:DescribeVpcConnection"
+        ],
+        "read": [
+            "kafka:DescribeVpcConnection"
+        ],
+        "update": [
+            "kafka:DescribeVpcConnection"
+        ]
+    }
+}

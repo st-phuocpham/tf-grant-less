@@ -1,0 +1,11 @@
+{
+    "aws_kendra_data_source_thesaurus": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kendra:DescribeThesaurus",
+            "kendra:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

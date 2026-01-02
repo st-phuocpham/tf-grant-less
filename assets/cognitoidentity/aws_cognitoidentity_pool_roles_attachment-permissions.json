@@ -1,0 +1,18 @@
+{
+    "aws_cognitoidentity_pool_roles_attachment": {
+        "create": [
+            "cognitoidentity:GetIdentityPoolRoles",
+            "cognitoidentity:SetIdentityPoolRoles"
+        ],
+        "delete": [
+            "cognitoidentity:SetIdentityPoolRoles"
+        ],
+        "read": [
+            "cognitoidentity:GetIdentityPoolRoles"
+        ],
+        "update": [
+            "cognitoidentity:GetIdentityPoolRoles",
+            "cognitoidentity:SetIdentityPoolRoles"
+        ]
+    }
+}

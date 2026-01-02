@@ -1,0 +1,20 @@
+{
+    "aws_rds_snapshot": {
+        "create": [
+            "rds:CreateDBSnapshot",
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots",
+            "rds:ModifyDBSnapshotAttribute"
+        ],
+        "delete": [
+            "rds:DeleteDBSnapshot"
+        ],
+        "read": [
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots"
+        ],
+        "update": [
+            "rds:ModifyDBSnapshotAttribute"
+        ]
+    }
+}

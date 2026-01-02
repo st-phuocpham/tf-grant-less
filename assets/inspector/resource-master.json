@@ -1,6 +1,6 @@
 {
-    "dataSourceRulesPackages": "/assets/inspector/dataSourceRulesPackages-permissions.json",
-    "resourceAssessmentTarget": "/assets/inspector/resourceAssessmentTarget-permissions.json",
-    "resourceAssessmentTemplate": "/assets/inspector/resourceAssessmentTemplate-permissions.json",
-    "resourceResourceGroup": "/assets/inspector/resourceResourceGroup-permissions.json"
+    "aws_inspector_assessment_target": "/assets/inspector/aws_inspector_assessment_target-permissions.json",
+    "aws_inspector_assessment_template": "/assets/inspector/aws_inspector_assessment_template-permissions.json",
+    "aws_inspector_data_source_rules_packages": "/assets/inspector/aws_inspector_data_source_rules_packages-permissions.json",
+    "aws_inspector_resource_group": "/assets/inspector/aws_inspector_resource_group-permissions.json"
 }

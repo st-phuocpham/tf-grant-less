@@ -1,0 +1,22 @@
+{
+    "aws_dax_parameter_group": {
+        "create": [
+            "dax:CreateParameterGroup",
+            "dax:DescribeParameterGroups",
+            "dax:DescribeParameters",
+            "dax:UpdateParameterGroup"
+        ],
+        "delete": [
+            "dax:DeleteParameterGroup"
+        ],
+        "read": [
+            "dax:DescribeParameterGroups",
+            "dax:DescribeParameters"
+        ],
+        "update": [
+            "dax:DescribeParameterGroups",
+            "dax:DescribeParameters",
+            "dax:UpdateParameterGroup"
+        ]
+    }
+}

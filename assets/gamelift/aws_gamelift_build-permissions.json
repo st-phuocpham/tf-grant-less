@@ -1,0 +1,18 @@
+{
+    "aws_gamelift_build": {
+        "create": [
+            "gamelift:CreateBuild",
+            "gamelift:DescribeBuild"
+        ],
+        "delete": [
+            "gamelift:DeleteBuild"
+        ],
+        "read": [
+            "gamelift:DescribeBuild"
+        ],
+        "update": [
+            "gamelift:DescribeBuild",
+            "gamelift:UpdateBuild"
+        ]
+    }
+}

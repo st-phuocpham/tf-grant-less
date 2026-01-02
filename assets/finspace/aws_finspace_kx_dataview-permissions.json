@@ -1,0 +1,19 @@
+{
+    "aws_finspace_kx_dataview": {
+        "create": [
+            "finspace:CreateKxDataview",
+            "finspace:GetKxDataview"
+        ],
+        "delete": [
+            "finspace:DeleteKxDataview",
+            "finspace:GetKxDataview"
+        ],
+        "read": [
+            "finspace:GetKxDataview"
+        ],
+        "update": [
+            "finspace:GetKxDataview",
+            "finspace:UpdateKxDataview"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_dms_s3_endpoint": {
+        "create": [
+            "dms:CreateEndpoint",
+            "dms:DescribeEndpoints",
+            "dms:ModifyEndpoint"
+        ],
+        "delete": [
+            "dms:DeleteEndpoint",
+            "dms:DescribeEndpoints"
+        ],
+        "read": [
+            "dms:DescribeEndpoints"
+        ],
+        "update": [
+            "dms:DescribeEndpoints",
+            "dms:ModifyEndpoint"
+        ]
+    }
+}

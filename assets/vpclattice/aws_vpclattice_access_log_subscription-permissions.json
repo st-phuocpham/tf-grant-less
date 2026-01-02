@@ -1,0 +1,17 @@
+{
+    "aws_vpclattice_access_log_subscription": {
+        "create": [
+            "vpclattice:CreateAccessLogSubscription",
+            "vpclattice:GetAccessLogSubscription"
+        ],
+        "delete": [
+            "vpclattice:DeleteAccessLogSubscription"
+        ],
+        "read": [
+            "vpclattice:GetAccessLogSubscription"
+        ],
+        "update": [
+            "vpclattice:GetAccessLogSubscription"
+        ]
+    }
+}

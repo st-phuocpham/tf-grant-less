@@ -1,0 +1,12 @@
+{
+    "aws_sns_topic_policy": {
+        "create": [],
+        "delete": [
+            "sns:SetTopicAttributes"
+        ],
+        "read": [
+            "sns:GetTopicAttributes"
+        ],
+        "update": []
+    }
+}

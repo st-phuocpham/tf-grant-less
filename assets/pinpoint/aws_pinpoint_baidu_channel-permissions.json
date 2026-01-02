@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_baidu_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteBaiduChannel"
+        ],
+        "read": [
+            "pinpoint:GetBaiduChannel"
+        ],
+        "update": []
+    }
+}

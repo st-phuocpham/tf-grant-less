@@ -1,0 +1,15 @@
+{
+    "aws_ecs_cluster_capacity_providers": {
+        "create": [],
+        "delete": [
+            "ecs:DescribeClusters",
+            "ecs:Options",
+            "ecs:PutClusterCapacityProviders"
+        ],
+        "read": [
+            "ecs:DescribeClusters",
+            "ecs:Options"
+        ],
+        "update": []
+    }
+}

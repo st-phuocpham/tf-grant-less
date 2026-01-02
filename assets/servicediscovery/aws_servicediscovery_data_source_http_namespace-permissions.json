@@ -1,0 +1,12 @@
+{
+    "aws_servicediscovery_data_source_http_namespace": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicediscovery:GetNamespace",
+            "servicediscovery:ListNamespaces",
+            "servicediscovery:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

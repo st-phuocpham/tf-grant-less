@@ -1,0 +1,20 @@
+{
+    "aws_waf_regex_match_set": {
+        "create": [
+            "waf:CreateRegexMatchSet",
+            "waf:GetRegexMatchSet",
+            "waf:UpdateRegexMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteRegexMatchSet",
+            "waf:UpdateRegexMatchSet"
+        ],
+        "read": [
+            "waf:GetRegexMatchSet"
+        ],
+        "update": [
+            "waf:GetRegexMatchSet",
+            "waf:UpdateRegexMatchSet"
+        ]
+    }
+}

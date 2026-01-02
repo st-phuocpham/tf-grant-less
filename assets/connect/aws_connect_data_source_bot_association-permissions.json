@@ -1,0 +1,10 @@
+{
+    "aws_connect_data_source_bot_association": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListBots"
+        ],
+        "update": []
+    }
+}

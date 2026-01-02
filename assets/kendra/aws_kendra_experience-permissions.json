@@ -1,0 +1,19 @@
+{
+    "aws_kendra_experience": {
+        "create": [
+            "kendra:CreateExperience",
+            "kendra:DescribeExperience"
+        ],
+        "delete": [
+            "kendra:DeleteExperience",
+            "kendra:DescribeExperience"
+        ],
+        "read": [
+            "kendra:DescribeExperience"
+        ],
+        "update": [
+            "kendra:DescribeExperience",
+            "kendra:UpdateExperience"
+        ]
+    }
+}

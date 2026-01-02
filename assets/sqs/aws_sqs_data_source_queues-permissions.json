@@ -1,0 +1,10 @@
+{
+    "aws_sqs_data_source_queues": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sqs:ListQueues"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_transfer_ssh_key": {
+        "create": [
+            "transfer:DescribeUser",
+            "transfer:ImportSshPublicKey"
+        ],
+        "delete": [
+            "transfer:DeleteSshPublicKey"
+        ],
+        "read": [
+            "transfer:DescribeUser"
+        ],
+        "update": []
+    }
+}

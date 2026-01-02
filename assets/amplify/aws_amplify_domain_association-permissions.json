@@ -1,0 +1,18 @@
+{
+    "aws_amplify_domain_association": {
+        "create": [
+            "amplify:CreateDomainAssociation",
+            "amplify:GetDomainAssociation"
+        ],
+        "delete": [
+            "amplify:DeleteDomainAssociation"
+        ],
+        "read": [
+            "amplify:GetDomainAssociation"
+        ],
+        "update": [
+            "amplify:GetDomainAssociation",
+            "amplify:UpdateDomainAssociation"
+        ]
+    }
+}

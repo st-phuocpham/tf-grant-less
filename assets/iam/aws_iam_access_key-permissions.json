@@ -1,0 +1,18 @@
+{
+    "aws_iam_access_key": {
+        "create": [
+            "iam:CreateAccessKey",
+            "iam:UpdateAccessKey"
+        ],
+        "delete": [
+            "iam:DeleteAccessKey"
+        ],
+        "read": [
+            "iam:ListAccessKeys"
+        ],
+        "update": [
+            "iam:ListAccessKeys",
+            "iam:UpdateAccessKey"
+        ]
+    }
+}

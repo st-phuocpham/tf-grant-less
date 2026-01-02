@@ -1,0 +1,10 @@
+{
+    "aws_imagebuilder_data_source_infrastructure_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetInfrastructureConfiguration"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "aws_codecommit_repository": {
+        "create": [
+            "codecommit:CreateRepository",
+            "codecommit:GetRepository",
+            "codecommit:ListBranches",
+            "codecommit:UpdateDefaultBranch"
+        ],
+        "delete": [
+            "codecommit:DeleteRepository"
+        ],
+        "read": [
+            "codecommit:GetRepository"
+        ],
+        "update": [
+            "codecommit:GetRepository",
+            "codecommit:ListBranches",
+            "codecommit:UpdateDefaultBranch",
+            "codecommit:UpdateRepositoryDescription",
+            "codecommit:UpdateRepositoryEncryptionKey",
+            "codecommit:UpdateRepositoryName"
+        ]
+    }
+}

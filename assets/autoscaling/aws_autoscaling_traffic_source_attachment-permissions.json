@@ -1,0 +1,16 @@
+{
+    "aws_autoscaling_traffic_source_attachment": {
+        "create": [
+            "autoscaling:AttachTrafficSources",
+            "autoscaling:DescribeTrafficSources"
+        ],
+        "delete": [
+            "autoscaling:DescribeTrafficSources",
+            "autoscaling:DetachTrafficSources"
+        ],
+        "read": [
+            "autoscaling:DescribeTrafficSources"
+        ],
+        "update": []
+    }
+}

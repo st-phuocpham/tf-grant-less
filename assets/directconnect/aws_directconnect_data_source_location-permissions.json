@@ -1,0 +1,10 @@
+{
+    "aws_directconnect_data_source_location": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeLocations"
+        ],
+        "update": []
+    }
+}

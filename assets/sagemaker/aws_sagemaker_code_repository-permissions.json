@@ -1,0 +1,18 @@
+{
+    "aws_sagemaker_code_repository": {
+        "create": [
+            "sagemaker:CreateCodeRepository",
+            "sagemaker:DescribeCodeRepository"
+        ],
+        "delete": [
+            "sagemaker:DeleteCodeRepository"
+        ],
+        "read": [
+            "sagemaker:DescribeCodeRepository"
+        ],
+        "update": [
+            "sagemaker:DescribeCodeRepository",
+            "sagemaker:UpdateCodeRepository"
+        ]
+    }
+}

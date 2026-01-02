@@ -1,0 +1,20 @@
+{
+    "aws_waf_regex_pattern_set": {
+        "create": [
+            "waf:CreateRegexPatternSet",
+            "waf:GetRegexPatternSet",
+            "waf:UpdateRegexPatternSet"
+        ],
+        "delete": [
+            "waf:DeleteRegexPatternSet",
+            "waf:UpdateRegexPatternSet"
+        ],
+        "read": [
+            "waf:GetRegexPatternSet"
+        ],
+        "update": [
+            "waf:GetRegexPatternSet",
+            "waf:UpdateRegexPatternSet"
+        ]
+    }
+}

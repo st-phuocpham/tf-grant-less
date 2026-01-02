@@ -1,0 +1,16 @@
+{
+    "aws_route53resolver_dnssec_config": {
+        "create": [
+            "route53resolver:ListResolverDnssecConfigs",
+            "route53resolver:UpdateResolverDnssecConfig"
+        ],
+        "delete": [
+            "route53resolver:ListResolverDnssecConfigs",
+            "route53resolver:UpdateResolverDnssecConfig"
+        ],
+        "read": [
+            "route53resolver:ListResolverDnssecConfigs"
+        ],
+        "update": []
+    }
+}

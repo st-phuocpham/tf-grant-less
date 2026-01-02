@@ -1,0 +1,16 @@
+{
+    "aws_guardduty_invite_accepter": {
+        "create": [
+            "guardduty:AcceptInvitation",
+            "guardduty:GetMasterAccount",
+            "guardduty:ListInvitations"
+        ],
+        "delete": [
+            "guardduty:DisassociateFromMasterAccount"
+        ],
+        "read": [
+            "guardduty:GetMasterAccount"
+        ],
+        "update": []
+    }
+}

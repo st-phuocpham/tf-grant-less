@@ -1,0 +1,12 @@
+{
+    "aws_ecr_registry_policy": {
+        "create": [],
+        "delete": [
+            "ecr:DeleteRegistryPolicy"
+        ],
+        "read": [
+            "ecr:GetRegistryPolicy"
+        ],
+        "update": []
+    }
+}

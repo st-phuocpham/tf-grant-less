@@ -1,0 +1,17 @@
+{
+    "aws_ec2_log_flow": {
+        "create": [
+            "ec2:CreateFlowLogs",
+            "ec2:DescribeFlowLogs"
+        ],
+        "delete": [
+            "ec2:DeleteFlowLogs"
+        ],
+        "read": [
+            "ec2:DescribeFlowLogs"
+        ],
+        "update": [
+            "ec2:DescribeFlowLogs"
+        ]
+    }
+}

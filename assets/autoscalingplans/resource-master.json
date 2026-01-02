@@ -1,3 +1,3 @@
 {
-    "resourceScalingPlan": "/assets/autoscalingplans/resourceScalingPlan-permissions.json"
+    "aws_autoscalingplans_scaling_plan": "/assets/autoscalingplans/aws_autoscalingplans_scaling_plan-permissions.json"
 }

@@ -1,0 +1,18 @@
+{
+    "aws_location_place_index": {
+        "create": [
+            "location:CreatePlaceIndex",
+            "location:DescribePlaceIndex"
+        ],
+        "delete": [
+            "location:DeletePlaceIndex"
+        ],
+        "read": [
+            "location:DescribePlaceIndex"
+        ],
+        "update": [
+            "location:DescribePlaceIndex",
+            "location:UpdatePlaceIndex"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_ec2_ipam_preview_next_cidr": {
+        "create": [
+            "ec2:AllocateIpamPoolCidr"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

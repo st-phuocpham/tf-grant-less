@@ -1,0 +1,17 @@
+{
+    "aws_ec2_key_pair": {
+        "create": [
+            "ec2:DescribeKeyPairs",
+            "ec2:ImportKeyPair"
+        ],
+        "delete": [
+            "ec2:DeleteKeyPair"
+        ],
+        "read": [
+            "ec2:DescribeKeyPairs"
+        ],
+        "update": [
+            "ec2:DescribeKeyPairs"
+        ]
+    }
+}

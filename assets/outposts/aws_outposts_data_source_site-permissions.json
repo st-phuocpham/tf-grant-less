@@ -1,0 +1,10 @@
+{
+    "aws_outposts_data_source_site": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "outposts:ListSites"
+        ],
+        "update": []
+    }
+}

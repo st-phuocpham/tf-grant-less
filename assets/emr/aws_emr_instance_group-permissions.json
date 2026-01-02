@@ -1,0 +1,19 @@
+{
+    "aws_emr_instance_group": {
+        "create": [
+            "emr:AddInstanceGroups",
+            "emr:ListInstanceGroups"
+        ],
+        "delete": [
+            "emr:ModifyInstanceGroups"
+        ],
+        "read": [
+            "emr:ListInstanceGroups"
+        ],
+        "update": [
+            "emr:ListInstanceGroups",
+            "emr:ModifyInstanceGroups",
+            "emr:PutAutoScalingPolicy"
+        ]
+    }
+}

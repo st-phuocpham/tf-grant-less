@@ -1,0 +1,14 @@
+{
+    "aws_elbv2_attachment": {
+        "create": [
+            "elbv2:RegisterTargets"
+        ],
+        "delete": [
+            "elbv2:DeregisterTargets"
+        ],
+        "read": [
+            "elbv2:DescribeTargetHealth"
+        ],
+        "update": []
+    }
+}

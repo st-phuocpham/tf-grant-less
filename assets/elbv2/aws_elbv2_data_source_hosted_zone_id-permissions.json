@@ -1,0 +1,8 @@
+{
+    "aws_elbv2_data_source_hosted_zone_id": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

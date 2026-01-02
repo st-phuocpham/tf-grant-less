@@ -1,0 +1,10 @@
+{
+    "aws_ecr_data_source_authorization_token": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:GetAuthorizationToken"
+        ],
+        "update": []
+    }
+}

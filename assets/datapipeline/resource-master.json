@@ -1,6 +1,6 @@
 {
-    "dataSourcePipeline": "/assets/datapipeline/dataSourcePipeline-permissions.json",
-    "dataSourcePipelineDefinition": "/assets/datapipeline/dataSourcePipelineDefinition-permissions.json",
-    "resourcePipeline": "/assets/datapipeline/resourcePipeline-permissions.json",
-    "resourcePipelineDefinition": "/assets/datapipeline/resourcePipelineDefinition-permissions.json"
+    "aws_datapipeline_data_source_pipeline": "/assets/datapipeline/aws_datapipeline_data_source_pipeline-permissions.json",
+    "aws_datapipeline_data_source_pipeline_definition": "/assets/datapipeline/aws_datapipeline_data_source_pipeline_definition-permissions.json",
+    "aws_datapipeline_pipeline": "/assets/datapipeline/aws_datapipeline_pipeline-permissions.json",
+    "aws_datapipeline_pipeline_definition": "/assets/datapipeline/aws_datapipeline_pipeline_definition-permissions.json"
 }

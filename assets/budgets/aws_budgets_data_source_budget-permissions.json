@@ -1,0 +1,10 @@
+{
+    "aws_budgets_data_source_budget": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "budgets:DescribeBudget"
+        ],
+        "update": []
+    }
+}

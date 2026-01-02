@@ -1,0 +1,10 @@
+{
+    "aws_eks_data_source_node_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeNodegroup"
+        ],
+        "update": []
+    }
+}

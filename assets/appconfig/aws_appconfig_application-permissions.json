@@ -1,0 +1,18 @@
+{
+    "aws_appconfig_application": {
+        "create": [
+            "appconfig:CreateApplication",
+            "appconfig:GetApplication"
+        ],
+        "delete": [
+            "appconfig:DeleteApplication"
+        ],
+        "read": [
+            "appconfig:GetApplication"
+        ],
+        "update": [
+            "appconfig:GetApplication",
+            "appconfig:UpdateApplication"
+        ]
+    }
+}

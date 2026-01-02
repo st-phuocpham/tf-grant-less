@@ -1,0 +1,19 @@
+{
+    "aws_ivs_channel": {
+        "create": [
+            "ivs:CreateChannel",
+            "ivs:GetChannel"
+        ],
+        "delete": [
+            "ivs:DeleteChannel",
+            "ivs:GetChannel"
+        ],
+        "read": [
+            "ivs:GetChannel"
+        ],
+        "update": [
+            "ivs:GetChannel",
+            "ivs:UpdateChannel"
+        ]
+    }
+}

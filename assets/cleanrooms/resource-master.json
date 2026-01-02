@@ -1,4 +1,4 @@
 {
-    "resourceCollaboration": "/assets/cleanrooms/resourceCollaboration-permissions.json",
-    "resourceConfiguredTable": "/assets/cleanrooms/resourceConfiguredTable-permissions.json"
+    "aws_cleanrooms_collaboration": "/assets/cleanrooms/aws_cleanrooms_collaboration-permissions.json",
+    "aws_cleanrooms_configured_table": "/assets/cleanrooms/aws_cleanrooms_configured_table-permissions.json"
 }

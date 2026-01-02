@@ -1,0 +1,10 @@
+{
+    "aws_sns_data_source_topic": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sns:ListTopics"
+        ],
+        "update": []
+    }
+}

@@ -1,14 +1,14 @@
 {
-    "dataSourceBus": "/assets/events/dataSourceBus-permissions.json",
-    "dataSourceConnection": "/assets/events/dataSourceConnection-permissions.json",
-    "dataSourceSource": "/assets/events/dataSourceSource-permissions.json",
-    "resourceAPIDestination": "/assets/events/resourceAPIDestination-permissions.json",
-    "resourceArchive": "/assets/events/resourceArchive-permissions.json",
-    "resourceBus": "/assets/events/resourceBus-permissions.json",
-    "resourceBusPolicy": "/assets/events/resourceBusPolicy-permissions.json",
-    "resourceConnection": "/assets/events/resourceConnection-permissions.json",
-    "resourceEndpoint": "/assets/events/resourceEndpoint-permissions.json",
-    "resourcePermission": "/assets/events/resourcePermission-permissions.json",
-    "resourceRule": "/assets/events/resourceRule-permissions.json",
-    "resourceTarget": "/assets/events/resourceTarget-permissions.json"
+    "aws_events_api_destination": "/assets/events/aws_events_api_destination-permissions.json",
+    "aws_events_archive": "/assets/events/aws_events_archive-permissions.json",
+    "aws_events_bus": "/assets/events/aws_events_bus-permissions.json",
+    "aws_events_bus_policy": "/assets/events/aws_events_bus_policy-permissions.json",
+    "aws_events_connection": "/assets/events/aws_events_connection-permissions.json",
+    "aws_events_data_source_bus": "/assets/events/aws_events_data_source_bus-permissions.json",
+    "aws_events_data_source_connection": "/assets/events/aws_events_data_source_connection-permissions.json",
+    "aws_events_data_source_source": "/assets/events/aws_events_data_source_source-permissions.json",
+    "aws_events_endpoint": "/assets/events/aws_events_endpoint-permissions.json",
+    "aws_events_permission": "/assets/events/aws_events_permission-permissions.json",
+    "aws_events_rule": "/assets/events/aws_events_rule-permissions.json",
+    "aws_events_target": "/assets/events/aws_events_target-permissions.json"
 }

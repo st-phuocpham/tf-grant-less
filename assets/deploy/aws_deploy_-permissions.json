@@ -1,0 +1,11 @@
+{
+    "aws_deploy_": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": [
+            "deploy:GetApplication",
+            "deploy:UpdateApplication"
+        ]
+    }
+}

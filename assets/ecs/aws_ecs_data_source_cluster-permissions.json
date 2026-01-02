@@ -1,0 +1,11 @@
+{
+    "aws_ecs_data_source_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:DescribeClusters",
+            "ecs:Options"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_iam_server_certificate": {
+        "create": [
+            "iam:GetServerCertificate",
+            "iam:TagServerCertificate",
+            "iam:UntagServerCertificate",
+            "iam:UploadServerCertificate"
+        ],
+        "delete": [
+            "iam:DeleteServerCertificate"
+        ],
+        "read": [
+            "iam:GetServerCertificate"
+        ],
+        "update": [
+            "iam:GetServerCertificate",
+            "iam:UpdateServerCertificate"
+        ]
+    }
+}

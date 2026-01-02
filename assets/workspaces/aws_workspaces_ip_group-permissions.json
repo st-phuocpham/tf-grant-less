@@ -1,0 +1,20 @@
+{
+    "aws_workspaces_ip_group": {
+        "create": [
+            "workspaces:CreateIpGroup",
+            "workspaces:DescribeIpGroups"
+        ],
+        "delete": [
+            "workspaces:DeleteIpGroup",
+            "workspaces:DescribeWorkspaceDirectories",
+            "workspaces:DisassociateIpGroups"
+        ],
+        "read": [
+            "workspaces:DescribeIpGroups"
+        ],
+        "update": [
+            "workspaces:DescribeIpGroups",
+            "workspaces:UpdateRulesOfIpGroup"
+        ]
+    }
+}

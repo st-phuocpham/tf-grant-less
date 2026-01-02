@@ -1,0 +1,18 @@
+{
+    "aws_dax_subnet_group": {
+        "create": [
+            "dax:CreateSubnetGroup",
+            "dax:DescribeSubnetGroups"
+        ],
+        "delete": [
+            "dax:DeleteSubnetGroup"
+        ],
+        "read": [
+            "dax:DescribeSubnetGroups"
+        ],
+        "update": [
+            "dax:DescribeSubnetGroups",
+            "dax:UpdateSubnetGroup"
+        ]
+    }
+}

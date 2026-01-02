@@ -1,0 +1,22 @@
+{
+    "aws_apigatewayv2_stage": {
+        "create": [
+            "apigatewayv2:CreateStage",
+            "apigatewayv2:GetApi",
+            "apigatewayv2:GetStage"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteStage"
+        ],
+        "read": [
+            "apigatewayv2:GetApi",
+            "apigatewayv2:GetStage"
+        ],
+        "update": [
+            "apigatewayv2:DeleteRouteSettings",
+            "apigatewayv2:GetApi",
+            "apigatewayv2:GetStage",
+            "apigatewayv2:UpdateStage"
+        ]
+    }
+}

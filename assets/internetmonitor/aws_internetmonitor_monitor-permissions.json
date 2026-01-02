@@ -1,0 +1,21 @@
+{
+    "aws_internetmonitor_monitor": {
+        "create": [
+            "internetmonitor:CreateMonitor",
+            "internetmonitor:GetMonitor",
+            "internetmonitor:UpdateMonitor"
+        ],
+        "delete": [
+            "internetmonitor:DeleteMonitor",
+            "internetmonitor:GetMonitor",
+            "internetmonitor:UpdateMonitor"
+        ],
+        "read": [
+            "internetmonitor:GetMonitor"
+        ],
+        "update": [
+            "internetmonitor:GetMonitor",
+            "internetmonitor:UpdateMonitor"
+        ]
+    }
+}

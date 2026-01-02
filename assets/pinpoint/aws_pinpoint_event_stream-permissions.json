@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_event_stream": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteEventStream"
+        ],
+        "read": [
+            "pinpoint:GetEventStream"
+        ],
+        "update": []
+    }
+}

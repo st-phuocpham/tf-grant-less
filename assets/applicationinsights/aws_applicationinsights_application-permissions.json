@@ -1,0 +1,19 @@
+{
+    "aws_applicationinsights_application": {
+        "create": [
+            "applicationinsights:CreateApplication",
+            "applicationinsights:DescribeApplication"
+        ],
+        "delete": [
+            "applicationinsights:DeleteApplication",
+            "applicationinsights:DescribeApplication"
+        ],
+        "read": [
+            "applicationinsights:DescribeApplication"
+        ],
+        "update": [
+            "applicationinsights:DescribeApplication",
+            "applicationinsights:UpdateApplication"
+        ]
+    }
+}

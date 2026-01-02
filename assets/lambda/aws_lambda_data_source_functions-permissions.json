@@ -1,0 +1,10 @@
+{
+    "aws_lambda_data_source_functions": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:ListFunctions"
+        ],
+        "update": []
+    }
+}

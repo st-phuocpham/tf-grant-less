@@ -1,15 +1,15 @@
 {
-    "dataSourceInstances": "/assets/ssm/dataSourceInstances-permissions.json",
-    "resourceActivation": "/assets/ssm/resourceActivation-permissions.json",
-    "resourceAssociation": "/assets/ssm/resourceAssociation-permissions.json",
-    "resourceDefaultPatchBaseline": "/assets/ssm/resourceDefaultPatchBaseline-permissions.json",
-    "resourceDocument": "/assets/ssm/resourceDocument-permissions.json",
-    "resourceMaintenanceWindow": "/assets/ssm/resourceMaintenanceWindow-permissions.json",
-    "resourceMaintenanceWindowTarget": "/assets/ssm/resourceMaintenanceWindowTarget-permissions.json",
-    "resourceMaintenanceWindowTask": "/assets/ssm/resourceMaintenanceWindowTask-permissions.json",
-    "resourceParameter": "/assets/ssm/resourceParameter-permissions.json",
-    "resourcePatchBaseline": "/assets/ssm/resourcePatchBaseline-permissions.json",
-    "resourcePatchGroup": "/assets/ssm/resourcePatchGroup-permissions.json",
-    "resourceResourceDataSync": "/assets/ssm/resourceResourceDataSync-permissions.json",
-    "resourceServiceSetting": "/assets/ssm/resourceServiceSetting-permissions.json"
+    "aws_ssm_activation": "/assets/ssm/aws_ssm_activation-permissions.json",
+    "aws_ssm_association": "/assets/ssm/aws_ssm_association-permissions.json",
+    "aws_ssm_data_source_instances": "/assets/ssm/aws_ssm_data_source_instances-permissions.json",
+    "aws_ssm_default_patch_baseline": "/assets/ssm/aws_ssm_default_patch_baseline-permissions.json",
+    "aws_ssm_document": "/assets/ssm/aws_ssm_document-permissions.json",
+    "aws_ssm_maintenance_window": "/assets/ssm/aws_ssm_maintenance_window-permissions.json",
+    "aws_ssm_maintenance_window_target": "/assets/ssm/aws_ssm_maintenance_window_target-permissions.json",
+    "aws_ssm_maintenance_window_task": "/assets/ssm/aws_ssm_maintenance_window_task-permissions.json",
+    "aws_ssm_parameter": "/assets/ssm/aws_ssm_parameter-permissions.json",
+    "aws_ssm_patch_baseline": "/assets/ssm/aws_ssm_patch_baseline-permissions.json",
+    "aws_ssm_patch_group": "/assets/ssm/aws_ssm_patch_group-permissions.json",
+    "aws_ssm_resource_data_sync": "/assets/ssm/aws_ssm_resource_data_sync-permissions.json",
+    "aws_ssm_service_setting": "/assets/ssm/aws_ssm_service_setting-permissions.json"
 }

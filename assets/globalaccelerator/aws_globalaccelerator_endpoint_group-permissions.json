@@ -1,0 +1,24 @@
+{
+    "aws_globalaccelerator_endpoint_group": {
+        "create": [
+            "globalaccelerator:CreateEndpointGroup",
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:DescribeEndpointGroup",
+            "globalaccelerator:ListCrossAccountResources"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteEndpointGroup",
+            "globalaccelerator:DescribeAccelerator"
+        ],
+        "read": [
+            "globalaccelerator:DescribeEndpointGroup",
+            "globalaccelerator:ListCrossAccountResources"
+        ],
+        "update": [
+            "globalaccelerator:DescribeAccelerator",
+            "globalaccelerator:DescribeEndpointGroup",
+            "globalaccelerator:ListCrossAccountResources",
+            "globalaccelerator:UpdateEndpointGroup"
+        ]
+    }
+}

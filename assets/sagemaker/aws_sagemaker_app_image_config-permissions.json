@@ -1,0 +1,18 @@
+{
+    "aws_sagemaker_app_image_config": {
+        "create": [
+            "sagemaker:CreateAppImageConfig",
+            "sagemaker:DescribeAppImageConfig"
+        ],
+        "delete": [
+            "sagemaker:DeleteAppImageConfig"
+        ],
+        "read": [
+            "sagemaker:DescribeAppImageConfig"
+        ],
+        "update": [
+            "sagemaker:DescribeAppImageConfig",
+            "sagemaker:UpdateAppImageConfig"
+        ]
+    }
+}

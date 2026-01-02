@@ -1,0 +1,22 @@
+{
+    "aws_sns_topic_subscription": {
+        "create": [
+            "sns:GetSubscriptionAttributes",
+            "sns:ListSubscriptionsByTopic",
+            "sns:Subscribe"
+        ],
+        "delete": [
+            "sns:GetSubscriptionAttributes",
+            "sns:Unsubscribe"
+        ],
+        "read": [
+            "sns:GetSubscriptionAttributes",
+            "sns:ListSubscriptionsByTopic"
+        ],
+        "update": [
+            "sns:GetSubscriptionAttributes",
+            "sns:ListSubscriptionsByTopic",
+            "sns:SetSubscriptionAttributes"
+        ]
+    }
+}

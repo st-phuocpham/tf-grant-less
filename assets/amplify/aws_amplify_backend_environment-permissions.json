@@ -1,0 +1,15 @@
+{
+    "aws_amplify_backend_environment": {
+        "create": [
+            "amplify:CreateBackendEnvironment",
+            "amplify:GetBackendEnvironment"
+        ],
+        "delete": [
+            "amplify:DeleteBackendEnvironment"
+        ],
+        "read": [
+            "amplify:GetBackendEnvironment"
+        ],
+        "update": []
+    }
+}

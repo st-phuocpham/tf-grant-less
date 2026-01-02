@@ -1,0 +1,10 @@
+{
+    "aws_apigatewayv2_data_source_ap_is": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigatewayv2:GetApis"
+        ],
+        "update": []
+    }
+}

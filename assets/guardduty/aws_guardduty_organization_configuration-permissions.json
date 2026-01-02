@@ -1,0 +1,10 @@
+{
+    "aws_guardduty_organization_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "guardduty:DescribeOrganizationConfiguration"
+        ],
+        "update": []
+    }
+}

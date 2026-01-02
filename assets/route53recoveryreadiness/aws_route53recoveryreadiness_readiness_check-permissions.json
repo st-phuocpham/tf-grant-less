@@ -1,0 +1,21 @@
+{
+    "aws_route53recoveryreadiness_readiness_check": {
+        "create": [
+            "route53recoveryreadiness:CreateReadinessCheck",
+            "route53recoveryreadiness:GetReadinessCheck",
+            "route53recoveryreadiness:TagResource",
+            "route53recoveryreadiness:UntagResource"
+        ],
+        "delete": [
+            "route53recoveryreadiness:DeleteReadinessCheck",
+            "route53recoveryreadiness:GetReadinessCheck"
+        ],
+        "read": [
+            "route53recoveryreadiness:GetReadinessCheck"
+        ],
+        "update": [
+            "route53recoveryreadiness:GetReadinessCheck",
+            "route53recoveryreadiness:UpdateReadinessCheck"
+        ]
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "aws_ecs_task_set": {
+        "create": [
+            "ecs:CreateTaskSet",
+            "ecs:DescribeTaskSets",
+            "ecs:Options",
+            "ecs:TagResource",
+            "ecs:UntagResource"
+        ],
+        "delete": [
+            "ecs:DeleteTaskSet",
+            "ecs:DescribeTaskSets"
+        ],
+        "read": [
+            "ecs:DescribeTaskSets",
+            "ecs:Options"
+        ],
+        "update": [
+            "ecs:DescribeTaskSets",
+            "ecs:Options",
+            "ecs:UpdateTaskSet"
+        ]
+    }
+}

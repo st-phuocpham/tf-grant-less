@@ -1,0 +1,19 @@
+{
+    "aws_connect_quick_connect": {
+        "create": [
+            "connect:CreateQuickConnect",
+            "connect:DescribeQuickConnect"
+        ],
+        "delete": [
+            "connect:DeleteQuickConnect"
+        ],
+        "read": [
+            "connect:DescribeQuickConnect"
+        ],
+        "update": [
+            "connect:DescribeQuickConnect",
+            "connect:UpdateQuickConnectConfig",
+            "connect:UpdateQuickConnectName"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_storagegateway_tape_pool": {
+        "create": [
+            "storagegateway:CreateTapePool",
+            "storagegateway:ListTapePools"
+        ],
+        "delete": [
+            "storagegateway:DeleteTapePool"
+        ],
+        "read": [
+            "storagegateway:ListTapePools"
+        ],
+        "update": [
+            "storagegateway:ListTapePools"
+        ]
+    }
+}

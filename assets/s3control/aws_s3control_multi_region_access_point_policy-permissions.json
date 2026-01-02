@@ -1,0 +1,18 @@
+{
+    "aws_s3control_multi_region_access_point_policy": {
+        "create": [
+            "s3control:DescribeMultiRegionAccessPointOperation",
+            "s3control:GetMultiRegionAccessPointPolicy",
+            "s3control:PutMultiRegionAccessPointPolicy"
+        ],
+        "delete": [],
+        "read": [
+            "s3control:GetMultiRegionAccessPointPolicy"
+        ],
+        "update": [
+            "s3control:DescribeMultiRegionAccessPointOperation",
+            "s3control:GetMultiRegionAccessPointPolicy",
+            "s3control:PutMultiRegionAccessPointPolicy"
+        ]
+    }
+}

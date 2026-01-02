@@ -1,0 +1,15 @@
+{
+    "aws_sesv2_account_vdm_attributes": {
+        "create": [],
+        "delete": [
+            "sesv2:PutAccountVdmAttributes"
+        ],
+        "read": [
+            "sesv2:GetAccount"
+        ],
+        "update": [
+            "sesv2:GetAccount",
+            "sesv2:PutAccountVdmAttributes"
+        ]
+    }
+}

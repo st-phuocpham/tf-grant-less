@@ -1,0 +1,15 @@
+{
+    "aws_securityhub_product_subscription": {
+        "create": [
+            "securityhub:EnableImportFindingsForProduct",
+            "securityhub:ListEnabledProductsForImport"
+        ],
+        "delete": [
+            "securityhub:DisableImportFindingsForProduct"
+        ],
+        "read": [
+            "securityhub:ListEnabledProductsForImport"
+        ],
+        "update": []
+    }
+}

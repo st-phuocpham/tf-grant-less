@@ -1,0 +1,20 @@
+{
+    "aws_events_rule": {
+        "create": [
+            "events:DescribeRule",
+            "events:PutRule",
+            "events:TagResource",
+            "events:UntagResource"
+        ],
+        "delete": [
+            "events:DeleteRule"
+        ],
+        "read": [
+            "events:DescribeRule"
+        ],
+        "update": [
+            "events:DescribeRule",
+            "events:PutRule"
+        ]
+    }
+}

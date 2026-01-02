@@ -1,0 +1,15 @@
+{
+    "aws_emr_block_public_access_configuration": {
+        "create": [
+            "emr:GetBlockPublicAccessConfiguration",
+            "emr:PutBlockPublicAccessConfiguration"
+        ],
+        "delete": [
+            "emr:PutBlockPublicAccessConfiguration"
+        ],
+        "read": [
+            "emr:GetBlockPublicAccessConfiguration"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_location_data_source_map": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeMap"
+        ],
+        "update": []
+    }
+}

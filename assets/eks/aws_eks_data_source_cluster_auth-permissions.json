@@ -1,0 +1,8 @@
+{
+    "aws_eks_data_source_cluster_auth": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

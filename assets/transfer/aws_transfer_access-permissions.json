@@ -1,0 +1,18 @@
+{
+    "aws_transfer_access": {
+        "create": [
+            "transfer:CreateAccess",
+            "transfer:DescribeAccess"
+        ],
+        "delete": [
+            "transfer:DeleteAccess"
+        ],
+        "read": [
+            "transfer:DescribeAccess"
+        ],
+        "update": [
+            "transfer:DescribeAccess",
+            "transfer:UpdateAccess"
+        ]
+    }
+}

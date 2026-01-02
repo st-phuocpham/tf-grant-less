@@ -1,0 +1,17 @@
+{
+    "aws_datasync_location_f_sx_open_zfs_file_system": {
+        "create": [
+            "datasync:CreateLocationFsxOpenZfs",
+            "datasync:DescribeLocationFsxOpenZfs"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxOpenZfs"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxOpenZfs"
+        ]
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "aws_ec2_eip": {
+        "create": [
+            "ec2:AllocateAddress",
+            "ec2:AssociateAddress",
+            "ec2:DescribeAddresses",
+            "ec2:DescribeAddressesAttribute"
+        ],
+        "delete": [
+            "ec2:DisassociateAddress",
+            "ec2:GetIpamPoolAllocations",
+            "ec2:ReleaseAddress"
+        ],
+        "read": [
+            "ec2:DescribeAddresses",
+            "ec2:DescribeAddressesAttribute"
+        ],
+        "update": [
+            "ec2:AssociateAddress",
+            "ec2:DescribeAddresses",
+            "ec2:DescribeAddressesAttribute",
+            "ec2:DisassociateAddress"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_transcribe_medical_vocabulary": {
+        "create": [
+            "transcribe:CreateMedicalVocabulary",
+            "transcribe:GetMedicalVocabulary"
+        ],
+        "delete": [
+            "transcribe:DeleteMedicalVocabulary",
+            "transcribe:GetMedicalVocabulary"
+        ],
+        "read": [
+            "transcribe:GetMedicalVocabulary"
+        ],
+        "update": [
+            "transcribe:GetMedicalVocabulary",
+            "transcribe:UpdateMedicalVocabulary"
+        ]
+    }
+}

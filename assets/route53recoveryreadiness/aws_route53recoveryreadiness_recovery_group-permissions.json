@@ -1,0 +1,21 @@
+{
+    "aws_route53recoveryreadiness_recovery_group": {
+        "create": [
+            "route53recoveryreadiness:CreateRecoveryGroup",
+            "route53recoveryreadiness:GetRecoveryGroup",
+            "route53recoveryreadiness:TagResource",
+            "route53recoveryreadiness:UntagResource"
+        ],
+        "delete": [
+            "route53recoveryreadiness:DeleteRecoveryGroup",
+            "route53recoveryreadiness:GetRecoveryGroup"
+        ],
+        "read": [
+            "route53recoveryreadiness:GetRecoveryGroup"
+        ],
+        "update": [
+            "route53recoveryreadiness:GetRecoveryGroup",
+            "route53recoveryreadiness:UpdateRecoveryGroup"
+        ]
+    }
+}

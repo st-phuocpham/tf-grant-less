@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_sms_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteSmsChannel"
+        ],
+        "read": [
+            "pinpoint:GetSmsChannel"
+        ],
+        "update": []
+    }
+}

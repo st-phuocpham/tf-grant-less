@@ -1,0 +1,21 @@
+{
+    "aws_sns_topic": {
+        "create": [
+            "sns:CreateTopic",
+            "sns:GetTopicAttributes",
+            "sns:SetTopicAttributes",
+            "sns:TagResource",
+            "sns:UntagResource"
+        ],
+        "delete": [
+            "sns:DeleteTopic"
+        ],
+        "read": [
+            "sns:GetTopicAttributes"
+        ],
+        "update": [
+            "sns:GetTopicAttributes",
+            "sns:SetTopicAttributes"
+        ]
+    }
+}

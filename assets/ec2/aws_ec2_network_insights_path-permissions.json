@@ -1,0 +1,17 @@
+{
+    "aws_ec2_network_insights_path": {
+        "create": [
+            "ec2:CreateNetworkInsightsPath",
+            "ec2:DescribeNetworkInsightsPaths"
+        ],
+        "delete": [
+            "ec2:DeleteNetworkInsightsPath"
+        ],
+        "read": [
+            "ec2:DescribeNetworkInsightsPaths"
+        ],
+        "update": [
+            "ec2:DescribeNetworkInsightsPaths"
+        ]
+    }
+}

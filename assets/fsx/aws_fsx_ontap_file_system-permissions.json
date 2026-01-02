@@ -1,0 +1,19 @@
+{
+    "aws_fsx_ontap_file_system": {
+        "create": [
+            "fsx:CreateFileSystem",
+            "fsx:DescribeFileSystems"
+        ],
+        "delete": [
+            "fsx:DeleteFileSystem",
+            "fsx:DescribeFileSystems"
+        ],
+        "read": [
+            "fsx:DescribeFileSystems"
+        ],
+        "update": [
+            "fsx:DescribeFileSystems",
+            "fsx:UpdateFileSystem"
+        ]
+    }
+}

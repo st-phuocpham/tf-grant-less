@@ -1,0 +1,18 @@
+{
+    "aws_chimesdkmediapipelines_media_insights_pipeline_configuration": {
+        "create": [
+            "chimesdkmediapipelines:CreateMediaInsightsPipelineConfiguration",
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration"
+        ],
+        "delete": [
+            "chimesdkmediapipelines:DeleteMediaInsightsPipelineConfiguration"
+        ],
+        "read": [
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration"
+        ],
+        "update": [
+            "chimesdkmediapipelines:GetMediaInsightsPipelineConfiguration",
+            "chimesdkmediapipelines:UpdateMediaInsightsPipelineConfiguration"
+        ]
+    }
+}

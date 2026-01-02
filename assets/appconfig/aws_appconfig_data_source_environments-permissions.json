@@ -1,0 +1,10 @@
+{
+    "aws_appconfig_data_source_environments": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appconfig:ListEnvironments"
+        ],
+        "update": []
+    }
+}

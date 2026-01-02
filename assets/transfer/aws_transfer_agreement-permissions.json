@@ -1,0 +1,18 @@
+{
+    "aws_transfer_agreement": {
+        "create": [
+            "transfer:CreateAgreement",
+            "transfer:DescribeAgreement"
+        ],
+        "delete": [
+            "transfer:DeleteAgreement"
+        ],
+        "read": [
+            "transfer:DescribeAgreement"
+        ],
+        "update": [
+            "transfer:DescribeAgreement",
+            "transfer:UpdateAgreement"
+        ]
+    }
+}

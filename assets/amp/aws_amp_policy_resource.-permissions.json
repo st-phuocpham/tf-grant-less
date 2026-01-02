@@ -1,0 +1,19 @@
+{
+    "aws_amp_policy_resource.": {
+        "create": [
+            "amp:DescribeResourcePolicy",
+            "amp:PutResourcePolicy"
+        ],
+        "delete": [
+            "amp:DeleteResourcePolicy",
+            "amp:DescribeResourcePolicy"
+        ],
+        "read": [
+            "amp:DescribeResourcePolicy"
+        ],
+        "update": [
+            "amp:DescribeResourcePolicy",
+            "amp:PutResourcePolicy"
+        ]
+    }
+}

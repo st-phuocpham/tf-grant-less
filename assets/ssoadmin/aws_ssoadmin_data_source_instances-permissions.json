@@ -1,0 +1,10 @@
+{
+    "aws_ssoadmin_data_source_instances": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssoadmin:ListInstances"
+        ],
+        "update": []
+    }
+}

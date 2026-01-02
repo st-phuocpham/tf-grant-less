@@ -1,0 +1,12 @@
+{
+    "aws_ssoadmin_data_source_permission_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssoadmin:DescribePermissionSet",
+            "ssoadmin:ListPermissionSets",
+            "ssoadmin:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_dynamodb_contributor_insights": {
+        "create": [
+            "dynamodb:DescribeContributorInsights",
+            "dynamodb:UpdateContributorInsights"
+        ],
+        "delete": [
+            "dynamodb:DescribeContributorInsights",
+            "dynamodb:UpdateContributorInsights"
+        ],
+        "read": [
+            "dynamodb:DescribeContributorInsights"
+        ],
+        "update": []
+    }
+}

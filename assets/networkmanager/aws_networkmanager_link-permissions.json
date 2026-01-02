@@ -1,0 +1,19 @@
+{
+    "aws_networkmanager_link": {
+        "create": [
+            "networkmanager:CreateLink",
+            "networkmanager:GetLinks"
+        ],
+        "delete": [
+            "networkmanager:DeleteLink",
+            "networkmanager:GetLinks"
+        ],
+        "read": [
+            "networkmanager:GetLinks"
+        ],
+        "update": [
+            "networkmanager:GetLinks",
+            "networkmanager:UpdateLink"
+        ]
+    }
+}

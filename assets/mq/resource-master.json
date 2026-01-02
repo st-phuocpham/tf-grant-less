@@ -1,7 +1,7 @@
 {
-    "dataSourceBroker": "/assets/mq/dataSourceBroker-permissions.json",
-    "dataSourceBrokerEngineTypes": "/assets/mq/dataSourceBrokerEngineTypes-permissions.json",
-    "dataSourceBrokerInstanceTypeOfferings": "/assets/mq/dataSourceBrokerInstanceTypeOfferings-permissions.json",
-    "resourceBroker": "/assets/mq/resourceBroker-permissions.json",
-    "resourceConfiguration": "/assets/mq/resourceConfiguration-permissions.json"
+    "aws_mq_broker": "/assets/mq/aws_mq_broker-permissions.json",
+    "aws_mq_configuration": "/assets/mq/aws_mq_configuration-permissions.json",
+    "aws_mq_data_source_broker": "/assets/mq/aws_mq_data_source_broker-permissions.json",
+    "aws_mq_data_source_broker_engine_types": "/assets/mq/aws_mq_data_source_broker_engine_types-permissions.json",
+    "aws_mq_data_source_broker_instance_type_offerings": "/assets/mq/aws_mq_data_source_broker_instance_type_offerings-permissions.json"
 }

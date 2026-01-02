@@ -1,0 +1,19 @@
+{
+    "aws_networkfirewall_firewall_policy": {
+        "create": [
+            "networkfirewall:CreateFirewallPolicy",
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "delete": [
+            "networkfirewall:DeleteFirewallPolicy",
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "read": [
+            "networkfirewall:DescribeFirewallPolicy"
+        ],
+        "update": [
+            "networkfirewall:DescribeFirewallPolicy",
+            "networkfirewall:UpdateFirewallPolicy"
+        ]
+    }
+}

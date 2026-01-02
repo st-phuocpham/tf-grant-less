@@ -1,9 +1,9 @@
 {
-    "dataSourceLink": "/assets/oam/dataSourceLink-permissions.json",
-    "dataSourceLinks": "/assets/oam/dataSourceLinks-permissions.json",
-    "dataSourceSink": "/assets/oam/dataSourceSink-permissions.json",
-    "dataSourceSinks": "/assets/oam/dataSourceSinks-permissions.json",
-    "resourceLink": "/assets/oam/resourceLink-permissions.json",
-    "resourceSink": "/assets/oam/resourceSink-permissions.json",
-    "resourceSinkPolicy": "/assets/oam/resourceSinkPolicy-permissions.json"
+    "aws_oam_data_source_link": "/assets/oam/aws_oam_data_source_link-permissions.json",
+    "aws_oam_data_source_links": "/assets/oam/aws_oam_data_source_links-permissions.json",
+    "aws_oam_data_source_sink": "/assets/oam/aws_oam_data_source_sink-permissions.json",
+    "aws_oam_data_source_sinks": "/assets/oam/aws_oam_data_source_sinks-permissions.json",
+    "aws_oam_link": "/assets/oam/aws_oam_link-permissions.json",
+    "aws_oam_sink": "/assets/oam/aws_oam_sink-permissions.json",
+    "aws_oam_sink_policy": "/assets/oam/aws_oam_sink_policy-permissions.json"
 }

@@ -1,0 +1,10 @@
+{
+    "aws_apigateway_data_source_api_keys.": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetApiKeys"
+        ],
+        "update": []
+    }
+}

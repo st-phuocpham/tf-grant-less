@@ -1,0 +1,16 @@
+{
+    "aws_ec2_client_vpn_authorization_rule": {
+        "create": [
+            "ec2:AuthorizeClientVpnIngress",
+            "ec2:DescribeClientVpnAuthorizationRules"
+        ],
+        "delete": [
+            "ec2:DescribeClientVpnAuthorizationRules",
+            "ec2:RevokeClientVpnIngress"
+        ],
+        "read": [
+            "ec2:DescribeClientVpnAuthorizationRules"
+        ],
+        "update": []
+    }
+}

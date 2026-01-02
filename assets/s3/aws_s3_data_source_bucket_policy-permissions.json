@@ -1,0 +1,10 @@
+{
+    "aws_s3_data_source_bucket_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:GetBucketPolicy"
+        ],
+        "update": []
+    }
+}

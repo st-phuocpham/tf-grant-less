@@ -1,0 +1,18 @@
+{
+    "aws_chimesdkvoice_voice_profile_domain": {
+        "create": [
+            "chimesdkvoice:CreateVoiceProfileDomain",
+            "chimesdkvoice:GetVoiceProfileDomain"
+        ],
+        "delete": [
+            "chimesdkvoice:DeleteVoiceProfileDomain"
+        ],
+        "read": [
+            "chimesdkvoice:GetVoiceProfileDomain"
+        ],
+        "update": [
+            "chimesdkvoice:GetVoiceProfileDomain",
+            "chimesdkvoice:UpdateVoiceProfileDomain"
+        ]
+    }
+}

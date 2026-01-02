@@ -1,0 +1,10 @@
+{
+    "aws_backup_data_source_plan": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:GetBackupPlan"
+        ],
+        "update": []
+    }
+}

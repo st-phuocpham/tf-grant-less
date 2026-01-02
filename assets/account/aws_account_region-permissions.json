@@ -1,0 +1,14 @@
+{
+    "aws_account_region": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "account:GetRegionOptStatus"
+        ],
+        "update": [
+            "account:DisableRegion",
+            "account:EnableRegion",
+            "account:GetRegionOptStatus"
+        ]
+    }
+}

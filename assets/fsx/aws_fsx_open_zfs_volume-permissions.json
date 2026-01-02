@@ -1,0 +1,19 @@
+{
+    "aws_fsx_open_zfs_volume": {
+        "create": [
+            "fsx:CreateVolume",
+            "fsx:DescribeVolumes"
+        ],
+        "delete": [
+            "fsx:DeleteVolume",
+            "fsx:DescribeVolumes"
+        ],
+        "read": [
+            "fsx:DescribeVolumes"
+        ],
+        "update": [
+            "fsx:DescribeVolumes",
+            "fsx:UpdateVolume"
+        ]
+    }
+}

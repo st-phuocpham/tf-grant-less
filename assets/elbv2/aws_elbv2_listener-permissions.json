@@ -1,0 +1,22 @@
+{
+    "aws_elbv2_listener": {
+        "create": [
+            "elbv2:AddTags",
+            "elbv2:CreateListener",
+            "elbv2:DescribeListenerAttributes",
+            "elbv2:ModifyListenerAttributes",
+            "elbv2:RemoveTags"
+        ],
+        "delete": [
+            "elbv2:DeleteListener"
+        ],
+        "read": [
+            "elbv2:DescribeListenerAttributes"
+        ],
+        "update": [
+            "elbv2:DescribeListenerAttributes",
+            "elbv2:ModifyListener",
+            "elbv2:ModifyListenerAttributes"
+        ]
+    }
+}

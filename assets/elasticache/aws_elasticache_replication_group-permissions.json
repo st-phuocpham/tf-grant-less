@@ -1,0 +1,31 @@
+{
+    "aws_elasticache_replication_group": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateReplicationGroup",
+            "elasticache:DescribeCacheClusters",
+            "elasticache:DescribeGlobalReplicationGroups",
+            "elasticache:DescribeReplicationGroups",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteCacheParameterGroup",
+            "elasticache:DeleteReplicationGroup",
+            "elasticache:DescribeGlobalReplicationGroups",
+            "elasticache:DescribeReplicationGroups",
+            "elasticache:DisassociateGlobalReplicationGroup"
+        ],
+        "read": [
+            "elasticache:DescribeCacheClusters",
+            "elasticache:DescribeReplicationGroups"
+        ],
+        "update": [
+            "elasticache:DecreaseReplicaCount",
+            "elasticache:DescribeCacheClusters",
+            "elasticache:DescribeReplicationGroups",
+            "elasticache:IncreaseReplicaCount",
+            "elasticache:ModifyReplicationGroup",
+            "elasticache:ModifyReplicationGroupShardConfiguration"
+        ]
+    }
+}

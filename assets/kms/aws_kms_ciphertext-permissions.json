@@ -1,0 +1,10 @@
+{
+    "aws_kms_ciphertext": {
+        "create": [
+            "kms:Encrypt"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

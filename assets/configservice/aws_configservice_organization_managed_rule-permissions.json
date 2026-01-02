@@ -1,0 +1,24 @@
+{
+    "aws_configservice_organization_managed_rule": {
+        "create": [
+            "configservice:DescribeOrganizationConfigRuleStatuses",
+            "configservice:DescribeOrganizationConfigRules",
+            "configservice:GetOrganizationConfigRuleDetailedStatus",
+            "configservice:PutOrganizationConfigRule"
+        ],
+        "delete": [
+            "configservice:DeleteOrganizationConfigRule",
+            "configservice:DescribeOrganizationConfigRuleStatuses",
+            "configservice:GetOrganizationConfigRuleDetailedStatus"
+        ],
+        "read": [
+            "configservice:DescribeOrganizationConfigRules"
+        ],
+        "update": [
+            "configservice:DescribeOrganizationConfigRuleStatuses",
+            "configservice:DescribeOrganizationConfigRules",
+            "configservice:GetOrganizationConfigRuleDetailedStatus",
+            "configservice:PutOrganizationConfigRule"
+        ]
+    }
+}

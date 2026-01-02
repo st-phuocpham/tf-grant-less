@@ -1,0 +1,12 @@
+{
+    "aws_elb_listener_policy": {
+        "create": [],
+        "delete": [
+            "elb:SetLoadBalancerPoliciesOfListener"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

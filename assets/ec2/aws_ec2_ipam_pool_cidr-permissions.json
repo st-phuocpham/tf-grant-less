@@ -1,0 +1,16 @@
+{
+    "aws_ec2_ipam_pool_cidr": {
+        "create": [
+            "ec2:GetIpamPoolCidrs",
+            "ec2:ProvisionIpamPoolCidr"
+        ],
+        "delete": [
+            "ec2:DeprovisionIpamPoolCidr",
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "read": [
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "update": []
+    }
+}

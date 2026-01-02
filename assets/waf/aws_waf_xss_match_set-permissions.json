@@ -1,0 +1,20 @@
+{
+    "aws_waf_xss_match_set": {
+        "create": [
+            "waf:CreateXssMatchSet",
+            "waf:GetXssMatchSet",
+            "waf:UpdateXssMatchSet"
+        ],
+        "delete": [
+            "waf:DeleteXssMatchSet",
+            "waf:UpdateXssMatchSet"
+        ],
+        "read": [
+            "waf:GetXssMatchSet"
+        ],
+        "update": [
+            "waf:GetXssMatchSet",
+            "waf:UpdateXssMatchSet"
+        ]
+    }
+}

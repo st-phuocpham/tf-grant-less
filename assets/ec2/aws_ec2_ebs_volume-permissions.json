@@ -1,0 +1,21 @@
+{
+    "aws_ec2_ebs_volume": {
+        "create": [
+            "ec2:CreateVolume",
+            "ec2:DescribeVolumes"
+        ],
+        "delete": [
+            "ec2:CreateSnapshot",
+            "ec2:DeleteVolume",
+            "ec2:DescribeSnapshots",
+            "ec2:DescribeVolumes"
+        ],
+        "read": [
+            "ec2:DescribeVolumes"
+        ],
+        "update": [
+            "ec2:DescribeVolumes",
+            "ec2:ModifyVolume"
+        ]
+    }
+}

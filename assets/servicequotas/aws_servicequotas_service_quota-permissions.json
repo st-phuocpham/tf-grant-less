@@ -1,0 +1,22 @@
+{
+    "aws_servicequotas_service_quota": {
+        "create": [
+            "servicequotas:GetAWSDefaultServiceQuota",
+            "servicequotas:GetRequestedServiceQuotaChange",
+            "servicequotas:GetServiceQuota",
+            "servicequotas:RequestServiceQuotaIncrease"
+        ],
+        "delete": [],
+        "read": [
+            "servicequotas:GetAWSDefaultServiceQuota",
+            "servicequotas:GetRequestedServiceQuotaChange",
+            "servicequotas:GetServiceQuota"
+        ],
+        "update": [
+            "servicequotas:GetAWSDefaultServiceQuota",
+            "servicequotas:GetRequestedServiceQuotaChange",
+            "servicequotas:GetServiceQuota",
+            "servicequotas:RequestServiceQuotaIncrease"
+        ]
+    }
+}

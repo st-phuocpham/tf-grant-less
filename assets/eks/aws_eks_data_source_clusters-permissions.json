@@ -1,0 +1,10 @@
+{
+    "aws_eks_data_source_clusters": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:ListClusters"
+        ],
+        "update": []
+    }
+}

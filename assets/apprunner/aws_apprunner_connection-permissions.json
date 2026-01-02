@@ -1,0 +1,18 @@
+{
+    "aws_apprunner_connection": {
+        "create": [
+            "apprunner:CreateConnection",
+            "apprunner:ListConnections"
+        ],
+        "delete": [
+            "apprunner:DeleteConnection",
+            "apprunner:ListConnections"
+        ],
+        "read": [
+            "apprunner:ListConnections"
+        ],
+        "update": [
+            "apprunner:ListConnections"
+        ]
+    }
+}

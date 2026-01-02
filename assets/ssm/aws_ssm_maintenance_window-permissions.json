@@ -1,0 +1,19 @@
+{
+    "aws_ssm_maintenance_window": {
+        "create": [
+            "ssm:CreateMaintenanceWindow",
+            "ssm:GetMaintenanceWindow",
+            "ssm:UpdateMaintenanceWindow"
+        ],
+        "delete": [
+            "ssm:DeleteMaintenanceWindow"
+        ],
+        "read": [
+            "ssm:GetMaintenanceWindow"
+        ],
+        "update": [
+            "ssm:GetMaintenanceWindow",
+            "ssm:UpdateMaintenanceWindow"
+        ]
+    }
+}

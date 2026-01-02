@@ -1,0 +1,18 @@
+{
+    "aws_appsync_domain_name": {
+        "create": [
+            "appsync:CreateDomainName",
+            "appsync:GetDomainName"
+        ],
+        "delete": [
+            "appsync:DeleteDomainName"
+        ],
+        "read": [
+            "appsync:GetDomainName"
+        ],
+        "update": [
+            "appsync:GetDomainName",
+            "appsync:UpdateDomainName"
+        ]
+    }
+}

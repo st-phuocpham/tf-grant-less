@@ -1,0 +1,19 @@
+{
+    "aws_redshift_cluster_snapshot": {
+        "create": [
+            "redshift:CreateClusterSnapshot",
+            "redshift:DescribeClusterSnapshots"
+        ],
+        "delete": [
+            "redshift:DeleteClusterSnapshot",
+            "redshift:DescribeClusterSnapshots"
+        ],
+        "read": [
+            "redshift:DescribeClusterSnapshots"
+        ],
+        "update": [
+            "redshift:DescribeClusterSnapshots",
+            "redshift:ModifyClusterSnapshot"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_securityhub_organization_admin_account": {
+        "create": [
+            "securityhub:EnableOrganizationAdminAccount",
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "delete": [
+            "securityhub:DisableOrganizationAdminAccount",
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "read": [
+            "securityhub:ListOrganizationAdminAccounts"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_eks_data_source_addon_version": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeAddonVersions"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_rolesanywhere_profile": {
+        "create": [
+            "rolesanywhere:CreateProfile",
+            "rolesanywhere:GetProfile"
+        ],
+        "delete": [
+            "rolesanywhere:DeleteProfile"
+        ],
+        "read": [
+            "rolesanywhere:GetProfile"
+        ],
+        "update": [
+            "rolesanywhere:DisableProfile",
+            "rolesanywhere:EnableProfile",
+            "rolesanywhere:GetProfile",
+            "rolesanywhere:UpdateProfile"
+        ]
+    }
+}

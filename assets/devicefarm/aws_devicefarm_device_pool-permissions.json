@@ -1,0 +1,20 @@
+{
+    "aws_devicefarm_device_pool": {
+        "create": [
+            "devicefarm:CreateDevicePool",
+            "devicefarm:GetDevicePool",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteDevicePool"
+        ],
+        "read": [
+            "devicefarm:GetDevicePool"
+        ],
+        "update": [
+            "devicefarm:GetDevicePool",
+            "devicefarm:UpdateDevicePool"
+        ]
+    }
+}

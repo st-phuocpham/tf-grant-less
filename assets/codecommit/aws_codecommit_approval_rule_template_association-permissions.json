@@ -1,0 +1,15 @@
+{
+    "aws_codecommit_approval_rule_template_association": {
+        "create": [
+            "codecommit:AssociateApprovalRuleTemplateWithRepository",
+            "codecommit:ListRepositoriesForApprovalRuleTemplate"
+        ],
+        "delete": [
+            "codecommit:DisassociateApprovalRuleTemplateFromRepository"
+        ],
+        "read": [
+            "codecommit:ListRepositoriesForApprovalRuleTemplate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_keyspaces_keyspace": {
+        "create": [
+            "keyspaces:CreateKeyspace",
+            "keyspaces:GetKeyspace"
+        ],
+        "delete": [
+            "keyspaces:DeleteKeyspace",
+            "keyspaces:GetKeyspace"
+        ],
+        "read": [
+            "keyspaces:GetKeyspace"
+        ],
+        "update": [
+            "keyspaces:GetKeyspace"
+        ]
+    }
+}

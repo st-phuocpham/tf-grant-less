@@ -1,0 +1,20 @@
+{
+    "aws_devicefarm_test_grid_project": {
+        "create": [
+            "devicefarm:CreateTestGridProject",
+            "devicefarm:GetTestGridProject",
+            "devicefarm:TagResource",
+            "devicefarm:UntagResource"
+        ],
+        "delete": [
+            "devicefarm:DeleteTestGridProject"
+        ],
+        "read": [
+            "devicefarm:GetTestGridProject"
+        ],
+        "update": [
+            "devicefarm:GetTestGridProject",
+            "devicefarm:UpdateTestGridProject"
+        ]
+    }
+}

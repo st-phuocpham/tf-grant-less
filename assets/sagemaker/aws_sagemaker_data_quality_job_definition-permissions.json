@@ -1,0 +1,17 @@
+{
+    "aws_sagemaker_data_quality_job_definition": {
+        "create": [
+            "sagemaker:CreateDataQualityJobDefinition",
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ],
+        "delete": [
+            "sagemaker:DeleteDataQualityJobDefinition"
+        ],
+        "read": [
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ],
+        "update": [
+            "sagemaker:DescribeDataQualityJobDefinition"
+        ]
+    }
+}

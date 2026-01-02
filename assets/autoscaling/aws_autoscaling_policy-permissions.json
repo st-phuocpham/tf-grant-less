@@ -1,0 +1,18 @@
+{
+    "aws_autoscaling_policy": {
+        "create": [
+            "autoscaling:DescribePolicies",
+            "autoscaling:PutScalingPolicy"
+        ],
+        "delete": [
+            "autoscaling:DeletePolicy"
+        ],
+        "read": [
+            "autoscaling:DescribePolicies"
+        ],
+        "update": [
+            "autoscaling:DescribePolicies",
+            "autoscaling:PutScalingPolicy"
+        ]
+    }
+}

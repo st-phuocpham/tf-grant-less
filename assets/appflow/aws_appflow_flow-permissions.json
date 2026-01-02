@@ -1,0 +1,19 @@
+{
+    "aws_appflow_flow": {
+        "create": [
+            "appflow:CreateFlow",
+            "appflow:DescribeFlow"
+        ],
+        "delete": [
+            "appflow:DeleteFlow",
+            "appflow:DescribeFlow"
+        ],
+        "read": [
+            "appflow:DescribeFlow"
+        ],
+        "update": [
+            "appflow:DescribeFlow",
+            "appflow:UpdateFlow"
+        ]
+    }
+}

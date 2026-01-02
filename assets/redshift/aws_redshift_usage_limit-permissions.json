@@ -1,0 +1,18 @@
+{
+    "aws_redshift_usage_limit": {
+        "create": [
+            "redshift:CreateUsageLimit",
+            "redshift:DescribeUsageLimits"
+        ],
+        "delete": [
+            "redshift:DeleteUsageLimit"
+        ],
+        "read": [
+            "redshift:DescribeUsageLimits"
+        ],
+        "update": [
+            "redshift:DescribeUsageLimits",
+            "redshift:ModifyUsageLimit"
+        ]
+    }
+}

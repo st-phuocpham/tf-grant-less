@@ -1,4 +1,4 @@
 {
-    "resourceDomain": "/assets/customerprofiles/resourceDomain-permissions.json",
-    "resourceProfile": "/assets/customerprofiles/resourceProfile-permissions.json"
+    "aws_customerprofiles_domain": "/assets/customerprofiles/aws_customerprofiles_domain-permissions.json",
+    "aws_customerprofiles_profile": "/assets/customerprofiles/aws_customerprofiles_profile-permissions.json"
 }

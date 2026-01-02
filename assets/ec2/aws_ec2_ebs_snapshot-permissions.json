@@ -1,0 +1,22 @@
+{
+    "aws_ec2_ebs_snapshot": {
+        "create": [
+            "ec2:CreateSnapshot",
+            "ec2:DescribeSnapshotTierStatus",
+            "ec2:DescribeSnapshots",
+            "ec2:ModifySnapshotTier"
+        ],
+        "delete": [
+            "ec2:DeleteSnapshot"
+        ],
+        "read": [
+            "ec2:DescribeSnapshots"
+        ],
+        "update": [
+            "ec2:DescribeSnapshotTierStatus",
+            "ec2:DescribeSnapshots",
+            "ec2:ModifySnapshotTier",
+            "ec2:RestoreSnapshotTier"
+        ]
+    }
+}

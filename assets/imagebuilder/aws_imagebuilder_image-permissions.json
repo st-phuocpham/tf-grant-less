@@ -1,0 +1,17 @@
+{
+    "aws_imagebuilder_image": {
+        "create": [
+            "imagebuilder:CreateImage",
+            "imagebuilder:GetImage"
+        ],
+        "delete": [
+            "imagebuilder:DeleteImage"
+        ],
+        "read": [
+            "imagebuilder:GetImage"
+        ],
+        "update": [
+            "imagebuilder:GetImage"
+        ]
+    }
+}

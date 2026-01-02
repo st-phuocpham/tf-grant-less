@@ -1,7 +1,7 @@
 {
-    "dataSourceGroup": "/assets/identitystore/dataSourceGroup-permissions.json",
-    "dataSourceUser": "/assets/identitystore/dataSourceUser-permissions.json",
-    "resourceGroup": "/assets/identitystore/resourceGroup-permissions.json",
-    "resourceGroupMembership": "/assets/identitystore/resourceGroupMembership-permissions.json",
-    "resourceUser": "/assets/identitystore/resourceUser-permissions.json"
+    "aws_identitystore_data_source_group": "/assets/identitystore/aws_identitystore_data_source_group-permissions.json",
+    "aws_identitystore_data_source_user": "/assets/identitystore/aws_identitystore_data_source_user-permissions.json",
+    "aws_identitystore_group": "/assets/identitystore/aws_identitystore_group-permissions.json",
+    "aws_identitystore_group_membership": "/assets/identitystore/aws_identitystore_group_membership-permissions.json",
+    "aws_identitystore_user": "/assets/identitystore/aws_identitystore_user-permissions.json"
 }

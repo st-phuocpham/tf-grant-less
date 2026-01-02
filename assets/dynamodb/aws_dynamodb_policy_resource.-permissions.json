@@ -1,0 +1,17 @@
+{
+    "aws_dynamodb_policy_resource.": {
+        "create": [
+            "dynamodb:GetResourcePolicy",
+            "dynamodb:PutResourcePolicy"
+        ],
+        "delete": [
+            "dynamodb:DeleteResourcePolicy"
+        ],
+        "read": [
+            "dynamodb:GetResourcePolicy"
+        ],
+        "update": [
+            "dynamodb:PutResourcePolicy"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_connect_bot_association": {
+        "create": [
+            "connect:AssociateBot",
+            "connect:ListBots"
+        ],
+        "delete": [
+            "connect:DisassociateBot"
+        ],
+        "read": [
+            "connect:ListBots"
+        ],
+        "update": []
+    }
+}

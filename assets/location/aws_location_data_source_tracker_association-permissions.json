@@ -1,0 +1,10 @@
+{
+    "aws_location_data_source_tracker_association": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:ListTrackerConsumers"
+        ],
+        "update": []
+    }
+}

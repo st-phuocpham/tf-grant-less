@@ -1,12 +1,12 @@
 {
-    "dataSourceDataLakeSettings": "/assets/lakeformation/dataSourceDataLakeSettings-permissions.json",
-    "dataSourcePermissions": "/assets/lakeformation/dataSourcePermissions-permissions.json",
-    "dataSourceResource": "/assets/lakeformation/dataSourceResource-permissions.json",
-    "resourceDataLakeSettings": "/assets/lakeformation/resourceDataLakeSettings-permissions.json",
-    "resourceIdentityCenterConfiguration.": "/assets/lakeformation/resourceIdentityCenterConfiguration.-permissions.json",
-    "resourceLFTag": "/assets/lakeformation/resourceLFTag-permissions.json",
-    "resourceLFTagResource.": "/assets/lakeformation/resourceLFTagResource.-permissions.json",
-    "resourcePermissions": "/assets/lakeformation/resourcePermissions-permissions.json",
-    "resourceResource": "/assets/lakeformation/resourceResource-permissions.json",
-    "resourceResourceLFTags": "/assets/lakeformation/resourceResourceLFTags-permissions.json"
+    "aws_lakeformation_data_lake_settings": "/assets/lakeformation/aws_lakeformation_data_lake_settings-permissions.json",
+    "aws_lakeformation_data_source_data_lake_settings": "/assets/lakeformation/aws_lakeformation_data_source_data_lake_settings-permissions.json",
+    "aws_lakeformation_data_source_permissions": "/assets/lakeformation/aws_lakeformation_data_source_permissions-permissions.json",
+    "aws_lakeformation_data_source_resource": "/assets/lakeformation/aws_lakeformation_data_source_resource-permissions.json",
+    "aws_lakeformation_identity_center_configuration.": "/assets/lakeformation/aws_lakeformation_identity_center_configuration.-permissions.json",
+    "aws_lakeformation_lf_tag": "/assets/lakeformation/aws_lakeformation_lf_tag-permissions.json",
+    "aws_lakeformation_lf_tag_resource.": "/assets/lakeformation/aws_lakeformation_lf_tag_resource.-permissions.json",
+    "aws_lakeformation_permissions": "/assets/lakeformation/aws_lakeformation_permissions-permissions.json",
+    "aws_lakeformation_resource": "/assets/lakeformation/aws_lakeformation_resource-permissions.json",
+    "aws_lakeformation_resource_lf_tags": "/assets/lakeformation/aws_lakeformation_resource_lf_tags-permissions.json"
 }

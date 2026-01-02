@@ -1,0 +1,15 @@
+{
+    "aws_backup_vault_lock_configuration": {
+        "create": [
+            "backup:DescribeBackupVault",
+            "backup:PutBackupVaultLockConfiguration"
+        ],
+        "delete": [
+            "backup:DeleteBackupVaultLockConfiguration"
+        ],
+        "read": [
+            "backup:DescribeBackupVault"
+        ],
+        "update": []
+    }
+}

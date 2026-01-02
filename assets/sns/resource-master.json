@@ -1,9 +1,9 @@
 {
-    "dataSourceTopic": "/assets/sns/dataSourceTopic-permissions.json",
-    "resourcePlatformApplication": "/assets/sns/resourcePlatformApplication-permissions.json",
-    "resourceSMSPreferences": "/assets/sns/resourceSMSPreferences-permissions.json",
-    "resourceTopic": "/assets/sns/resourceTopic-permissions.json",
-    "resourceTopicDataProtectionPolicy": "/assets/sns/resourceTopicDataProtectionPolicy-permissions.json",
-    "resourceTopicPolicy": "/assets/sns/resourceTopicPolicy-permissions.json",
-    "resourceTopicSubscription": "/assets/sns/resourceTopicSubscription-permissions.json"
+    "aws_sns_data_source_topic": "/assets/sns/aws_sns_data_source_topic-permissions.json",
+    "aws_sns_platform_application": "/assets/sns/aws_sns_platform_application-permissions.json",
+    "aws_sns_sms_preferences": "/assets/sns/aws_sns_sms_preferences-permissions.json",
+    "aws_sns_topic": "/assets/sns/aws_sns_topic-permissions.json",
+    "aws_sns_topic_data_protection_policy": "/assets/sns/aws_sns_topic_data_protection_policy-permissions.json",
+    "aws_sns_topic_policy": "/assets/sns/aws_sns_topic_policy-permissions.json",
+    "aws_sns_topic_subscription": "/assets/sns/aws_sns_topic_subscription-permissions.json"
 }

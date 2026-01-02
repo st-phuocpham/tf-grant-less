@@ -1,0 +1,18 @@
+{
+    "aws_codestarconnections_host": {
+        "create": [
+            "codestarconnections:CreateHost",
+            "codestarconnections:GetHost"
+        ],
+        "delete": [
+            "codestarconnections:DeleteHost"
+        ],
+        "read": [
+            "codestarconnections:GetHost"
+        ],
+        "update": [
+            "codestarconnections:GetHost",
+            "codestarconnections:UpdateHost"
+        ]
+    }
+}

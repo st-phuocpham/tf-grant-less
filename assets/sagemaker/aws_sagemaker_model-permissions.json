@@ -1,0 +1,17 @@
+{
+    "aws_sagemaker_model": {
+        "create": [
+            "sagemaker:CreateModel",
+            "sagemaker:DescribeModel"
+        ],
+        "delete": [
+            "sagemaker:DeleteModel"
+        ],
+        "read": [
+            "sagemaker:DescribeModel"
+        ],
+        "update": [
+            "sagemaker:DescribeModel"
+        ]
+    }
+}

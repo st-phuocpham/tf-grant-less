@@ -1,0 +1,16 @@
+{
+    "aws_odb_network_peering_connection.": {
+        "create": [
+            "odb:CreateOdbPeeringConnection",
+            "odb:GetOdbPeeringConnection"
+        ],
+        "delete": [
+            "odb:DeleteOdbPeeringConnection",
+            "odb:GetOdbPeeringConnection"
+        ],
+        "read": [
+            "odb:GetOdbPeeringConnection"
+        ],
+        "update": []
+    }
+}

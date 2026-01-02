@@ -1,0 +1,10 @@
+{
+    "aws_ssmcontacts_data_source_plan": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmcontacts:GetContact"
+        ],
+        "update": []
+    }
+}

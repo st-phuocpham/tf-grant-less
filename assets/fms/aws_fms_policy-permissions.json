@@ -1,0 +1,18 @@
+{
+    "aws_fms_policy": {
+        "create": [
+            "fms:GetPolicy",
+            "fms:PutPolicy"
+        ],
+        "delete": [
+            "fms:DeletePolicy"
+        ],
+        "read": [
+            "fms:GetPolicy"
+        ],
+        "update": [
+            "fms:GetPolicy",
+            "fms:PutPolicy"
+        ]
+    }
+}

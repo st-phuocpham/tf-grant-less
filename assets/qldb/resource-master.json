@@ -1,5 +1,5 @@
 {
-    "dataSourceLedger": "/assets/qldb/dataSourceLedger-permissions.json",
-    "resourceLedger": "/assets/qldb/resourceLedger-permissions.json",
-    "resourceStream": "/assets/qldb/resourceStream-permissions.json"
+    "aws_qldb_data_source_ledger": "/assets/qldb/aws_qldb_data_source_ledger-permissions.json",
+    "aws_qldb_ledger": "/assets/qldb/aws_qldb_ledger-permissions.json",
+    "aws_qldb_stream": "/assets/qldb/aws_qldb_stream-permissions.json"
 }

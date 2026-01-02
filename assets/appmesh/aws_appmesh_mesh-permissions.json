@@ -1,0 +1,18 @@
+{
+    "aws_appmesh_mesh": {
+        "create": [
+            "appmesh:CreateMesh",
+            "appmesh:DescribeMesh"
+        ],
+        "delete": [
+            "appmesh:DeleteMesh"
+        ],
+        "read": [
+            "appmesh:DescribeMesh"
+        ],
+        "update": [
+            "appmesh:DescribeMesh",
+            "appmesh:UpdateMesh"
+        ]
+    }
+}

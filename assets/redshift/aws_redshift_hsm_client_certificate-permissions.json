@@ -1,0 +1,17 @@
+{
+    "aws_redshift_hsm_client_certificate": {
+        "create": [
+            "redshift:CreateHsmClientCertificate",
+            "redshift:DescribeHsmClientCertificates"
+        ],
+        "delete": [
+            "redshift:DeleteHsmClientCertificate"
+        ],
+        "read": [
+            "redshift:DescribeHsmClientCertificates"
+        ],
+        "update": [
+            "redshift:DescribeHsmClientCertificates"
+        ]
+    }
+}

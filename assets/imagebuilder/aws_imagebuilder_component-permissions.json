@@ -1,0 +1,17 @@
+{
+    "aws_imagebuilder_component": {
+        "create": [
+            "imagebuilder:CreateComponent",
+            "imagebuilder:GetComponent"
+        ],
+        "delete": [
+            "imagebuilder:DeleteComponent"
+        ],
+        "read": [
+            "imagebuilder:GetComponent"
+        ],
+        "update": [
+            "imagebuilder:GetComponent"
+        ]
+    }
+}

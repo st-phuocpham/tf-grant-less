@@ -1,0 +1,21 @@
+{
+    "aws_comprehend_document_classifier": {
+        "create": [
+            "comprehend:CreateDocumentClassifier",
+            "comprehend:DescribeDocumentClassifier"
+        ],
+        "delete": [
+            "comprehend:DeleteDocumentClassifier",
+            "comprehend:DescribeDocumentClassifier",
+            "comprehend:ListDocumentClassifiers",
+            "comprehend:StopTrainingDocumentClassifier"
+        ],
+        "read": [
+            "comprehend:DescribeDocumentClassifier"
+        ],
+        "update": [
+            "comprehend:CreateDocumentClassifier",
+            "comprehend:DescribeDocumentClassifier"
+        ]
+    }
+}

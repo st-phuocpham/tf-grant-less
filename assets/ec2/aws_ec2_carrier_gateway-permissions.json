@@ -1,0 +1,18 @@
+{
+    "aws_ec2_carrier_gateway": {
+        "create": [
+            "ec2:CreateCarrierGateway",
+            "ec2:DescribeCarrierGateways"
+        ],
+        "delete": [
+            "ec2:DeleteCarrierGateway",
+            "ec2:DescribeCarrierGateways"
+        ],
+        "read": [
+            "ec2:DescribeCarrierGateways"
+        ],
+        "update": [
+            "ec2:DescribeCarrierGateways"
+        ]
+    }
+}

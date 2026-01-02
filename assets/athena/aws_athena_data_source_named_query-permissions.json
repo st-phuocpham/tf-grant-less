@@ -1,0 +1,11 @@
+{
+    "aws_athena_data_source_named_query": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "athena:BatchGetNamedQuery",
+            "athena:ListNamedQueries"
+        ],
+        "update": []
+    }
+}

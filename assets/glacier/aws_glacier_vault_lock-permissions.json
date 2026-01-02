@@ -1,0 +1,16 @@
+{
+    "aws_glacier_vault_lock": {
+        "create": [
+            "glacier:CompleteVaultLock",
+            "glacier:GetVaultLock",
+            "glacier:InitiateVaultLock"
+        ],
+        "delete": [
+            "glacier:AbortVaultLock"
+        ],
+        "read": [
+            "glacier:GetVaultLock"
+        ],
+        "update": []
+    }
+}

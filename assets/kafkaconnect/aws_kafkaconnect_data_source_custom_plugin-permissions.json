@@ -1,0 +1,10 @@
+{
+    "aws_kafkaconnect_data_source_custom_plugin": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListCustomPlugins"
+        ],
+        "update": []
+    }
+}

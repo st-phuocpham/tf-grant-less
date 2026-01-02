@@ -1,0 +1,18 @@
+{
+    "aws_macie2_findings_filter": {
+        "create": [
+            "macie2:CreateFindingsFilter",
+            "macie2:GetFindingsFilter"
+        ],
+        "delete": [
+            "macie2:DeleteFindingsFilter"
+        ],
+        "read": [
+            "macie2:GetFindingsFilter"
+        ],
+        "update": [
+            "macie2:GetFindingsFilter",
+            "macie2:UpdateFindingsFilter"
+        ]
+    }
+}

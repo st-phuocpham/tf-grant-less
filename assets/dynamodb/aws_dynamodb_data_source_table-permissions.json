@@ -1,0 +1,12 @@
+{
+    "aws_dynamodb_data_source_table": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeTable",
+            "dynamodb:DescribeTimeToLive"
+        ],
+        "update": []
+    }
+}

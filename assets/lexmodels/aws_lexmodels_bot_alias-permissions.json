@@ -1,0 +1,19 @@
+{
+    "aws_lexmodels_bot_alias": {
+        "create": [
+            "lexmodels:GetBotAlias",
+            "lexmodels:PutBotAlias"
+        ],
+        "delete": [
+            "lexmodels:DeleteBotAlias",
+            "lexmodels:GetBotAlias"
+        ],
+        "read": [
+            "lexmodels:GetBotAlias"
+        ],
+        "update": [
+            "lexmodels:GetBotAlias",
+            "lexmodels:PutBotAlias"
+        ]
+    }
+}

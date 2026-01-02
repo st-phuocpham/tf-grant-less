@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_roles": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListRoles"
+        ],
+        "update": []
+    }
+}

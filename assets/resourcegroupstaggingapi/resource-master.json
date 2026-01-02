@@ -1,3 +1,3 @@
 {
-    "dataSourceResources": "/assets/resourcegroupstaggingapi/dataSourceResources-permissions.json"
+    "aws_resourcegroupstaggingapi_data_source_resources": "/assets/resourcegroupstaggingapi/aws_resourcegroupstaggingapi_data_source_resources-permissions.json"
 }

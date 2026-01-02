@@ -1,0 +1,11 @@
+{
+    "aws_glue_data_source_catalog_table": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:GetPartitionIndexes",
+            "glue:GetTable"
+        ],
+        "update": []
+    }
+}

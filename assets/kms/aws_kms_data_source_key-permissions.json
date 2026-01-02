@@ -1,0 +1,10 @@
+{
+    "aws_kms_data_source_key": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:DescribeKey"
+        ],
+        "update": []
+    }
+}

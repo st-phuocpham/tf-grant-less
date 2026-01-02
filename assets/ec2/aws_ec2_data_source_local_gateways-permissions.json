@@ -1,0 +1,10 @@
+{
+    "aws_ec2_data_source_local_gateways": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeLocalGateways"
+        ],
+        "update": []
+    }
+}

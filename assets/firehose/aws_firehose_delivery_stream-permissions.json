@@ -1,0 +1,22 @@
+{
+    "aws_firehose_delivery_stream": {
+        "create": [
+            "firehose:CreateDeliveryStream",
+            "firehose:DescribeDeliveryStream",
+            "firehose:StartDeliveryStreamEncryption"
+        ],
+        "delete": [
+            "firehose:DeleteDeliveryStream",
+            "firehose:DescribeDeliveryStream"
+        ],
+        "read": [
+            "firehose:DescribeDeliveryStream"
+        ],
+        "update": [
+            "firehose:DescribeDeliveryStream",
+            "firehose:StartDeliveryStreamEncryption",
+            "firehose:StopDeliveryStreamEncryption",
+            "firehose:UpdateDestination"
+        ]
+    }
+}

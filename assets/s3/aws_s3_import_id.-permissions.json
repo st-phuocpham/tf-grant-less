@@ -1,0 +1,8 @@
+{
+    "aws_s3_import_id.": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

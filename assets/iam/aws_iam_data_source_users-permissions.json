@@ -1,0 +1,10 @@
+{
+    "aws_iam_data_source_users": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListUsers"
+        ],
+        "update": []
+    }
+}

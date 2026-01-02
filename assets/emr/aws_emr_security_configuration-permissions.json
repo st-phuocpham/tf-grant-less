@@ -1,0 +1,15 @@
+{
+    "aws_emr_security_configuration": {
+        "create": [
+            "emr:CreateSecurityConfiguration",
+            "emr:DescribeSecurityConfiguration"
+        ],
+        "delete": [
+            "emr:DeleteSecurityConfiguration"
+        ],
+        "read": [
+            "emr:DescribeSecurityConfiguration"
+        ],
+        "update": []
+    }
+}

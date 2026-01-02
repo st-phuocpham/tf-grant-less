@@ -1,0 +1,18 @@
+{
+    "aws_apigatewayv2_integration": {
+        "create": [
+            "apigatewayv2:CreateIntegration",
+            "apigatewayv2:GetIntegration"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteIntegration"
+        ],
+        "read": [
+            "apigatewayv2:GetIntegration"
+        ],
+        "update": [
+            "apigatewayv2:GetIntegration",
+            "apigatewayv2:UpdateIntegration"
+        ]
+    }
+}

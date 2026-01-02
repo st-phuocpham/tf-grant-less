@@ -1,0 +1,16 @@
+{
+    "aws_resourcegroups_resource": {
+        "create": [
+            "resourcegroups:GroupResources",
+            "resourcegroups:ListGroupResources"
+        ],
+        "delete": [
+            "resourcegroups:ListGroupResources",
+            "resourcegroups:UngroupResources"
+        ],
+        "read": [
+            "resourcegroups:ListGroupResources"
+        ],
+        "update": []
+    }
+}

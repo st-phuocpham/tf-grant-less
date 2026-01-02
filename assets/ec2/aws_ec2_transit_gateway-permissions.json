@@ -1,0 +1,20 @@
+{
+    "aws_ec2_transit_gateway": {
+        "create": [
+            "ec2:CreateTransitGateway",
+            "ec2:DescribeTransitGateways",
+            "ec2:ModifyTransitGateway"
+        ],
+        "delete": [
+            "ec2:DeleteTransitGateway",
+            "ec2:DescribeTransitGateways"
+        ],
+        "read": [
+            "ec2:DescribeTransitGateways"
+        ],
+        "update": [
+            "ec2:DescribeTransitGateways",
+            "ec2:ModifyTransitGateway"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_wafregional_data_source_web_acl": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafregional:ListWebACLs"
+        ],
+        "update": []
+    }
+}

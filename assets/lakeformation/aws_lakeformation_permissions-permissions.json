@@ -1,0 +1,15 @@
+{
+    "aws_lakeformation_permissions": {
+        "create": [
+            "lakeformation:GrantPermissions",
+            "lakeformation:ListPermissions"
+        ],
+        "delete": [
+            "lakeformation:RevokePermissions"
+        ],
+        "read": [
+            "lakeformation:ListPermissions"
+        ],
+        "update": []
+    }
+}

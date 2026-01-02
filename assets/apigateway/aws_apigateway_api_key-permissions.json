@@ -1,0 +1,18 @@
+{
+    "aws_apigateway_api_key": {
+        "create": [
+            "apigateway:CreateApiKey",
+            "apigateway:GetApiKey"
+        ],
+        "delete": [
+            "apigateway:DeleteApiKey"
+        ],
+        "read": [
+            "apigateway:GetApiKey"
+        ],
+        "update": [
+            "apigateway:GetApiKey",
+            "apigateway:UpdateApiKey"
+        ]
+    }
+}

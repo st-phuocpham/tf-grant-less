@@ -1,0 +1,11 @@
+{
+    "aws_connect_data_source_quick_connect": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeQuickConnect",
+            "connect:ListQuickConnects"
+        ],
+        "update": []
+    }
+}

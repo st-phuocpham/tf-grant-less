@@ -1,0 +1,16 @@
+{
+    "aws_ec2_client_vpn_route": {
+        "create": [
+            "ec2:CreateClientVpnRoute",
+            "ec2:DescribeClientVpnRoutes"
+        ],
+        "delete": [
+            "ec2:DeleteClientVpnRoute",
+            "ec2:DescribeClientVpnRoutes"
+        ],
+        "read": [
+            "ec2:DescribeClientVpnRoutes"
+        ],
+        "update": []
+    }
+}

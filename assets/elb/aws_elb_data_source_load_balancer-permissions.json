@@ -1,0 +1,12 @@
+{
+    "aws_elb_data_source_load_balancer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elb:DescribeLoadBalancerAttributes",
+            "elb:DescribeLoadBalancers",
+            "elb:DescribeTags"
+        ],
+        "update": []
+    }
+}

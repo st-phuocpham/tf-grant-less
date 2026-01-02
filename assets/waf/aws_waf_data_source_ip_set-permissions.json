@@ -1,0 +1,10 @@
+{
+    "aws_waf_data_source_ip_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListIPSets"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "aws_waf_size_constraint_set": {
+        "create": [
+            "waf:CreateSizeConstraintSet",
+            "waf:GetSizeConstraintSet",
+            "waf:UpdateSizeConstraintSet"
+        ],
+        "delete": [
+            "waf:DeleteSizeConstraintSet",
+            "waf:UpdateSizeConstraintSet"
+        ],
+        "read": [
+            "waf:GetSizeConstraintSet"
+        ],
+        "update": [
+            "waf:GetSizeConstraintSet",
+            "waf:UpdateSizeConstraintSet"
+        ]
+    }
+}

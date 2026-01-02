@@ -1,0 +1,22 @@
+{
+    "aws_codebuild_project": {
+        "create": [
+            "codebuild:BatchGetProjects",
+            "codebuild:CreateProject",
+            "codebuild:ListProjects",
+            "codebuild:UpdateProjectVisibility"
+        ],
+        "delete": [
+            "codebuild:DeleteProject"
+        ],
+        "read": [
+            "codebuild:BatchGetProjects"
+        ],
+        "update": [
+            "codebuild:BatchGetProjects",
+            "codebuild:ListProjects",
+            "codebuild:UpdateProject",
+            "codebuild:UpdateProjectVisibility"
+        ]
+    }
+}

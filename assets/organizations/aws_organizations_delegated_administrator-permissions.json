@@ -1,0 +1,15 @@
+{
+    "aws_organizations_delegated_administrator": {
+        "create": [
+            "organizations:ListDelegatedAdministrators",
+            "organizations:RegisterDelegatedAdministrator"
+        ],
+        "delete": [
+            "organizations:DeregisterDelegatedAdministrator"
+        ],
+        "read": [
+            "organizations:ListDelegatedAdministrators"
+        ],
+        "update": []
+    }
+}

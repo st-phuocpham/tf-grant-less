@@ -1,0 +1,18 @@
+{
+    "aws_securityhub_insight": {
+        "create": [
+            "securityhub:CreateInsight",
+            "securityhub:GetInsights"
+        ],
+        "delete": [
+            "securityhub:DeleteInsight"
+        ],
+        "read": [
+            "securityhub:GetInsights"
+        ],
+        "update": [
+            "securityhub:GetInsights",
+            "securityhub:UpdateInsight"
+        ]
+    }
+}

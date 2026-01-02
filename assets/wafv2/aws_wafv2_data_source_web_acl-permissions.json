@@ -1,0 +1,12 @@
+{
+    "aws_wafv2_data_source_web_acl": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "wafv2:GetWebACL",
+            "wafv2:GetWebACLForResource",
+            "wafv2:ListWebACLs"
+        ],
+        "update": []
+    }
+}

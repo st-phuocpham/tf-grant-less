@@ -1,0 +1,20 @@
+{
+    "aws_guardduty_member": {
+        "create": [
+            "guardduty:CreateMembers",
+            "guardduty:GetMembers",
+            "guardduty:InviteMembers"
+        ],
+        "delete": [
+            "guardduty:DeleteMembers"
+        ],
+        "read": [
+            "guardduty:GetMembers"
+        ],
+        "update": [
+            "guardduty:DisassociateMembers",
+            "guardduty:GetMembers",
+            "guardduty:InviteMembers"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_datapipeline_pipeline": {
+        "create": [
+            "datapipeline:CreatePipeline",
+            "datapipeline:DescribePipelines"
+        ],
+        "delete": [
+            "datapipeline:DeletePipeline",
+            "datapipeline:DescribePipelines"
+        ],
+        "read": [
+            "datapipeline:DescribePipelines"
+        ],
+        "update": [
+            "datapipeline:DescribePipelines"
+        ]
+    }
+}

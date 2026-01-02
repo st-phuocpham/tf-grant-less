@@ -1,0 +1,12 @@
+{
+    "aws_efs_file_system_policy": {
+        "create": [],
+        "delete": [
+            "efs:DeleteFileSystemPolicy"
+        ],
+        "read": [
+            "efs:DescribeFileSystemPolicy"
+        ],
+        "update": []
+    }
+}

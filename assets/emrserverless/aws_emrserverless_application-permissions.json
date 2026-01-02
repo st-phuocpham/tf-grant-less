@@ -1,0 +1,19 @@
+{
+    "aws_emrserverless_application": {
+        "create": [
+            "emrserverless:CreateApplication",
+            "emrserverless:GetApplication"
+        ],
+        "delete": [
+            "emrserverless:DeleteApplication",
+            "emrserverless:GetApplication"
+        ],
+        "read": [
+            "emrserverless:GetApplication"
+        ],
+        "update": [
+            "emrserverless:GetApplication",
+            "emrserverless:UpdateApplication"
+        ]
+    }
+}

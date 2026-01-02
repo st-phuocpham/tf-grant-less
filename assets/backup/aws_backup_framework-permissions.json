@@ -1,0 +1,19 @@
+{
+    "aws_backup_framework": {
+        "create": [
+            "backup:CreateFramework",
+            "backup:DescribeFramework"
+        ],
+        "delete": [
+            "backup:DeleteFramework",
+            "backup:DescribeFramework"
+        ],
+        "read": [
+            "backup:DescribeFramework"
+        ],
+        "update": [
+            "backup:DescribeFramework",
+            "backup:UpdateFramework"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_xray_encryption_config": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "xray:GetEncryptionConfig"
+        ],
+        "update": []
+    }
+}

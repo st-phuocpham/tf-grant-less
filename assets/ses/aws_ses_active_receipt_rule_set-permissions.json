@@ -1,0 +1,15 @@
+{
+    "aws_ses_active_receipt_rule_set": {
+        "create": [],
+        "delete": [
+            "ses:SetActiveReceiptRuleSet"
+        ],
+        "read": [
+            "ses:DescribeActiveReceiptRuleSet"
+        ],
+        "update": [
+            "ses:DescribeActiveReceiptRuleSet",
+            "ses:SetActiveReceiptRuleSet"
+        ]
+    }
+}

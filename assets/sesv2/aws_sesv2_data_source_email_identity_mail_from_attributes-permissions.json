@@ -1,0 +1,10 @@
+{
+    "aws_sesv2_data_source_email_identity_mail_from_attributes": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetEmailIdentity"
+        ],
+        "update": []
+    }
+}

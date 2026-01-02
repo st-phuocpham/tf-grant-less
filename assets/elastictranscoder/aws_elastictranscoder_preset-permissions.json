@@ -1,0 +1,15 @@
+{
+    "aws_elastictranscoder_preset": {
+        "create": [
+            "elastictranscoder:CreatePreset",
+            "elastictranscoder:ReadPreset"
+        ],
+        "delete": [
+            "elastictranscoder:DeletePreset"
+        ],
+        "read": [
+            "elastictranscoder:ReadPreset"
+        ],
+        "update": []
+    }
+}

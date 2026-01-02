@@ -1,6 +1,6 @@
 {
-    "resourceLanguageModel": "/assets/transcribe/resourceLanguageModel-permissions.json",
-    "resourceMedicalVocabulary": "/assets/transcribe/resourceMedicalVocabulary-permissions.json",
-    "resourceVocabulary": "/assets/transcribe/resourceVocabulary-permissions.json",
-    "resourceVocabularyFilter": "/assets/transcribe/resourceVocabularyFilter-permissions.json"
+    "aws_transcribe_language_model": "/assets/transcribe/aws_transcribe_language_model-permissions.json",
+    "aws_transcribe_medical_vocabulary": "/assets/transcribe/aws_transcribe_medical_vocabulary-permissions.json",
+    "aws_transcribe_vocabulary": "/assets/transcribe/aws_transcribe_vocabulary-permissions.json",
+    "aws_transcribe_vocabulary_filter": "/assets/transcribe/aws_transcribe_vocabulary_filter-permissions.json"
 }

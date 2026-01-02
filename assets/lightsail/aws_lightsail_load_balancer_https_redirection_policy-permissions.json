@@ -1,0 +1,21 @@
+{
+    "aws_lightsail_load_balancer_https_redirection_policy": {
+        "create": [
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ],
+        "delete": [
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ],
+        "read": [
+            "lightsail:GetLoadBalancer"
+        ],
+        "update": [
+            "lightsail:GetLoadBalancer",
+            "lightsail:GetOperation",
+            "lightsail:UpdateLoadBalancerAttribute"
+        ]
+    }
+}

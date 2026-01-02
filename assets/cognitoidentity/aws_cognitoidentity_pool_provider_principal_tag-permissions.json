@@ -1,0 +1,18 @@
+{
+    "aws_cognitoidentity_pool_provider_principal_tag": {
+        "create": [
+            "cognitoidentity:GetPrincipalTagAttributeMap",
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ],
+        "delete": [
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ],
+        "read": [
+            "cognitoidentity:GetPrincipalTagAttributeMap"
+        ],
+        "update": [
+            "cognitoidentity:GetPrincipalTagAttributeMap",
+            "cognitoidentity:SetPrincipalTagAttributeMap"
+        ]
+    }
+}

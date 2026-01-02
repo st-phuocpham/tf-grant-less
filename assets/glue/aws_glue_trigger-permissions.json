@@ -1,0 +1,22 @@
+{
+    "aws_glue_trigger": {
+        "create": [
+            "glue:CreateTrigger",
+            "glue:GetTrigger",
+            "glue:StartTrigger"
+        ],
+        "delete": [
+            "glue:DeleteTrigger",
+            "glue:GetTrigger"
+        ],
+        "read": [
+            "glue:GetTrigger"
+        ],
+        "update": [
+            "glue:GetTrigger",
+            "glue:StartTrigger",
+            "glue:StopTrigger",
+            "glue:UpdateTrigger"
+        ]
+    }
+}

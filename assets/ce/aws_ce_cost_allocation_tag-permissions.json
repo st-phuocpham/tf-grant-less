@@ -1,0 +1,15 @@
+{
+    "aws_ce_cost_allocation_tag": {
+        "create": [],
+        "delete": [
+            "ce:UpdateCostAllocationTagsStatus"
+        ],
+        "read": [
+            "ce:ListCostAllocationTags"
+        ],
+        "update": [
+            "ce:ListCostAllocationTags",
+            "ce:UpdateCostAllocationTagsStatus"
+        ]
+    }
+}

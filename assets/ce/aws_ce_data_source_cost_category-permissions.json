@@ -1,0 +1,11 @@
+{
+    "aws_ce_data_source_cost_category": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ce:DescribeCostCategoryDefinition",
+            "ce:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

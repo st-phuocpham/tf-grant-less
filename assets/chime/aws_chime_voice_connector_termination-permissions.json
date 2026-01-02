@@ -1,0 +1,18 @@
+{
+    "aws_chime_voice_connector_termination": {
+        "create": [
+            "chime:GetVoiceConnectorTermination",
+            "chime:PutVoiceConnectorTermination"
+        ],
+        "delete": [
+            "chime:DeleteVoiceConnectorTermination"
+        ],
+        "read": [
+            "chime:GetVoiceConnectorTermination"
+        ],
+        "update": [
+            "chime:GetVoiceConnectorTermination",
+            "chime:PutVoiceConnectorTermination"
+        ]
+    }
+}

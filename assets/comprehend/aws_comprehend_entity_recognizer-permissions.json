@@ -1,0 +1,21 @@
+{
+    "aws_comprehend_entity_recognizer": {
+        "create": [
+            "comprehend:CreateEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer"
+        ],
+        "delete": [
+            "comprehend:DeleteEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer",
+            "comprehend:ListEntityRecognizers",
+            "comprehend:StopTrainingEntityRecognizer"
+        ],
+        "read": [
+            "comprehend:DescribeEntityRecognizer"
+        ],
+        "update": [
+            "comprehend:CreateEntityRecognizer",
+            "comprehend:DescribeEntityRecognizer"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "aws_ec2_subnet_cidr_reservation": {
+        "create": [
+            "ec2:CreateSubnetCidrReservation",
+            "ec2:GetSubnetCidrReservations"
+        ],
+        "delete": [
+            "ec2:DeleteSubnetCidrReservation"
+        ],
+        "read": [
+            "ec2:GetSubnetCidrReservations"
+        ],
+        "update": []
+    }
+}

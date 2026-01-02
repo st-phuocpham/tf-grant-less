@@ -1,0 +1,13 @@
+{
+    "aws_backup_region_settings": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeRegionSettings"
+        ],
+        "update": [
+            "backup:DescribeRegionSettings",
+            "backup:UpdateRegionSettings"
+        ]
+    }
+}

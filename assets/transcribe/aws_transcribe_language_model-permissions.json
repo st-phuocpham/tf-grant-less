@@ -1,0 +1,17 @@
+{
+    "aws_transcribe_language_model": {
+        "create": [
+            "transcribe:CreateLanguageModel",
+            "transcribe:DescribeLanguageModel"
+        ],
+        "delete": [
+            "transcribe:DeleteLanguageModel"
+        ],
+        "read": [
+            "transcribe:DescribeLanguageModel"
+        ],
+        "update": [
+            "transcribe:DescribeLanguageModel"
+        ]
+    }
+}

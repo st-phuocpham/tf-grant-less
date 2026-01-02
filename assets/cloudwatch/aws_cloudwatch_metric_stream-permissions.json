@@ -1,0 +1,21 @@
+{
+    "aws_cloudwatch_metric_stream": {
+        "create": [
+            "cloudwatch:GetMetricStream",
+            "cloudwatch:PutMetricStream",
+            "cloudwatch:TagResource",
+            "cloudwatch:UntagResource"
+        ],
+        "delete": [
+            "cloudwatch:DeleteMetricStream",
+            "cloudwatch:GetMetricStream"
+        ],
+        "read": [
+            "cloudwatch:GetMetricStream"
+        ],
+        "update": [
+            "cloudwatch:GetMetricStream",
+            "cloudwatch:PutMetricStream"
+        ]
+    }
+}

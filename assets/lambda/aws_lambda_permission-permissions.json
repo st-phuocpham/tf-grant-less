@@ -1,0 +1,16 @@
+{
+    "aws_lambda_permission": {
+        "create": [
+            "lambda:AddPermission",
+            "lambda:GetPolicy"
+        ],
+        "delete": [
+            "lambda:GetPolicy",
+            "lambda:RemovePermission"
+        ],
+        "read": [
+            "lambda:GetPolicy"
+        ],
+        "update": []
+    }
+}

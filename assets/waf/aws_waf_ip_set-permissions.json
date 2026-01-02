@@ -1,0 +1,20 @@
+{
+    "aws_waf_ip_set": {
+        "create": [
+            "waf:CreateIPSet",
+            "waf:GetIPSet",
+            "waf:UpdateIPSet"
+        ],
+        "delete": [
+            "waf:DeleteIPSet",
+            "waf:UpdateIPSet"
+        ],
+        "read": [
+            "waf:GetIPSet"
+        ],
+        "update": [
+            "waf:GetIPSet",
+            "waf:UpdateIPSet"
+        ]
+    }
+}

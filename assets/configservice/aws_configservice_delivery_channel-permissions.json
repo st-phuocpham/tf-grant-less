@@ -1,0 +1,12 @@
+{
+    "aws_configservice_delivery_channel": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteDeliveryChannel"
+        ],
+        "read": [
+            "configservice:DescribeDeliveryChannels"
+        ],
+        "update": []
+    }
+}

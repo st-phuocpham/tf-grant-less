@@ -1,0 +1,29 @@
+{
+    "aws_ssm_document": {
+        "create": [
+            "ssm:CreateDocument",
+            "ssm:DescribeDocument",
+            "ssm:DescribeDocumentPermission",
+            "ssm:GetDocument",
+            "ssm:ModifyDocumentPermission"
+        ],
+        "delete": [
+            "ssm:DeleteDocument",
+            "ssm:DescribeDocument",
+            "ssm:ModifyDocumentPermission"
+        ],
+        "read": [
+            "ssm:DescribeDocument",
+            "ssm:DescribeDocumentPermission",
+            "ssm:GetDocument"
+        ],
+        "update": [
+            "ssm:DescribeDocument",
+            "ssm:DescribeDocumentPermission",
+            "ssm:GetDocument",
+            "ssm:ModifyDocumentPermission",
+            "ssm:UpdateDocument",
+            "ssm:UpdateDocumentDefaultVersion"
+        ]
+    }
+}

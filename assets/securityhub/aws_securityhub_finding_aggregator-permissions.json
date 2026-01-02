@@ -1,0 +1,18 @@
+{
+    "aws_securityhub_finding_aggregator": {
+        "create": [
+            "securityhub:CreateFindingAggregator",
+            "securityhub:GetFindingAggregator"
+        ],
+        "delete": [
+            "securityhub:DeleteFindingAggregator"
+        ],
+        "read": [
+            "securityhub:GetFindingAggregator"
+        ],
+        "update": [
+            "securityhub:GetFindingAggregator",
+            "securityhub:UpdateFindingAggregator"
+        ]
+    }
+}

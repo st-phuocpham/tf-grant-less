@@ -1,0 +1,16 @@
+{
+    "aws_servicecatalog_tag_option_resource_association": {
+        "create": [
+            "servicecatalog:AssociateTagOptionWithResource",
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateTagOptionFromResource",
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "read": [
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "update": []
+    }
+}

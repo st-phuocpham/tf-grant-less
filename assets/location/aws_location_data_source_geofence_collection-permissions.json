@@ -1,0 +1,10 @@
+{
+    "aws_location_data_source_geofence_collection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "location:DescribeGeofenceCollection"
+        ],
+        "update": []
+    }
+}

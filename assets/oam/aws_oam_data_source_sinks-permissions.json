@@ -1,0 +1,10 @@
+{
+    "aws_oam_data_source_sinks": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "oam:ListSinks"
+        ],
+        "update": []
+    }
+}

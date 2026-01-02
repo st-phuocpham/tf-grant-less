@@ -1,0 +1,22 @@
+{
+    "aws_rds_global_cluster": {
+        "create": [
+            "rds:CreateGlobalCluster",
+            "rds:DescribeGlobalClusters"
+        ],
+        "delete": [
+            "rds:DeleteGlobalCluster",
+            "rds:DescribeGlobalClusters",
+            "rds:RemoveFromGlobalCluster"
+        ],
+        "read": [
+            "rds:DescribeGlobalClusters"
+        ],
+        "update": [
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters",
+            "rds:ModifyDBCluster",
+            "rds:ModifyGlobalCluster"
+        ]
+    }
+}

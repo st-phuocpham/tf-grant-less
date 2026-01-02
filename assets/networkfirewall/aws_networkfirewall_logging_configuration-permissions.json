@@ -1,0 +1,19 @@
+{
+    "aws_networkfirewall_logging_configuration": {
+        "create": [
+            "networkfirewall:DescribeLoggingConfiguration",
+            "networkfirewall:UpdateLoggingConfiguration"
+        ],
+        "delete": [
+            "networkfirewall:DescribeLoggingConfiguration",
+            "networkfirewall:UpdateLoggingConfiguration"
+        ],
+        "read": [
+            "networkfirewall:DescribeLoggingConfiguration"
+        ],
+        "update": [
+            "networkfirewall:DescribeLoggingConfiguration",
+            "networkfirewall:UpdateLoggingConfiguration"
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "aws_ec2_tag": {
+        "create": [
+            "ec2:CreateTags",
+            "ec2:DeleteTags",
+            "ec2:DescribeTags"
+        ],
+        "delete": [
+            "ec2:CreateTags",
+            "ec2:DeleteTags"
+        ],
+        "read": [
+            "ec2:DescribeTags"
+        ],
+        "update": [
+            "ec2:CreateTags",
+            "ec2:DeleteTags",
+            "ec2:DescribeTags"
+        ]
+    }
+}

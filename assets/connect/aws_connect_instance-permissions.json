@@ -1,0 +1,23 @@
+{
+    "aws_connect_instance": {
+        "create": [
+            "connect:CreateInstance",
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute",
+            "connect:UpdateInstanceAttribute"
+        ],
+        "delete": [
+            "connect:DeleteInstance",
+            "connect:DescribeInstance"
+        ],
+        "read": [
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute"
+        ],
+        "update": [
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute",
+            "connect:UpdateInstanceAttribute"
+        ]
+    }
+}

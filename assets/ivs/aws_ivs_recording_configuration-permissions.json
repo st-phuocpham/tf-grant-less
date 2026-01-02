@@ -1,0 +1,16 @@
+{
+    "aws_ivs_recording_configuration": {
+        "create": [
+            "ivs:CreateRecordingConfiguration",
+            "ivs:GetRecordingConfiguration"
+        ],
+        "delete": [
+            "ivs:DeleteRecordingConfiguration",
+            "ivs:GetRecordingConfiguration"
+        ],
+        "read": [
+            "ivs:GetRecordingConfiguration"
+        ],
+        "update": []
+    }
+}

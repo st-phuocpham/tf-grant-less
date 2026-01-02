@@ -1,0 +1,18 @@
+{
+    "aws_sagemaker_device_fleet": {
+        "create": [
+            "sagemaker:CreateDeviceFleet",
+            "sagemaker:DescribeDeviceFleet"
+        ],
+        "delete": [
+            "sagemaker:DeleteDeviceFleet"
+        ],
+        "read": [
+            "sagemaker:DescribeDeviceFleet"
+        ],
+        "update": [
+            "sagemaker:DescribeDeviceFleet",
+            "sagemaker:UpdateDeviceFleet"
+        ]
+    }
+}

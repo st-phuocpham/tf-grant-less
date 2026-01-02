@@ -1,0 +1,11 @@
+{
+    "aws_quicksight_data_source_theme": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeTheme",
+            "quicksight:DescribeThemePermissions"
+        ],
+        "update": []
+    }
+}

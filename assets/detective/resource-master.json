@@ -1,7 +1,7 @@
 {
-    "resourceGraph": "/assets/detective/resourceGraph-permissions.json",
-    "resourceInvitationAccepter": "/assets/detective/resourceInvitationAccepter-permissions.json",
-    "resourceMember": "/assets/detective/resourceMember-permissions.json",
-    "resourceOrganizationAdminAccount": "/assets/detective/resourceOrganizationAdminAccount-permissions.json",
-    "resourceOrganizationConfiguration": "/assets/detective/resourceOrganizationConfiguration-permissions.json"
+    "aws_detective_graph": "/assets/detective/aws_detective_graph-permissions.json",
+    "aws_detective_invitation_accepter": "/assets/detective/aws_detective_invitation_accepter-permissions.json",
+    "aws_detective_member": "/assets/detective/aws_detective_member-permissions.json",
+    "aws_detective_organization_admin_account": "/assets/detective/aws_detective_organization_admin_account-permissions.json",
+    "aws_detective_organization_configuration": "/assets/detective/aws_detective_organization_configuration-permissions.json"
 }

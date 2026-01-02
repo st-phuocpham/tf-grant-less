@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_account_subscription": {
+        "create": [
+            "quicksight:CreateAccountSubscription",
+            "quicksight:DescribeAccountSubscription"
+        ],
+        "delete": [
+            "quicksight:DeleteAccountSubscription",
+            "quicksight:DescribeAccountSubscription"
+        ],
+        "read": [
+            "quicksight:DescribeAccountSubscription"
+        ],
+        "update": []
+    }
+}

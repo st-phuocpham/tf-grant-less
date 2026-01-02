@@ -1,0 +1,10 @@
+{
+    "aws_appautoscaling_scheduled_action": {
+        "create": [],
+        "delete": [
+            "appautoscaling:DeleteScheduledAction"
+        ],
+        "read": [],
+        "update": []
+    }
+}

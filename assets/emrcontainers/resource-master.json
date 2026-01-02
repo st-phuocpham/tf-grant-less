@@ -1,5 +1,5 @@
 {
-    "dataSourceVirtualCluster": "/assets/emrcontainers/dataSourceVirtualCluster-permissions.json",
-    "resourceJobTemplate": "/assets/emrcontainers/resourceJobTemplate-permissions.json",
-    "resourceVirtualCluster": "/assets/emrcontainers/resourceVirtualCluster-permissions.json"
+    "aws_emrcontainers_data_source_virtual_cluster": "/assets/emrcontainers/aws_emrcontainers_data_source_virtual_cluster-permissions.json",
+    "aws_emrcontainers_job_template": "/assets/emrcontainers/aws_emrcontainers_job_template-permissions.json",
+    "aws_emrcontainers_virtual_cluster": "/assets/emrcontainers/aws_emrcontainers_virtual_cluster-permissions.json"
 }

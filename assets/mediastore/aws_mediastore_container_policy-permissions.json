@@ -1,0 +1,12 @@
+{
+    "aws_mediastore_container_policy": {
+        "create": [],
+        "delete": [
+            "mediastore:DeleteContainerPolicy"
+        ],
+        "read": [
+            "mediastore:GetContainerPolicy"
+        ],
+        "update": []
+    }
+}

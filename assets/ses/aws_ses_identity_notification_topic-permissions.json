@@ -1,0 +1,12 @@
+{
+    "aws_ses_identity_notification_topic": {
+        "create": [],
+        "delete": [
+            "ses:SetIdentityNotificationTopic"
+        ],
+        "read": [
+            "ses:GetIdentityNotificationAttributes"
+        ],
+        "update": []
+    }
+}

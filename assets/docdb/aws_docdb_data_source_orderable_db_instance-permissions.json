@@ -1,0 +1,10 @@
+{
+    "aws_docdb_data_source_orderable_db_instance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "docdb:DescribeOrderableDBInstanceOptions"
+        ],
+        "update": []
+    }
+}

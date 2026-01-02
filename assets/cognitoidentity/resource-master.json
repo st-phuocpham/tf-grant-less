@@ -1,6 +1,6 @@
 {
-    "dataSourcePool": "/assets/cognitoidentity/dataSourcePool-permissions.json",
-    "resourcePool": "/assets/cognitoidentity/resourcePool-permissions.json",
-    "resourcePoolProviderPrincipalTag": "/assets/cognitoidentity/resourcePoolProviderPrincipalTag-permissions.json",
-    "resourcePoolRolesAttachment": "/assets/cognitoidentity/resourcePoolRolesAttachment-permissions.json"
+    "aws_cognitoidentity_data_source_pool": "/assets/cognitoidentity/aws_cognitoidentity_data_source_pool-permissions.json",
+    "aws_cognitoidentity_pool": "/assets/cognitoidentity/aws_cognitoidentity_pool-permissions.json",
+    "aws_cognitoidentity_pool_provider_principal_tag": "/assets/cognitoidentity/aws_cognitoidentity_pool_provider_principal_tag-permissions.json",
+    "aws_cognitoidentity_pool_roles_attachment": "/assets/cognitoidentity/aws_cognitoidentity_pool_roles_attachment-permissions.json"
 }

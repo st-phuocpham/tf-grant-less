@@ -1,0 +1,19 @@
+{
+    "aws_transcribe_vocabulary": {
+        "create": [
+            "transcribe:CreateVocabulary",
+            "transcribe:GetVocabulary"
+        ],
+        "delete": [
+            "transcribe:DeleteVocabulary",
+            "transcribe:GetVocabulary"
+        ],
+        "read": [
+            "transcribe:GetVocabulary"
+        ],
+        "update": [
+            "transcribe:GetVocabulary",
+            "transcribe:UpdateVocabulary"
+        ]
+    }
+}

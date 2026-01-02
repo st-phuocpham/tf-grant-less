@@ -1,0 +1,17 @@
+{
+    "aws_redshift_hsm_configuration": {
+        "create": [
+            "redshift:CreateHsmConfiguration",
+            "redshift:DescribeHsmConfigurations"
+        ],
+        "delete": [
+            "redshift:DeleteHsmConfiguration"
+        ],
+        "read": [
+            "redshift:DescribeHsmConfigurations"
+        ],
+        "update": [
+            "redshift:DescribeHsmConfigurations"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_elasticbeanstalk_configuration_template": {
+        "create": [
+            "elasticbeanstalk:CreateConfigurationTemplate",
+            "elasticbeanstalk:DescribeConfigurationSettings"
+        ],
+        "delete": [
+            "elasticbeanstalk:DeleteConfigurationTemplate"
+        ],
+        "read": [
+            "elasticbeanstalk:DescribeConfigurationSettings"
+        ],
+        "update": [
+            "elasticbeanstalk:DescribeConfigurationSettings",
+            "elasticbeanstalk:UpdateConfigurationTemplate"
+        ]
+    }
+}

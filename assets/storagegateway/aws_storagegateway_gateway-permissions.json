@@ -1,0 +1,44 @@
+{
+    "aws_storagegateway_gateway": {
+        "create": [
+            "storagegateway:ActivateGateway",
+            "storagegateway:DescribeBandwidthRateLimit",
+            "storagegateway:DescribeGatewayInformation",
+            "storagegateway:DescribeMaintenanceStartTime",
+            "storagegateway:DescribeSMBSettings",
+            "storagegateway:JoinDomain",
+            "storagegateway:ListGateways",
+            "storagegateway:SetSMBGuestPassword",
+            "storagegateway:UpdateBandwidthRateLimit",
+            "storagegateway:UpdateGatewayInformation",
+            "storagegateway:UpdateMaintenanceStartTime",
+            "storagegateway:UpdateSMBFileShareVisibility",
+            "storagegateway:UpdateSMBSecurityStrategy"
+        ],
+        "delete": [
+            "storagegateway:DeleteGateway"
+        ],
+        "read": [
+            "storagegateway:DescribeBandwidthRateLimit",
+            "storagegateway:DescribeGatewayInformation",
+            "storagegateway:DescribeMaintenanceStartTime",
+            "storagegateway:DescribeSMBSettings",
+            "storagegateway:ListGateways"
+        ],
+        "update": [
+            "storagegateway:DeleteBandwidthRateLimit",
+            "storagegateway:DescribeBandwidthRateLimit",
+            "storagegateway:DescribeGatewayInformation",
+            "storagegateway:DescribeMaintenanceStartTime",
+            "storagegateway:DescribeSMBSettings",
+            "storagegateway:JoinDomain",
+            "storagegateway:ListGateways",
+            "storagegateway:SetSMBGuestPassword",
+            "storagegateway:UpdateBandwidthRateLimit",
+            "storagegateway:UpdateGatewayInformation",
+            "storagegateway:UpdateMaintenanceStartTime",
+            "storagegateway:UpdateSMBFileShareVisibility",
+            "storagegateway:UpdateSMBSecurityStrategy"
+        ]
+    }
+}

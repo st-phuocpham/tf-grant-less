@@ -1,0 +1,18 @@
+{
+    "aws_sagemaker_pipeline": {
+        "create": [
+            "sagemaker:CreatePipeline",
+            "sagemaker:DescribePipeline"
+        ],
+        "delete": [
+            "sagemaker:DeletePipeline"
+        ],
+        "read": [
+            "sagemaker:DescribePipeline"
+        ],
+        "update": [
+            "sagemaker:DescribePipeline",
+            "sagemaker:UpdatePipeline"
+        ]
+    }
+}

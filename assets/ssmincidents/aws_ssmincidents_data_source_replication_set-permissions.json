@@ -1,0 +1,11 @@
+{
+    "aws_ssmincidents_data_source_replication_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssmincidents:GetReplicationSet",
+            "ssmincidents:ListReplicationSets"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_elasticache_data_source_subnet_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeCacheSubnetGroups",
+            "elasticache:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

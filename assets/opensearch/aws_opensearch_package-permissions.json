@@ -1,0 +1,18 @@
+{
+    "aws_opensearch_package": {
+        "create": [
+            "opensearch:CreatePackage",
+            "opensearch:DescribePackages"
+        ],
+        "delete": [
+            "opensearch:DeletePackage"
+        ],
+        "read": [
+            "opensearch:DescribePackages"
+        ],
+        "update": [
+            "opensearch:DescribePackages",
+            "opensearch:UpdatePackage"
+        ]
+    }
+}

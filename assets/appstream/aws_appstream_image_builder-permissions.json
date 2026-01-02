@@ -1,0 +1,18 @@
+{
+    "aws_appstream_image_builder": {
+        "create": [
+            "appstream:CreateImageBuilder",
+            "appstream:DescribeImageBuilders"
+        ],
+        "delete": [
+            "appstream:DeleteImageBuilder",
+            "appstream:DescribeImageBuilders"
+        ],
+        "read": [
+            "appstream:DescribeImageBuilders"
+        ],
+        "update": [
+            "appstream:DescribeImageBuilders"
+        ]
+    }
+}

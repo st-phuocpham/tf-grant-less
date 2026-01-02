@@ -1,0 +1,26 @@
+{
+    "aws_wafregional_web_acl": {
+        "create": [
+            "wafregional:CreateWebACL",
+            "wafregional:GetLoggingConfiguration",
+            "wafregional:GetWebACL",
+            "wafregional:PutLoggingConfiguration",
+            "wafregional:UpdateWebACL"
+        ],
+        "delete": [
+            "wafregional:DeleteWebACL",
+            "wafregional:UpdateWebACL"
+        ],
+        "read": [
+            "wafregional:GetLoggingConfiguration",
+            "wafregional:GetWebACL"
+        ],
+        "update": [
+            "wafregional:DeleteLoggingConfiguration",
+            "wafregional:GetLoggingConfiguration",
+            "wafregional:GetWebACL",
+            "wafregional:PutLoggingConfiguration",
+            "wafregional:UpdateWebACL"
+        ]
+    }
+}

@@ -1,9 +1,9 @@
 {
-    "dataSourceCertificate": "/assets/acmpca/dataSourceCertificate-permissions.json",
-    "dataSourceCertificateAuthority": "/assets/acmpca/dataSourceCertificateAuthority-permissions.json",
-    "resourceCertificate": "/assets/acmpca/resourceCertificate-permissions.json",
-    "resourceCertificateAuthority": "/assets/acmpca/resourceCertificateAuthority-permissions.json",
-    "resourceCertificateAuthorityCertificate": "/assets/acmpca/resourceCertificateAuthorityCertificate-permissions.json",
-    "resourcePermission": "/assets/acmpca/resourcePermission-permissions.json",
-    "resourcePolicy": "/assets/acmpca/resourcePolicy-permissions.json"
+    "aws_acmpca_certificate": "/assets/acmpca/aws_acmpca_certificate-permissions.json",
+    "aws_acmpca_certificate_authority": "/assets/acmpca/aws_acmpca_certificate_authority-permissions.json",
+    "aws_acmpca_certificate_authority_certificate": "/assets/acmpca/aws_acmpca_certificate_authority_certificate-permissions.json",
+    "aws_acmpca_data_source_certificate": "/assets/acmpca/aws_acmpca_data_source_certificate-permissions.json",
+    "aws_acmpca_data_source_certificate_authority": "/assets/acmpca/aws_acmpca_data_source_certificate_authority-permissions.json",
+    "aws_acmpca_permission": "/assets/acmpca/aws_acmpca_permission-permissions.json",
+    "aws_acmpca_policy": "/assets/acmpca/aws_acmpca_policy-permissions.json"
 }

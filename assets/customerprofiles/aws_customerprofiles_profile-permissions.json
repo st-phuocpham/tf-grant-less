@@ -1,0 +1,18 @@
+{
+    "aws_customerprofiles_profile": {
+        "create": [
+            "customerprofiles:CreateProfile",
+            "customerprofiles:SearchProfiles"
+        ],
+        "delete": [
+            "customerprofiles:DeleteProfile"
+        ],
+        "read": [
+            "customerprofiles:SearchProfiles"
+        ],
+        "update": [
+            "customerprofiles:SearchProfiles",
+            "customerprofiles:UpdateProfile"
+        ]
+    }
+}

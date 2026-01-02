@@ -1,0 +1,10 @@
+{
+    "aws_servicecatalog_data_source_product": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribeProductAsAdmin"
+        ],
+        "update": []
+    }
+}

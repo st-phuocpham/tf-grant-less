@@ -1,0 +1,19 @@
+{
+    "aws_glue_dev_endpoint": {
+        "create": [
+            "glue:CreateDevEndpoint",
+            "glue:GetDevEndpoint"
+        ],
+        "delete": [
+            "glue:DeleteDevEndpoint",
+            "glue:GetDevEndpoint"
+        ],
+        "read": [
+            "glue:GetDevEndpoint"
+        ],
+        "update": [
+            "glue:GetDevEndpoint",
+            "glue:UpdateDevEndpoint"
+        ]
+    }
+}

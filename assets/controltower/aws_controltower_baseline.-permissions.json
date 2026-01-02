@@ -1,0 +1,19 @@
+{
+    "aws_controltower_baseline.": {
+        "create": [
+            "controltower:EnableBaseline",
+            "controltower:GetEnabledBaseline"
+        ],
+        "delete": [
+            "controltower:DisableBaseline",
+            "controltower:GetEnabledBaseline"
+        ],
+        "read": [
+            "controltower:GetEnabledBaseline"
+        ],
+        "update": [
+            "controltower:GetEnabledBaseline",
+            "controltower:UpdateEnabledBaseline"
+        ]
+    }
+}

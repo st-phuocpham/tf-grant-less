@@ -1,0 +1,10 @@
+{
+    "aws_memorydb_data_source_subnet_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeSubnetGroups"
+        ],
+        "update": []
+    }
+}

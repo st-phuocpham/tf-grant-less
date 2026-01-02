@@ -1,0 +1,19 @@
+{
+    "aws_sagemaker_endpoint": {
+        "create": [
+            "sagemaker:CreateEndpoint",
+            "sagemaker:DescribeEndpoint"
+        ],
+        "delete": [
+            "sagemaker:DeleteEndpoint",
+            "sagemaker:DescribeEndpoint"
+        ],
+        "read": [
+            "sagemaker:DescribeEndpoint"
+        ],
+        "update": [
+            "sagemaker:DescribeEndpoint",
+            "sagemaker:UpdateEndpoint"
+        ]
+    }
+}
