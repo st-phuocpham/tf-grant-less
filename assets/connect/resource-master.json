@@ -23,6 +23,7 @@
     "aws_connect_instance_storage_config": "/assets/connect/aws_connect_instance_storage_config-permissions.json",
     "aws_connect_lambda_function_association": "/assets/connect/aws_connect_lambda_function_association-permissions.json",
     "aws_connect_phone_number": "/assets/connect/aws_connect_phone_number-permissions.json",
+    "aws_connect_phone_number_contact_flow_association": "/assets/connect/aws_connect_phone_number_contact_flow_association-permissions.json",
     "aws_connect_queue": "/assets/connect/aws_connect_queue-permissions.json",
     "aws_connect_quick_connect": "/assets/connect/aws_connect_quick_connect-permissions.json",
     "aws_connect_routing_profile": "/assets/connect/aws_connect_routing_profile-permissions.json",

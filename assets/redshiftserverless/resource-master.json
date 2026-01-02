@@ -1,4 +1,5 @@
 {
+    "aws_redshiftserverless_custom_domain_association": "/assets/redshiftserverless/aws_redshiftserverless_custom_domain_association-permissions.json",
     "aws_redshiftserverless_data_source_credentials": "/assets/redshiftserverless/aws_redshiftserverless_data_source_credentials-permissions.json",
     "aws_redshiftserverless_data_source_namespace": "/assets/redshiftserverless/aws_redshiftserverless_data_source_namespace-permissions.json",
     "aws_redshiftserverless_data_source_workgroup": "/assets/redshiftserverless/aws_redshiftserverless_data_source_workgroup-permissions.json",

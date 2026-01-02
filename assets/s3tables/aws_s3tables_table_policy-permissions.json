@@ -1,0 +1,16 @@
+{
+    "aws_s3tables_table_policy": {
+        "create": [
+            "s3tables:PutTablePolicy"
+        ],
+        "delete": [
+            "s3tables:DeleteTablePolicy"
+        ],
+        "read": [
+            "s3tables:GetTablePolicy"
+        ],
+        "update": [
+            "s3tables:PutTablePolicy"
+        ]
+    }
+}

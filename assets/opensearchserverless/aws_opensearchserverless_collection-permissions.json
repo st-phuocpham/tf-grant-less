@@ -1,0 +1,18 @@
+{
+    "aws_opensearchserverless_collection": {
+        "create": [
+            "opensearchserverless:BatchGetCollection",
+            "opensearchserverless:CreateCollection"
+        ],
+        "delete": [
+            "opensearchserverless:BatchGetCollection",
+            "opensearchserverless:DeleteCollection"
+        ],
+        "read": [
+            "opensearchserverless:BatchGetCollection"
+        ],
+        "update": [
+            "opensearchserverless:UpdateCollection"
+        ]
+    }
+}

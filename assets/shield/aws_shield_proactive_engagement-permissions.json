@@ -1,0 +1,23 @@
+{
+    "aws_shield_proactive_engagement": {
+        "create": [
+            "shield:AssociateProactiveEngagementDetails",
+            "shield:DisableProactiveEngagement",
+            "shield:EnableProactiveEngagement",
+            "shield:UpdateEmergencyContactSettings"
+        ],
+        "delete": [
+            "shield:DisableProactiveEngagement",
+            "shield:UpdateEmergencyContactSettings"
+        ],
+        "read": [
+            "shield:DescribeEmergencyContactSettings",
+            "shield:DescribeSubscription"
+        ],
+        "update": [
+            "shield:DisableProactiveEngagement",
+            "shield:EnableProactiveEngagement",
+            "shield:UpdateEmergencyContactSettings"
+        ]
+    }
+}

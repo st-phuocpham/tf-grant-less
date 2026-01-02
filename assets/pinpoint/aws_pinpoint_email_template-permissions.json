@@ -1,0 +1,17 @@
+{
+    "aws_pinpoint_email_template": {
+        "create": [
+            "pinpoint:CreateEmailTemplate"
+        ],
+        "delete": [
+            "pinpoint:DeleteEmailTemplate"
+        ],
+        "read": [
+            "pinpoint:GetEmailTemplate"
+        ],
+        "update": [
+            "pinpoint:GetEmailTemplate",
+            "pinpoint:UpdateEmailTemplate"
+        ]
+    }
+}

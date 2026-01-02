@@ -1,5 +1,7 @@
 {
     "aws_cloudwatch_composite_alarm": "/assets/cloudwatch/aws_cloudwatch_composite_alarm-permissions.json",
+    "aws_cloudwatch_contributor_insight_rule": "/assets/cloudwatch/aws_cloudwatch_contributor_insight_rule-permissions.json",
+    "aws_cloudwatch_contributor_managed_insight_rule": "/assets/cloudwatch/aws_cloudwatch_contributor_managed_insight_rule-permissions.json",
     "aws_cloudwatch_dashboard": "/assets/cloudwatch/aws_cloudwatch_dashboard-permissions.json",
     "aws_cloudwatch_metric_alarm": "/assets/cloudwatch/aws_cloudwatch_metric_alarm-permissions.json",
     "aws_cloudwatch_metric_stream": "/assets/cloudwatch/aws_cloudwatch_metric_stream-permissions.json"

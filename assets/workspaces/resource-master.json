@@ -1,4 +1,5 @@
 {
+    "aws_workspaces_connection_alias": "/assets/workspaces/aws_workspaces_connection_alias-permissions.json",
     "aws_workspaces_data_source_directory": "/assets/workspaces/aws_workspaces_data_source_directory-permissions.json",
     "aws_workspaces_data_source_image": "/assets/workspaces/aws_workspaces_data_source_image-permissions.json",
     "aws_workspaces_data_source_workspace": "/assets/workspaces/aws_workspaces_data_source_workspace-permissions.json",

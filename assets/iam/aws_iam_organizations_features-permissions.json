@@ -1,0 +1,26 @@
+{
+    "aws_iam_organizations_features": {
+        "create": [
+            "iam:DisableOrganizationsRootCredentialsManagement",
+            "iam:DisableOrganizationsRootSessions",
+            "iam:EnableOrganizationsRootCredentialsManagement",
+            "iam:EnableOrganizationsRootSessions",
+            "iam:ListOrganizationsFeatures"
+        ],
+        "delete": [
+            "iam:DisableOrganizationsRootCredentialsManagement",
+            "iam:DisableOrganizationsRootSessions",
+            "iam:EnableOrganizationsRootCredentialsManagement",
+            "iam:EnableOrganizationsRootSessions"
+        ],
+        "read": [
+            "iam:ListOrganizationsFeatures"
+        ],
+        "update": [
+            "iam:DisableOrganizationsRootCredentialsManagement",
+            "iam:DisableOrganizationsRootSessions",
+            "iam:EnableOrganizationsRootCredentialsManagement",
+            "iam:EnableOrganizationsRootSessions"
+        ]
+    }
+}

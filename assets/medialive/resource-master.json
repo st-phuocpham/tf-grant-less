@@ -2,5 +2,6 @@
     "aws_medialive_channel": "/assets/medialive/aws_medialive_channel-permissions.json",
     "aws_medialive_input": "/assets/medialive/aws_medialive_input-permissions.json",
     "aws_medialive_input_security_group": "/assets/medialive/aws_medialive_input_security_group-permissions.json",
-    "aws_medialive_multiplex": "/assets/medialive/aws_medialive_multiplex-permissions.json"
+    "aws_medialive_multiplex": "/assets/medialive/aws_medialive_multiplex-permissions.json",
+    "aws_medialive_multiplex_program": "/assets/medialive/aws_medialive_multiplex_program-permissions.json"
 }

@@ -1,0 +1,15 @@
+{
+    "aws_notificationscontacts_email_contact": {
+        "create": [
+            "notificationscontacts:CreateEmailContact",
+            "notificationscontacts:SendActivationCode"
+        ],
+        "delete": [
+            "notificationscontacts:DeleteEmailContact"
+        ],
+        "read": [
+            "notificationscontacts:GetEmailContact"
+        ],
+        "update": []
+    }
+}

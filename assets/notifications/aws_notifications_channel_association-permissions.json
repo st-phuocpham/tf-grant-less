@@ -1,0 +1,14 @@
+{
+    "aws_notifications_channel_association": {
+        "create": [
+            "notifications:AssociateChannel"
+        ],
+        "delete": [
+            "notifications:DisassociateChannel"
+        ],
+        "read": [
+            "notifications:ListChannels"
+        ],
+        "update": []
+    }
+}

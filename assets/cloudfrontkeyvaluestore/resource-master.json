@@ -1,0 +1,4 @@
+{
+    "aws_cloudfrontkeyvaluestore_key": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_key-permissions.json",
+    "aws_cloudfrontkeyvaluestore_keys_exclusive": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_keys_exclusive-permissions.json"
+}

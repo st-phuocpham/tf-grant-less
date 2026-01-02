@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_namespace": {
+        "create": [
+            "quicksight:CreateNamespace",
+            "quicksight:DescribeNamespace"
+        ],
+        "delete": [
+            "quicksight:DeleteNamespace",
+            "quicksight:DescribeNamespace"
+        ],
+        "read": [
+            "quicksight:DescribeNamespace"
+        ],
+        "update": []
+    }
+}

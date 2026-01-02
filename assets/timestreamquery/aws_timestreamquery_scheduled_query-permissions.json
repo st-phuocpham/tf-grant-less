@@ -1,0 +1,19 @@
+{
+    "aws_timestreamquery_scheduled_query": {
+        "create": [
+            "timestreamquery:CreateScheduledQuery",
+            "timestreamquery:DescribeScheduledQuery"
+        ],
+        "delete": [
+            "timestreamquery:DeleteScheduledQuery",
+            "timestreamquery:DescribeScheduledQuery"
+        ],
+        "read": [
+            "timestreamquery:DescribeScheduledQuery"
+        ],
+        "update": [
+            "timestreamquery:DescribeScheduledQuery",
+            "timestreamquery:UpdateScheduledQuery"
+        ]
+    }
+}

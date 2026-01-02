@@ -1,0 +1,26 @@
+{
+    "aws_m2_deployment": {
+        "create": [
+            "m2:CreateDeployment",
+            "m2:GetApplication",
+            "m2:GetDeployment",
+            "m2:StartApplication"
+        ],
+        "delete": [
+            "m2:DeleteApplicationFromEnvironment",
+            "m2:GetApplication",
+            "m2:StopApplication"
+        ],
+        "read": [
+            "m2:GetApplication",
+            "m2:GetDeployment"
+        ],
+        "update": [
+            "m2:CreateDeployment",
+            "m2:GetApplication",
+            "m2:GetDeployment",
+            "m2:StartApplication",
+            "m2:StopApplication"
+        ]
+    }
+}

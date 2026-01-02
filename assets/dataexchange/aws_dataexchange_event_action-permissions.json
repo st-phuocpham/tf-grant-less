@@ -1,0 +1,16 @@
+{
+    "aws_dataexchange_event_action": {
+        "create": [
+            "dataexchange:CreateEventAction"
+        ],
+        "delete": [
+            "dataexchange:DeleteEventAction"
+        ],
+        "read": [
+            "dataexchange:GetEventAction"
+        ],
+        "update": [
+            "dataexchange:UpdateEventAction"
+        ]
+    }
+}

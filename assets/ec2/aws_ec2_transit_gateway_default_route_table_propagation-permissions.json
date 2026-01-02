@@ -1,0 +1,19 @@
+{
+    "aws_ec2_transit_gateway_default_route_table_propagation": {
+        "create": [
+            "ec2:DescribeTransitGateways",
+            "ec2:ModifyTransitGateway"
+        ],
+        "delete": [
+            "ec2:DescribeTransitGateways",
+            "ec2:ModifyTransitGateway"
+        ],
+        "read": [
+            "ec2:DescribeTransitGateways"
+        ],
+        "update": [
+            "ec2:DescribeTransitGateways",
+            "ec2:ModifyTransitGateway"
+        ]
+    }
+}

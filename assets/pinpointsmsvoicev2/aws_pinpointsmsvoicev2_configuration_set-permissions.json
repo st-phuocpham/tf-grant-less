@@ -1,0 +1,19 @@
+{
+    "aws_pinpointsmsvoicev2_configuration_set": {
+        "create": [
+            "pinpointsmsvoicev2:CreateConfigurationSet"
+        ],
+        "delete": [
+            "pinpointsmsvoicev2:DeleteConfigurationSet"
+        ],
+        "read": [
+            "pinpointsmsvoicev2:DescribeConfigurationSets"
+        ],
+        "update": [
+            "pinpointsmsvoicev2:DeleteDefaultMessageType",
+            "pinpointsmsvoicev2:DeleteDefaultSenderId",
+            "pinpointsmsvoicev2:SetDefaultMessageType",
+            "pinpointsmsvoicev2:SetDefaultSenderId"
+        ]
+    }
+}

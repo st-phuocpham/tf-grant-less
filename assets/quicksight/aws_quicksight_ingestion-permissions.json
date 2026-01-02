@@ -1,0 +1,14 @@
+{
+    "aws_quicksight_ingestion": {
+        "create": [
+            "quicksight:CreateIngestion"
+        ],
+        "delete": [
+            "quicksight:CancelIngestion"
+        ],
+        "read": [
+            "quicksight:DescribeIngestion"
+        ],
+        "update": []
+    }
+}

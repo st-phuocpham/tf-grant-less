@@ -1,0 +1,19 @@
+{
+    "aws_appfabric_app_authorization": {
+        "create": [
+            "appfabric:CreateAppAuthorization",
+            "appfabric:GetAppAuthorization"
+        ],
+        "delete": [
+            "appfabric:DeleteAppAuthorization",
+            "appfabric:GetAppAuthorization"
+        ],
+        "read": [
+            "appfabric:GetAppAuthorization"
+        ],
+        "update": [
+            "appfabric:GetAppAuthorization",
+            "appfabric:UpdateAppAuthorization"
+        ]
+    }
+}

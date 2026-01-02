@@ -1,0 +1,19 @@
+{
+    "aws_shield_application_layer_automatic_response": {
+        "create": [
+            "shield:DescribeProtection",
+            "shield:EnableApplicationLayerAutomaticResponse"
+        ],
+        "delete": [
+            "shield:DescribeProtection",
+            "shield:DisableApplicationLayerAutomaticResponse"
+        ],
+        "read": [
+            "shield:DescribeProtection"
+        ],
+        "update": [
+            "shield:DescribeProtection",
+            "shield:UpdateApplicationLayerAutomaticResponse"
+        ]
+    }
+}

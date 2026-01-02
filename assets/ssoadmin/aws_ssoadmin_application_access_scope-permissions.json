@@ -1,0 +1,14 @@
+{
+    "aws_ssoadmin_application_access_scope": {
+        "create": [
+            "ssoadmin:PutApplicationAccessScope"
+        ],
+        "delete": [
+            "ssoadmin:DeleteApplicationAccessScope"
+        ],
+        "read": [
+            "ssoadmin:GetApplicationAccessScope"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_bedrockagentcore_agent_runtime": {
+        "create": [
+            "bedrockagentcore:CreateAgentRuntime",
+            "bedrockagentcore:GetAgentRuntime"
+        ],
+        "delete": [
+            "bedrockagentcore:DeleteAgentRuntime",
+            "bedrockagentcore:GetAgentRuntime"
+        ],
+        "read": [
+            "bedrockagentcore:GetAgentRuntime"
+        ],
+        "update": [
+            "bedrockagentcore:GetAgentRuntime",
+            "bedrockagentcore:UpdateAgentRuntime"
+        ]
+    }
+}

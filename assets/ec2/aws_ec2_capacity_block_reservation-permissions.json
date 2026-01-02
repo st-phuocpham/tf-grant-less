@@ -1,0 +1,13 @@
+{
+    "aws_ec2_capacity_block_reservation": {
+        "create": [
+            "ec2:DescribeCapacityReservations",
+            "ec2:PurchaseCapacityBlock"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeCapacityReservations"
+        ],
+        "update": []
+    }
+}

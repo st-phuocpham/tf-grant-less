@@ -1,0 +1,4 @@
+{
+    "aws_codeconnections_connection": "/assets/codeconnections/aws_codeconnections_connection-permissions.json",
+    "aws_codeconnections_host": "/assets/codeconnections/aws_codeconnections_host-permissions.json"
+}

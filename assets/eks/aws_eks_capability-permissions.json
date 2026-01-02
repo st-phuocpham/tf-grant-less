@@ -1,0 +1,19 @@
+{
+    "aws_eks_capability": {
+        "create": [
+            "eks:CreateCapability",
+            "eks:DescribeCapability"
+        ],
+        "delete": [
+            "eks:DeleteCapability",
+            "eks:DescribeCapability"
+        ],
+        "read": [
+            "eks:DescribeCapability"
+        ],
+        "update": [
+            "eks:DescribeUpdate",
+            "eks:UpdateCapability"
+        ]
+    }
+}

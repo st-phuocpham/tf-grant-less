@@ -1,0 +1,14 @@
+{
+    "aws_ecr_account_setting": {
+        "create": [
+            "ecr:PutAccountSetting"
+        ],
+        "delete": [],
+        "read": [
+            "ecr:GetAccountSetting"
+        ],
+        "update": [
+            "ecr:PutAccountSetting"
+        ]
+    }
+}

@@ -2,6 +2,8 @@
     "aws_apprunner_auto_scaling_configuration": "/assets/apprunner/aws_apprunner_auto_scaling_configuration-permissions.json",
     "aws_apprunner_connection": "/assets/apprunner/aws_apprunner_connection-permissions.json",
     "aws_apprunner_custom_domain_association": "/assets/apprunner/aws_apprunner_custom_domain_association-permissions.json",
+    "aws_apprunner_default_auto_scaling_configuration_version": "/assets/apprunner/aws_apprunner_default_auto_scaling_configuration_version-permissions.json",
+    "aws_apprunner_deployment": "/assets/apprunner/aws_apprunner_deployment-permissions.json",
     "aws_apprunner_observability_configuration": "/assets/apprunner/aws_apprunner_observability_configuration-permissions.json",
     "aws_apprunner_service": "/assets/apprunner/aws_apprunner_service-permissions.json",
     "aws_apprunner_vpc_connector": "/assets/apprunner/aws_apprunner_vpc_connector-permissions.json",

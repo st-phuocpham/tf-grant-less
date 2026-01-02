@@ -7,6 +7,7 @@
     "aws_memorydb_data_source_snapshot": "/assets/memorydb/aws_memorydb_data_source_snapshot-permissions.json",
     "aws_memorydb_data_source_subnet_group": "/assets/memorydb/aws_memorydb_data_source_subnet_group-permissions.json",
     "aws_memorydb_data_source_user": "/assets/memorydb/aws_memorydb_data_source_user-permissions.json",
+    "aws_memorydb_multi_region_cluster": "/assets/memorydb/aws_memorydb_multi_region_cluster-permissions.json",
     "aws_memorydb_parameter_group": "/assets/memorydb/aws_memorydb_parameter_group-permissions.json",
     "aws_memorydb_snapshot": "/assets/memorydb/aws_memorydb_snapshot-permissions.json",
     "aws_memorydb_subnet_group": "/assets/memorydb/aws_memorydb_subnet_group-permissions.json",

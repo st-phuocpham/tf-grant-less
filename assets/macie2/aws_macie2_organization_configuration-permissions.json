@@ -1,0 +1,14 @@
+{
+    "aws_macie2_organization_configuration": {
+        "create": [
+            "macie2:UpdateOrganizationConfiguration"
+        ],
+        "delete": [],
+        "read": [
+            "macie2:DescribeOrganizationConfiguration"
+        ],
+        "update": [
+            "macie2:UpdateOrganizationConfiguration"
+        ]
+    }
+}

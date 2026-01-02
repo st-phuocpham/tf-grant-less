@@ -11,5 +11,6 @@
     "aws_kafka_replicator": "/assets/kafka/aws_kafka_replicator-permissions.json",
     "aws_kafka_scram_secret_association": "/assets/kafka/aws_kafka_scram_secret_association-permissions.json",
     "aws_kafka_serverless_cluster": "/assets/kafka/aws_kafka_serverless_cluster-permissions.json",
+    "aws_kafka_single_scram_secret_association": "/assets/kafka/aws_kafka_single_scram_secret_association-permissions.json",
     "aws_kafka_vpc_connection": "/assets/kafka/aws_kafka_vpc_connection-permissions.json"
 }

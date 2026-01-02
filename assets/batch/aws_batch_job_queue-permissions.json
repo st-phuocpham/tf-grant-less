@@ -1,0 +1,20 @@
+{
+    "aws_batch_job_queue": {
+        "create": [
+            "batch:CreateJobQueue",
+            "batch:DescribeJobQueues"
+        ],
+        "delete": [
+            "batch:DeleteJobQueue",
+            "batch:DescribeJobQueues",
+            "batch:UpdateJobQueue"
+        ],
+        "read": [
+            "batch:DescribeJobQueues"
+        ],
+        "update": [
+            "batch:DescribeJobQueues",
+            "batch:UpdateJobQueue"
+        ]
+    }
+}

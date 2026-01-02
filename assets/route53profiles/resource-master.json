@@ -1,3 +1,5 @@
 {
-    "aws_route53profiles_association_resource.": "/assets/route53profiles/aws_route53profiles_association_resource.-permissions.json"
+    "aws_route53profiles_association": "/assets/route53profiles/aws_route53profiles_association-permissions.json",
+    "aws_route53profiles_association_resource.": "/assets/route53profiles/aws_route53profiles_association_resource.-permissions.json",
+    "aws_route53profiles_profile": "/assets/route53profiles/aws_route53profiles_profile-permissions.json"
 }

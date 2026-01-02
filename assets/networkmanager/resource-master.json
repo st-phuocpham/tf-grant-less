@@ -18,6 +18,7 @@
     "aws_networkmanager_data_source_site": "/assets/networkmanager/aws_networkmanager_data_source_site-permissions.json",
     "aws_networkmanager_data_source_sites": "/assets/networkmanager/aws_networkmanager_data_source_sites-permissions.json",
     "aws_networkmanager_device": "/assets/networkmanager/aws_networkmanager_device-permissions.json",
+    "aws_networkmanager_direct_connect_gateway_attachment": "/assets/networkmanager/aws_networkmanager_direct_connect_gateway_attachment-permissions.json",
     "aws_networkmanager_global_network": "/assets/networkmanager/aws_networkmanager_global_network-permissions.json",
     "aws_networkmanager_link": "/assets/networkmanager/aws_networkmanager_link-permissions.json",
     "aws_networkmanager_link_association": "/assets/networkmanager/aws_networkmanager_link_association-permissions.json",

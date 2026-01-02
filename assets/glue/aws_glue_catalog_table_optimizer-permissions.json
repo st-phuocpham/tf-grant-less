@@ -1,0 +1,18 @@
+{
+    "aws_glue_catalog_table_optimizer": {
+        "create": [
+            "glue:CreateTableOptimizer",
+            "glue:GetTableOptimizer"
+        ],
+        "delete": [
+            "glue:DeleteTableOptimizer"
+        ],
+        "read": [
+            "glue:GetTableOptimizer"
+        ],
+        "update": [
+            "glue:GetTableOptimizer",
+            "glue:UpdateTableOptimizer"
+        ]
+    }
+}

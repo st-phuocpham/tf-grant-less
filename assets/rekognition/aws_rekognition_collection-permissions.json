@@ -1,0 +1,15 @@
+{
+    "aws_rekognition_collection": {
+        "create": [
+            "rekognition:CreateCollection",
+            "rekognition:DescribeCollection"
+        ],
+        "delete": [
+            "rekognition:DeleteCollection"
+        ],
+        "read": [
+            "rekognition:DescribeCollection"
+        ],
+        "update": []
+    }
+}

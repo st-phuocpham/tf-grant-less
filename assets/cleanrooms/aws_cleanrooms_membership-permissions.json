@@ -1,0 +1,16 @@
+{
+    "aws_cleanrooms_membership": {
+        "create": [
+            "cleanrooms:CreateMembership"
+        ],
+        "delete": [
+            "cleanrooms:DeleteMembership"
+        ],
+        "read": [
+            "cleanrooms:GetMembership"
+        ],
+        "update": [
+            "cleanrooms:UpdateMembership"
+        ]
+    }
+}

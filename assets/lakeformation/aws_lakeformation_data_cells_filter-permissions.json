@@ -1,0 +1,18 @@
+{
+    "aws_lakeformation_data_cells_filter": {
+        "create": [
+            "lakeformation:CreateDataCellsFilter",
+            "lakeformation:GetDataCellsFilter"
+        ],
+        "delete": [
+            "lakeformation:DeleteDataCellsFilter"
+        ],
+        "read": [
+            "lakeformation:GetDataCellsFilter"
+        ],
+        "update": [
+            "lakeformation:GetDataCellsFilter",
+            "lakeformation:UpdateDataCellsFilter"
+        ]
+    }
+}

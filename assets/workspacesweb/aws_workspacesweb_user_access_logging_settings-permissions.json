@@ -1,0 +1,17 @@
+{
+    "aws_workspacesweb_user_access_logging_settings": {
+        "create": [
+            "workspacesweb:CreateUserAccessLoggingSettings",
+            "workspacesweb:GetUserAccessLoggingSettings"
+        ],
+        "delete": [
+            "workspacesweb:DeleteUserAccessLoggingSettings"
+        ],
+        "read": [
+            "workspacesweb:GetUserAccessLoggingSettings"
+        ],
+        "update": [
+            "workspacesweb:UpdateUserAccessLoggingSettings"
+        ]
+    }
+}

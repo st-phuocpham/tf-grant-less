@@ -1,0 +1,19 @@
+{
+    "aws_invoicing_invoice_unit": {
+        "create": [
+            "invoicing:CreateInvoiceUnit",
+            "invoicing:GetInvoiceUnit"
+        ],
+        "delete": [
+            "invoicing:DeleteInvoiceUnit",
+            "invoicing:GetInvoiceUnit"
+        ],
+        "read": [
+            "invoicing:GetInvoiceUnit"
+        ],
+        "update": [
+            "invoicing:GetInvoiceUnit",
+            "invoicing:UpdateInvoiceUnit"
+        ]
+    }
+}

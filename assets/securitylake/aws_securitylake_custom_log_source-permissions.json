@@ -1,0 +1,14 @@
+{
+    "aws_securitylake_custom_log_source": {
+        "create": [
+            "securitylake:CreateCustomLogSource"
+        ],
+        "delete": [
+            "securitylake:DeleteCustomLogSource"
+        ],
+        "read": [
+            "securitylake:ListLogSources"
+        ],
+        "update": []
+    }
+}

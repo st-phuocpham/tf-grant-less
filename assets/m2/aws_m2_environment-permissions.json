@@ -1,0 +1,19 @@
+{
+    "aws_m2_environment": {
+        "create": [
+            "m2:CreateEnvironment",
+            "m2:GetEnvironment"
+        ],
+        "delete": [
+            "m2:DeleteEnvironment",
+            "m2:GetEnvironment"
+        ],
+        "read": [
+            "m2:GetEnvironment"
+        ],
+        "update": [
+            "m2:GetEnvironment",
+            "m2:UpdateEnvironment"
+        ]
+    }
+}

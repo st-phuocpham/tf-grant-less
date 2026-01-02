@@ -1,0 +1,18 @@
+{
+    "aws_datazone_project": {
+        "create": [
+            "datazone:CreateProject",
+            "datazone:GetProject"
+        ],
+        "delete": [
+            "datazone:DeleteProject",
+            "datazone:GetProject"
+        ],
+        "read": [
+            "datazone:GetProject"
+        ],
+        "update": [
+            "datazone:UpdateProject"
+        ]
+    }
+}

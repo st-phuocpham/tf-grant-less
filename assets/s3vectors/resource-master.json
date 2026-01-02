@@ -1,0 +1,5 @@
+{
+    "aws_s3vectors_index": "/assets/s3vectors/aws_s3vectors_index-permissions.json",
+    "aws_s3vectors_vector_bucket": "/assets/s3vectors/aws_s3vectors_vector_bucket-permissions.json",
+    "aws_s3vectors_vector_bucket_policy": "/assets/s3vectors/aws_s3vectors_vector_bucket_policy-permissions.json"
+}

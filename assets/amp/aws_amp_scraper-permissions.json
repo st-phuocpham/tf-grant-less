@@ -1,0 +1,19 @@
+{
+    "aws_amp_scraper": {
+        "create": [
+            "amp:CreateScraper",
+            "amp:DescribeScraper"
+        ],
+        "delete": [
+            "amp:DeleteScraper",
+            "amp:DescribeScraper"
+        ],
+        "read": [
+            "amp:DescribeScraper"
+        ],
+        "update": [
+            "amp:DescribeScraper",
+            "amp:UpdateScraper"
+        ]
+    }
+}

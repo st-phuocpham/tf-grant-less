@@ -1,0 +1,16 @@
+{
+    "aws_apigateway_account": {
+        "create": [
+            "apigateway:UpdateAccount"
+        ],
+        "delete": [
+            "apigateway:UpdateAccount"
+        ],
+        "read": [
+            "apigateway:GetAccount"
+        ],
+        "update": [
+            "apigateway:UpdateAccount"
+        ]
+    }
+}

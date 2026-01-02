@@ -1,0 +1,14 @@
+{
+    "aws_securityhub_standards_control_association": {
+        "create": [
+            "securityhub:BatchUpdateStandardsControlAssociations"
+        ],
+        "delete": [],
+        "read": [
+            "securityhub:ListStandardsControlAssociations"
+        ],
+        "update": [
+            "securityhub:BatchUpdateStandardsControlAssociations"
+        ]
+    }
+}

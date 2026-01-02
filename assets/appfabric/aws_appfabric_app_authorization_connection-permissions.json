@@ -1,0 +1,13 @@
+{
+    "aws_appfabric_app_authorization_connection": {
+        "create": [
+            "appfabric:ConnectAppAuthorization",
+            "appfabric:GetAppAuthorization"
+        ],
+        "delete": [],
+        "read": [
+            "appfabric:GetAppAuthorization"
+        ],
+        "update": []
+    }
+}

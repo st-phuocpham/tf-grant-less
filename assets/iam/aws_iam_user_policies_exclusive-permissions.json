@@ -1,0 +1,10 @@
+{
+    "aws_iam_user_policies_exclusive": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListUserPolicies"
+        ],
+        "update": []
+    }
+}

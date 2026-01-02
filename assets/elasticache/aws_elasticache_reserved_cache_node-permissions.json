@@ -1,0 +1,13 @@
+{
+    "aws_elasticache_reserved_cache_node": {
+        "create": [
+            "elasticache:DescribeReservedCacheNodes",
+            "elasticache:PurchaseReservedCacheNodesOffering"
+        ],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeReservedCacheNodes"
+        ],
+        "update": []
+    }
+}

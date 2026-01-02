@@ -6,5 +6,6 @@
     "aws_ds_radius_settings": "/assets/ds/aws_ds_radius_settings-permissions.json",
     "aws_ds_region": "/assets/ds/aws_ds_region-permissions.json",
     "aws_ds_shared_directory": "/assets/ds/aws_ds_shared_directory-permissions.json",
-    "aws_ds_shared_directory_accepter": "/assets/ds/aws_ds_shared_directory_accepter-permissions.json"
+    "aws_ds_shared_directory_accepter": "/assets/ds/aws_ds_shared_directory_accepter-permissions.json",
+    "aws_ds_trust": "/assets/ds/aws_ds_trust-permissions.json"
 }

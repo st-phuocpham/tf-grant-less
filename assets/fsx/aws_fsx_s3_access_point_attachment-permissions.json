@@ -1,0 +1,16 @@
+{
+    "aws_fsx_s3_access_point_attachment": {
+        "create": [
+            "fsx:CreateAndAttachS3AccessPoint",
+            "fsx:DescribeS3AccessPointAttachments"
+        ],
+        "delete": [
+            "fsx:DescribeS3AccessPointAttachments",
+            "fsx:DetachAndDeleteS3AccessPoint"
+        ],
+        "read": [
+            "fsx:DescribeS3AccessPointAttachments"
+        ],
+        "update": []
+    }
+}

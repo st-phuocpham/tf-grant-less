@@ -1,0 +1,16 @@
+{
+    "aws_datazone_environment_profile": {
+        "create": [
+            "datazone:CreateEnvironmentProfile"
+        ],
+        "delete": [
+            "datazone:DeleteEnvironmentProfile"
+        ],
+        "read": [
+            "datazone:GetEnvironmentProfile"
+        ],
+        "update": [
+            "datazone:UpdateEnvironmentProfile"
+        ]
+    }
+}

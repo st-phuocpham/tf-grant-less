@@ -1,0 +1,10 @@
+{
+    "aws_cloudcontrol_data_source": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudcontrol:GetResource"
+        ],
+        "update": []
+    }
+}

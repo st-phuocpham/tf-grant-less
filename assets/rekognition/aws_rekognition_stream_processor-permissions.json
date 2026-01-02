@@ -1,0 +1,19 @@
+{
+    "aws_rekognition_stream_processor": {
+        "create": [
+            "rekognition:CreateStreamProcessor",
+            "rekognition:DescribeStreamProcessor"
+        ],
+        "delete": [
+            "rekognition:DeleteStreamProcessor",
+            "rekognition:DescribeStreamProcessor"
+        ],
+        "read": [
+            "rekognition:DescribeStreamProcessor"
+        ],
+        "update": [
+            "rekognition:DescribeStreamProcessor",
+            "rekognition:UpdateStreamProcessor"
+        ]
+    }
+}

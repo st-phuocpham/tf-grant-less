@@ -1,0 +1,19 @@
+{
+    "aws_lexv2models_bot_locale": {
+        "create": [
+            "lexv2models:CreateBotLocale",
+            "lexv2models:DescribeBotLocale"
+        ],
+        "delete": [
+            "lexv2models:DeleteBotLocale",
+            "lexv2models:DescribeBotLocale"
+        ],
+        "read": [
+            "lexv2models:DescribeBotLocale"
+        ],
+        "update": [
+            "lexv2models:DescribeBotLocale",
+            "lexv2models:UpdateBotLocale"
+        ]
+    }
+}

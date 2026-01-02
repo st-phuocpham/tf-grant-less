@@ -1,0 +1,16 @@
+{
+    "aws_verifiedpermissions_policy_template": {
+        "create": [
+            "verifiedpermissions:CreatePolicyTemplate"
+        ],
+        "delete": [
+            "verifiedpermissions:DeletePolicyTemplate"
+        ],
+        "read": [
+            "verifiedpermissions:GetPolicyTemplate"
+        ],
+        "update": [
+            "verifiedpermissions:UpdatePolicyTemplate"
+        ]
+    }
+}

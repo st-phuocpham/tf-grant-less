@@ -1,0 +1,14 @@
+{
+    "aws_bedrockagentcore_token_vault_cmk": {
+        "create": [
+            "bedrockagentcore:SetTokenVaultCMK"
+        ],
+        "delete": [],
+        "read": [
+            "bedrockagentcore:GetTokenVault"
+        ],
+        "update": [
+            "bedrockagentcore:SetTokenVaultCMK"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_cloudfront_trust_store": {
+        "create": [
+            "cloudfront:CreateTrustStore",
+            "cloudfront:GetTrustStore"
+        ],
+        "delete": [
+            "cloudfront:DeleteTrustStore",
+            "cloudfront:GetTrustStore"
+        ],
+        "read": [
+            "cloudfront:GetTrustStore"
+        ],
+        "update": [
+            "cloudfront:GetTrustStore",
+            "cloudfront:UpdateTrustStore"
+        ]
+    }
+}

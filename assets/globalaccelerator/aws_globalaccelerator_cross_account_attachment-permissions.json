@@ -1,0 +1,16 @@
+{
+    "aws_globalaccelerator_cross_account_attachment": {
+        "create": [
+            "globalaccelerator:CreateCrossAccountAttachment"
+        ],
+        "delete": [
+            "globalaccelerator:DeleteCrossAccountAttachment"
+        ],
+        "read": [
+            "globalaccelerator:DescribeCrossAccountAttachment"
+        ],
+        "update": [
+            "globalaccelerator:UpdateCrossAccountAttachment"
+        ]
+    }
+}

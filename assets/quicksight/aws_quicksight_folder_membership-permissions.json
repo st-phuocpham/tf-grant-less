@@ -1,0 +1,14 @@
+{
+    "aws_quicksight_folder_membership": {
+        "create": [
+            "quicksight:CreateFolderMembership"
+        ],
+        "delete": [
+            "quicksight:DeleteFolderMembership"
+        ],
+        "read": [
+            "quicksight:ListFolderMembers"
+        ],
+        "update": []
+    }
+}

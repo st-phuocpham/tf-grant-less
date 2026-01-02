@@ -1,4 +1,5 @@
 {
+    "aws_opensearch_authorize_vpc_endpoint_access": "/assets/opensearch/aws_opensearch_authorize_vpc_endpoint_access-permissions.json",
     "aws_opensearch_data_source_domain": "/assets/opensearch/aws_opensearch_data_source_domain-permissions.json",
     "aws_opensearch_domain": "/assets/opensearch/aws_opensearch_domain-permissions.json",
     "aws_opensearch_domain_policy": "/assets/opensearch/aws_opensearch_domain_policy-permissions.json",

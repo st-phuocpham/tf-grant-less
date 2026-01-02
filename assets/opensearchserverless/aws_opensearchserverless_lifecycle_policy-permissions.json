@@ -1,0 +1,16 @@
+{
+    "aws_opensearchserverless_lifecycle_policy": {
+        "create": [
+            "opensearchserverless:CreateLifecyclePolicy"
+        ],
+        "delete": [
+            "opensearchserverless:DeleteLifecyclePolicy"
+        ],
+        "read": [
+            "opensearchserverless:BatchGetLifecyclePolicy"
+        ],
+        "update": [
+            "opensearchserverless:UpdateLifecyclePolicy"
+        ]
+    }
+}

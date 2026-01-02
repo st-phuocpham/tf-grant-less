@@ -1,0 +1,20 @@
+{
+    "aws_rds_cluster_snapshot_copy": {
+        "create": [
+            "rds:CopyDBClusterSnapshot",
+            "rds:DescribeDBClusterSnapshots",
+            "rds:ModifyDBClusterSnapshotAttribute",
+            "rds:PresignClient"
+        ],
+        "delete": [
+            "rds:DeleteDBClusterSnapshot"
+        ],
+        "read": [
+            "rds:DescribeDBClusterSnapshotAttributes",
+            "rds:DescribeDBClusterSnapshots"
+        ],
+        "update": [
+            "rds:ModifyDBClusterSnapshotAttribute"
+        ]
+    }
+}

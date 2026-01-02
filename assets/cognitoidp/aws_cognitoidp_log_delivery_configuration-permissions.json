@@ -1,0 +1,16 @@
+{
+    "aws_cognitoidp_log_delivery_configuration": {
+        "create": [
+            "cognitoidp:SetLogDeliveryConfiguration"
+        ],
+        "delete": [
+            "cognitoidp:SetLogDeliveryConfiguration"
+        ],
+        "read": [
+            "cognitoidp:GetLogDeliveryConfiguration"
+        ],
+        "update": [
+            "cognitoidp:SetLogDeliveryConfiguration"
+        ]
+    }
+}

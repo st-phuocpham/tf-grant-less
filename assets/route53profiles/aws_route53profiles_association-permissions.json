@@ -1,0 +1,16 @@
+{
+    "aws_route53profiles_association": {
+        "create": [
+            "route53profiles:AssociateProfile",
+            "route53profiles:GetProfileAssociation"
+        ],
+        "delete": [
+            "route53profiles:DisassociateProfile",
+            "route53profiles:GetProfileAssociation"
+        ],
+        "read": [
+            "route53profiles:GetProfileAssociation"
+        ],
+        "update": []
+    }
+}

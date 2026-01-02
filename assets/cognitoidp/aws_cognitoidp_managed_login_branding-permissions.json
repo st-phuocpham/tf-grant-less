@@ -1,0 +1,19 @@
+{
+    "aws_cognitoidp_managed_login_branding": {
+        "create": [
+            "cognitoidp:CreateManagedLoginBranding",
+            "cognitoidp:DescribeManagedLoginBranding"
+        ],
+        "delete": [
+            "cognitoidp:DeleteManagedLoginBranding"
+        ],
+        "read": [
+            "cognitoidp:DescribeManagedLoginBranding",
+            "cognitoidp:DescribeManagedLoginBrandingByClient"
+        ],
+        "update": [
+            "cognitoidp:DescribeManagedLoginBranding",
+            "cognitoidp:UpdateManagedLoginBranding"
+        ]
+    }
+}

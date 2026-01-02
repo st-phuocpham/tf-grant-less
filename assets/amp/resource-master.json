@@ -3,6 +3,9 @@
     "aws_amp_data_source_workspace": "/assets/amp/aws_amp_data_source_workspace-permissions.json",
     "aws_amp_data_source_workspaces": "/assets/amp/aws_amp_data_source_workspaces-permissions.json",
     "aws_amp_policy_resource.": "/assets/amp/aws_amp_policy_resource.-permissions.json",
+    "aws_amp_query_logging_configuration": "/assets/amp/aws_amp_query_logging_configuration-permissions.json",
     "aws_amp_rule_group_namespace": "/assets/amp/aws_amp_rule_group_namespace-permissions.json",
-    "aws_amp_workspace": "/assets/amp/aws_amp_workspace-permissions.json"
+    "aws_amp_scraper": "/assets/amp/aws_amp_scraper-permissions.json",
+    "aws_amp_workspace": "/assets/amp/aws_amp_workspace-permissions.json",
+    "aws_amp_workspace_configuration": "/assets/amp/aws_amp_workspace_configuration-permissions.json"
 }

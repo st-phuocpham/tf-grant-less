@@ -4,5 +4,7 @@
     "aws_grafana_role_association": "/assets/grafana/aws_grafana_role_association-permissions.json",
     "aws_grafana_workspace": "/assets/grafana/aws_grafana_workspace-permissions.json",
     "aws_grafana_workspace_api_key": "/assets/grafana/aws_grafana_workspace_api_key-permissions.json",
-    "aws_grafana_workspace_saml_configuration": "/assets/grafana/aws_grafana_workspace_saml_configuration-permissions.json"
+    "aws_grafana_workspace_saml_configuration": "/assets/grafana/aws_grafana_workspace_saml_configuration-permissions.json",
+    "aws_grafana_workspace_service_account": "/assets/grafana/aws_grafana_workspace_service_account-permissions.json",
+    "aws_grafana_workspace_service_account_token": "/assets/grafana/aws_grafana_workspace_service_account_token-permissions.json"
 }

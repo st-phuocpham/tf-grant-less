@@ -1,0 +1,19 @@
+{
+    "aws_appfabric_ingestion_destination": {
+        "create": [
+            "appfabric:CreateIngestionDestination",
+            "appfabric:GetIngestionDestination"
+        ],
+        "delete": [
+            "appfabric:DeleteIngestionDestination",
+            "appfabric:GetIngestionDestination"
+        ],
+        "read": [
+            "appfabric:GetIngestionDestination"
+        ],
+        "update": [
+            "appfabric:GetIngestionDestination",
+            "appfabric:UpdateIngestionDestination"
+        ]
+    }
+}

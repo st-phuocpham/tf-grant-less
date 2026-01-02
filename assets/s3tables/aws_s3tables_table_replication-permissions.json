@@ -1,0 +1,16 @@
+{
+    "aws_s3tables_table_replication": {
+        "create": [
+            "s3tables:PutTableReplication"
+        ],
+        "delete": [
+            "s3tables:DeleteTableReplication"
+        ],
+        "read": [
+            "s3tables:GetTableReplication"
+        ],
+        "update": [
+            "s3tables:PutTableReplication"
+        ]
+    }
+}

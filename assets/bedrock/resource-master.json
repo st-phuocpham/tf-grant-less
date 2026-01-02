@@ -1,0 +1,8 @@
+{
+    "aws_bedrock_custom_model": "/assets/bedrock/aws_bedrock_custom_model-permissions.json",
+    "aws_bedrock_guardrail": "/assets/bedrock/aws_bedrock_guardrail-permissions.json",
+    "aws_bedrock_guardrail_version": "/assets/bedrock/aws_bedrock_guardrail_version-permissions.json",
+    "aws_bedrock_inference_profile": "/assets/bedrock/aws_bedrock_inference_profile-permissions.json",
+    "aws_bedrock_model_invocation_logging_configuration": "/assets/bedrock/aws_bedrock_model_invocation_logging_configuration-permissions.json",
+    "aws_bedrock_provisioned_model_throughput": "/assets/bedrock/aws_bedrock_provisioned_model_throughput-permissions.json"
+}

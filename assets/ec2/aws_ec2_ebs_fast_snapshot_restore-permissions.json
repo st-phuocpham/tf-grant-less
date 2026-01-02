@@ -1,0 +1,16 @@
+{
+    "aws_ec2_ebs_fast_snapshot_restore": {
+        "create": [
+            "ec2:DescribeFastSnapshotRestores",
+            "ec2:EnableFastSnapshotRestores"
+        ],
+        "delete": [
+            "ec2:DescribeFastSnapshotRestores",
+            "ec2:DisableFastSnapshotRestores"
+        ],
+        "read": [
+            "ec2:DescribeFastSnapshotRestores"
+        ],
+        "update": []
+    }
+}

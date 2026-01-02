@@ -1,0 +1,12 @@
+{
+    "aws_bedrock_model_invocation_logging_configuration": {
+        "create": [],
+        "delete": [
+            "bedrock:DeleteModelInvocationLoggingConfiguration"
+        ],
+        "read": [
+            "bedrock:GetModelInvocationLoggingConfiguration"
+        ],
+        "update": []
+    }
+}

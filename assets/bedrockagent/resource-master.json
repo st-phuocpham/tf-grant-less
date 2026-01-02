@@ -1,3 +1,12 @@
 {
-    "aws_bedrockagent_data_source_resource.": "/assets/bedrockagent/aws_bedrockagent_data_source_resource.-permissions.json"
+    "aws_bedrockagent_agent": "/assets/bedrockagent/aws_bedrockagent_agent-permissions.json",
+    "aws_bedrockagent_agent_action_group": "/assets/bedrockagent/aws_bedrockagent_agent_action_group-permissions.json",
+    "aws_bedrockagent_agent_alias": "/assets/bedrockagent/aws_bedrockagent_agent_alias-permissions.json",
+    "aws_bedrockagent_agent_collaborator": "/assets/bedrockagent/aws_bedrockagent_agent_collaborator-permissions.json",
+    "aws_bedrockagent_agent_knowledge_base_association": "/assets/bedrockagent/aws_bedrockagent_agent_knowledge_base_association-permissions.json",
+    "aws_bedrockagent_data_source": "/assets/bedrockagent/aws_bedrockagent_data_source-permissions.json",
+    "aws_bedrockagent_data_source_resource.": "/assets/bedrockagent/aws_bedrockagent_data_source_resource.-permissions.json",
+    "aws_bedrockagent_flow": "/assets/bedrockagent/aws_bedrockagent_flow-permissions.json",
+    "aws_bedrockagent_knowledge_base": "/assets/bedrockagent/aws_bedrockagent_knowledge_base-permissions.json",
+    "aws_bedrockagent_prompt": "/assets/bedrockagent/aws_bedrockagent_prompt-permissions.json"
 }

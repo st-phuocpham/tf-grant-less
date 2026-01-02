@@ -1,0 +1,20 @@
+{
+    "aws_resourceexplorer2_index": {
+        "create": [
+            "resourceexplorer2:CreateIndex",
+            "resourceexplorer2:GetIndex",
+            "resourceexplorer2:UpdateIndexType"
+        ],
+        "delete": [
+            "resourceexplorer2:DeleteIndex",
+            "resourceexplorer2:GetIndex"
+        ],
+        "read": [
+            "resourceexplorer2:GetIndex"
+        ],
+        "update": [
+            "resourceexplorer2:GetIndex",
+            "resourceexplorer2:UpdateIndexType"
+        ]
+    }
+}

@@ -7,7 +7,9 @@
     "aws_s3_bucket_cors_configuration": "/assets/s3/aws_s3_bucket_cors_configuration-permissions.json",
     "aws_s3_bucket_intelligent_tiering_configuration": "/assets/s3/aws_s3_bucket_intelligent_tiering_configuration-permissions.json",
     "aws_s3_bucket_inventory": "/assets/s3/aws_s3_bucket_inventory-permissions.json",
+    "aws_s3_bucket_lifecycle_configuration": "/assets/s3/aws_s3_bucket_lifecycle_configuration-permissions.json",
     "aws_s3_bucket_logging": "/assets/s3/aws_s3_bucket_logging-permissions.json",
+    "aws_s3_bucket_metadata_configuration": "/assets/s3/aws_s3_bucket_metadata_configuration-permissions.json",
     "aws_s3_bucket_metric": "/assets/s3/aws_s3_bucket_metric-permissions.json",
     "aws_s3_bucket_notification": "/assets/s3/aws_s3_bucket_notification-permissions.json",
     "aws_s3_bucket_object": "/assets/s3/aws_s3_bucket_object-permissions.json",
@@ -27,6 +29,7 @@
     "aws_s3_data_source_canonical_user_id": "/assets/s3/aws_s3_data_source_canonical_user_id-permissions.json",
     "aws_s3_data_source_object": "/assets/s3/aws_s3_data_source_object-permissions.json",
     "aws_s3_data_source_objects": "/assets/s3/aws_s3_data_source_objects-permissions.json",
+    "aws_s3_directory_bucket": "/assets/s3/aws_s3_directory_bucket-permissions.json",
     "aws_s3_import_id.": "/assets/s3/aws_s3_import_id.-permissions.json",
     "aws_s3_object": "/assets/s3/aws_s3_object-permissions.json",
     "aws_s3_object_copy": "/assets/s3/aws_s3_object_copy-permissions.json"

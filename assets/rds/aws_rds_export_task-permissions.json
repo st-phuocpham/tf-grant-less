@@ -1,0 +1,16 @@
+{
+    "aws_rds_export_task": {
+        "create": [
+            "rds:DescribeExportTasks",
+            "rds:StartExportTask"
+        ],
+        "delete": [
+            "rds:CancelExportTask",
+            "rds:DescribeExportTasks"
+        ],
+        "read": [
+            "rds:DescribeExportTasks"
+        ],
+        "update": []
+    }
+}

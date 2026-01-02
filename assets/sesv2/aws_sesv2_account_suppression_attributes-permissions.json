@@ -1,0 +1,14 @@
+{
+    "aws_sesv2_account_suppression_attributes": {
+        "create": [
+            "sesv2:PutAccountSuppressionAttributes"
+        ],
+        "delete": [],
+        "read": [
+            "sesv2:GetAccount"
+        ],
+        "update": [
+            "sesv2:PutAccountSuppressionAttributes"
+        ]
+    }
+}

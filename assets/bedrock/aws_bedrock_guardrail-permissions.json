@@ -1,0 +1,19 @@
+{
+    "aws_bedrock_guardrail": {
+        "create": [
+            "bedrock:CreateGuardrail",
+            "bedrock:GetGuardrail"
+        ],
+        "delete": [
+            "bedrock:DeleteGuardrail",
+            "bedrock:GetGuardrail"
+        ],
+        "read": [
+            "bedrock:GetGuardrail"
+        ],
+        "update": [
+            "bedrock:GetGuardrail",
+            "bedrock:UpdateGuardrail"
+        ]
+    }
+}

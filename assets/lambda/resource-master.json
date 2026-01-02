@@ -12,10 +12,12 @@
     "aws_lambda_event_source_mapping": "/assets/lambda/aws_lambda_event_source_mapping-permissions.json",
     "aws_lambda_function": "/assets/lambda/aws_lambda_function-permissions.json",
     "aws_lambda_function_event_invoke_config": "/assets/lambda/aws_lambda_function_event_invoke_config-permissions.json",
+    "aws_lambda_function_recursion_config": "/assets/lambda/aws_lambda_function_recursion_config-permissions.json",
     "aws_lambda_function_url": "/assets/lambda/aws_lambda_function_url-permissions.json",
     "aws_lambda_invocation": "/assets/lambda/aws_lambda_invocation-permissions.json",
     "aws_lambda_layer_version": "/assets/lambda/aws_lambda_layer_version-permissions.json",
     "aws_lambda_layer_version_permission": "/assets/lambda/aws_lambda_layer_version_permission-permissions.json",
     "aws_lambda_permission": "/assets/lambda/aws_lambda_permission-permissions.json",
-    "aws_lambda_provisioned_concurrency_config": "/assets/lambda/aws_lambda_provisioned_concurrency_config-permissions.json"
+    "aws_lambda_provisioned_concurrency_config": "/assets/lambda/aws_lambda_provisioned_concurrency_config-permissions.json",
+    "aws_lambda_runtime_management_config": "/assets/lambda/aws_lambda_runtime_management_config-permissions.json"
 }

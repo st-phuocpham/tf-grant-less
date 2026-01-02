@@ -1,0 +1,20 @@
+{
+    "aws_s3_bucket_metadata_configuration": {
+        "create": [
+            "s3:CreateBucketMetadataConfiguration",
+            "s3:GetBucketMetadataConfiguration"
+        ],
+        "delete": [
+            "s3:DeleteBucketMetadataConfiguration",
+            "s3:GetBucketMetadataConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketMetadataConfiguration"
+        ],
+        "update": [
+            "s3:GetBucketMetadataConfiguration",
+            "s3:UpdateBucketMetadataInventoryTableConfiguration",
+            "s3:UpdateBucketMetadataJournalTableConfiguration"
+        ]
+    }
+}

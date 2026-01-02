@@ -1,0 +1,15 @@
+{
+    "aws_bedrock_provisioned_model_throughput": {
+        "create": [
+            "bedrock:CreateProvisionedModelThroughput",
+            "bedrock:GetProvisionedModelThroughput"
+        ],
+        "delete": [
+            "bedrock:DeleteProvisionedModelThroughput"
+        ],
+        "read": [
+            "bedrock:GetProvisionedModelThroughput"
+        ],
+        "update": []
+    }
+}

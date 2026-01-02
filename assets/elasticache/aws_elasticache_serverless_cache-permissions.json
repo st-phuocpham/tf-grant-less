@@ -1,0 +1,19 @@
+{
+    "aws_elasticache_serverless_cache": {
+        "create": [
+            "elasticache:CreateServerlessCache",
+            "elasticache:DescribeServerlessCaches"
+        ],
+        "delete": [
+            "elasticache:DeleteServerlessCache",
+            "elasticache:DescribeServerlessCaches"
+        ],
+        "read": [
+            "elasticache:DescribeServerlessCaches"
+        ],
+        "update": [
+            "elasticache:DescribeServerlessCaches",
+            "elasticache:ModifyServerlessCache"
+        ]
+    }
+}

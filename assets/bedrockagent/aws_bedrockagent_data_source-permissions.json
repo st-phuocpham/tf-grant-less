@@ -1,0 +1,18 @@
+{
+    "aws_bedrockagent_data_source": {
+        "create": [
+            "bedrockagent:CreateDataSource",
+            "bedrockagent:GetDataSource"
+        ],
+        "delete": [
+            "bedrockagent:DeleteDataSource",
+            "bedrockagent:GetDataSource"
+        ],
+        "read": [
+            "bedrockagent:GetDataSource"
+        ],
+        "update": [
+            "bedrockagent:UpdateDataSource"
+        ]
+    }
+}

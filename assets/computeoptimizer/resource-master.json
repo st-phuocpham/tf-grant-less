@@ -1,0 +1,4 @@
+{
+    "aws_computeoptimizer_enrollment_status": "/assets/computeoptimizer/aws_computeoptimizer_enrollment_status-permissions.json",
+    "aws_computeoptimizer_recommendation_preferences": "/assets/computeoptimizer/aws_computeoptimizer_recommendation_preferences-permissions.json"
+}

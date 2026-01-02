@@ -1,0 +1,22 @@
+{
+    "aws_rds_shard_group": {
+        "create": [
+            "rds:CreateDBShardGroup",
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBShardGroups"
+        ],
+        "delete": [
+            "rds:DeleteDBShardGroup",
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBShardGroups"
+        ],
+        "read": [
+            "rds:DescribeDBShardGroups"
+        ],
+        "update": [
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBShardGroups",
+            "rds:ModifyDBShardGroup"
+        ]
+    }
+}

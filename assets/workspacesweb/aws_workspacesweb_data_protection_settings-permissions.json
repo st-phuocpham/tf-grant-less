@@ -1,0 +1,17 @@
+{
+    "aws_workspacesweb_data_protection_settings": {
+        "create": [
+            "workspacesweb:CreateDataProtectionSettings",
+            "workspacesweb:GetDataProtectionSettings"
+        ],
+        "delete": [
+            "workspacesweb:DeleteDataProtectionSettings"
+        ],
+        "read": [
+            "workspacesweb:GetDataProtectionSettings"
+        ],
+        "update": [
+            "workspacesweb:UpdateDataProtectionSettings"
+        ]
+    }
+}

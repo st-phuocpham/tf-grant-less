@@ -1,0 +1,21 @@
+{
+    "aws_bedrockagent_agent": {
+        "create": [
+            "bedrockagent:CreateAgent",
+            "bedrockagent:GetAgent",
+            "bedrockagent:PrepareAgent"
+        ],
+        "delete": [
+            "bedrockagent:DeleteAgent",
+            "bedrockagent:GetAgent"
+        ],
+        "read": [
+            "bedrockagent:GetAgent"
+        ],
+        "update": [
+            "bedrockagent:GetAgent",
+            "bedrockagent:PrepareAgent",
+            "bedrockagent:UpdateAgent"
+        ]
+    }
+}

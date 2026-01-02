@@ -1,0 +1,19 @@
+{
+    "aws_appsync_source_api_association": {
+        "create": [
+            "appsync:AssociateSourceGraphqlApi",
+            "appsync:GetSourceApiAssociation"
+        ],
+        "delete": [
+            "appsync:DisassociateSourceGraphqlApi",
+            "appsync:GetSourceApiAssociation"
+        ],
+        "read": [
+            "appsync:GetSourceApiAssociation"
+        ],
+        "update": [
+            "appsync:GetSourceApiAssociation",
+            "appsync:UpdateSourceApiAssociation"
+        ]
+    }
+}

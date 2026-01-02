@@ -1,0 +1,19 @@
+{
+    "aws_bedrockagentcore_gateway": {
+        "create": [
+            "bedrockagentcore:CreateGateway",
+            "bedrockagentcore:GetGateway"
+        ],
+        "delete": [
+            "bedrockagentcore:DeleteGateway",
+            "bedrockagentcore:GetGateway"
+        ],
+        "read": [
+            "bedrockagentcore:GetGateway"
+        ],
+        "update": [
+            "bedrockagentcore:GetGateway",
+            "bedrockagentcore:UpdateGateway"
+        ]
+    }
+}

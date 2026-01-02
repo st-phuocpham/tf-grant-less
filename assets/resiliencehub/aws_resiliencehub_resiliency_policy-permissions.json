@@ -1,0 +1,19 @@
+{
+    "aws_resiliencehub_resiliency_policy": {
+        "create": [
+            "resiliencehub:CreateResiliencyPolicy",
+            "resiliencehub:DescribeResiliencyPolicy"
+        ],
+        "delete": [
+            "resiliencehub:DeleteResiliencyPolicy",
+            "resiliencehub:DescribeResiliencyPolicy"
+        ],
+        "read": [
+            "resiliencehub:DescribeResiliencyPolicy"
+        ],
+        "update": [
+            "resiliencehub:DescribeResiliencyPolicy",
+            "resiliencehub:UpdateResiliencyPolicy"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_ec2_instance_metadata_defaults": {
+        "create": [
+            "ec2:ModifyInstanceMetadataDefaults"
+        ],
+        "delete": [
+            "ec2:ModifyInstanceMetadataDefaults"
+        ],
+        "read": [
+            "ec2:GetInstanceMetadataDefaults"
+        ],
+        "update": [
+            "ec2:ModifyInstanceMetadataDefaults"
+        ]
+    }
+}

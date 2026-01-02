@@ -1,0 +1,16 @@
+{
+    "aws_auditmanager_assessment": {
+        "create": [
+            "auditmanager:CreateAssessment"
+        ],
+        "delete": [
+            "auditmanager:DeleteAssessment"
+        ],
+        "read": [
+            "auditmanager:GetAssessment"
+        ],
+        "update": [
+            "auditmanager:UpdateAssessment"
+        ]
+    }
+}

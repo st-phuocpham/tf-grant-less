@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_user_custom_permission": {
+        "create": [
+            "quicksight:UpdateUserCustomPermission"
+        ],
+        "delete": [
+            "quicksight:DeleteUserCustomPermission"
+        ],
+        "read": [
+            "quicksight:DescribeUser"
+        ],
+        "update": [
+            "quicksight:UpdateUserCustomPermission"
+        ]
+    }
+}

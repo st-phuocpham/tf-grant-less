@@ -1,0 +1,19 @@
+{
+    "aws_drs_replication_configuration_template": {
+        "create": [
+            "drs:CreateReplicationConfigurationTemplate",
+            "drs:DescribeReplicationConfigurationTemplates"
+        ],
+        "delete": [
+            "drs:DeleteReplicationConfigurationTemplate",
+            "drs:DescribeReplicationConfigurationTemplates"
+        ],
+        "read": [
+            "drs:DescribeReplicationConfigurationTemplates"
+        ],
+        "update": [
+            "drs:DescribeReplicationConfigurationTemplates",
+            "drs:UpdateReplicationConfigurationTemplate"
+        ]
+    }
+}

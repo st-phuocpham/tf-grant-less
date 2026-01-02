@@ -1,0 +1,16 @@
+{
+    "aws_transfer_web_app_customization": {
+        "create": [
+            "transfer:UpdateWebAppCustomization"
+        ],
+        "delete": [
+            "transfer:DeleteWebAppCustomization"
+        ],
+        "read": [
+            "transfer:DescribeWebAppCustomization"
+        ],
+        "update": [
+            "transfer:UpdateWebAppCustomization"
+        ]
+    }
+}

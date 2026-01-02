@@ -1,0 +1,16 @@
+{
+    "aws_servicecatalogappregistry_application": {
+        "create": [
+            "servicecatalogappregistry:CreateApplication"
+        ],
+        "delete": [
+            "servicecatalogappregistry:DeleteApplication"
+        ],
+        "read": [
+            "servicecatalogappregistry:GetApplication"
+        ],
+        "update": [
+            "servicecatalogappregistry:UpdateApplication"
+        ]
+    }
+}

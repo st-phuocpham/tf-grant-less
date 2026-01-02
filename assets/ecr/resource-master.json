@@ -1,4 +1,5 @@
 {
+    "aws_ecr_account_setting": "/assets/ecr/aws_ecr_account_setting-permissions.json",
     "aws_ecr_data_source_authorization_token": "/assets/ecr/aws_ecr_data_source_authorization_token-permissions.json",
     "aws_ecr_data_source_image": "/assets/ecr/aws_ecr_data_source_image-permissions.json",
     "aws_ecr_data_source_pull_through_cache_rule": "/assets/ecr/aws_ecr_data_source_pull_through_cache_rule-permissions.json",

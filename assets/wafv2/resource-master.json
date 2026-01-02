@@ -1,4 +1,5 @@
 {
+    "aws_wafv2_api_key": "/assets/wafv2/aws_wafv2_api_key-permissions.json",
     "aws_wafv2_data_source_ip_set": "/assets/wafv2/aws_wafv2_data_source_ip_set-permissions.json",
     "aws_wafv2_data_source_regex_pattern_set": "/assets/wafv2/aws_wafv2_data_source_regex_pattern_set-permissions.json",
     "aws_wafv2_data_source_rule_group": "/assets/wafv2/aws_wafv2_data_source_rule_group-permissions.json",

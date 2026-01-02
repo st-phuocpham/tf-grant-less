@@ -1,0 +1,15 @@
+{
+    "aws_backup_logically_air_gapped_vault": {
+        "create": [
+            "backup:CreateLogicallyAirGappedBackupVault",
+            "backup:DescribeBackupVault"
+        ],
+        "delete": [
+            "backup:DeleteBackupVault"
+        ],
+        "read": [
+            "backup:DescribeBackupVault"
+        ],
+        "update": []
+    }
+}

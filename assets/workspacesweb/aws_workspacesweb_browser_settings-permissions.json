@@ -1,0 +1,17 @@
+{
+    "aws_workspacesweb_browser_settings": {
+        "create": [
+            "workspacesweb:CreateBrowserSettings",
+            "workspacesweb:GetBrowserSettings"
+        ],
+        "delete": [
+            "workspacesweb:DeleteBrowserSettings"
+        ],
+        "read": [
+            "workspacesweb:GetBrowserSettings"
+        ],
+        "update": [
+            "workspacesweb:UpdateBrowserSettings"
+        ]
+    }
+}

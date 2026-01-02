@@ -1,0 +1,19 @@
+{
+    "aws_workspacesweb_portal": {
+        "create": [
+            "workspacesweb:CreatePortal",
+            "workspacesweb:GetPortal"
+        ],
+        "delete": [
+            "workspacesweb:DeletePortal",
+            "workspacesweb:GetPortal"
+        ],
+        "read": [
+            "workspacesweb:GetPortal"
+        ],
+        "update": [
+            "workspacesweb:GetPortal",
+            "workspacesweb:UpdatePortal"
+        ]
+    }
+}

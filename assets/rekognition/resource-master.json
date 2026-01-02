@@ -1,0 +1,5 @@
+{
+    "aws_rekognition_collection": "/assets/rekognition/aws_rekognition_collection-permissions.json",
+    "aws_rekognition_project": "/assets/rekognition/aws_rekognition_project-permissions.json",
+    "aws_rekognition_stream_processor": "/assets/rekognition/aws_rekognition_stream_processor-permissions.json"
+}

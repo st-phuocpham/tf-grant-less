@@ -1,0 +1,10 @@
+{
+    "aws_iam_role_policies_exclusive": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListRolePolicies"
+        ],
+        "update": []
+    }
+}

@@ -10,5 +10,6 @@
     "aws_configservice_organization_custom_policy_rule": "/assets/configservice/aws_configservice_organization_custom_policy_rule-permissions.json",
     "aws_configservice_organization_custom_rule": "/assets/configservice/aws_configservice_organization_custom_rule-permissions.json",
     "aws_configservice_organization_managed_rule": "/assets/configservice/aws_configservice_organization_managed_rule-permissions.json",
-    "aws_configservice_remediation_configuration": "/assets/configservice/aws_configservice_remediation_configuration-permissions.json"
+    "aws_configservice_remediation_configuration": "/assets/configservice/aws_configservice_remediation_configuration-permissions.json",
+    "aws_configservice_retention_configuration": "/assets/configservice/aws_configservice_retention_configuration-permissions.json"
 }

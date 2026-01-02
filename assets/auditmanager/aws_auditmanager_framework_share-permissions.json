@@ -1,0 +1,16 @@
+{
+    "aws_auditmanager_framework_share": {
+        "create": [
+            "auditmanager:StartAssessmentFrameworkShare"
+        ],
+        "delete": [
+            "auditmanager:DeleteAssessmentFrameworkShare",
+            "auditmanager:ListAssessmentFrameworkShareRequests",
+            "auditmanager:UpdateAssessmentFrameworkShare"
+        ],
+        "read": [
+            "auditmanager:ListAssessmentFrameworkShareRequests"
+        ],
+        "update": []
+    }
+}

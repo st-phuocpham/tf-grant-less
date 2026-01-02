@@ -1,0 +1,20 @@
+{
+    "aws_resourceexplorer2_view": {
+        "create": [
+            "resourceexplorer2:AssociateDefaultView",
+            "resourceexplorer2:CreateView"
+        ],
+        "delete": [
+            "resourceexplorer2:DeleteView"
+        ],
+        "read": [
+            "resourceexplorer2:GetDefaultView",
+            "resourceexplorer2:GetView"
+        ],
+        "update": [
+            "resourceexplorer2:AssociateDefaultView",
+            "resourceexplorer2:DisassociateDefaultView",
+            "resourceexplorer2:UpdateView"
+        ]
+    }
+}

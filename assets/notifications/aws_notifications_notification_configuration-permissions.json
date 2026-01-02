@@ -1,0 +1,18 @@
+{
+    "aws_notifications_notification_configuration": {
+        "create": [
+            "notifications:CreateNotificationConfiguration",
+            "notifications:GetNotificationConfiguration"
+        ],
+        "delete": [
+            "notifications:DeleteNotificationConfiguration",
+            "notifications:GetNotificationConfiguration"
+        ],
+        "read": [
+            "notifications:GetNotificationConfiguration"
+        ],
+        "update": [
+            "notifications:UpdateNotificationConfiguration"
+        ]
+    }
+}

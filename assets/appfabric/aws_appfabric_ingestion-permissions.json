@@ -1,0 +1,14 @@
+{
+    "aws_appfabric_ingestion": {
+        "create": [
+            "appfabric:CreateIngestion"
+        ],
+        "delete": [
+            "appfabric:DeleteIngestion"
+        ],
+        "read": [
+            "appfabric:GetIngestion"
+        ],
+        "update": []
+    }
+}

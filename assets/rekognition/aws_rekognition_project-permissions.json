@@ -1,0 +1,16 @@
+{
+    "aws_rekognition_project": {
+        "create": [
+            "rekognition:CreateProject",
+            "rekognition:DescribeProjects"
+        ],
+        "delete": [
+            "rekognition:DeleteProject",
+            "rekognition:DescribeProjects"
+        ],
+        "read": [
+            "rekognition:DescribeProjects"
+        ],
+        "update": []
+    }
+}

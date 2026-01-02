@@ -1,0 +1,25 @@
+{
+    "aws_ecs_express_gateway_service": {
+        "create": [
+            "ecs:CreateExpressGatewayService",
+            "ecs:DescribeExpressGatewayService",
+            "ecs:DescribeServiceDeployments",
+            "ecs:DescribeServices",
+            "ecs:ListServiceDeployments"
+        ],
+        "delete": [
+            "ecs:DeleteExpressGatewayService",
+            "ecs:DescribeExpressGatewayService"
+        ],
+        "read": [
+            "ecs:DescribeExpressGatewayService",
+            "ecs:Options"
+        ],
+        "update": [
+            "ecs:DescribeExpressGatewayService",
+            "ecs:DescribeServiceDeployments",
+            "ecs:ListServiceDeployments",
+            "ecs:UpdateExpressGatewayService"
+        ]
+    }
+}

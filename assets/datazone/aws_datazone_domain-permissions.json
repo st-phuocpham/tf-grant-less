@@ -1,0 +1,18 @@
+{
+    "aws_datazone_domain": {
+        "create": [
+            "datazone:CreateDomain",
+            "datazone:GetDomain"
+        ],
+        "delete": [
+            "datazone:DeleteDomain",
+            "datazone:GetDomain"
+        ],
+        "read": [
+            "datazone:GetDomain"
+        ],
+        "update": [
+            "datazone:UpdateDomain"
+        ]
+    }
+}

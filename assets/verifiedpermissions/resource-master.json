@@ -1,0 +1,7 @@
+{
+    "aws_verifiedpermissions_identity_source": "/assets/verifiedpermissions/aws_verifiedpermissions_identity_source-permissions.json",
+    "aws_verifiedpermissions_policy": "/assets/verifiedpermissions/aws_verifiedpermissions_policy-permissions.json",
+    "aws_verifiedpermissions_policy_store": "/assets/verifiedpermissions/aws_verifiedpermissions_policy_store-permissions.json",
+    "aws_verifiedpermissions_policy_template": "/assets/verifiedpermissions/aws_verifiedpermissions_policy_template-permissions.json",
+    "aws_verifiedpermissions_schema": "/assets/verifiedpermissions/aws_verifiedpermissions_schema-permissions.json"
+}

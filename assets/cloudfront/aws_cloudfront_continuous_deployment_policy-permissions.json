@@ -1,0 +1,17 @@
+{
+    "aws_cloudfront_continuous_deployment_policy": {
+        "create": [
+            "cloudfront:CreateContinuousDeploymentPolicy"
+        ],
+        "delete": [
+            "cloudfront:DeleteContinuousDeploymentPolicy",
+            "cloudfront:GetContinuousDeploymentPolicy"
+        ],
+        "read": [
+            "cloudfront:GetContinuousDeploymentPolicy"
+        ],
+        "update": [
+            "cloudfront:UpdateContinuousDeploymentPolicy"
+        ]
+    }
+}

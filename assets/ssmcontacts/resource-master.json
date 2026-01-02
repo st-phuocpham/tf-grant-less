@@ -4,5 +4,6 @@
     "aws_ssmcontacts_data_source_contact": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact-permissions.json",
     "aws_ssmcontacts_data_source_contact_channel": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact_channel-permissions.json",
     "aws_ssmcontacts_data_source_plan": "/assets/ssmcontacts/aws_ssmcontacts_data_source_plan-permissions.json",
-    "aws_ssmcontacts_plan": "/assets/ssmcontacts/aws_ssmcontacts_plan-permissions.json"
+    "aws_ssmcontacts_plan": "/assets/ssmcontacts/aws_ssmcontacts_plan-permissions.json",
+    "aws_ssmcontacts_rotation": "/assets/ssmcontacts/aws_ssmcontacts_rotation-permissions.json"
 }

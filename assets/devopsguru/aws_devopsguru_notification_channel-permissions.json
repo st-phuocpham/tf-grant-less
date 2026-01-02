@@ -1,0 +1,14 @@
+{
+    "aws_devopsguru_notification_channel": {
+        "create": [
+            "devopsguru:AddNotificationChannel"
+        ],
+        "delete": [
+            "devopsguru:RemoveNotificationChannel"
+        ],
+        "read": [
+            "devopsguru:ListNotificationChannels"
+        ],
+        "update": []
+    }
+}

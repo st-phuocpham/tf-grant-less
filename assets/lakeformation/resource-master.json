@@ -1,11 +1,15 @@
 {
+    "aws_lakeformation_data_cells_filter": "/assets/lakeformation/aws_lakeformation_data_cells_filter-permissions.json",
     "aws_lakeformation_data_lake_settings": "/assets/lakeformation/aws_lakeformation_data_lake_settings-permissions.json",
+    "aws_lakeformation_data_source": "/assets/lakeformation/aws_lakeformation_data_source-permissions.json",
     "aws_lakeformation_data_source_data_lake_settings": "/assets/lakeformation/aws_lakeformation_data_source_data_lake_settings-permissions.json",
     "aws_lakeformation_data_source_permissions": "/assets/lakeformation/aws_lakeformation_data_source_permissions-permissions.json",
     "aws_lakeformation_data_source_resource": "/assets/lakeformation/aws_lakeformation_data_source_resource-permissions.json",
     "aws_lakeformation_identity_center_configuration.": "/assets/lakeformation/aws_lakeformation_identity_center_configuration.-permissions.json",
     "aws_lakeformation_lf_tag": "/assets/lakeformation/aws_lakeformation_lf_tag-permissions.json",
+    "aws_lakeformation_lf_tag_expression": "/assets/lakeformation/aws_lakeformation_lf_tag_expression-permissions.json",
     "aws_lakeformation_lf_tag_resource.": "/assets/lakeformation/aws_lakeformation_lf_tag_resource.-permissions.json",
+    "aws_lakeformation_opt_in": "/assets/lakeformation/aws_lakeformation_opt_in-permissions.json",
     "aws_lakeformation_permissions": "/assets/lakeformation/aws_lakeformation_permissions-permissions.json",
     "aws_lakeformation_resource": "/assets/lakeformation/aws_lakeformation_resource-permissions.json",
     "aws_lakeformation_resource_lf_tags": "/assets/lakeformation/aws_lakeformation_resource_lf_tags-permissions.json"

@@ -1,0 +1,13 @@
+{
+    "aws_apprunner_deployment": {
+        "create": [
+            "apprunner:ListOperations",
+            "apprunner:StartDeployment"
+        ],
+        "delete": [],
+        "read": [
+            "apprunner:ListOperations"
+        ],
+        "update": []
+    }
+}

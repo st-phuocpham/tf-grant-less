@@ -1,0 +1,16 @@
+{
+    "aws_servicecatalogappregistry_attribute_group": {
+        "create": [
+            "servicecatalogappregistry:CreateAttributeGroup"
+        ],
+        "delete": [
+            "servicecatalogappregistry:DeleteAttributeGroup"
+        ],
+        "read": [
+            "servicecatalogappregistry:GetAttributeGroup"
+        ],
+        "update": [
+            "servicecatalogappregistry:UpdateAttributeGroup"
+        ]
+    }
+}

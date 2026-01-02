@@ -1,0 +1,16 @@
+{
+    "aws_s3tables_table_bucket_policy": {
+        "create": [
+            "s3tables:PutTableBucketPolicy"
+        ],
+        "delete": [
+            "s3tables:DeleteTableBucketPolicy"
+        ],
+        "read": [
+            "s3tables:GetTableBucketPolicy"
+        ],
+        "update": [
+            "s3tables:PutTableBucketPolicy"
+        ]
+    }
+}

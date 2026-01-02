@@ -1,0 +1,7 @@
+{
+    "aws_appfabric_app_authorization": "/assets/appfabric/aws_appfabric_app_authorization-permissions.json",
+    "aws_appfabric_app_authorization_connection": "/assets/appfabric/aws_appfabric_app_authorization_connection-permissions.json",
+    "aws_appfabric_app_bundle": "/assets/appfabric/aws_appfabric_app_bundle-permissions.json",
+    "aws_appfabric_ingestion": "/assets/appfabric/aws_appfabric_ingestion-permissions.json",
+    "aws_appfabric_ingestion_destination": "/assets/appfabric/aws_appfabric_ingestion_destination-permissions.json"
+}

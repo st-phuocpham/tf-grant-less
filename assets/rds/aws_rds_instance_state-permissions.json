@@ -1,0 +1,18 @@
+{
+    "aws_rds_instance_state": {
+        "create": [
+            "rds:DescribeDBInstances",
+            "rds:StartDBInstance",
+            "rds:StopDBInstance"
+        ],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
+        "update": [
+            "rds:DescribeDBInstances",
+            "rds:StartDBInstance",
+            "rds:StopDBInstance"
+        ]
+    }
+}

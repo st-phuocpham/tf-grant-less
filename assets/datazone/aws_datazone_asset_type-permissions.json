@@ -1,0 +1,15 @@
+{
+    "aws_datazone_asset_type": {
+        "create": [
+            "datazone:CreateAssetType",
+            "datazone:GetAssetType"
+        ],
+        "delete": [
+            "datazone:DeleteAssetType"
+        ],
+        "read": [
+            "datazone:GetAssetType"
+        ],
+        "update": []
+    }
+}

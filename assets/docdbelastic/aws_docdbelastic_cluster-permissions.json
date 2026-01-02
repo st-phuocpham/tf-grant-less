@@ -1,0 +1,19 @@
+{
+    "aws_docdbelastic_cluster": {
+        "create": [
+            "docdbelastic:CreateCluster",
+            "docdbelastic:GetCluster"
+        ],
+        "delete": [
+            "docdbelastic:DeleteCluster",
+            "docdbelastic:GetCluster"
+        ],
+        "read": [
+            "docdbelastic:GetCluster"
+        ],
+        "update": [
+            "docdbelastic:GetCluster",
+            "docdbelastic:UpdateCluster"
+        ]
+    }
+}

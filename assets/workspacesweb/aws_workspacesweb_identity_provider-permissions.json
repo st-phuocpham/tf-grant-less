@@ -1,0 +1,17 @@
+{
+    "aws_workspacesweb_identity_provider": {
+        "create": [
+            "workspacesweb:CreateIdentityProvider",
+            "workspacesweb:GetIdentityProvider"
+        ],
+        "delete": [
+            "workspacesweb:DeleteIdentityProvider"
+        ],
+        "read": [
+            "workspacesweb:GetIdentityProvider"
+        ],
+        "update": [
+            "workspacesweb:UpdateIdentityProvider"
+        ]
+    }
+}

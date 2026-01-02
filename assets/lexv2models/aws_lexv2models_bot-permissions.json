@@ -1,0 +1,19 @@
+{
+    "aws_lexv2models_bot": {
+        "create": [
+            "lexv2models:CreateBot",
+            "lexv2models:DescribeBot"
+        ],
+        "delete": [
+            "lexv2models:DeleteBot",
+            "lexv2models:DescribeBot"
+        ],
+        "read": [
+            "lexv2models:DescribeBot"
+        ],
+        "update": [
+            "lexv2models:DescribeBot",
+            "lexv2models:UpdateBot"
+        ]
+    }
+}

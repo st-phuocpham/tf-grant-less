@@ -1,0 +1,17 @@
+{
+    "aws_imagebuilder_lifecycle_policy": {
+        "create": [
+            "imagebuilder:CreateLifecyclePolicy",
+            "imagebuilder:GetLifecyclePolicy"
+        ],
+        "delete": [
+            "imagebuilder:DeleteLifecyclePolicy"
+        ],
+        "read": [
+            "imagebuilder:GetLifecyclePolicy"
+        ],
+        "update": [
+            "imagebuilder:UpdateLifecyclePolicy"
+        ]
+    }
+}

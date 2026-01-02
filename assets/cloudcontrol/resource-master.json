@@ -1,4 +1,5 @@
 {
+    "aws_cloudcontrol_data_source": "/assets/cloudcontrol/aws_cloudcontrol_data_source-permissions.json",
     "aws_cloudcontrol_data_source_resource": "/assets/cloudcontrol/aws_cloudcontrol_data_source_resource-permissions.json",
     "aws_cloudcontrol_resource": "/assets/cloudcontrol/aws_cloudcontrol_resource-permissions.json"
 }

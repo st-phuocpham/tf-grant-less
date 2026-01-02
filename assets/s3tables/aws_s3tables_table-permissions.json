@@ -1,0 +1,25 @@
+{
+    "aws_s3tables_table": {
+        "create": [
+            "s3tables:CreateTable",
+            "s3tables:GetTable",
+            "s3tables:GetTableEncryption",
+            "s3tables:GetTableMaintenanceConfiguration",
+            "s3tables:PutTableMaintenanceConfiguration"
+        ],
+        "delete": [
+            "s3tables:DeleteTable"
+        ],
+        "read": [
+            "s3tables:GetTable",
+            "s3tables:GetTableEncryption",
+            "s3tables:GetTableMaintenanceConfiguration"
+        ],
+        "update": [
+            "s3tables:GetTable",
+            "s3tables:GetTableMaintenanceConfiguration",
+            "s3tables:PutTableMaintenanceConfiguration",
+            "s3tables:RenameTable"
+        ]
+    }
+}

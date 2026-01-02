@@ -1,0 +1,16 @@
+{
+    "aws_inspector2_filter": {
+        "create": [
+            "inspector2:CreateFilter"
+        ],
+        "delete": [
+            "inspector2:DeleteFilter"
+        ],
+        "read": [
+            "inspector2:ListFilters"
+        ],
+        "update": [
+            "inspector2:UpdateFilter"
+        ]
+    }
+}

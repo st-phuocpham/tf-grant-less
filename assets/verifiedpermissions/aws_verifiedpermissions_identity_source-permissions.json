@@ -1,0 +1,18 @@
+{
+    "aws_verifiedpermissions_identity_source": {
+        "create": [
+            "verifiedpermissions:CreateIdentitySource",
+            "verifiedpermissions:GetIdentitySource"
+        ],
+        "delete": [
+            "verifiedpermissions:DeleteIdentitySource"
+        ],
+        "read": [
+            "verifiedpermissions:GetIdentitySource"
+        ],
+        "update": [
+            "verifiedpermissions:GetIdentitySource",
+            "verifiedpermissions:UpdateIdentitySource"
+        ]
+    }
+}

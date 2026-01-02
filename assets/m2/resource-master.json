@@ -1,0 +1,5 @@
+{
+    "aws_m2_application": "/assets/m2/aws_m2_application-permissions.json",
+    "aws_m2_deployment": "/assets/m2/aws_m2_deployment-permissions.json",
+    "aws_m2_environment": "/assets/m2/aws_m2_environment-permissions.json"
+}

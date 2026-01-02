@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_key_registration": {
+        "create": [
+            "quicksight:UpdateKeyRegistration"
+        ],
+        "delete": [
+            "quicksight:UpdateKeyRegistration"
+        ],
+        "read": [
+            "quicksight:DescribeKeyRegistration"
+        ],
+        "update": [
+            "quicksight:UpdateKeyRegistration"
+        ]
+    }
+}

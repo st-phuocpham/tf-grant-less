@@ -1,0 +1,16 @@
+{
+    "aws_costoptimizationhub_enrollment_status": {
+        "create": [
+            "costoptimizationhub:UpdateEnrollmentStatus"
+        ],
+        "delete": [
+            "costoptimizationhub:UpdateEnrollmentStatus"
+        ],
+        "read": [
+            "costoptimizationhub:ListEnrollmentStatuses"
+        ],
+        "update": [
+            "costoptimizationhub:UpdateEnrollmentStatus"
+        ]
+    }
+}

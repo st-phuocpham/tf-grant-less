@@ -1,0 +1,11 @@
+{
+    "aws_cloudfrontkeyvaluestore_keys_exclusive": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfrontkeyvaluestore:DescribeKeyValueStore",
+            "cloudfrontkeyvaluestore:ListKeys"
+        ],
+        "update": []
+    }
+}

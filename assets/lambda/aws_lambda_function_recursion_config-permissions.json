@@ -1,0 +1,16 @@
+{
+    "aws_lambda_function_recursion_config": {
+        "create": [
+            "lambda:PutFunctionRecursionConfig"
+        ],
+        "delete": [
+            "lambda:PutFunctionRecursionConfig"
+        ],
+        "read": [
+            "lambda:GetFunctionRecursionConfig"
+        ],
+        "update": [
+            "lambda:PutFunctionRecursionConfig"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_notifications_event_rule": {
+        "create": [
+            "notifications:CreateEventRule",
+            "notifications:GetEventRule"
+        ],
+        "delete": [
+            "notifications:DeleteEventRule",
+            "notifications:GetEventRule"
+        ],
+        "read": [
+            "notifications:GetEventRule"
+        ],
+        "update": [
+            "notifications:GetEventRule",
+            "notifications:UpdateEventRule"
+        ]
+    }
+}

@@ -8,6 +8,7 @@
     "aws_ecs_data_source_service": "/assets/ecs/aws_ecs_data_source_service-permissions.json",
     "aws_ecs_data_source_task_definition": "/assets/ecs/aws_ecs_data_source_task_definition-permissions.json",
     "aws_ecs_data_source_task_execution": "/assets/ecs/aws_ecs_data_source_task_execution-permissions.json",
+    "aws_ecs_express_gateway_service": "/assets/ecs/aws_ecs_express_gateway_service-permissions.json",
     "aws_ecs_service": "/assets/ecs/aws_ecs_service-permissions.json",
     "aws_ecs_tag": "/assets/ecs/aws_ecs_tag-permissions.json",
     "aws_ecs_task_definition": "/assets/ecs/aws_ecs_task_definition-permissions.json",

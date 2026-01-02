@@ -1,0 +1,15 @@
+{
+    "aws_lakeformation_opt_in": {
+        "create": [
+            "lakeformation:CreateLakeFormationOptIn",
+            "lakeformation:ListLakeFormationOptIns"
+        ],
+        "delete": [
+            "lakeformation:DeleteLakeFormationOptIn"
+        ],
+        "read": [
+            "lakeformation:ListLakeFormationOptIns"
+        ],
+        "update": []
+    }
+}

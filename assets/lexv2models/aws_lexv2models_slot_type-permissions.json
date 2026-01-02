@@ -1,0 +1,16 @@
+{
+    "aws_lexv2models_slot_type": {
+        "create": [
+            "lexv2models:CreateSlotType"
+        ],
+        "delete": [
+            "lexv2models:DeleteSlotType"
+        ],
+        "read": [
+            "lexv2models:DescribeSlotType"
+        ],
+        "update": [
+            "lexv2models:UpdateSlotType"
+        ]
+    }
+}

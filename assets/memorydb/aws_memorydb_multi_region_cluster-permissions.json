@@ -1,0 +1,19 @@
+{
+    "aws_memorydb_multi_region_cluster": {
+        "create": [
+            "memorydb:CreateMultiRegionCluster",
+            "memorydb:DescribeMultiRegionClusters"
+        ],
+        "delete": [
+            "memorydb:DeleteMultiRegionCluster",
+            "memorydb:DescribeMultiRegionClusters"
+        ],
+        "read": [
+            "memorydb:DescribeMultiRegionClusters"
+        ],
+        "update": [
+            "memorydb:DescribeMultiRegionClusters",
+            "memorydb:UpdateMultiRegionCluster"
+        ]
+    }
+}

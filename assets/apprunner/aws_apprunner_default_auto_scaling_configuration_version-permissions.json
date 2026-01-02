@@ -1,0 +1,14 @@
+{
+    "aws_apprunner_default_auto_scaling_configuration_version": {
+        "create": [
+            "apprunner:UpdateDefaultAutoScalingConfiguration"
+        ],
+        "delete": [],
+        "read": [
+            "apprunner:ListAutoScalingConfigurations"
+        ],
+        "update": [
+            "apprunner:UpdateDefaultAutoScalingConfiguration"
+        ]
+    }
+}

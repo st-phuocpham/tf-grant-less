@@ -1,0 +1,22 @@
+{
+    "aws_dsql_cluster": {
+        "create": [
+            "dsql:CreateCluster",
+            "dsql:GetCluster",
+            "dsql:GetVpcEndpointServiceName"
+        ],
+        "delete": [
+            "dsql:DeleteCluster",
+            "dsql:GetCluster",
+            "dsql:UpdateCluster"
+        ],
+        "read": [
+            "dsql:GetCluster",
+            "dsql:GetVpcEndpointServiceName"
+        ],
+        "update": [
+            "dsql:GetCluster",
+            "dsql:UpdateCluster"
+        ]
+    }
+}

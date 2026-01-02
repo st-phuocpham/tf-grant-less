@@ -1,0 +1,20 @@
+{
+    "aws_ssmquicksetup_configuration_manager": {
+        "create": [
+            "ssmquicksetup:CreateConfigurationManager",
+            "ssmquicksetup:GetConfigurationManager"
+        ],
+        "delete": [
+            "ssmquicksetup:DeleteConfigurationManager",
+            "ssmquicksetup:GetConfigurationManager"
+        ],
+        "read": [
+            "ssmquicksetup:GetConfigurationManager"
+        ],
+        "update": [
+            "ssmquicksetup:GetConfigurationManager",
+            "ssmquicksetup:UpdateConfigurationDefinition",
+            "ssmquicksetup:UpdateConfigurationManager"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_eks_pod_identity_association": {
+        "create": [
+            "eks:CreatePodIdentityAssociation"
+        ],
+        "delete": [
+            "eks:DeletePodIdentityAssociation"
+        ],
+        "read": [
+            "eks:DescribePodIdentityAssociation"
+        ],
+        "update": [
+            "eks:UpdatePodIdentityAssociation"
+        ]
+    }
+}

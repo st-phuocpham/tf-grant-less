@@ -1,0 +1,19 @@
+{
+    "aws_networkmonitor_probe": {
+        "create": [
+            "networkmonitor:CreateProbe",
+            "networkmonitor:GetProbe"
+        ],
+        "delete": [
+            "networkmonitor:DeleteProbe",
+            "networkmonitor:GetProbe"
+        ],
+        "read": [
+            "networkmonitor:GetProbe"
+        ],
+        "update": [
+            "networkmonitor:GetProbe",
+            "networkmonitor:UpdateProbe"
+        ]
+    }
+}

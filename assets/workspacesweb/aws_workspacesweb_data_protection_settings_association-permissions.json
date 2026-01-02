@@ -1,0 +1,14 @@
+{
+    "aws_workspacesweb_data_protection_settings_association": {
+        "create": [
+            "workspacesweb:AssociateDataProtectionSettings"
+        ],
+        "delete": [
+            "workspacesweb:DisassociateDataProtectionSettings"
+        ],
+        "read": [
+            "workspacesweb:GetDataProtectionSettings"
+        ],
+        "update": []
+    }
+}

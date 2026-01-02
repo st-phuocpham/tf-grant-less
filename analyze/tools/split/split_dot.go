@@ -89,29 +89,23 @@ func main() {
 		}
 	}
 
-	// Define patterns to identify Terraform resource and data source entry points
-	// Resources have Create/Read/Update/Delete operations (CRUD)
+	// find start nodes matching either resource*Create/Read/Update/Delete, dataSource*Read, or *Resource.Create/Read/Update/Delete
+	// capture the base name (resourceXXX, dataSourceXXX, or *Resource) and leave off the action suffix
 	reRes := regexp.MustCompile(`^(resource[^\s]*?)(?:Create|Read|Update|Delete)$`)
-	// Data sources only have Read operations
 	reData := regexp.MustCompile(`^(dataSource[^\s]*?)Read$`)
-
-	// Collections for entry points and their base names
-	starts := []string{}           // All entry point function names
-	bases := map[string]struct{}{} // Unique base resource/data source names
-
-	// Scan all nodes to find Terraform resource/data source entry points
+	reResourceDot := regexp.MustCompile(`^([^\s]*?)Resource\.(?:Create|Read|Update|Delete)$`)
+	starts := []string{}
+	bases := map[string]struct{}{}
 	for n := range nodes {
-		if reRes.MatchString(n) || reData.MatchString(n) {
-			// This is a Terraform entry point function
+		if reRes.MatchString(n) || reData.MatchString(n) || reResourceDot.MatchString(n) {
 			starts = append(starts, n)
-
-			// Extract the base name (without Create/Read/Update/Delete suffix)
+			// extract base name without suffixes like Create/Read/Update/Delete
 			if m := reRes.FindStringSubmatch(n); m != nil {
-				// Resource function: "resourceExampleCreate" -> "resourceExample"
 				bases[m[1]] = struct{}{}
 			} else if m := reData.FindStringSubmatch(n); m != nil {
-				// Data source function: "dataSourceExampleRead" -> "dataSourceExample"
 				bases[m[1]] = struct{}{}
+			} else if m := reResourceDot.FindStringSubmatch(n); m != nil {
+				bases[m[1]+"Resource"] = struct{}{}
 			}
 		}
 	}
@@ -156,7 +150,12 @@ func main() {
 		}
 
 		// Generate a DOT file for this subgraph containing only reachable nodes/edges
-		outName := filepath.Join(*outDir, fmt.Sprintf("%s.dot", s))
+		// For *Resource.Action patterns, remove the dot from the filename
+		filename := s
+		if reResourceDot.MatchString(s) {
+			filename = regexp.MustCompile(`\.`).ReplaceAllString(s, "")
+		}
+		outName := filepath.Join(*outDir, fmt.Sprintf("%s.dot", filename))
 		of, err := os.Create(outName)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "failed to create %s: %s\n", outName, err)

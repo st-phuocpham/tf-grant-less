@@ -1,0 +1,19 @@
+{
+    "aws_networkflowmonitor_monitor": {
+        "create": [
+            "networkflowmonitor:CreateMonitor",
+            "networkflowmonitor:GetMonitor"
+        ],
+        "delete": [
+            "networkflowmonitor:DeleteMonitor",
+            "networkflowmonitor:GetMonitor"
+        ],
+        "read": [
+            "networkflowmonitor:GetMonitor"
+        ],
+        "update": [
+            "networkflowmonitor:GetMonitor",
+            "networkflowmonitor:UpdateMonitor"
+        ]
+    }
+}

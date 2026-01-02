@@ -14,5 +14,6 @@
     "aws_fsx_open_zfs_file_system": "/assets/fsx/aws_fsx_open_zfs_file_system-permissions.json",
     "aws_fsx_open_zfs_snapshot": "/assets/fsx/aws_fsx_open_zfs_snapshot-permissions.json",
     "aws_fsx_open_zfs_volume": "/assets/fsx/aws_fsx_open_zfs_volume-permissions.json",
+    "aws_fsx_s3_access_point_attachment": "/assets/fsx/aws_fsx_s3_access_point_attachment-permissions.json",
     "aws_fsx_windows_file_system": "/assets/fsx/aws_fsx_windows_file_system-permissions.json"
 }

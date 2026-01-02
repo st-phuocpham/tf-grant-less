@@ -1,0 +1,19 @@
+{
+    "aws_opensearchserverless_vpc_endpoint": {
+        "create": [
+            "opensearchserverless:BatchGetVpcEndpoint",
+            "opensearchserverless:CreateVpcEndpoint"
+        ],
+        "delete": [
+            "opensearchserverless:BatchGetVpcEndpoint",
+            "opensearchserverless:DeleteVpcEndpoint"
+        ],
+        "read": [
+            "opensearchserverless:BatchGetVpcEndpoint"
+        ],
+        "update": [
+            "opensearchserverless:BatchGetVpcEndpoint",
+            "opensearchserverless:UpdateVpcEndpoint"
+        ]
+    }
+}

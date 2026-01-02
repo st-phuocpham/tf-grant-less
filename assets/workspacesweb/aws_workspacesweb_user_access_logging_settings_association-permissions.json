@@ -1,0 +1,14 @@
+{
+    "aws_workspacesweb_user_access_logging_settings_association": {
+        "create": [
+            "workspacesweb:AssociateUserAccessLoggingSettings"
+        ],
+        "delete": [
+            "workspacesweb:DisassociateUserAccessLoggingSettings"
+        ],
+        "read": [
+            "workspacesweb:GetUserAccessLoggingSettings"
+        ],
+        "update": []
+    }
+}

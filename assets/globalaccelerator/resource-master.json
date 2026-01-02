@@ -1,5 +1,6 @@
 {
     "aws_globalaccelerator_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_accelerator-permissions.json",
+    "aws_globalaccelerator_cross_account_attachment": "/assets/globalaccelerator/aws_globalaccelerator_cross_account_attachment-permissions.json",
     "aws_globalaccelerator_custom_routing_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_accelerator-permissions.json",
     "aws_globalaccelerator_custom_routing_endpoint_group": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_endpoint_group-permissions.json",
     "aws_globalaccelerator_custom_routing_listener": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_listener-permissions.json",

@@ -1,0 +1,16 @@
+{
+    "aws_lexv2models_bot_version": {
+        "create": [
+            "lexv2models:CreateBotVersion",
+            "lexv2models:DescribeBotVersion"
+        ],
+        "delete": [
+            "lexv2models:DeleteBotVersion",
+            "lexv2models:DescribeBotVersion"
+        ],
+        "read": [
+            "lexv2models:DescribeBotVersion"
+        ],
+        "update": []
+    }
+}

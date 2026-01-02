@@ -1,3 +1,14 @@
 {
-    "aws_bedrockagentcore_memory_strategy.": "/assets/bedrockagentcore/aws_bedrockagentcore_memory_strategy.-permissions.json"
+    "aws_bedrockagentcore_agent_runtime": "/assets/bedrockagentcore/aws_bedrockagentcore_agent_runtime-permissions.json",
+    "aws_bedrockagentcore_agent_runtime_endpoint": "/assets/bedrockagentcore/aws_bedrockagentcore_agent_runtime_endpoint-permissions.json",
+    "aws_bedrockagentcore_api_key_credential_provider": "/assets/bedrockagentcore/aws_bedrockagentcore_api_key_credential_provider-permissions.json",
+    "aws_bedrockagentcore_browser": "/assets/bedrockagentcore/aws_bedrockagentcore_browser-permissions.json",
+    "aws_bedrockagentcore_code_interpreter": "/assets/bedrockagentcore/aws_bedrockagentcore_code_interpreter-permissions.json",
+    "aws_bedrockagentcore_gateway": "/assets/bedrockagentcore/aws_bedrockagentcore_gateway-permissions.json",
+    "aws_bedrockagentcore_gateway_target": "/assets/bedrockagentcore/aws_bedrockagentcore_gateway_target-permissions.json",
+    "aws_bedrockagentcore_memory": "/assets/bedrockagentcore/aws_bedrockagentcore_memory-permissions.json",
+    "aws_bedrockagentcore_memory_strategy.": "/assets/bedrockagentcore/aws_bedrockagentcore_memory_strategy.-permissions.json",
+    "aws_bedrockagentcore_oauth2_credential_provider": "/assets/bedrockagentcore/aws_bedrockagentcore_oauth2_credential_provider-permissions.json",
+    "aws_bedrockagentcore_token_vault_cmk": "/assets/bedrockagentcore/aws_bedrockagentcore_token_vault_cmk-permissions.json",
+    "aws_bedrockagentcore_workload_identity": "/assets/bedrockagentcore/aws_bedrockagentcore_workload_identity-permissions.json"
 }

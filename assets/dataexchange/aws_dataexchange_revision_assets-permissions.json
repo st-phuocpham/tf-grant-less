@@ -1,0 +1,22 @@
+{
+    "aws_dataexchange_revision_assets": {
+        "create": [
+            "dataexchange:CreateJob",
+            "dataexchange:CreateRevision",
+            "dataexchange:GetJob",
+            "dataexchange:ListRevisionAssets",
+            "dataexchange:StartJob",
+            "dataexchange:UpdateRevision"
+        ],
+        "delete": [
+            "dataexchange:DeleteRevision",
+            "dataexchange:UpdateRevision"
+        ],
+        "read": [
+            "dataexchange:GetRevision"
+        ],
+        "update": [
+            "dataexchange:UpdateRevision"
+        ]
+    }
+}

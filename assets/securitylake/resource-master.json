@@ -1,0 +1,7 @@
+{
+    "aws_securitylake_aws_log_source": "/assets/securitylake/aws_securitylake_aws_log_source-permissions.json",
+    "aws_securitylake_custom_log_source": "/assets/securitylake/aws_securitylake_custom_log_source-permissions.json",
+    "aws_securitylake_data_lake": "/assets/securitylake/aws_securitylake_data_lake-permissions.json",
+    "aws_securitylake_subscriber": "/assets/securitylake/aws_securitylake_subscriber-permissions.json",
+    "aws_securitylake_subscriber_notification": "/assets/securitylake/aws_securitylake_subscriber_notification-permissions.json"
+}

@@ -1,0 +1,16 @@
+{
+    "aws_ec2_instance_connect_endpoint": {
+        "create": [
+            "ec2:CreateInstanceConnectEndpoint",
+            "ec2:DescribeInstanceConnectEndpoints"
+        ],
+        "delete": [
+            "ec2:DeleteInstanceConnectEndpoint",
+            "ec2:DescribeInstanceConnectEndpoints"
+        ],
+        "read": [
+            "ec2:DescribeInstanceConnectEndpoints"
+        ],
+        "update": []
+    }
+}

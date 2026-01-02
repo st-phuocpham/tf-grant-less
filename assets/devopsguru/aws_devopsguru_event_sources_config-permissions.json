@@ -1,0 +1,14 @@
+{
+    "aws_devopsguru_event_sources_config": {
+        "create": [
+            "devopsguru:UpdateEventSourcesConfig"
+        ],
+        "delete": [
+            "devopsguru:UpdateEventSourcesConfig"
+        ],
+        "read": [
+            "devopsguru:DescribeEventSourcesConfig"
+        ],
+        "update": []
+    }
+}

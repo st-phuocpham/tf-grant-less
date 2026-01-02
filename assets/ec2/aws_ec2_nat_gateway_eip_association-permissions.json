@@ -1,0 +1,16 @@
+{
+    "aws_ec2_nat_gateway_eip_association": {
+        "create": [
+            "ec2:AssociateNatGatewayAddress",
+            "ec2:DescribeNatGateways"
+        ],
+        "delete": [
+            "ec2:DescribeNatGateways",
+            "ec2:DisassociateNatGatewayAddress"
+        ],
+        "read": [
+            "ec2:DescribeNatGateways"
+        ],
+        "update": []
+    }
+}

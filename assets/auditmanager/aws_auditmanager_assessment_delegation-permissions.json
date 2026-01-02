@@ -1,0 +1,14 @@
+{
+    "aws_auditmanager_assessment_delegation": {
+        "create": [
+            "auditmanager:BatchCreateDelegationByAssessment"
+        ],
+        "delete": [
+            "auditmanager:BatchDeleteDelegationByAssessment"
+        ],
+        "read": [
+            "auditmanager:GetDelegations"
+        ],
+        "update": []
+    }
+}

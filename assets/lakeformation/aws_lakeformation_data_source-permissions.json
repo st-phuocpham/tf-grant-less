@@ -1,0 +1,10 @@
+{
+    "aws_lakeformation_data_source": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lakeformation:DescribeResource"
+        ],
+        "update": []
+    }
+}

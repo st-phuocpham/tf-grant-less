@@ -1,0 +1,14 @@
+{
+    "aws_redshift_data_share_authorization": {
+        "create": [
+            "redshift:AuthorizeDataShare"
+        ],
+        "delete": [
+            "redshift:DeauthorizeDataShare"
+        ],
+        "read": [
+            "redshift:DescribeDataShares"
+        ],
+        "update": []
+    }
+}

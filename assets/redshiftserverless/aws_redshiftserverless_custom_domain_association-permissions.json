@@ -1,0 +1,16 @@
+{
+    "aws_redshiftserverless_custom_domain_association": {
+        "create": [
+            "redshiftserverless:CreateCustomDomainAssociation"
+        ],
+        "delete": [
+            "redshiftserverless:DeleteCustomDomainAssociation"
+        ],
+        "read": [
+            "redshiftserverless:GetCustomDomainAssociation"
+        ],
+        "update": [
+            "redshiftserverless:UpdateCustomDomainAssociation"
+        ]
+    }
+}

@@ -1,11 +1,14 @@
 {
+    "aws_appsync_api": "/assets/appsync/aws_appsync_api-permissions.json",
     "aws_appsync_api_cache": "/assets/appsync/aws_appsync_api_cache-permissions.json",
     "aws_appsync_api_key": "/assets/appsync/aws_appsync_api_key-permissions.json",
+    "aws_appsync_channel_namespace": "/assets/appsync/aws_appsync_channel_namespace-permissions.json",
     "aws_appsync_data_source": "/assets/appsync/aws_appsync_data_source-permissions.json",
     "aws_appsync_domain_name": "/assets/appsync/aws_appsync_domain_name-permissions.json",
     "aws_appsync_domain_name_api_association": "/assets/appsync/aws_appsync_domain_name_api_association-permissions.json",
     "aws_appsync_function": "/assets/appsync/aws_appsync_function-permissions.json",
     "aws_appsync_graph_qlapi": "/assets/appsync/aws_appsync_graph_qlapi-permissions.json",
     "aws_appsync_resolver": "/assets/appsync/aws_appsync_resolver-permissions.json",
+    "aws_appsync_source_api_association": "/assets/appsync/aws_appsync_source_api_association-permissions.json",
     "aws_appsync_type": "/assets/appsync/aws_appsync_type-permissions.json"
 }

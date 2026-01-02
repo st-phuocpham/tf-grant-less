@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_role_custom_permission": {
+        "create": [
+            "quicksight:UpdateRoleCustomPermission"
+        ],
+        "delete": [
+            "quicksight:DeleteRoleCustomPermission"
+        ],
+        "read": [
+            "quicksight:DescribeRoleCustomPermission"
+        ],
+        "update": [
+            "quicksight:UpdateRoleCustomPermission"
+        ]
+    }
+}

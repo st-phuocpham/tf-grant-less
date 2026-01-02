@@ -1,0 +1,14 @@
+{
+    "aws_iam_outbound_web_identity_federation": {
+        "create": [
+            "iam:EnableOutboundWebIdentityFederation"
+        ],
+        "delete": [
+            "iam:DisableOutboundWebIdentityFederation"
+        ],
+        "read": [
+            "iam:GetOutboundWebIdentityFederationInfo"
+        ],
+        "update": []
+    }
+}

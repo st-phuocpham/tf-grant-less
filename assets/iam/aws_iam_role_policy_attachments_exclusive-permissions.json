@@ -1,0 +1,10 @@
+{
+    "aws_iam_role_policy_attachments_exclusive": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListAttachedRolePolicies"
+        ],
+        "update": []
+    }
+}

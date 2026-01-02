@@ -1,0 +1,16 @@
+{
+    "aws_lambda_runtime_management_config": {
+        "create": [
+            "lambda:PutRuntimeManagementConfig"
+        ],
+        "delete": [
+            "lambda:PutRuntimeManagementConfig"
+        ],
+        "read": [
+            "lambda:GetRuntimeManagementConfig"
+        ],
+        "update": [
+            "lambda:PutRuntimeManagementConfig"
+        ]
+    }
+}

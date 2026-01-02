@@ -1,0 +1,17 @@
+{
+    "aws_datazone_glossary": {
+        "create": [
+            "datazone:CreateGlossary"
+        ],
+        "delete": [
+            "datazone:DeleteGlossary",
+            "datazone:UpdateGlossary"
+        ],
+        "read": [
+            "datazone:GetGlossary"
+        ],
+        "update": [
+            "datazone:UpdateGlossary"
+        ]
+    }
+}

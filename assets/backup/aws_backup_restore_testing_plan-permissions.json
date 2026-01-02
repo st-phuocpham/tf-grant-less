@@ -1,0 +1,17 @@
+{
+    "aws_backup_restore_testing_plan": {
+        "create": [
+            "backup:CreateRestoreTestingPlan",
+            "backup:GetRestoreTestingPlan"
+        ],
+        "delete": [
+            "backup:DeleteRestoreTestingPlan"
+        ],
+        "read": [
+            "backup:GetRestoreTestingPlan"
+        ],
+        "update": [
+            "backup:UpdateRestoreTestingPlan"
+        ]
+    }
+}

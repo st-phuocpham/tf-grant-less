@@ -7,6 +7,8 @@
     "aws_elasticache_global_replication_group": "/assets/elasticache/aws_elasticache_global_replication_group-permissions.json",
     "aws_elasticache_parameter_group": "/assets/elasticache/aws_elasticache_parameter_group-permissions.json",
     "aws_elasticache_replication_group": "/assets/elasticache/aws_elasticache_replication_group-permissions.json",
+    "aws_elasticache_reserved_cache_node": "/assets/elasticache/aws_elasticache_reserved_cache_node-permissions.json",
+    "aws_elasticache_serverless_cache": "/assets/elasticache/aws_elasticache_serverless_cache-permissions.json",
     "aws_elasticache_subnet_group": "/assets/elasticache/aws_elasticache_subnet_group-permissions.json",
     "aws_elasticache_user": "/assets/elasticache/aws_elasticache_user-permissions.json",
     "aws_elasticache_user_group": "/assets/elasticache/aws_elasticache_user_group-permissions.json",

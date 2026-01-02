@@ -1,0 +1,18 @@
+{
+    "aws_quicksight_refresh_schedule": {
+        "create": [
+            "quicksight:CreateRefreshSchedule",
+            "quicksight:DescribeRefreshSchedule"
+        ],
+        "delete": [
+            "quicksight:DeleteRefreshSchedule"
+        ],
+        "read": [
+            "quicksight:DescribeRefreshSchedule"
+        ],
+        "update": [
+            "quicksight:DescribeRefreshSchedule",
+            "quicksight:UpdateRefreshSchedule"
+        ]
+    }
+}

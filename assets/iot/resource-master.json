@@ -1,5 +1,6 @@
 {
     "aws_iot_authorizer": "/assets/iot/aws_iot_authorizer-permissions.json",
+    "aws_iot_billing_group": "/assets/iot/aws_iot_billing_group-permissions.json",
     "aws_iot_ca_certificate": "/assets/iot/aws_iot_ca_certificate-permissions.json",
     "aws_iot_certificate": "/assets/iot/aws_iot_certificate-permissions.json",
     "aws_iot_data_source_endpoint": "/assets/iot/aws_iot_data_source_endpoint-permissions.json",

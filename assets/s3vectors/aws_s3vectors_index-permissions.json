@@ -1,0 +1,15 @@
+{
+    "aws_s3vectors_index": {
+        "create": [
+            "s3vectors:CreateIndex",
+            "s3vectors:GetIndex"
+        ],
+        "delete": [
+            "s3vectors:DeleteIndex"
+        ],
+        "read": [
+            "s3vectors:GetIndex"
+        ],
+        "update": []
+    }
+}

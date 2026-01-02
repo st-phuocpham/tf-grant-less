@@ -1,0 +1,16 @@
+{
+    "aws_bedrockagent_flow": {
+        "create": [
+            "bedrockagent:CreateFlow"
+        ],
+        "delete": [
+            "bedrockagent:DeleteFlow"
+        ],
+        "read": [
+            "bedrockagent:GetFlow"
+        ],
+        "update": [
+            "bedrockagent:UpdateFlow"
+        ]
+    }
+}

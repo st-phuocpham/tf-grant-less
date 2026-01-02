@@ -1,0 +1,15 @@
+{
+    "aws_datazone_form_type": {
+        "create": [
+            "datazone:CreateFormType",
+            "datazone:GetFormType"
+        ],
+        "delete": [
+            "datazone:DeleteFormType"
+        ],
+        "read": [
+            "datazone:GetFormType"
+        ],
+        "update": []
+    }
+}

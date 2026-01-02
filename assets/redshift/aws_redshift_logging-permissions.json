@@ -1,0 +1,16 @@
+{
+    "aws_redshift_logging": {
+        "create": [
+            "redshift:EnableLogging"
+        ],
+        "delete": [
+            "redshift:DisableLogging"
+        ],
+        "read": [
+            "redshift:DescribeLoggingStatus"
+        ],
+        "update": [
+            "redshift:EnableLogging"
+        ]
+    }
+}

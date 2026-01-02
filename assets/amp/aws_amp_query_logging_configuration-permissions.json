@@ -1,0 +1,19 @@
+{
+    "aws_amp_query_logging_configuration": {
+        "create": [
+            "amp:CreateQueryLoggingConfiguration",
+            "amp:DescribeQueryLoggingConfiguration"
+        ],
+        "delete": [
+            "amp:DeleteQueryLoggingConfiguration",
+            "amp:DescribeQueryLoggingConfiguration"
+        ],
+        "read": [
+            "amp:DescribeQueryLoggingConfiguration"
+        ],
+        "update": [
+            "amp:DescribeQueryLoggingConfiguration",
+            "amp:UpdateQueryLoggingConfiguration"
+        ]
+    }
+}

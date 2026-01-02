@@ -1,0 +1,19 @@
+{
+    "aws_osis_pipeline": {
+        "create": [
+            "osis:CreatePipeline",
+            "osis:GetPipeline"
+        ],
+        "delete": [
+            "osis:DeletePipeline",
+            "osis:GetPipeline"
+        ],
+        "read": [
+            "osis:GetPipeline"
+        ],
+        "update": [
+            "osis:GetPipeline",
+            "osis:UpdatePipeline"
+        ]
+    }
+}

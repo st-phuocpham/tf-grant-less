@@ -1,0 +1,16 @@
+{
+    "aws_s3control_access_grants_location": {
+        "create": [
+            "s3control:CreateAccessGrantsLocation"
+        ],
+        "delete": [
+            "s3control:DeleteAccessGrantsLocation"
+        ],
+        "read": [
+            "s3control:GetAccessGrantsLocation"
+        ],
+        "update": [
+            "s3control:UpdateAccessGrantsLocation"
+        ]
+    }
+}

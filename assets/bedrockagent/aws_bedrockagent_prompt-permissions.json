@@ -1,0 +1,16 @@
+{
+    "aws_bedrockagent_prompt": {
+        "create": [
+            "bedrockagent:CreatePrompt"
+        ],
+        "delete": [
+            "bedrockagent:DeletePrompt"
+        ],
+        "read": [
+            "bedrockagent:GetPrompt"
+        ],
+        "update": [
+            "bedrockagent:UpdatePrompt"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "aws_workspacesweb_user_settings_association": {
+        "create": [
+            "workspacesweb:AssociateUserSettings"
+        ],
+        "delete": [
+            "workspacesweb:DisassociateUserSettings"
+        ],
+        "read": [
+            "workspacesweb:GetUserSettings"
+        ],
+        "update": []
+    }
+}

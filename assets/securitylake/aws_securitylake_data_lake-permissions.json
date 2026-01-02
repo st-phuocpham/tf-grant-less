@@ -1,0 +1,20 @@
+{
+    "aws_securitylake_data_lake": {
+        "create": [
+            "securitylake:CreateDataLake",
+            "securitylake:ListDataLakes"
+        ],
+        "delete": [
+            "securitylake:DeleteDataLake",
+            "securitylake:ListDataLakes"
+        ],
+        "read": [
+            "securitylake:ListDataLakes",
+            "securitylake:ListTagsForResource"
+        ],
+        "update": [
+            "securitylake:ListDataLakes",
+            "securitylake:UpdateDataLake"
+        ]
+    }
+}

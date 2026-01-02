@@ -1,0 +1,16 @@
+{
+    "aws_codeguruprofiler_profiling_group": {
+        "create": [
+            "codeguruprofiler:CreateProfilingGroup"
+        ],
+        "delete": [
+            "codeguruprofiler:DeleteProfilingGroup"
+        ],
+        "read": [
+            "codeguruprofiler:DescribeProfilingGroup"
+        ],
+        "update": [
+            "codeguruprofiler:UpdateProfilingGroup"
+        ]
+    }
+}

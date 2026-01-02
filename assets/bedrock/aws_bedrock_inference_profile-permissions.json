@@ -1,0 +1,16 @@
+{
+    "aws_bedrock_inference_profile": {
+        "create": [
+            "bedrock:CreateInferenceProfile",
+            "bedrock:GetInferenceProfile"
+        ],
+        "delete": [
+            "bedrock:DeleteInferenceProfile",
+            "bedrock:GetInferenceProfile"
+        ],
+        "read": [
+            "bedrock:GetInferenceProfile"
+        ],
+        "update": []
+    }
+}

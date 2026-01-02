@@ -1,0 +1,19 @@
+{
+    "aws_qbusiness_application": {
+        "create": [
+            "qbusiness:CreateApplication",
+            "qbusiness:GetApplication"
+        ],
+        "delete": [
+            "qbusiness:DeleteApplication",
+            "qbusiness:GetApplication"
+        ],
+        "read": [
+            "qbusiness:GetApplication"
+        ],
+        "update": [
+            "qbusiness:GetApplication",
+            "qbusiness:UpdateApplication"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_observabilityadmin_centralization_rule_for_organization": {
+        "create": [
+            "observabilityadmin:CreateCentralizationRuleForOrganization",
+            "observabilityadmin:GetCentralizationRuleForOrganization"
+        ],
+        "delete": [
+            "observabilityadmin:DeleteCentralizationRuleForOrganization"
+        ],
+        "read": [
+            "observabilityadmin:GetCentralizationRuleForOrganization"
+        ],
+        "update": [
+            "observabilityadmin:GetCentralizationRuleForOrganization",
+            "observabilityadmin:UpdateCentralizationRuleForOrganization"
+        ]
+    }
+}

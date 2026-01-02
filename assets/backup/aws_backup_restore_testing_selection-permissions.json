@@ -1,0 +1,17 @@
+{
+    "aws_backup_restore_testing_selection": {
+        "create": [
+            "backup:CreateRestoreTestingSelection",
+            "backup:GetRestoreTestingSelection"
+        ],
+        "delete": [
+            "backup:DeleteRestoreTestingSelection"
+        ],
+        "read": [
+            "backup:GetRestoreTestingSelection"
+        ],
+        "update": [
+            "backup:UpdateRestoreTestingSelection"
+        ]
+    }
+}

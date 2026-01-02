@@ -1,0 +1,17 @@
+{
+    "aws_s3vectors_vector_bucket": {
+        "create": [
+            "s3vectors:CreateVectorBucket",
+            "s3vectors:GetVectorBucket"
+        ],
+        "delete": [
+            "s3vectors:DeleteIndex",
+            "s3vectors:DeleteVectorBucket",
+            "s3vectors:ListIndexes"
+        ],
+        "read": [
+            "s3vectors:GetVectorBucket"
+        ],
+        "update": []
+    }
+}

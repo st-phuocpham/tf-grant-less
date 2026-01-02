@@ -1,0 +1,23 @@
+{
+    "aws_bedrockagent_agent_collaborator": {
+        "create": [
+            "bedrockagent:AssociateAgentCollaborator",
+            "bedrockagent:GetAgent",
+            "bedrockagent:PrepareAgent"
+        ],
+        "delete": [
+            "bedrockagent:DisassociateAgentCollaborator",
+            "bedrockagent:GetAgent",
+            "bedrockagent:PrepareAgent",
+            "bedrockagent:UpdateAgent"
+        ],
+        "read": [
+            "bedrockagent:GetAgentCollaborator"
+        ],
+        "update": [
+            "bedrockagent:GetAgent",
+            "bedrockagent:PrepareAgent",
+            "bedrockagent:UpdateAgentCollaborator"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_rds_integration": {
+        "create": [
+            "rds:CreateIntegration",
+            "rds:DescribeIntegrations"
+        ],
+        "delete": [
+            "rds:DeleteIntegration",
+            "rds:DescribeIntegrations"
+        ],
+        "read": [
+            "rds:DescribeIntegrations"
+        ],
+        "update": []
+    }
+}

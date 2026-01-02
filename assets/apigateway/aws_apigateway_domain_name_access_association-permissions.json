@@ -1,0 +1,14 @@
+{
+    "aws_apigateway_domain_name_access_association": {
+        "create": [
+            "apigateway:CreateDomainNameAccessAssociation"
+        ],
+        "delete": [
+            "apigateway:DeleteDomainNameAccessAssociation"
+        ],
+        "read": [
+            "apigateway:GetDomainNameAccessAssociations"
+        ],
+        "update": []
+    }
+}

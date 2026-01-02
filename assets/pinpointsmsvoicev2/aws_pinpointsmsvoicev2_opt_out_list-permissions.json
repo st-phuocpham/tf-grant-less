@@ -1,0 +1,14 @@
+{
+    "aws_pinpointsmsvoicev2_opt_out_list": {
+        "create": [
+            "pinpointsmsvoicev2:CreateOptOutList"
+        ],
+        "delete": [
+            "pinpointsmsvoicev2:DeleteOptOutList"
+        ],
+        "read": [
+            "pinpointsmsvoicev2:DescribeOptOutLists"
+        ],
+        "update": []
+    }
+}

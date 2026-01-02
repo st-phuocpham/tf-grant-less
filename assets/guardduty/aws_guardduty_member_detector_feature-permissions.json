@@ -1,0 +1,12 @@
+{
+    "aws_guardduty_member_detector_feature": {
+        "create": [
+            "guardduty:UpdateMemberDetectors"
+        ],
+        "delete": [],
+        "read": [],
+        "update": [
+            "guardduty:UpdateMemberDetectors"
+        ]
+    }
+}

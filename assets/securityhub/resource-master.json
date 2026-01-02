@@ -1,6 +1,7 @@
 {
     "aws_securityhub_account": "/assets/securityhub/aws_securityhub_account-permissions.json",
     "aws_securityhub_action_target": "/assets/securityhub/aws_securityhub_action_target-permissions.json",
+    "aws_securityhub_automation_rule": "/assets/securityhub/aws_securityhub_automation_rule-permissions.json",
     "aws_securityhub_configuration_policy": "/assets/securityhub/aws_securityhub_configuration_policy-permissions.json",
     "aws_securityhub_configuration_policy_association": "/assets/securityhub/aws_securityhub_configuration_policy_association-permissions.json",
     "aws_securityhub_configuration_policy_association_create_or": "/assets/securityhub/aws_securityhub_configuration_policy_association_create_or-permissions.json",
@@ -12,5 +13,6 @@
     "aws_securityhub_organization_configuration": "/assets/securityhub/aws_securityhub_organization_configuration-permissions.json",
     "aws_securityhub_product_subscription": "/assets/securityhub/aws_securityhub_product_subscription-permissions.json",
     "aws_securityhub_standards_control": "/assets/securityhub/aws_securityhub_standards_control-permissions.json",
+    "aws_securityhub_standards_control_association": "/assets/securityhub/aws_securityhub_standards_control_association-permissions.json",
     "aws_securityhub_standards_subscription": "/assets/securityhub/aws_securityhub_standards_subscription-permissions.json"
 }

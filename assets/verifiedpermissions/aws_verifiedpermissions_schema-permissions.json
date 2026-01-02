@@ -1,0 +1,17 @@
+{
+    "aws_verifiedpermissions_schema": {
+        "create": [
+            "verifiedpermissions:PutSchema"
+        ],
+        "delete": [
+            "verifiedpermissions:PutSchema"
+        ],
+        "read": [
+            "verifiedpermissions:GetSchema"
+        ],
+        "update": [
+            "verifiedpermissions:GetSchema",
+            "verifiedpermissions:PutSchema"
+        ]
+    }
+}

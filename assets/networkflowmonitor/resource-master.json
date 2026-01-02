@@ -1,0 +1,4 @@
+{
+    "aws_networkflowmonitor_monitor": "/assets/networkflowmonitor/aws_networkflowmonitor_monitor-permissions.json",
+    "aws_networkflowmonitor_scope": "/assets/networkflowmonitor/aws_networkflowmonitor_scope-permissions.json"
+}

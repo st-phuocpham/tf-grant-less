@@ -1,4 +1,6 @@
 {
+    "aws_route53_cidr_collection": "/assets/route53/aws_route53_cidr_collection-permissions.json",
+    "aws_route53_cidr_location": "/assets/route53/aws_route53_cidr_location-permissions.json",
     "aws_route53_data_source_delegation_set": "/assets/route53/aws_route53_data_source_delegation_set-permissions.json",
     "aws_route53_data_source_traffic_policy_document": "/assets/route53/aws_route53_data_source_traffic_policy_document-permissions.json",
     "aws_route53_data_source_zone": "/assets/route53/aws_route53_data_source_zone-permissions.json",
@@ -8,6 +10,7 @@
     "aws_route53_key_signing_key": "/assets/route53/aws_route53_key_signing_key-permissions.json",
     "aws_route53_query_log": "/assets/route53/aws_route53_query_log-permissions.json",
     "aws_route53_record": "/assets/route53/aws_route53_record-permissions.json",
+    "aws_route53_records_exclusive": "/assets/route53/aws_route53_records_exclusive-permissions.json",
     "aws_route53_traffic_policy": "/assets/route53/aws_route53_traffic_policy-permissions.json",
     "aws_route53_traffic_policy_instance": "/assets/route53/aws_route53_traffic_policy_instance-permissions.json",
     "aws_route53_vpc_association_authorization": "/assets/route53/aws_route53_vpc_association_authorization-permissions.json",

@@ -82,10 +82,12 @@ func main() {
 			continue
 		}
 
-		// Remove "resource" prefix if it exists for output formatting
+		// Remove "resource" word if it exists (prefix or suffix) for output formatting
 		processedPrefix := originalPrefix
 		if strings.HasPrefix(processedPrefix, "resource") {
 			processedPrefix = strings.TrimPrefix(processedPrefix, "resource")
+		} else if strings.HasSuffix(processedPrefix, "Resource") {
+			processedPrefix = strings.TrimSuffix(processedPrefix, "Resource")
 		}
 
 		// Convert camelCase to snake_case and prepend aws_<service>_

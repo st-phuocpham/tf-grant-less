@@ -1,0 +1,16 @@
+{
+    "aws_appsync_api": {
+        "create": [
+            "appsync:CreateApi"
+        ],
+        "delete": [
+            "appsync:DeleteApi"
+        ],
+        "read": [
+            "appsync:GetApi"
+        ],
+        "update": [
+            "appsync:UpdateApi"
+        ]
+    }
+}

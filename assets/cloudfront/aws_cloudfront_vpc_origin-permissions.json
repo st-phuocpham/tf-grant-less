@@ -1,0 +1,19 @@
+{
+    "aws_cloudfront_vpc_origin": {
+        "create": [
+            "cloudfront:CreateVpcOrigin",
+            "cloudfront:GetVpcOrigin"
+        ],
+        "delete": [
+            "cloudfront:DeleteVpcOrigin",
+            "cloudfront:GetVpcOrigin"
+        ],
+        "read": [
+            "cloudfront:GetVpcOrigin"
+        ],
+        "update": [
+            "cloudfront:GetVpcOrigin",
+            "cloudfront:UpdateVpcOrigin"
+        ]
+    }
+}

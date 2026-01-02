@@ -1,0 +1,16 @@
+{
+    "aws_datazone_environment_blueprint_configuration": {
+        "create": [
+            "datazone:PutEnvironmentBlueprintConfiguration"
+        ],
+        "delete": [
+            "datazone:DeleteEnvironmentBlueprintConfiguration"
+        ],
+        "read": [
+            "datazone:GetEnvironmentBlueprintConfiguration"
+        ],
+        "update": [
+            "datazone:PutEnvironmentBlueprintConfiguration"
+        ]
+    }
+}

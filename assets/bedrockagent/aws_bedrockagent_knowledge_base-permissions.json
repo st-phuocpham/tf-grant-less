@@ -1,0 +1,19 @@
+{
+    "aws_bedrockagent_knowledge_base": {
+        "create": [
+            "bedrockagent:CreateKnowledgeBase",
+            "bedrockagent:GetKnowledgeBase"
+        ],
+        "delete": [
+            "bedrockagent:DeleteKnowledgeBase",
+            "bedrockagent:GetKnowledgeBase"
+        ],
+        "read": [
+            "bedrockagent:GetKnowledgeBase"
+        ],
+        "update": [
+            "bedrockagent:GetKnowledgeBase",
+            "bedrockagent:UpdateKnowledgeBase"
+        ]
+    }
+}

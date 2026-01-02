@@ -1,0 +1,14 @@
+{
+    "aws_opensearch_authorize_vpc_endpoint_access": {
+        "create": [
+            "opensearch:AuthorizeVpcEndpointAccess"
+        ],
+        "delete": [
+            "opensearch:RevokeVpcEndpointAccess"
+        ],
+        "read": [
+            "opensearch:ListVpcEndpointAccess"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_securityhub_automation_rule": {
+        "create": [
+            "securityhub:BatchGetAutomationRules",
+            "securityhub:CreateAutomationRule"
+        ],
+        "delete": [
+            "securityhub:BatchDeleteAutomationRules"
+        ],
+        "read": [
+            "securityhub:BatchGetAutomationRules"
+        ],
+        "update": [
+            "securityhub:BatchUpdateAutomationRules"
+        ]
+    }
+}

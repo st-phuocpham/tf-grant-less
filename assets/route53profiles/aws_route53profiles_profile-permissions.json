@@ -1,0 +1,16 @@
+{
+    "aws_route53profiles_profile": {
+        "create": [
+            "route53profiles:CreateProfile",
+            "route53profiles:GetProfile"
+        ],
+        "delete": [
+            "route53profiles:DeleteProfile",
+            "route53profiles:GetProfile"
+        ],
+        "read": [
+            "route53profiles:GetProfile"
+        ],
+        "update": []
+    }
+}

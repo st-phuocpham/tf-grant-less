@@ -1,0 +1,16 @@
+{
+    "aws_connect_phone_number_contact_flow_association": {
+        "create": [
+            "connect:AssociatePhoneNumberContactFlow"
+        ],
+        "delete": [
+            "connect:DisassociatePhoneNumberContactFlow"
+        ],
+        "read": [
+            "connect:DescribeContactFlow",
+            "connect:DescribePhoneNumber",
+            "connect:ListFlowAssociations"
+        ],
+        "update": []
+    }
+}

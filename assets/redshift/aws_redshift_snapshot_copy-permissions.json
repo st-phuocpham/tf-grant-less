@@ -1,0 +1,16 @@
+{
+    "aws_redshift_snapshot_copy": {
+        "create": [
+            "redshift:EnableSnapshotCopy"
+        ],
+        "delete": [
+            "redshift:DisableSnapshotCopy"
+        ],
+        "read": [
+            "redshift:DescribeClusters"
+        ],
+        "update": [
+            "redshift:ModifySnapshotCopyRetentionPeriod"
+        ]
+    }
+}

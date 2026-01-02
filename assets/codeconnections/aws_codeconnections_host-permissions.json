@@ -1,0 +1,19 @@
+{
+    "aws_codeconnections_host": {
+        "create": [
+            "codeconnections:CreateHost",
+            "codeconnections:GetHost"
+        ],
+        "delete": [
+            "codeconnections:DeleteHost",
+            "codeconnections:GetHost"
+        ],
+        "read": [
+            "codeconnections:GetHost"
+        ],
+        "update": [
+            "codeconnections:GetHost",
+            "codeconnections:UpdateHost"
+        ]
+    }
+}

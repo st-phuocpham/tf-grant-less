@@ -1,0 +1,16 @@
+{
+    "aws_auditmanager_control": {
+        "create": [
+            "auditmanager:CreateControl"
+        ],
+        "delete": [
+            "auditmanager:DeleteControl"
+        ],
+        "read": [
+            "auditmanager:GetControl"
+        ],
+        "update": [
+            "auditmanager:UpdateControl"
+        ]
+    }
+}

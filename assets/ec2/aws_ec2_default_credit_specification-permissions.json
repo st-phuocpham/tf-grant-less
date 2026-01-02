@@ -1,0 +1,16 @@
+{
+    "aws_ec2_default_credit_specification": {
+        "create": [
+            "ec2:GetDefaultCreditSpecification",
+            "ec2:ModifyDefaultCreditSpecification"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:GetDefaultCreditSpecification"
+        ],
+        "update": [
+            "ec2:GetDefaultCreditSpecification",
+            "ec2:ModifyDefaultCreditSpecification"
+        ]
+    }
+}

@@ -1,6 +1,8 @@
 {
+    "aws_quicksight_account_settings": "/assets/quicksight/aws_quicksight_account_settings-permissions.json",
     "aws_quicksight_account_subscription": "/assets/quicksight/aws_quicksight_account_subscription-permissions.json",
     "aws_quicksight_analysis": "/assets/quicksight/aws_quicksight_analysis-permissions.json",
+    "aws_quicksight_custom_permissions": "/assets/quicksight/aws_quicksight_custom_permissions-permissions.json",
     "aws_quicksight_dashboard": "/assets/quicksight/aws_quicksight_dashboard-permissions.json",
     "aws_quicksight_data_set": "/assets/quicksight/aws_quicksight_data_set-permissions.json",
     "aws_quicksight_data_source": "/assets/quicksight/aws_quicksight_data_source-permissions.json",
@@ -10,9 +12,21 @@
     "aws_quicksight_data_source_theme": "/assets/quicksight/aws_quicksight_data_source_theme-permissions.json",
     "aws_quicksight_data_source_user": "/assets/quicksight/aws_quicksight_data_source_user-permissions.json",
     "aws_quicksight_folder": "/assets/quicksight/aws_quicksight_folder-permissions.json",
+    "aws_quicksight_folder_membership": "/assets/quicksight/aws_quicksight_folder_membership-permissions.json",
     "aws_quicksight_group": "/assets/quicksight/aws_quicksight_group-permissions.json",
     "aws_quicksight_group_membership": "/assets/quicksight/aws_quicksight_group_membership-permissions.json",
+    "aws_quicksight_iam_policy_assignment": "/assets/quicksight/aws_quicksight_iam_policy_assignment-permissions.json",
+    "aws_quicksight_ingestion": "/assets/quicksight/aws_quicksight_ingestion-permissions.json",
+    "aws_quicksight_ip_restriction": "/assets/quicksight/aws_quicksight_ip_restriction-permissions.json",
+    "aws_quicksight_key_registration": "/assets/quicksight/aws_quicksight_key_registration-permissions.json",
+    "aws_quicksight_namespace": "/assets/quicksight/aws_quicksight_namespace-permissions.json",
+    "aws_quicksight_refresh_schedule": "/assets/quicksight/aws_quicksight_refresh_schedule-permissions.json",
+    "aws_quicksight_role_custom_permission": "/assets/quicksight/aws_quicksight_role_custom_permission-permissions.json",
+    "aws_quicksight_role_membership": "/assets/quicksight/aws_quicksight_role_membership-permissions.json",
     "aws_quicksight_template": "/assets/quicksight/aws_quicksight_template-permissions.json",
+    "aws_quicksight_template_alias": "/assets/quicksight/aws_quicksight_template_alias-permissions.json",
     "aws_quicksight_theme": "/assets/quicksight/aws_quicksight_theme-permissions.json",
-    "aws_quicksight_user": "/assets/quicksight/aws_quicksight_user-permissions.json"
+    "aws_quicksight_user": "/assets/quicksight/aws_quicksight_user-permissions.json",
+    "aws_quicksight_user_custom_permission": "/assets/quicksight/aws_quicksight_user_custom_permission-permissions.json",
+    "aws_quicksight_vpc_connection": "/assets/quicksight/aws_quicksight_vpc_connection-permissions.json"
 }

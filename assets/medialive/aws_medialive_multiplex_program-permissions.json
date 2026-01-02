@@ -1,0 +1,18 @@
+{
+    "aws_medialive_multiplex_program": {
+        "create": [
+            "medialive:CreateMultiplexProgram",
+            "medialive:DescribeMultiplexProgram"
+        ],
+        "delete": [
+            "medialive:DeleteMultiplexProgram"
+        ],
+        "read": [
+            "medialive:DescribeMultiplexProgram"
+        ],
+        "update": [
+            "medialive:DescribeMultiplexProgram",
+            "medialive:UpdateMultiplexProgram"
+        ]
+    }
+}

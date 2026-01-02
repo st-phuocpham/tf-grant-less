@@ -1,0 +1,17 @@
+{
+    "aws_workspacesweb_session_logger": {
+        "create": [
+            "workspacesweb:CreateSessionLogger",
+            "workspacesweb:GetSessionLogger"
+        ],
+        "delete": [
+            "workspacesweb:DeleteSessionLogger"
+        ],
+        "read": [
+            "workspacesweb:GetSessionLogger"
+        ],
+        "update": [
+            "workspacesweb:UpdateSessionLogger"
+        ]
+    }
+}

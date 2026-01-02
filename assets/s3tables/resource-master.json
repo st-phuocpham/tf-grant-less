@@ -1,0 +1,9 @@
+{
+    "aws_s3tables_namespace": "/assets/s3tables/aws_s3tables_namespace-permissions.json",
+    "aws_s3tables_table": "/assets/s3tables/aws_s3tables_table-permissions.json",
+    "aws_s3tables_table_bucket": "/assets/s3tables/aws_s3tables_table_bucket-permissions.json",
+    "aws_s3tables_table_bucket_policy": "/assets/s3tables/aws_s3tables_table_bucket_policy-permissions.json",
+    "aws_s3tables_table_bucket_replication": "/assets/s3tables/aws_s3tables_table_bucket_replication-permissions.json",
+    "aws_s3tables_table_policy": "/assets/s3tables/aws_s3tables_table_policy-permissions.json",
+    "aws_s3tables_table_replication": "/assets/s3tables/aws_s3tables_table_replication-permissions.json"
+}

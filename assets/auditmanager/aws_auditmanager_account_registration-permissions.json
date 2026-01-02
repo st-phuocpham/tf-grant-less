@@ -1,0 +1,12 @@
+{
+    "aws_auditmanager_account_registration": {
+        "create": [],
+        "delete": [
+            "auditmanager:DeregisterAccount"
+        ],
+        "read": [
+            "auditmanager:GetAccountStatus"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "aws_chatbot_slack_channel_configuration": {
+        "create": [
+            "chatbot:CreateSlackChannelConfiguration",
+            "chatbot:DescribeSlackChannelConfigurations"
+        ],
+        "delete": [
+            "chatbot:DeleteSlackChannelConfiguration",
+            "chatbot:DescribeSlackChannelConfigurations"
+        ],
+        "read": [
+            "chatbot:DescribeSlackChannelConfigurations"
+        ],
+        "update": [
+            "chatbot:DescribeSlackChannelConfigurations",
+            "chatbot:UpdateSlackChannelConfiguration"
+        ]
+    }
+}

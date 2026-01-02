@@ -1,0 +1,16 @@
+{
+    "aws_notifications_notification_hub": {
+        "create": [
+            "notifications:ListNotificationHubs",
+            "notifications:RegisterNotificationHub"
+        ],
+        "delete": [
+            "notifications:DeregisterNotificationHub",
+            "notifications:ListNotificationHubs"
+        ],
+        "read": [
+            "notifications:ListNotificationHubs"
+        ],
+        "update": []
+    }
+}

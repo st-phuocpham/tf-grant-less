@@ -1,0 +1,19 @@
+{
+    "aws_datazone_environment": {
+        "create": [
+            "datazone:CreateEnvironment",
+            "datazone:GetEnvironment"
+        ],
+        "delete": [
+            "datazone:DeleteEnvironment",
+            "datazone:GetEnvironment"
+        ],
+        "read": [
+            "datazone:GetEnvironment"
+        ],
+        "update": [
+            "datazone:GetEnvironment",
+            "datazone:UpdateEnvironment"
+        ]
+    }
+}

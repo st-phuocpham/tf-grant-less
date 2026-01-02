@@ -1,0 +1,14 @@
+{
+    "aws_workspacesweb_trust_store_association": {
+        "create": [
+            "workspacesweb:AssociateTrustStore"
+        ],
+        "delete": [
+            "workspacesweb:DisassociateTrustStore"
+        ],
+        "read": [
+            "workspacesweb:GetTrustStore"
+        ],
+        "update": []
+    }
+}

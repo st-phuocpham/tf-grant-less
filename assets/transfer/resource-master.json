@@ -4,10 +4,13 @@
     "aws_transfer_certificate": "/assets/transfer/aws_transfer_certificate-permissions.json",
     "aws_transfer_connector": "/assets/transfer/aws_transfer_connector-permissions.json",
     "aws_transfer_data_source_server": "/assets/transfer/aws_transfer_data_source_server-permissions.json",
+    "aws_transfer_host_key": "/assets/transfer/aws_transfer_host_key-permissions.json",
     "aws_transfer_profile": "/assets/transfer/aws_transfer_profile-permissions.json",
     "aws_transfer_server": "/assets/transfer/aws_transfer_server-permissions.json",
     "aws_transfer_ssh_key": "/assets/transfer/aws_transfer_ssh_key-permissions.json",
     "aws_transfer_tag": "/assets/transfer/aws_transfer_tag-permissions.json",
     "aws_transfer_user": "/assets/transfer/aws_transfer_user-permissions.json",
+    "aws_transfer_web_app": "/assets/transfer/aws_transfer_web_app-permissions.json",
+    "aws_transfer_web_app_customization": "/assets/transfer/aws_transfer_web_app_customization-permissions.json",
     "aws_transfer_workflow": "/assets/transfer/aws_transfer_workflow-permissions.json"
 }

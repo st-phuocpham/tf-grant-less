@@ -1,0 +1,20 @@
+{
+    "aws_m2_application": {
+        "create": [
+            "m2:CreateApplication",
+            "m2:GetApplication"
+        ],
+        "delete": [
+            "m2:DeleteApplication",
+            "m2:GetApplication"
+        ],
+        "read": [
+            "m2:GetApplication",
+            "m2:GetApplicationVersion"
+        ],
+        "update": [
+            "m2:GetApplicationVersion",
+            "m2:UpdateApplication"
+        ]
+    }
+}

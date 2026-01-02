@@ -1,0 +1,16 @@
+{
+    "aws_shield_subscription": {
+        "create": [
+            "shield:CreateSubscription"
+        ],
+        "delete": [
+            "shield:UpdateSubscription"
+        ],
+        "read": [
+            "shield:DescribeSubscription"
+        ],
+        "update": [
+            "shield:UpdateSubscription"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_verifiedpermissions_policy_store": {
+        "create": [
+            "verifiedpermissions:CreatePolicyStore",
+            "verifiedpermissions:GetPolicyStore"
+        ],
+        "delete": [
+            "verifiedpermissions:DeletePolicyStore"
+        ],
+        "read": [
+            "verifiedpermissions:GetPolicyStore"
+        ],
+        "update": [
+            "verifiedpermissions:UpdatePolicyStore"
+        ]
+    }
+}

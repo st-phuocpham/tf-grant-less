@@ -1,0 +1,16 @@
+{
+    "aws_opensearchserverless_security_policy": {
+        "create": [
+            "opensearchserverless:CreateSecurityPolicy"
+        ],
+        "delete": [
+            "opensearchserverless:DeleteSecurityPolicy"
+        ],
+        "read": [
+            "opensearchserverless:GetSecurityPolicy"
+        ],
+        "update": [
+            "opensearchserverless:UpdateSecurityPolicy"
+        ]
+    }
+}

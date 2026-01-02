@@ -1,0 +1,16 @@
+{
+    "aws_s3vectors_vector_bucket_policy": {
+        "create": [
+            "s3vectors:PutVectorBucketPolicy"
+        ],
+        "delete": [
+            "s3vectors:DeleteVectorBucketPolicy"
+        ],
+        "read": [
+            "s3vectors:GetVectorBucketPolicy"
+        ],
+        "update": [
+            "s3vectors:PutVectorBucketPolicy"
+        ]
+    }
+}

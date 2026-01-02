@@ -1,4 +1,5 @@
 {
+    "aws_sesv2_account_suppression_attributes": "/assets/sesv2/aws_sesv2_account_suppression_attributes-permissions.json",
     "aws_sesv2_account_vdm_attributes": "/assets/sesv2/aws_sesv2_account_vdm_attributes-permissions.json",
     "aws_sesv2_configuration_set": "/assets/sesv2/aws_sesv2_configuration_set-permissions.json",
     "aws_sesv2_configuration_set_event_destination": "/assets/sesv2/aws_sesv2_configuration_set_event_destination-permissions.json",
@@ -12,5 +13,6 @@
     "aws_sesv2_email_identity": "/assets/sesv2/aws_sesv2_email_identity-permissions.json",
     "aws_sesv2_email_identity_feedback_attributes": "/assets/sesv2/aws_sesv2_email_identity_feedback_attributes-permissions.json",
     "aws_sesv2_email_identity_mail_from_attributes": "/assets/sesv2/aws_sesv2_email_identity_mail_from_attributes-permissions.json",
-    "aws_sesv2_email_identity_policy": "/assets/sesv2/aws_sesv2_email_identity_policy-permissions.json"
+    "aws_sesv2_email_identity_policy": "/assets/sesv2/aws_sesv2_email_identity_policy-permissions.json",
+    "aws_sesv2_tenant": "/assets/sesv2/aws_sesv2_tenant-permissions.json"
 }

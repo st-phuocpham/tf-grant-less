@@ -1,0 +1,16 @@
+{
+    "aws_ssoadmin_application_assignment_configuration": {
+        "create": [
+            "ssoadmin:PutApplicationAssignmentConfiguration"
+        ],
+        "delete": [
+            "ssoadmin:PutApplicationAssignmentConfiguration"
+        ],
+        "read": [
+            "ssoadmin:GetApplicationAssignmentConfiguration"
+        ],
+        "update": [
+            "ssoadmin:PutApplicationAssignmentConfiguration"
+        ]
+    }
+}

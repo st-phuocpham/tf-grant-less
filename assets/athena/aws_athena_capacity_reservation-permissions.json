@@ -1,0 +1,20 @@
+{
+    "aws_athena_capacity_reservation": {
+        "create": [
+            "athena:CreateCapacityReservation",
+            "athena:GetCapacityReservation"
+        ],
+        "delete": [
+            "athena:CancelCapacityReservation",
+            "athena:DeleteCapacityReservation",
+            "athena:GetCapacityReservation"
+        ],
+        "read": [
+            "athena:GetCapacityReservation"
+        ],
+        "update": [
+            "athena:GetCapacityReservation",
+            "athena:UpdateCapacityReservation"
+        ]
+    }
+}

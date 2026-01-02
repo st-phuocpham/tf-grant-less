@@ -1,0 +1,28 @@
+{
+    "aws_s3tables_table_bucket": {
+        "create": [
+            "s3tables:CreateTableBucket",
+            "s3tables:GetTableBucket",
+            "s3tables:GetTableBucketEncryption",
+            "s3tables:GetTableBucketMaintenanceConfiguration",
+            "s3tables:PutTableBucketMaintenanceConfiguration"
+        ],
+        "delete": [
+            "s3tables:DeleteNamespace",
+            "s3tables:DeleteTable",
+            "s3tables:DeleteTableBucket",
+            "s3tables:ListNamespaces",
+            "s3tables:ListTables"
+        ],
+        "read": [
+            "s3tables:GetTableBucket",
+            "s3tables:GetTableBucketEncryption",
+            "s3tables:GetTableBucketMaintenanceConfiguration"
+        ],
+        "update": [
+            "s3tables:GetTableBucketMaintenanceConfiguration",
+            "s3tables:PutTableBucketEncryption",
+            "s3tables:PutTableBucketMaintenanceConfiguration"
+        ]
+    }
+}

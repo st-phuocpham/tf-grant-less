@@ -1,0 +1,24 @@
+{
+    "aws_workspacesweb_trust_store": {
+        "create": [
+            "workspacesweb:CreateTrustStore",
+            "workspacesweb:GetTrustStore",
+            "workspacesweb:GetTrustStoreCertificate",
+            "workspacesweb:ListTrustStoreCertificates"
+        ],
+        "delete": [
+            "workspacesweb:DeleteTrustStore"
+        ],
+        "read": [
+            "workspacesweb:GetTrustStore",
+            "workspacesweb:GetTrustStoreCertificate",
+            "workspacesweb:ListTrustStoreCertificates"
+        ],
+        "update": [
+            "workspacesweb:GetTrustStore",
+            "workspacesweb:GetTrustStoreCertificate",
+            "workspacesweb:ListTrustStoreCertificates",
+            "workspacesweb:UpdateTrustStore"
+        ]
+    }
+}

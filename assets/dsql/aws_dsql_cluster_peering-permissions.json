@@ -1,0 +1,13 @@
+{
+    "aws_dsql_cluster_peering": {
+        "create": [
+            "dsql:GetCluster",
+            "dsql:UpdateCluster"
+        ],
+        "delete": [],
+        "read": [
+            "dsql:GetCluster"
+        ],
+        "update": []
+    }
+}

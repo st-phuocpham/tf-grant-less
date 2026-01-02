@@ -1,6 +1,7 @@
 {
     "aws_glue_catalog_database": "/assets/glue/aws_glue_catalog_database-permissions.json",
     "aws_glue_catalog_table": "/assets/glue/aws_glue_catalog_table-permissions.json",
+    "aws_glue_catalog_table_optimizer": "/assets/glue/aws_glue_catalog_table_optimizer-permissions.json",
     "aws_glue_classifier": "/assets/glue/aws_glue_classifier-permissions.json",
     "aws_glue_connection": "/assets/glue/aws_glue_connection-permissions.json",
     "aws_glue_crawler": "/assets/glue/aws_glue_crawler-permissions.json",

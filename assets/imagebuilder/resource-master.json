@@ -19,5 +19,6 @@
     "aws_imagebuilder_image_pipeline": "/assets/imagebuilder/aws_imagebuilder_image_pipeline-permissions.json",
     "aws_imagebuilder_image_recipe": "/assets/imagebuilder/aws_imagebuilder_image_recipe-permissions.json",
     "aws_imagebuilder_infrastructure_configuration": "/assets/imagebuilder/aws_imagebuilder_infrastructure_configuration-permissions.json",
+    "aws_imagebuilder_lifecycle_policy": "/assets/imagebuilder/aws_imagebuilder_lifecycle_policy-permissions.json",
     "aws_imagebuilder_workflow": "/assets/imagebuilder/aws_imagebuilder_workflow-permissions.json"
 }

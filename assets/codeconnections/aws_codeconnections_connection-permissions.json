@@ -1,0 +1,16 @@
+{
+    "aws_codeconnections_connection": {
+        "create": [
+            "codeconnections:CreateConnection",
+            "codeconnections:GetConnection"
+        ],
+        "delete": [
+            "codeconnections:DeleteConnection",
+            "codeconnections:GetConnection"
+        ],
+        "read": [
+            "codeconnections:GetConnection"
+        ],
+        "update": []
+    }
+}

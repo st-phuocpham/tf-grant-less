@@ -1,0 +1,16 @@
+{
+    "aws_devopsguru_service_integration": {
+        "create": [
+            "devopsguru:DescribeServiceIntegration",
+            "devopsguru:UpdateServiceIntegration"
+        ],
+        "delete": [],
+        "read": [
+            "devopsguru:DescribeServiceIntegration"
+        ],
+        "update": [
+            "devopsguru:DescribeServiceIntegration",
+            "devopsguru:UpdateServiceIntegration"
+        ]
+    }
+}

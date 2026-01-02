@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_template_alias": {
+        "create": [
+            "quicksight:CreateTemplateAlias"
+        ],
+        "delete": [
+            "quicksight:DeleteTemplateAlias"
+        ],
+        "read": [
+            "quicksight:DescribeTemplateAlias"
+        ],
+        "update": [
+            "quicksight:UpdateTemplateAlias"
+        ]
+    }
+}

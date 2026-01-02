@@ -1,5 +1,9 @@
 {
     "aws_ssoadmin_account_assignment": "/assets/ssoadmin/aws_ssoadmin_account_assignment-permissions.json",
+    "aws_ssoadmin_application": "/assets/ssoadmin/aws_ssoadmin_application-permissions.json",
+    "aws_ssoadmin_application_access_scope": "/assets/ssoadmin/aws_ssoadmin_application_access_scope-permissions.json",
+    "aws_ssoadmin_application_assignment": "/assets/ssoadmin/aws_ssoadmin_application_assignment-permissions.json",
+    "aws_ssoadmin_application_assignment_configuration": "/assets/ssoadmin/aws_ssoadmin_application_assignment_configuration-permissions.json",
     "aws_ssoadmin_customer_managed_policy_attachment": "/assets/ssoadmin/aws_ssoadmin_customer_managed_policy_attachment-permissions.json",
     "aws_ssoadmin_data_source_instances": "/assets/ssoadmin/aws_ssoadmin_data_source_instances-permissions.json",
     "aws_ssoadmin_data_source_permission_set": "/assets/ssoadmin/aws_ssoadmin_data_source_permission_set-permissions.json",
@@ -7,5 +11,6 @@
     "aws_ssoadmin_managed_policy_attachment": "/assets/ssoadmin/aws_ssoadmin_managed_policy_attachment-permissions.json",
     "aws_ssoadmin_permission_set": "/assets/ssoadmin/aws_ssoadmin_permission_set-permissions.json",
     "aws_ssoadmin_permission_set_inline_policy": "/assets/ssoadmin/aws_ssoadmin_permission_set_inline_policy-permissions.json",
-    "aws_ssoadmin_permissions_boundary_attachment": "/assets/ssoadmin/aws_ssoadmin_permissions_boundary_attachment-permissions.json"
+    "aws_ssoadmin_permissions_boundary_attachment": "/assets/ssoadmin/aws_ssoadmin_permissions_boundary_attachment-permissions.json",
+    "aws_ssoadmin_trusted_token_issuer": "/assets/ssoadmin/aws_ssoadmin_trusted_token_issuer-permissions.json"
 }

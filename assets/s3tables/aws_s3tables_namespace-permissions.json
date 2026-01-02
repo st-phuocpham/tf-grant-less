@@ -1,0 +1,15 @@
+{
+    "aws_s3tables_namespace": {
+        "create": [
+            "s3tables:CreateNamespace",
+            "s3tables:GetNamespace"
+        ],
+        "delete": [
+            "s3tables:DeleteNamespace"
+        ],
+        "read": [
+            "s3tables:GetNamespace"
+        ],
+        "update": []
+    }
+}

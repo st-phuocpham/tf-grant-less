@@ -1,0 +1,16 @@
+{
+    "aws_workspaces_connection_alias": {
+        "create": [
+            "workspaces:CreateConnectionAlias",
+            "workspaces:DescribeConnectionAliases"
+        ],
+        "delete": [
+            "workspaces:DeleteConnectionAlias",
+            "workspaces:DescribeConnectionAliases"
+        ],
+        "read": [
+            "workspaces:DescribeConnectionAliases"
+        ],
+        "update": []
+    }
+}

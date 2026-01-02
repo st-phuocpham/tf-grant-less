@@ -1,0 +1,17 @@
+{
+    "aws_iot_billing_group": {
+        "create": [
+            "iot:CreateBillingGroup",
+            "iot:DescribeBillingGroup"
+        ],
+        "delete": [
+            "iot:DeleteBillingGroup"
+        ],
+        "read": [
+            "iot:DescribeBillingGroup"
+        ],
+        "update": [
+            "iot:UpdateBillingGroup"
+        ]
+    }
+}

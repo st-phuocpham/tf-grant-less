@@ -1,0 +1,16 @@
+{
+    "aws_securitylake_subscriber_notification": {
+        "create": [
+            "securitylake:CreateSubscriberNotification"
+        ],
+        "delete": [
+            "securitylake:DeleteSubscriberNotification"
+        ],
+        "read": [
+            "securitylake:GetSubscriber"
+        ],
+        "update": [
+            "securitylake:UpdateSubscriberNotification"
+        ]
+    }
+}

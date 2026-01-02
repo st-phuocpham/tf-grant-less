@@ -1,0 +1,11 @@
+{
+    "aws_route53_records_exclusive": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53:GetHostedZone",
+            "route53:ListResourceRecordSets"
+        ],
+        "update": []
+    }
+}

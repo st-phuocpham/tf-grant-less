@@ -1,0 +1,21 @@
+{
+    "aws_cloudwatch_contributor_managed_insight_rule": {
+        "create": [
+            "cloudwatch:DisableInsightRules",
+            "cloudwatch:ListManagedInsightRules",
+            "cloudwatch:PutManagedInsightRules"
+        ],
+        "delete": [
+            "cloudwatch:DeleteInsightRules",
+            "cloudwatch:ListManagedInsightRules"
+        ],
+        "read": [
+            "cloudwatch:ListManagedInsightRules"
+        ],
+        "update": [
+            "cloudwatch:DisableInsightRules",
+            "cloudwatch:ListManagedInsightRules",
+            "cloudwatch:PutManagedInsightRules"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_quicksight_account_settings": {
+        "create": [
+            "quicksight:DescribeAccountSettings",
+            "quicksight:UpdateAccountSettings"
+        ],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeAccountSettings"
+        ],
+        "update": [
+            "quicksight:DescribeAccountSettings",
+            "quicksight:UpdateAccountSettings"
+        ]
+    }
+}

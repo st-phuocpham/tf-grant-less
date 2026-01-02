@@ -1,0 +1,18 @@
+{
+    "aws_transfer_web_app": {
+        "create": [
+            "transfer:CreateWebApp",
+            "transfer:DescribeWebApp"
+        ],
+        "delete": [
+            "transfer:DeleteWebApp"
+        ],
+        "read": [
+            "transfer:DescribeWebApp"
+        ],
+        "update": [
+            "transfer:DescribeWebApp",
+            "transfer:UpdateWebApp"
+        ]
+    }
+}

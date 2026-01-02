@@ -1,0 +1,18 @@
+{
+    "aws_bedrockagentcore_memory": {
+        "create": [
+            "bedrockagentcore:CreateMemory",
+            "bedrockagentcore:GetMemory"
+        ],
+        "delete": [
+            "bedrockagentcore:DeleteMemory",
+            "bedrockagentcore:GetMemory"
+        ],
+        "read": [
+            "bedrockagentcore:GetMemory"
+        ],
+        "update": [
+            "bedrockagentcore:UpdateMemory"
+        ]
+    }
+}

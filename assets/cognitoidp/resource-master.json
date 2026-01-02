@@ -4,12 +4,16 @@
     "aws_cognitoidp_data_source_user_pools": "/assets/cognitoidp/aws_cognitoidp_data_source_user_pools-permissions.json",
     "aws_cognitoidp_data_sourceuser_pool_clients": "/assets/cognitoidp/aws_cognitoidp_data_sourceuser_pool_clients-permissions.json",
     "aws_cognitoidp_identity_provider": "/assets/cognitoidp/aws_cognitoidp_identity_provider-permissions.json",
+    "aws_cognitoidp_log_delivery_configuration": "/assets/cognitoidp/aws_cognitoidp_log_delivery_configuration-permissions.json",
+    "aws_cognitoidp_managed_login_branding": "/assets/cognitoidp/aws_cognitoidp_managed_login_branding-permissions.json",
+    "aws_cognitoidp_managed_user_pool_client": "/assets/cognitoidp/aws_cognitoidp_managed_user_pool_client-permissions.json",
     "aws_cognitoidp_resource_server": "/assets/cognitoidp/aws_cognitoidp_resource_server-permissions.json",
     "aws_cognitoidp_risk_configuration": "/assets/cognitoidp/aws_cognitoidp_risk_configuration-permissions.json",
     "aws_cognitoidp_user": "/assets/cognitoidp/aws_cognitoidp_user-permissions.json",
     "aws_cognitoidp_user_group": "/assets/cognitoidp/aws_cognitoidp_user_group-permissions.json",
     "aws_cognitoidp_user_in_group": "/assets/cognitoidp/aws_cognitoidp_user_in_group-permissions.json",
     "aws_cognitoidp_user_pool": "/assets/cognitoidp/aws_cognitoidp_user_pool-permissions.json",
+    "aws_cognitoidp_user_pool_client": "/assets/cognitoidp/aws_cognitoidp_user_pool_client-permissions.json",
     "aws_cognitoidp_user_pool_domain": "/assets/cognitoidp/aws_cognitoidp_user_pool_domain-permissions.json",
     "aws_cognitoidp_user_pool_ui_customization": "/assets/cognitoidp/aws_cognitoidp_user_pool_ui_customization-permissions.json"
 }

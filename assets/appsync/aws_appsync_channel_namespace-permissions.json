@@ -1,0 +1,16 @@
+{
+    "aws_appsync_channel_namespace": {
+        "create": [
+            "appsync:CreateChannelNamespace"
+        ],
+        "delete": [
+            "appsync:DeleteChannelNamespace"
+        ],
+        "read": [
+            "appsync:GetChannelNamespace"
+        ],
+        "update": [
+            "appsync:UpdateChannelNamespace"
+        ]
+    }
+}

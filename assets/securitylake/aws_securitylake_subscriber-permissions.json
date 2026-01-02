@@ -1,0 +1,19 @@
+{
+    "aws_securitylake_subscriber": {
+        "create": [
+            "securitylake:CreateSubscriber",
+            "securitylake:GetSubscriber"
+        ],
+        "delete": [
+            "securitylake:DeleteSubscriber",
+            "securitylake:GetSubscriber"
+        ],
+        "read": [
+            "securitylake:GetSubscriber"
+        ],
+        "update": [
+            "securitylake:GetSubscriber",
+            "securitylake:UpdateSubscriber"
+        ]
+    }
+}

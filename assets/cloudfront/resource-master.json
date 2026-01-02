@@ -1,5 +1,6 @@
 {
     "aws_cloudfront_cache_policy": "/assets/cloudfront/aws_cloudfront_cache_policy-permissions.json",
+    "aws_cloudfront_continuous_deployment_policy": "/assets/cloudfront/aws_cloudfront_continuous_deployment_policy-permissions.json",
     "aws_cloudfront_data_source_cache_policy": "/assets/cloudfront/aws_cloudfront_data_source_cache_policy-permissions.json",
     "aws_cloudfront_data_source_distribution": "/assets/cloudfront/aws_cloudfront_data_source_distribution-permissions.json",
     "aws_cloudfront_data_source_function": "/assets/cloudfront/aws_cloudfront_data_source_function-permissions.json",
@@ -14,11 +15,15 @@
     "aws_cloudfront_field_level_encryption_profile": "/assets/cloudfront/aws_cloudfront_field_level_encryption_profile-permissions.json",
     "aws_cloudfront_function": "/assets/cloudfront/aws_cloudfront_function-permissions.json",
     "aws_cloudfront_key_group": "/assets/cloudfront/aws_cloudfront_key_group-permissions.json",
+    "aws_cloudfront_key_value_store": "/assets/cloudfront/aws_cloudfront_key_value_store-permissions.json",
     "aws_cloudfront_monitoring_subscription": "/assets/cloudfront/aws_cloudfront_monitoring_subscription-permissions.json",
+    "aws_cloudfront_multi_tenant_distribution": "/assets/cloudfront/aws_cloudfront_multi_tenant_distribution-permissions.json",
     "aws_cloudfront_origin_access_control": "/assets/cloudfront/aws_cloudfront_origin_access_control-permissions.json",
     "aws_cloudfront_origin_access_identity": "/assets/cloudfront/aws_cloudfront_origin_access_identity-permissions.json",
     "aws_cloudfront_origin_request_policy": "/assets/cloudfront/aws_cloudfront_origin_request_policy-permissions.json",
     "aws_cloudfront_public_key": "/assets/cloudfront/aws_cloudfront_public_key-permissions.json",
     "aws_cloudfront_realtime_log_config": "/assets/cloudfront/aws_cloudfront_realtime_log_config-permissions.json",
-    "aws_cloudfront_response_headers_policy": "/assets/cloudfront/aws_cloudfront_response_headers_policy-permissions.json"
+    "aws_cloudfront_response_headers_policy": "/assets/cloudfront/aws_cloudfront_response_headers_policy-permissions.json",
+    "aws_cloudfront_trust_store": "/assets/cloudfront/aws_cloudfront_trust_store-permissions.json",
+    "aws_cloudfront_vpc_origin": "/assets/cloudfront/aws_cloudfront_vpc_origin-permissions.json"
 }

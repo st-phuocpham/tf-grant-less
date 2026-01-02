@@ -1,0 +1,14 @@
+{
+    "aws_quicksight_role_membership": {
+        "create": [
+            "quicksight:CreateRoleMembership"
+        ],
+        "delete": [
+            "quicksight:DeleteRoleMembership"
+        ],
+        "read": [
+            "quicksight:ListRoleMemberships"
+        ],
+        "update": []
+    }
+}

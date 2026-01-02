@@ -1,0 +1,18 @@
+{
+    "aws_bedrock_custom_model": {
+        "create": [
+            "bedrock:CreateModelCustomizationJob",
+            "bedrock:GetModelCustomizationJob"
+        ],
+        "delete": [
+            "bedrock:DeleteCustomModel",
+            "bedrock:GetModelCustomizationJob",
+            "bedrock:StopModelCustomizationJob"
+        ],
+        "read": [
+            "bedrock:GetCustomModel",
+            "bedrock:GetModelCustomizationJob"
+        ],
+        "update": []
+    }
+}

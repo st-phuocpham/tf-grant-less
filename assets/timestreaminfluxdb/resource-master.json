@@ -1,0 +1,4 @@
+{
+    "aws_timestreaminfluxdb_db_cluster": "/assets/timestreaminfluxdb/aws_timestreaminfluxdb_db_cluster-permissions.json",
+    "aws_timestreaminfluxdb_db_instance": "/assets/timestreaminfluxdb/aws_timestreaminfluxdb_db_instance-permissions.json"
+}

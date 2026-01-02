@@ -1,0 +1,12 @@
+{
+    "aws_cloudtrail_organization_delegated_admin_account": {
+        "create": [
+            "cloudtrail:RegisterOrganizationDelegatedAdmin"
+        ],
+        "delete": [
+            "cloudtrail:DeregisterOrganizationDelegatedAdmin"
+        ],
+        "read": [],
+        "update": []
+    }
+}

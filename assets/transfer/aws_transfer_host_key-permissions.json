@@ -1,0 +1,17 @@
+{
+    "aws_transfer_host_key": {
+        "create": [
+            "transfer:DescribeHostKey",
+            "transfer:ImportHostKey"
+        ],
+        "delete": [
+            "transfer:DeleteHostKey"
+        ],
+        "read": [
+            "transfer:DescribeHostKey"
+        ],
+        "update": [
+            "transfer:UpdateHostKey"
+        ]
+    }
+}

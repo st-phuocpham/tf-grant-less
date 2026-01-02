@@ -1,0 +1,33 @@
+{
+    "aws_route53domains_domain": {
+        "create": [
+            "route53domains:DeleteTagsForDomain",
+            "route53domains:DisableDomainTransferLock",
+            "route53domains:EnableDomainTransferLock",
+            "route53domains:GetDomainDetail",
+            "route53domains:GetOperationDetail",
+            "route53domains:RegisterDomain",
+            "route53domains:UpdateDomainNameservers",
+            "route53domains:UpdateTagsForDomain"
+        ],
+        "delete": [
+            "route53domains:DeleteDomain",
+            "route53domains:GetOperationDetail"
+        ],
+        "read": [
+            "route53domains:GetDomainDetail"
+        ],
+        "update": [
+            "route53domains:DisableDomainAutoRenew",
+            "route53domains:DisableDomainTransferLock",
+            "route53domains:EnableDomainAutoRenew",
+            "route53domains:EnableDomainTransferLock",
+            "route53domains:GetDomainDetail",
+            "route53domains:GetOperationDetail",
+            "route53domains:RenewDomain",
+            "route53domains:UpdateDomainContact",
+            "route53domains:UpdateDomainContactPrivacy",
+            "route53domains:UpdateDomainNameservers"
+        ]
+    }
+}

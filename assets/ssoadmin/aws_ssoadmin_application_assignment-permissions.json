@@ -1,0 +1,14 @@
+{
+    "aws_ssoadmin_application_assignment": {
+        "create": [
+            "ssoadmin:CreateApplicationAssignment"
+        ],
+        "delete": [
+            "ssoadmin:DeleteApplicationAssignment"
+        ],
+        "read": [
+            "ssoadmin:DescribeApplicationAssignment"
+        ],
+        "update": []
+    }
+}

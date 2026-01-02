@@ -1,0 +1,16 @@
+{
+    "aws_opensearchserverless_access_policy": {
+        "create": [
+            "opensearchserverless:CreateAccessPolicy"
+        ],
+        "delete": [
+            "opensearchserverless:DeleteAccessPolicy"
+        ],
+        "read": [
+            "opensearchserverless:GetAccessPolicy"
+        ],
+        "update": [
+            "opensearchserverless:UpdateAccessPolicy"
+        ]
+    }
+}

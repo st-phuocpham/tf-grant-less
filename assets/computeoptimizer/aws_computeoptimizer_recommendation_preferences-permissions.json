@@ -1,0 +1,18 @@
+{
+    "aws_computeoptimizer_recommendation_preferences": {
+        "create": [
+            "computeoptimizer:GetRecommendationPreferences",
+            "computeoptimizer:PutRecommendationPreferences"
+        ],
+        "delete": [
+            "computeoptimizer:DeleteRecommendationPreferences"
+        ],
+        "read": [
+            "computeoptimizer:GetRecommendationPreferences"
+        ],
+        "update": [
+            "computeoptimizer:GetRecommendationPreferences",
+            "computeoptimizer:PutRecommendationPreferences"
+        ]
+    }
+}

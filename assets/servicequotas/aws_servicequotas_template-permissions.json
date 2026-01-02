@@ -1,0 +1,16 @@
+{
+    "aws_servicequotas_template": {
+        "create": [
+            "servicequotas:PutServiceQuotaIncreaseRequestIntoTemplate"
+        ],
+        "delete": [
+            "servicequotas:DeleteServiceQuotaIncreaseRequestFromTemplate"
+        ],
+        "read": [
+            "servicequotas:GetServiceQuotaIncreaseRequestFromTemplate"
+        ],
+        "update": [
+            "servicequotas:PutServiceQuotaIncreaseRequestIntoTemplate"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "aws_servicecatalogappregistry_attribute_group_association": {
+        "create": [
+            "servicecatalogappregistry:AssociateAttributeGroup"
+        ],
+        "delete": [
+            "servicecatalogappregistry:DisassociateAttributeGroup"
+        ],
+        "read": [
+            "servicecatalogappregistry:ListAssociatedAttributeGroups"
+        ],
+        "update": []
+    }
+}

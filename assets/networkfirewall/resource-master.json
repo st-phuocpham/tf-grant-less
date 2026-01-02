@@ -1,10 +1,14 @@
 {
+    "aws_networkfirewall_data_source_firewall": "/assets/networkfirewall/aws_networkfirewall_data_source_firewall-permissions.json",
     "aws_networkfirewall_data_source_firewall_policy": "/assets/networkfirewall/aws_networkfirewall_data_source_firewall_policy-permissions.json",
     "aws_networkfirewall_data_source_firewall_resource": "/assets/networkfirewall/aws_networkfirewall_data_source_firewall_resource-permissions.json",
     "aws_networkfirewall_data_source_resource_policy": "/assets/networkfirewall/aws_networkfirewall_data_source_resource_policy-permissions.json",
     "aws_networkfirewall_firewall": "/assets/networkfirewall/aws_networkfirewall_firewall-permissions.json",
     "aws_networkfirewall_firewall_policy": "/assets/networkfirewall/aws_networkfirewall_firewall_policy-permissions.json",
+    "aws_networkfirewall_firewall_transit_gateway_attachment_accepter": "/assets/networkfirewall/aws_networkfirewall_firewall_transit_gateway_attachment_accepter-permissions.json",
     "aws_networkfirewall_logging_configuration": "/assets/networkfirewall/aws_networkfirewall_logging_configuration-permissions.json",
     "aws_networkfirewall_resource_policy": "/assets/networkfirewall/aws_networkfirewall_resource_policy-permissions.json",
-    "aws_networkfirewall_rule_group": "/assets/networkfirewall/aws_networkfirewall_rule_group-permissions.json"
+    "aws_networkfirewall_rule_group": "/assets/networkfirewall/aws_networkfirewall_rule_group-permissions.json",
+    "aws_networkfirewall_tls_inspection_configuration": "/assets/networkfirewall/aws_networkfirewall_tls_inspection_configuration-permissions.json",
+    "aws_networkfirewall_vpc_endpoint_association": "/assets/networkfirewall/aws_networkfirewall_vpc_endpoint_association-permissions.json"
 }

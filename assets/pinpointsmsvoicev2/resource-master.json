@@ -1,0 +1,5 @@
+{
+    "aws_pinpointsmsvoicev2_configuration_set": "/assets/pinpointsmsvoicev2/aws_pinpointsmsvoicev2_configuration_set-permissions.json",
+    "aws_pinpointsmsvoicev2_opt_out_list": "/assets/pinpointsmsvoicev2/aws_pinpointsmsvoicev2_opt_out_list-permissions.json",
+    "aws_pinpointsmsvoicev2_phone_number": "/assets/pinpointsmsvoicev2/aws_pinpointsmsvoicev2_phone_number-permissions.json"
+}

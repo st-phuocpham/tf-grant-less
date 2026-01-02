@@ -1,0 +1,16 @@
+{
+    "aws_datazone_user_profile": {
+        "create": [
+            "datazone:CreateUserProfile",
+            "datazone:GetUserProfile"
+        ],
+        "delete": [],
+        "read": [
+            "datazone:GetUserProfile"
+        ],
+        "update": [
+            "datazone:GetUserProfile",
+            "datazone:UpdateUserProfile"
+        ]
+    }
+}

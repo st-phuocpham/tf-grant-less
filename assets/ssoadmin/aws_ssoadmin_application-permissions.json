@@ -1,0 +1,20 @@
+{
+    "aws_ssoadmin_application": {
+        "create": [
+            "ssoadmin:CreateApplication",
+            "ssoadmin:DescribeApplication"
+        ],
+        "delete": [
+            "ssoadmin:DeleteApplication"
+        ],
+        "read": [
+            "ssoadmin:DescribeApplication",
+            "ssoadmin:ListTagsForResource"
+        ],
+        "update": [
+            "ssoadmin:TagResource",
+            "ssoadmin:UntagResource",
+            "ssoadmin:UpdateApplication"
+        ]
+    }
+}
