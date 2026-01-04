@@ -1,0 +1,10 @@
+{
+    "aws_ecs_task_execution": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:RunTask"
+        ],
+        "update": []
+    }
+}

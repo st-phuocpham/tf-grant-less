@@ -1,0 +1,15 @@
+{
+    "aws_imagebuilder_image_recipe": {
+        "create": [
+            "imagebuilder:CreateImageRecipe",
+            "imagebuilder:GetImageRecipe"
+        ],
+        "delete": [
+            "imagebuilder:DeleteImageRecipe"
+        ],
+        "read": [],
+        "update": [
+            "imagebuilder:GetImageRecipe"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_imagebuilder_component": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:ListComponents"
+        ],
+        "update": []
+    }
+}

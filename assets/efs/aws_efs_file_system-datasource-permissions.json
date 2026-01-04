@@ -1,0 +1,11 @@
+{
+    "aws_efs_file_system": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeFileSystems",
+            "efs:DescribeLifecycleConfiguration"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_vpclattice_listener_rule": {
+        "create": [
+            "vpclattice:CreateRule",
+            "vpclattice:GetRule"
+        ],
+        "delete": [],
+        "read": [
+            "vpclattice:GetRule"
+        ],
+        "update": [
+            "vpclattice:GetRule",
+            "vpclattice:UpdateRule"
+        ]
+    }
+}

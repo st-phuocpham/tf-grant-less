@@ -1,0 +1,10 @@
+{
+    "aws_msk_broker_nodes": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:ListNodes"
+        ],
+        "update": []
+    }
+}

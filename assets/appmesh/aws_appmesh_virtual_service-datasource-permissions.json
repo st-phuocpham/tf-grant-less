@@ -1,0 +1,11 @@
+{
+    "aws_appmesh_virtual_service": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualService",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

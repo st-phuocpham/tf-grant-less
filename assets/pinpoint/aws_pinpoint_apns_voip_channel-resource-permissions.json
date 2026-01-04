@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_apns_voip_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsVoipChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsVoipChannel"
+        ],
+        "update": []
+    }
+}

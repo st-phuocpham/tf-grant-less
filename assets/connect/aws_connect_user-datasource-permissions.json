@@ -1,0 +1,11 @@
+{
+    "aws_connect_user": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeUser",
+            "connect:ListUsers"
+        ],
+        "update": []
+    }
+}

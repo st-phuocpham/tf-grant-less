@@ -1,0 +1,8 @@
+{
+    "aws_fis_target_account_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

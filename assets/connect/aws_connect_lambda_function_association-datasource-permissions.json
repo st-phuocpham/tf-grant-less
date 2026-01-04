@@ -1,0 +1,10 @@
+{
+    "aws_connect_lambda_function_association": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:ListLambdaFunctions"
+        ],
+        "update": []
+    }
+}

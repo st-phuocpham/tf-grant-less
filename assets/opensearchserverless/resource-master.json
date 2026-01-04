@@ -1,10 +1,10 @@
 {
-    "aws_opensearchserverless_access_policy": "/assets/opensearchserverless/aws_opensearchserverless_access_policy-permissions.json",
-    "aws_opensearchserverless_collection": "/assets/opensearchserverless/aws_opensearchserverless_collection-permissions.json",
-    "aws_opensearchserverless_data_source_security_policy": "/assets/opensearchserverless/aws_opensearchserverless_data_source_security_policy-permissions.json",
-    "aws_opensearchserverless_data_source_vpc_endpoint": "/assets/opensearchserverless/aws_opensearchserverless_data_source_vpc_endpoint-permissions.json",
-    "aws_opensearchserverless_lifecycle_policy": "/assets/opensearchserverless/aws_opensearchserverless_lifecycle_policy-permissions.json",
-    "aws_opensearchserverless_security_config": "/assets/opensearchserverless/aws_opensearchserverless_security_config-permissions.json",
-    "aws_opensearchserverless_security_policy": "/assets/opensearchserverless/aws_opensearchserverless_security_policy-permissions.json",
-    "aws_opensearchserverless_vpc_endpoint": "/assets/opensearchserverless/aws_opensearchserverless_vpc_endpoint-permissions.json"
+    "aws_opensearchserverless_access_policy-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_access_policy-resource-permissions.json",
+    "aws_opensearchserverless_collection-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_collection-resource-permissions.json",
+    "aws_opensearchserverless_lifecycle_policy-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_lifecycle_policy-resource-permissions.json",
+    "aws_opensearchserverless_security_config-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_security_config-resource-permissions.json",
+    "aws_opensearchserverless_security_policy-datasource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_security_policy-datasource-permissions.json",
+    "aws_opensearchserverless_security_policy-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_security_policy-resource-permissions.json",
+    "aws_opensearchserverless_vpc_endpoint-datasource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_vpc_endpoint-datasource-permissions.json",
+    "aws_opensearchserverless_vpc_endpoint-resource-permissions": "/assets/opensearchserverless/aws_opensearchserverless_vpc_endpoint-resource-permissions.json"
 }

@@ -1,0 +1,11 @@
+{
+    "aws_sesv2_email_identity_policy": {
+        "create": [
+            "sesv2:CreateEmailIdentityPolicy",
+            "sesv2:GetEmailIdentityPolicies"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

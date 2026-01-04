@@ -1,0 +1,19 @@
+{
+    "aws_vpclattice_resource_gateway": {
+        "create": [
+            "vpclattice:CreateResourceGateway",
+            "vpclattice:GetResourceGateway"
+        ],
+        "delete": [
+            "vpclattice:DeleteResourceGateway",
+            "vpclattice:GetResourceGateway"
+        ],
+        "read": [
+            "vpclattice:GetResourceGateway"
+        ],
+        "update": [
+            "vpclattice:GetResourceGateway",
+            "vpclattice:UpdateResourceGateway"
+        ]
+    }
+}

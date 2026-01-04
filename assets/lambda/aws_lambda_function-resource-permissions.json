@@ -1,0 +1,34 @@
+{
+    "aws_lambda_function": {
+        "create": [
+            "lambda:AddPermission",
+            "lambda:CreateFunctionUrlConfig",
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "delete": [
+            "lambda:DeleteFunction",
+            "lambda:GetDurableExecution",
+            "lambda:GetFunction",
+            "lambda:ListDurableExecutionsByFunction",
+            "lambda:StopDurableExecution",
+            "lambda:UpdateFunctionConfiguration"
+        ],
+        "read": [
+            "lambda:GetFunctionUrlConfig"
+        ],
+        "update": [
+            "lambda:DeleteFunctionCodeSigningConfig",
+            "lambda:DeleteFunctionConcurrency",
+            "lambda:GetFunction",
+            "lambda:GetFunctionCodeSigningConfig",
+            "lambda:GetFunctionConcurrency",
+            "lambda:GetFunctionConfiguration",
+            "lambda:ListVersionsByFunction",
+            "lambda:PublishVersion",
+            "lambda:PutFunctionCodeSigningConfig",
+            "lambda:PutFunctionConcurrency",
+            "lambda:UpdateFunctionCode",
+            "lambda:UpdateFunctionConfiguration"
+        ]
+    }
+}

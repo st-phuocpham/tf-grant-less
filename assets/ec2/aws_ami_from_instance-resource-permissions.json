@@ -1,0 +1,8 @@
+{
+    "aws_ami_from_instance": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

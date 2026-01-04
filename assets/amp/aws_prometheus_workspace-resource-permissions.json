@@ -1,0 +1,26 @@
+{
+    "aws_prometheus_workspace": {
+        "create": [
+            "amp:CreateLoggingConfiguration",
+            "amp:CreateWorkspace",
+            "amp:DescribeLoggingConfiguration",
+            "amp:DescribeWorkspace"
+        ],
+        "delete": [
+            "amp:DeleteWorkspace",
+            "amp:DescribeWorkspace"
+        ],
+        "read": [
+            "amp:DescribeLoggingConfiguration",
+            "amp:DescribeWorkspace"
+        ],
+        "update": [
+            "amp:CreateLoggingConfiguration",
+            "amp:DeleteLoggingConfiguration",
+            "amp:DescribeLoggingConfiguration",
+            "amp:DescribeWorkspace",
+            "amp:UpdateLoggingConfiguration",
+            "amp:UpdateWorkspaceAlias"
+        ]
+    }
+}

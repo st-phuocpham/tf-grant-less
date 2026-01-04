@@ -1,7 +1,7 @@
 {
-    "aws_identitystore_data_source_group": "/assets/identitystore/aws_identitystore_data_source_group-permissions.json",
-    "aws_identitystore_data_source_user": "/assets/identitystore/aws_identitystore_data_source_user-permissions.json",
-    "aws_identitystore_group": "/assets/identitystore/aws_identitystore_group-permissions.json",
-    "aws_identitystore_group_membership": "/assets/identitystore/aws_identitystore_group_membership-permissions.json",
-    "aws_identitystore_user": "/assets/identitystore/aws_identitystore_user-permissions.json"
+    "aws_identitystore_group-datasource-permissions": "/assets/identitystore/aws_identitystore_group-datasource-permissions.json",
+    "aws_identitystore_group-resource-permissions": "/assets/identitystore/aws_identitystore_group-resource-permissions.json",
+    "aws_identitystore_group_membership-resource-permissions": "/assets/identitystore/aws_identitystore_group_membership-resource-permissions.json",
+    "aws_identitystore_user-datasource-permissions": "/assets/identitystore/aws_identitystore_user-datasource-permissions.json",
+    "aws_identitystore_user-resource-permissions": "/assets/identitystore/aws_identitystore_user-resource-permissions.json"
 }

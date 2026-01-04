@@ -1,0 +1,20 @@
+{
+    "aws_apigatewayv2_api": {
+        "create": [
+            "apigatewayv2:CreateApiMapping",
+            "apigatewayv2:GetApiMapping"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteApiMapping"
+        ],
+        "read": [
+            "apigatewayv2:GetApi"
+        ],
+        "update": [
+            "apigatewayv2:DeleteCorsConfiguration",
+            "apigatewayv2:GetApi",
+            "apigatewayv2:ReimportApi",
+            "apigatewayv2:UpdateApi"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_connect_routing_profile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeRoutingProfile",
+            "connect:ListRoutingProfileQueues",
+            "connect:ListRoutingProfiles"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "aws_organizations_organization": {
+        "create": [
+            "organizations:CreateOrganizationalUnit",
+            "organizations:DescribeOrganizationalUnit",
+            "organizations:ListAccountsForParent",
+            "organizations:ListParents"
+        ],
+        "delete": [
+            "organizations:DeleteOrganization"
+        ],
+        "read": [
+            "organizations:DescribeOrganization",
+            "organizations:ListAWSServiceAccessForOrganization",
+            "organizations:ListAccounts",
+            "organizations:ListRoots"
+        ],
+        "update": [
+            "organizations:DescribeOrganization",
+            "organizations:DisableAWSServiceAccess",
+            "organizations:DisablePolicyType",
+            "organizations:EnableAWSServiceAccess",
+            "organizations:EnableAllFeatures",
+            "organizations:EnablePolicyType",
+            "organizations:ListAWSServiceAccessForOrganization",
+            "organizations:ListAccounts",
+            "organizations:ListRoots"
+        ]
+    }
+}

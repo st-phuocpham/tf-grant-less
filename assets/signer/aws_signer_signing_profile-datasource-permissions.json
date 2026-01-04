@@ -1,0 +1,10 @@
+{
+    "aws_signer_signing_profile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "signer:GetSigningProfile"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_iam_users": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:ListUsers"
+        ],
+        "update": []
+    }
+}

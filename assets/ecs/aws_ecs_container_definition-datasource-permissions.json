@@ -1,0 +1,10 @@
+{
+    "aws_ecs_container_definition": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:DescribeTaskDefinition"
+        ],
+        "update": []
+    }
+}

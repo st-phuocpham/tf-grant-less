@@ -1,11 +1,11 @@
 {
-    "aws_amp_alert_manager_definition": "/assets/amp/aws_amp_alert_manager_definition-permissions.json",
-    "aws_amp_data_source_workspace": "/assets/amp/aws_amp_data_source_workspace-permissions.json",
-    "aws_amp_data_source_workspaces": "/assets/amp/aws_amp_data_source_workspaces-permissions.json",
-    "aws_amp_policy_resource.": "/assets/amp/aws_amp_policy_resource.-permissions.json",
-    "aws_amp_query_logging_configuration": "/assets/amp/aws_amp_query_logging_configuration-permissions.json",
-    "aws_amp_rule_group_namespace": "/assets/amp/aws_amp_rule_group_namespace-permissions.json",
-    "aws_amp_scraper": "/assets/amp/aws_amp_scraper-permissions.json",
-    "aws_amp_workspace": "/assets/amp/aws_amp_workspace-permissions.json",
-    "aws_amp_workspace_configuration": "/assets/amp/aws_amp_workspace_configuration-permissions.json"
+    "aws_prometheus_alert_manager_definition-resource-permissions": "/assets/amp/aws_prometheus_alert_manager_definition-resource-permissions.json",
+    "aws_prometheus_query_logging_configuration-resource-permissions": "/assets/amp/aws_prometheus_query_logging_configuration-resource-permissions.json",
+    "aws_prometheus_resource_policy-resource-permissions": "/assets/amp/aws_prometheus_resource_policy-resource-permissions.json",
+    "aws_prometheus_rule_group_namespace-resource-permissions": "/assets/amp/aws_prometheus_rule_group_namespace-resource-permissions.json",
+    "aws_prometheus_scraper-resource-permissions": "/assets/amp/aws_prometheus_scraper-resource-permissions.json",
+    "aws_prometheus_workspace-datasource-permissions": "/assets/amp/aws_prometheus_workspace-datasource-permissions.json",
+    "aws_prometheus_workspace-resource-permissions": "/assets/amp/aws_prometheus_workspace-resource-permissions.json",
+    "aws_prometheus_workspace_configuration-resource-permissions": "/assets/amp/aws_prometheus_workspace_configuration-resource-permissions.json",
+    "aws_prometheus_workspaces-datasource-permissions": "/assets/amp/aws_prometheus_workspaces-datasource-permissions.json"
 }

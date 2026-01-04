@@ -1,0 +1,10 @@
+{
+    "aws_eks_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:ListClusters"
+        ],
+        "update": []
+    }
+}

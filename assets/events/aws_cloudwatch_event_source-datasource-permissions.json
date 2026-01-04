@@ -1,0 +1,10 @@
+{
+    "aws_cloudwatch_event_source": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:ListEventSources"
+        ],
+        "update": []
+    }
+}

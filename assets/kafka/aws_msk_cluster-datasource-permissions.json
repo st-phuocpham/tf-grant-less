@@ -1,0 +1,11 @@
+{
+    "aws_msk_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:GetBootstrapBrokers",
+            "kafka:ListClusters"
+        ],
+        "update": []
+    }
+}

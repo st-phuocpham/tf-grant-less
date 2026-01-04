@@ -1,5 +1,5 @@
 {
-    "aws_route53domains_delegation_signer_record": "/assets/route53domains/aws_route53domains_delegation_signer_record-permissions.json",
-    "aws_route53domains_domain": "/assets/route53domains/aws_route53domains_domain-permissions.json",
-    "aws_route53domains_registered_domain": "/assets/route53domains/aws_route53domains_registered_domain-permissions.json"
+    "aws_route53domains_delegation_signer_record-resource-permissions": "/assets/route53domains/aws_route53domains_delegation_signer_record-resource-permissions.json",
+    "aws_route53domains_domain-resource-permissions": "/assets/route53domains/aws_route53domains_domain-resource-permissions.json",
+    "aws_route53domains_registered_domain-resource-permissions": "/assets/route53domains/aws_route53domains_registered_domain-resource-permissions.json"
 }

@@ -1,0 +1,8 @@
+{
+    "aws_imagebuilder_components": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

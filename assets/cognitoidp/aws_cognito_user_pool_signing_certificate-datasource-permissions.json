@@ -1,0 +1,10 @@
+{
+    "aws_cognito_user_pool_signing_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidp:GetSigningCertificate"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "aws_iam_user_ssh_key": {
+        "create": [
+            "iam:GetSSHPublicKey",
+            "iam:UpdateSSHPublicKey",
+            "iam:UploadSSHPublicKey"
+        ],
+        "delete": [
+            "iam:DeleteSSHPublicKey"
+        ],
+        "read": [],
+        "update": [
+            "iam:GetSSHPublicKey",
+            "iam:UpdateSSHPublicKey"
+        ]
+    }
+}

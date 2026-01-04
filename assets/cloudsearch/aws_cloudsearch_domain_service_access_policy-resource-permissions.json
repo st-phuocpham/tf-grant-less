@@ -1,0 +1,8 @@
+{
+    "aws_cloudsearch_domain_service_access_policy": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

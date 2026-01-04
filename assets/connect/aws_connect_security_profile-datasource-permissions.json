@@ -1,0 +1,12 @@
+{
+    "aws_connect_security_profile": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeSecurityProfile",
+            "connect:ListSecurityProfilePermissions",
+            "connect:ListSecurityProfiles"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_docdb_cluster_instance": {
+        "create": [],
+        "delete": [
+            "docdb:DeleteDBInstance",
+            "docdb:DescribeDBInstances"
+        ],
+        "read": [
+            "docdb:DescribeDBClusters",
+            "docdb:DescribeDBInstances"
+        ],
+        "update": [
+            "docdb:DescribeDBClusters",
+            "docdb:DescribeDBInstances",
+            "docdb:ModifyDBInstance"
+        ]
+    }
+}

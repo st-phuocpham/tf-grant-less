@@ -1,0 +1,10 @@
+{
+    "aws_vpn_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeVpnGateways"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_s3_bucket_abac": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

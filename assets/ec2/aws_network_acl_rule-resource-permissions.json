@@ -1,0 +1,12 @@
+{
+    "aws_network_acl_rule": {
+        "create": [],
+        "delete": [
+            "ec2:DeleteNetworkAclEntry"
+        ],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_workspaces_image": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "workspaces:DescribeWorkspaceImages"
+        ],
+        "update": []
+    }
+}

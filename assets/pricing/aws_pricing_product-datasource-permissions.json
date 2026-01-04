@@ -1,0 +1,10 @@
+{
+    "aws_pricing_product": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "pricing:GetProducts"
+        ],
+        "update": []
+    }
+}

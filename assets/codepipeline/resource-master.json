@@ -1,5 +1,5 @@
 {
-    "aws_codepipeline_custom_action_type": "/assets/codepipeline/aws_codepipeline_custom_action_type-permissions.json",
-    "aws_codepipeline_pipeline": "/assets/codepipeline/aws_codepipeline_pipeline-permissions.json",
-    "aws_codepipeline_webhook": "/assets/codepipeline/aws_codepipeline_webhook-permissions.json"
+    "aws_codepipeline-resource-permissions": "/assets/codepipeline/aws_codepipeline-resource-permissions.json",
+    "aws_codepipeline_custom_action_type-resource-permissions": "/assets/codepipeline/aws_codepipeline_custom_action_type-resource-permissions.json",
+    "aws_codepipeline_webhook-resource-permissions": "/assets/codepipeline/aws_codepipeline_webhook-resource-permissions.json"
 }

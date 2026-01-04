@@ -1,14 +1,14 @@
 {
-    "aws_autoscaling_attachment": "/assets/autoscaling/aws_autoscaling_attachment-permissions.json",
-    "aws_autoscaling_data_source_group": "/assets/autoscaling/aws_autoscaling_data_source_group-permissions.json",
-    "aws_autoscaling_data_source_groups": "/assets/autoscaling/aws_autoscaling_data_source_groups-permissions.json",
-    "aws_autoscaling_data_source_launch_configuration": "/assets/autoscaling/aws_autoscaling_data_source_launch_configuration-permissions.json",
-    "aws_autoscaling_group": "/assets/autoscaling/aws_autoscaling_group-permissions.json",
-    "aws_autoscaling_group_tag": "/assets/autoscaling/aws_autoscaling_group_tag-permissions.json",
-    "aws_autoscaling_launch_configuration": "/assets/autoscaling/aws_autoscaling_launch_configuration-permissions.json",
-    "aws_autoscaling_lifecycle_hook": "/assets/autoscaling/aws_autoscaling_lifecycle_hook-permissions.json",
-    "aws_autoscaling_notification": "/assets/autoscaling/aws_autoscaling_notification-permissions.json",
-    "aws_autoscaling_policy": "/assets/autoscaling/aws_autoscaling_policy-permissions.json",
-    "aws_autoscaling_schedule": "/assets/autoscaling/aws_autoscaling_schedule-permissions.json",
-    "aws_autoscaling_traffic_source_attachment": "/assets/autoscaling/aws_autoscaling_traffic_source_attachment-permissions.json"
+    "aws_autoscaling_attachment-resource-permissions": "/assets/autoscaling/aws_autoscaling_attachment-resource-permissions.json",
+    "aws_autoscaling_group-datasource-permissions": "/assets/autoscaling/aws_autoscaling_group-datasource-permissions.json",
+    "aws_autoscaling_group-resource-permissions": "/assets/autoscaling/aws_autoscaling_group-resource-permissions.json",
+    "aws_autoscaling_group_tag-resource-permissions": "/assets/autoscaling/aws_autoscaling_group_tag-resource-permissions.json",
+    "aws_autoscaling_groups-datasource-permissions": "/assets/autoscaling/aws_autoscaling_groups-datasource-permissions.json",
+    "aws_autoscaling_lifecycle_hook-resource-permissions": "/assets/autoscaling/aws_autoscaling_lifecycle_hook-resource-permissions.json",
+    "aws_autoscaling_notification-resource-permissions": "/assets/autoscaling/aws_autoscaling_notification-resource-permissions.json",
+    "aws_autoscaling_policy-resource-permissions": "/assets/autoscaling/aws_autoscaling_policy-resource-permissions.json",
+    "aws_autoscaling_schedule-resource-permissions": "/assets/autoscaling/aws_autoscaling_schedule-resource-permissions.json",
+    "aws_autoscaling_traffic_source_attachment-resource-permissions": "/assets/autoscaling/aws_autoscaling_traffic_source_attachment-resource-permissions.json",
+    "aws_launch_configuration-datasource-permissions": "/assets/autoscaling/aws_launch_configuration-datasource-permissions.json",
+    "aws_launch_configuration-resource-permissions": "/assets/autoscaling/aws_launch_configuration-resource-permissions.json"
 }

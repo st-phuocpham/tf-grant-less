@@ -1,0 +1,11 @@
+{
+    "aws_appmesh_virtual_router": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualRouter",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "aws_neptune_cluster": {
+        "create": [
+            "neptune:CreateDBClusterSnapshot",
+            "neptune:DescribeDBClusterSnapshots"
+        ],
+        "delete": [
+            "neptune:DeleteDBClusterSnapshot"
+        ],
+        "read": [
+            "neptune:DescribeDBClusterSnapshots"
+        ],
+        "update": [
+            "neptune:AddRoleToDBCluster",
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters",
+            "neptune:ModifyDBCluster",
+            "neptune:RemoveFromGlobalCluster",
+            "neptune:RemoveRoleFromDBCluster"
+        ]
+    }
+}

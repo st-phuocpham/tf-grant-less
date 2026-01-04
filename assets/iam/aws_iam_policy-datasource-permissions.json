@@ -1,0 +1,12 @@
+{
+    "aws_iam_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetPolicy",
+            "iam:GetPolicyVersion",
+            "iam:ListPolicies"
+        ],
+        "update": []
+    }
+}

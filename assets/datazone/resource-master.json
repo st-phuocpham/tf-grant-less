@@ -1,12 +1,12 @@
 {
-    "aws_datazone_asset_type": "/assets/datazone/aws_datazone_asset_type-permissions.json",
-    "aws_datazone_domain": "/assets/datazone/aws_datazone_domain-permissions.json",
-    "aws_datazone_environment": "/assets/datazone/aws_datazone_environment-permissions.json",
-    "aws_datazone_environment_blueprint_configuration": "/assets/datazone/aws_datazone_environment_blueprint_configuration-permissions.json",
-    "aws_datazone_environment_profile": "/assets/datazone/aws_datazone_environment_profile-permissions.json",
-    "aws_datazone_form_type": "/assets/datazone/aws_datazone_form_type-permissions.json",
-    "aws_datazone_glossary": "/assets/datazone/aws_datazone_glossary-permissions.json",
-    "aws_datazone_glossary_term": "/assets/datazone/aws_datazone_glossary_term-permissions.json",
-    "aws_datazone_project": "/assets/datazone/aws_datazone_project-permissions.json",
-    "aws_datazone_user_profile": "/assets/datazone/aws_datazone_user_profile-permissions.json"
+    "aws_datazone_asset_type-resource-permissions": "/assets/datazone/aws_datazone_asset_type-resource-permissions.json",
+    "aws_datazone_domain-resource-permissions": "/assets/datazone/aws_datazone_domain-resource-permissions.json",
+    "aws_datazone_environment-resource-permissions": "/assets/datazone/aws_datazone_environment-resource-permissions.json",
+    "aws_datazone_environment_blueprint_configuration-resource-permissions": "/assets/datazone/aws_datazone_environment_blueprint_configuration-resource-permissions.json",
+    "aws_datazone_environment_profile-resource-permissions": "/assets/datazone/aws_datazone_environment_profile-resource-permissions.json",
+    "aws_datazone_form_type-resource-permissions": "/assets/datazone/aws_datazone_form_type-resource-permissions.json",
+    "aws_datazone_glossary-resource-permissions": "/assets/datazone/aws_datazone_glossary-resource-permissions.json",
+    "aws_datazone_glossary_term-resource-permissions": "/assets/datazone/aws_datazone_glossary_term-resource-permissions.json",
+    "aws_datazone_project-resource-permissions": "/assets/datazone/aws_datazone_project-resource-permissions.json",
+    "aws_datazone_user_profile-resource-permissions": "/assets/datazone/aws_datazone_user_profile-resource-permissions.json"
 }

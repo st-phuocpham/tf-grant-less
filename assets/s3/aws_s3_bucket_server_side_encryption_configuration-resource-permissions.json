@@ -1,0 +1,13 @@
+{
+    "aws_s3_bucket_server_side_encryption_configuration": {
+        "create": [
+            "s3:GetBucketEncryption",
+            "s3:PutBucketEncryption"
+        ],
+        "delete": [
+            "s3:DeleteBucketEncryption"
+        ],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_appmesh_virtual_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeVirtualGateway",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

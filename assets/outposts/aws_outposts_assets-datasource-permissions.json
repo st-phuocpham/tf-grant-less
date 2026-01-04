@@ -1,0 +1,8 @@
+{
+    "aws_outposts_assets": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

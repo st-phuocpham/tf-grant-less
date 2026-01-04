@@ -1,0 +1,19 @@
+{
+    "aws_dx_hosted_transit_virtual_interface": {
+        "create": [
+            "directconnect:AllocateTransitVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "delete": [
+            "directconnect:DeleteVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "read": [
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "update": [
+            "directconnect:DescribeVirtualInterfaces",
+            "directconnect:UpdateVirtualInterfaceAttributes"
+        ]
+    }
+}

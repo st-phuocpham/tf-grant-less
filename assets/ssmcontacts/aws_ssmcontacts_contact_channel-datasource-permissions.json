@@ -1,0 +1,8 @@
+{
+    "aws_ssmcontacts_contact_channel": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

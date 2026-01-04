@@ -1,5 +1,5 @@
 {
-    "aws_codestarconnections_connection": "/assets/codestarconnections/aws_codestarconnections_connection-permissions.json",
-    "aws_codestarconnections_data_source_connection": "/assets/codestarconnections/aws_codestarconnections_data_source_connection-permissions.json",
-    "aws_codestarconnections_host": "/assets/codestarconnections/aws_codestarconnections_host-permissions.json"
+    "aws_codestarconnections_connection-datasource-permissions": "/assets/codestarconnections/aws_codestarconnections_connection-datasource-permissions.json",
+    "aws_codestarconnections_connection-resource-permissions": "/assets/codestarconnections/aws_codestarconnections_connection-resource-permissions.json",
+    "aws_codestarconnections_host-resource-permissions": "/assets/codestarconnections/aws_codestarconnections_host-resource-permissions.json"
 }

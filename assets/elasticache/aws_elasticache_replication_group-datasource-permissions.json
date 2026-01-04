@@ -1,0 +1,10 @@
+{
+    "aws_elasticache_replication_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticache:DescribeReplicationGroups"
+        ],
+        "update": []
+    }
+}

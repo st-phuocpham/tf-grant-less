@@ -1,0 +1,16 @@
+{
+    "aws_vpc_ipam_resource_discovery_association": {
+        "create": [
+            "ec2:AssociateIpamResourceDiscovery",
+            "ec2:DescribeIpamResourceDiscoveryAssociations"
+        ],
+        "delete": [
+            "ec2:DescribeIpamResourceDiscoveryAssociations",
+            "ec2:DisassociateIpamResourceDiscovery"
+        ],
+        "read": [
+            "ec2:DescribeIpamResourceDiscoveryAssociations"
+        ],
+        "update": []
+    }
+}

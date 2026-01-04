@@ -1,0 +1,10 @@
+{
+    "aws_msk_bootstrap_brokers": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafka:GetBootstrapBrokers"
+        ],
+        "update": []
+    }
+}

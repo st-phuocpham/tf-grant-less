@@ -1,0 +1,13 @@
+{
+    "aws_service_discovery_instance": {
+        "create": [],
+        "delete": [
+            "servicediscovery:DeregisterInstance",
+            "servicediscovery:GetOperation"
+        ],
+        "read": [
+            "servicediscovery:GetInstance"
+        ],
+        "update": []
+    }
+}

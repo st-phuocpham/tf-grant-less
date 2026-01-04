@@ -1,0 +1,18 @@
+{
+    "aws_verifiedaccess_instance": {
+        "create": [
+            "ec2:AttachVerifiedAccessTrustProvider",
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "delete": [
+            "ec2:ModifyVerifiedAccessInstanceLoggingConfiguration"
+        ],
+        "read": [
+            "ec2:DescribeVerifiedAccessInstances"
+        ],
+        "update": [
+            "ec2:DescribeVerifiedAccessInstances",
+            "ec2:ModifyVerifiedAccessInstance"
+        ]
+    }
+}

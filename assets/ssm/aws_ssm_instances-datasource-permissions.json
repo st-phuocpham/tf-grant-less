@@ -1,0 +1,12 @@
+{
+    "aws_ssm_instances": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ssm:DescribeInstanceInformation",
+            "ssm:DescribeParameters",
+            "ssm:GetParameter"
+        ],
+        "update": []
+    }
+}

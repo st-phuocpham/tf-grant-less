@@ -1,0 +1,15 @@
+{
+    "aws_route_table_association": {
+        "create": [],
+        "delete": [
+            "ec2:DescribeRouteTables",
+            "ec2:DisassociateRouteTable"
+        ],
+        "read": [],
+        "update": [
+            "ec2:AssociateRouteTable",
+            "ec2:DescribeRouteTables",
+            "ec2:ReplaceRouteTableAssociation"
+        ]
+    }
+}

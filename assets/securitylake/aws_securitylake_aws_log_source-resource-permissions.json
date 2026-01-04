@@ -1,0 +1,8 @@
+{
+    "aws_securitylake_aws_log_source": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

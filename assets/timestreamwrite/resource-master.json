@@ -1,4 +1,4 @@
 {
-    "aws_timestreamwrite_database": "/assets/timestreamwrite/aws_timestreamwrite_database-permissions.json",
-    "aws_timestreamwrite_table": "/assets/timestreamwrite/aws_timestreamwrite_table-permissions.json"
+    "aws_timestreamwrite_database-resource-permissions": "/assets/timestreamwrite/aws_timestreamwrite_database-resource-permissions.json",
+    "aws_timestreamwrite_table-resource-permissions": "/assets/timestreamwrite/aws_timestreamwrite_table-resource-permissions.json"
 }

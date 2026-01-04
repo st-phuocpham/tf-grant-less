@@ -1,0 +1,21 @@
+{
+    "aws_cloudcontrolapi_resource": {
+        "create": [
+            "cloudcontrol:CreateResource",
+            "cloudcontrol:GetResource",
+            "cloudcontrol:GetResourceRequestStatus"
+        ],
+        "delete": [
+            "cloudcontrol:DeleteResource",
+            "cloudcontrol:GetResourceRequestStatus"
+        ],
+        "read": [
+            "cloudcontrol:GetResource"
+        ],
+        "update": [
+            "cloudcontrol:GetResource",
+            "cloudcontrol:GetResourceRequestStatus",
+            "cloudcontrol:UpdateResource"
+        ]
+    }
+}

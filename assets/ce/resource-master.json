@@ -1,8 +1,8 @@
 {
-    "aws_ce_anomaly_monitor": "/assets/ce/aws_ce_anomaly_monitor-permissions.json",
-    "aws_ce_anomaly_subscription": "/assets/ce/aws_ce_anomaly_subscription-permissions.json",
-    "aws_ce_cost_allocation_tag": "/assets/ce/aws_ce_cost_allocation_tag-permissions.json",
-    "aws_ce_cost_category": "/assets/ce/aws_ce_cost_category-permissions.json",
-    "aws_ce_data_source_cost_category": "/assets/ce/aws_ce_data_source_cost_category-permissions.json",
-    "aws_ce_data_source_tags": "/assets/ce/aws_ce_data_source_tags-permissions.json"
+    "aws_ce_anomaly_monitor-resource-permissions": "/assets/ce/aws_ce_anomaly_monitor-resource-permissions.json",
+    "aws_ce_anomaly_subscription-resource-permissions": "/assets/ce/aws_ce_anomaly_subscription-resource-permissions.json",
+    "aws_ce_cost_allocation_tag-resource-permissions": "/assets/ce/aws_ce_cost_allocation_tag-resource-permissions.json",
+    "aws_ce_cost_category-datasource-permissions": "/assets/ce/aws_ce_cost_category-datasource-permissions.json",
+    "aws_ce_cost_category-resource-permissions": "/assets/ce/aws_ce_cost_category-resource-permissions.json",
+    "aws_ce_tags-datasource-permissions": "/assets/ce/aws_ce_tags-datasource-permissions.json"
 }

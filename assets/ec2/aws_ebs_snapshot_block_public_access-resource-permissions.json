@@ -1,0 +1,12 @@
+{
+    "aws_ebs_snapshot_block_public_access": {
+        "create": [],
+        "delete": [
+            "ec2:DisableSnapshotBlockPublicAccess"
+        ],
+        "read": [
+            "ec2:GetSnapshotBlockPublicAccessState"
+        ],
+        "update": []
+    }
+}

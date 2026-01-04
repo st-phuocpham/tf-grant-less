@@ -1,8 +1,0 @@
-{
-    "aws_route53_data_source_traffic_policy_document": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
-    }
-}

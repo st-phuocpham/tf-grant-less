@@ -1,5 +1,5 @@
 {
-    "aws_servicecatalogappregistry_application": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_application-permissions.json",
-    "aws_servicecatalogappregistry_attribute_group": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_attribute_group-permissions.json",
-    "aws_servicecatalogappregistry_attribute_group_association": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_attribute_group_association-permissions.json"
+    "aws_servicecatalogappregistry_application-resource-permissions": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_application-resource-permissions.json",
+    "aws_servicecatalogappregistry_attribute_group-resource-permissions": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_attribute_group-resource-permissions.json",
+    "aws_servicecatalogappregistry_attribute_group_association-resource-permissions": "/assets/servicecatalogappregistry/aws_servicecatalogappregistry_attribute_group_association-resource-permissions.json"
 }

@@ -1,0 +1,20 @@
+{
+    "aws_networkmanager_site": {
+        "create": [
+            "networkmanager:CreateSiteToSiteVpnAttachment",
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "delete": [
+            "networkmanager:DeleteSite",
+            "networkmanager:GetSites"
+        ],
+        "read": [
+            "networkmanager:GetSites"
+        ],
+        "update": [
+            "networkmanager:GetSites",
+            "networkmanager:UpdateSite"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "aws_config_configuration_aggregator": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConfigurationAggregator"
+        ],
+        "read": [
+            "configservice:DescribeConfigurationAggregators"
+        ],
+        "update": []
+    }
+}

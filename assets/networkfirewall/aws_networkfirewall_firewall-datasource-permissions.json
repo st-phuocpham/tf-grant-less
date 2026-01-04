@@ -1,0 +1,10 @@
+{
+    "aws_networkfirewall_firewall": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkfirewall:DescribeFirewall"
+        ],
+        "update": []
+    }
+}

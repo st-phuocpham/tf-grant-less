@@ -1,0 +1,8 @@
+{
+    "aws_vpn_concentrator": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

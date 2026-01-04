@@ -1,0 +1,8 @@
+{
+    "aws_opensearch_domain_saml_options": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

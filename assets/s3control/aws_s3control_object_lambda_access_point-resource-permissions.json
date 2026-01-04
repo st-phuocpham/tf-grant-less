@@ -1,0 +1,21 @@
+{
+    "aws_s3control_object_lambda_access_point": {
+        "create": [
+            "s3control:CreateAccessPointForObjectLambda",
+            "s3control:GetAccessPointConfigurationForObjectLambda",
+            "s3control:GetAccessPointForObjectLambda"
+        ],
+        "delete": [
+            "s3control:DeleteAccessPointPolicyForObjectLambda"
+        ],
+        "read": [
+            "s3control:GetAccessPointConfigurationForObjectLambda",
+            "s3control:GetAccessPointForObjectLambda"
+        ],
+        "update": [
+            "s3control:GetAccessPointConfigurationForObjectLambda",
+            "s3control:GetAccessPointForObjectLambda",
+            "s3control:PutAccessPointConfigurationForObjectLambda"
+        ]
+    }
+}

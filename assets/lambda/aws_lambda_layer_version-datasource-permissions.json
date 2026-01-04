@@ -1,0 +1,11 @@
+{
+    "aws_lambda_layer_version": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:GetLayerVersion",
+            "lambda:ListLayerVersions"
+        ],
+        "update": []
+    }
+}

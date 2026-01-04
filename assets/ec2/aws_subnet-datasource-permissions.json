@@ -1,0 +1,10 @@
+{
+    "aws_subnet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSubnets"
+        ],
+        "update": []
+    }
+}

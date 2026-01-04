@@ -1,0 +1,8 @@
+{
+    "aws_ebs_snapshot_ids": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

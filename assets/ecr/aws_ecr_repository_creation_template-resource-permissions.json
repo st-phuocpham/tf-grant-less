@@ -1,0 +1,10 @@
+{
+    "aws_ecr_repository_creation_template": {
+        "create": [],
+        "delete": [
+            "ecr:DeleteRepositoryCreationTemplate"
+        ],
+        "read": [],
+        "update": []
+    }
+}

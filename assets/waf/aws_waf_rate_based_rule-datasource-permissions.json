@@ -1,0 +1,10 @@
+{
+    "aws_waf_rate_based_rule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListRateBasedRules"
+        ],
+        "update": []
+    }
+}

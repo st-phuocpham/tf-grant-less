@@ -1,0 +1,10 @@
+{
+    "aws_route53_resolver_rule_association": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetResolverRuleAssociation"
+        ],
+        "update": []
+    }
+}

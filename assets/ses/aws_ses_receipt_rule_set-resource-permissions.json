@@ -1,0 +1,8 @@
+{
+    "aws_ses_receipt_rule_set": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

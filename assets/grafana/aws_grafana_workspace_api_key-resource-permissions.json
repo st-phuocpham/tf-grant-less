@@ -1,0 +1,8 @@
+{
+    "aws_grafana_workspace_api_key": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

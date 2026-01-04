@@ -1,0 +1,8 @@
+{
+    "aws_quicksight_ip_restriction": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

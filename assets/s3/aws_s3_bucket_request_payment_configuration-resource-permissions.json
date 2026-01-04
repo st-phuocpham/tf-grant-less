@@ -1,0 +1,10 @@
+{
+    "aws_s3_bucket_request_payment_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:GetBucketRequestPayment"
+        ],
+        "update": []
+    }
+}

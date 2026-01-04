@@ -1,0 +1,8 @@
+{
+    "aws_lambda_capacity_provider": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

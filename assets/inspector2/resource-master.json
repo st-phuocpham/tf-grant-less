@@ -1,7 +1,7 @@
 {
-    "aws_inspector2_delegated_admin_account": "/assets/inspector2/aws_inspector2_delegated_admin_account-permissions.json",
-    "aws_inspector2_enabler": "/assets/inspector2/aws_inspector2_enabler-permissions.json",
-    "aws_inspector2_filter": "/assets/inspector2/aws_inspector2_filter-permissions.json",
-    "aws_inspector2_member_association": "/assets/inspector2/aws_inspector2_member_association-permissions.json",
-    "aws_inspector2_organization_configuration": "/assets/inspector2/aws_inspector2_organization_configuration-permissions.json"
+    "aws_inspector2_delegated_admin_account-resource-permissions": "/assets/inspector2/aws_inspector2_delegated_admin_account-resource-permissions.json",
+    "aws_inspector2_enabler-resource-permissions": "/assets/inspector2/aws_inspector2_enabler-resource-permissions.json",
+    "aws_inspector2_filter-resource-permissions": "/assets/inspector2/aws_inspector2_filter-resource-permissions.json",
+    "aws_inspector2_member_association-resource-permissions": "/assets/inspector2/aws_inspector2_member_association-resource-permissions.json",
+    "aws_inspector2_organization_configuration-resource-permissions": "/assets/inspector2/aws_inspector2_organization_configuration-resource-permissions.json"
 }

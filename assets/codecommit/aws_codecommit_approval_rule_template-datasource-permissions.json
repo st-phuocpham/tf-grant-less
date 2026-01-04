@@ -1,0 +1,10 @@
+{
+    "aws_codecommit_approval_rule_template": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codecommit:GetApprovalRuleTemplate"
+        ],
+        "update": []
+    }
+}

@@ -1,10 +1,10 @@
 {
-    "aws_auditmanager_account_registration": "/assets/auditmanager/aws_auditmanager_account_registration-permissions.json",
-    "aws_auditmanager_assessment": "/assets/auditmanager/aws_auditmanager_assessment-permissions.json",
-    "aws_auditmanager_assessment_delegation": "/assets/auditmanager/aws_auditmanager_assessment_delegation-permissions.json",
-    "aws_auditmanager_assessment_report": "/assets/auditmanager/aws_auditmanager_assessment_report-permissions.json",
-    "aws_auditmanager_control": "/assets/auditmanager/aws_auditmanager_control-permissions.json",
-    "aws_auditmanager_framework": "/assets/auditmanager/aws_auditmanager_framework-permissions.json",
-    "aws_auditmanager_framework_share": "/assets/auditmanager/aws_auditmanager_framework_share-permissions.json",
-    "aws_auditmanager_organization_admin_account_registration": "/assets/auditmanager/aws_auditmanager_organization_admin_account_registration-permissions.json"
+    "aws_auditmanager_account_registration-resource-permissions": "/assets/auditmanager/aws_auditmanager_account_registration-resource-permissions.json",
+    "aws_auditmanager_assessment-resource-permissions": "/assets/auditmanager/aws_auditmanager_assessment-resource-permissions.json",
+    "aws_auditmanager_assessment_delegation-resource-permissions": "/assets/auditmanager/aws_auditmanager_assessment_delegation-resource-permissions.json",
+    "aws_auditmanager_assessment_report-resource-permissions": "/assets/auditmanager/aws_auditmanager_assessment_report-resource-permissions.json",
+    "aws_auditmanager_control-resource-permissions": "/assets/auditmanager/aws_auditmanager_control-resource-permissions.json",
+    "aws_auditmanager_framework-resource-permissions": "/assets/auditmanager/aws_auditmanager_framework-resource-permissions.json",
+    "aws_auditmanager_framework_share-resource-permissions": "/assets/auditmanager/aws_auditmanager_framework_share-resource-permissions.json",
+    "aws_auditmanager_organization_admin_account_registration-resource-permissions": "/assets/auditmanager/aws_auditmanager_organization_admin_account_registration-resource-permissions.json"
 }

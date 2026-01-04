@@ -1,0 +1,13 @@
+{
+    "aws_db_instance_role_association": {
+        "create": [
+            "rds:AddRoleToDBInstance",
+            "rds:DescribeDBInstances"
+        ],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
+        "update": []
+    }
+}

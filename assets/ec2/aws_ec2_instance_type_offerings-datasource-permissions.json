@@ -1,0 +1,8 @@
+{
+    "aws_ec2_instance_type_offerings": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

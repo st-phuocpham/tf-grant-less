@@ -1,0 +1,10 @@
+{
+    "aws_config_configuration_recorder_status": {
+        "create": [],
+        "delete": [
+            "configservice:StopConfigurationRecorder"
+        ],
+        "read": [],
+        "update": []
+    }
+}

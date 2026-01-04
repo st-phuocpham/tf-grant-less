@@ -1,0 +1,19 @@
+{
+    "aws_scheduler_schedule": {
+        "create": [
+            "scheduler:CreateScheduleGroup",
+            "scheduler:GetScheduleGroup"
+        ],
+        "delete": [
+            "scheduler:DeleteScheduleGroup",
+            "scheduler:GetScheduleGroup"
+        ],
+        "read": [
+            "scheduler:GetSchedule"
+        ],
+        "update": [
+            "scheduler:GetSchedule",
+            "scheduler:UpdateSchedule"
+        ]
+    }
+}

@@ -1,6 +1,6 @@
 {
-    "aws_cognitoidentity_data_source_pool": "/assets/cognitoidentity/aws_cognitoidentity_data_source_pool-permissions.json",
-    "aws_cognitoidentity_pool": "/assets/cognitoidentity/aws_cognitoidentity_pool-permissions.json",
-    "aws_cognitoidentity_pool_provider_principal_tag": "/assets/cognitoidentity/aws_cognitoidentity_pool_provider_principal_tag-permissions.json",
-    "aws_cognitoidentity_pool_roles_attachment": "/assets/cognitoidentity/aws_cognitoidentity_pool_roles_attachment-permissions.json"
+    "aws_cognito_identity_pool-datasource-permissions": "/assets/cognitoidentity/aws_cognito_identity_pool-datasource-permissions.json",
+    "aws_cognito_identity_pool-resource-permissions": "/assets/cognitoidentity/aws_cognito_identity_pool-resource-permissions.json",
+    "aws_cognito_identity_pool_provider_principal_tag-resource-permissions": "/assets/cognitoidentity/aws_cognito_identity_pool_provider_principal_tag-resource-permissions.json",
+    "aws_cognito_identity_pool_roles_attachment-resource-permissions": "/assets/cognitoidentity/aws_cognito_identity_pool_roles_attachment-resource-permissions.json"
 }

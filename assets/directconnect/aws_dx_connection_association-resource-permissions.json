@@ -1,0 +1,8 @@
+{
+    "aws_dx_connection_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

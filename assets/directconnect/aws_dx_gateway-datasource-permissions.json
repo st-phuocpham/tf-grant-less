@@ -1,0 +1,10 @@
+{
+    "aws_dx_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "update": []
+    }
+}

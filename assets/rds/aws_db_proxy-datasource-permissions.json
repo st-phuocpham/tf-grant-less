@@ -1,0 +1,10 @@
+{
+    "aws_db_proxy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBProxies"
+        ],
+        "update": []
+    }
+}

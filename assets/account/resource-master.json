@@ -1,5 +1,5 @@
 {
-    "aws_account_alternate_contact": "/assets/account/aws_account_alternate_contact-permissions.json",
-    "aws_account_primary_contact": "/assets/account/aws_account_primary_contact-permissions.json",
-    "aws_account_region": "/assets/account/aws_account_region-permissions.json"
+    "aws_account_alternate_contact-resource-permissions": "/assets/account/aws_account_alternate_contact-resource-permissions.json",
+    "aws_account_primary_contact-resource-permissions": "/assets/account/aws_account_primary_contact-resource-permissions.json",
+    "aws_account_region-resource-permissions": "/assets/account/aws_account_region-resource-permissions.json"
 }

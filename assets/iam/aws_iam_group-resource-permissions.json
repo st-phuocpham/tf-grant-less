@@ -1,0 +1,18 @@
+{
+    "aws_iam_group": {
+        "create": [
+            "iam:AttachGroupPolicy",
+            "iam:ListAttachedGroupPolicies"
+        ],
+        "delete": [
+            "iam:DetachGroupPolicy"
+        ],
+        "read": [
+            "iam:GetGroup"
+        ],
+        "update": [
+            "iam:GetGroup",
+            "iam:UpdateGroup"
+        ]
+    }
+}

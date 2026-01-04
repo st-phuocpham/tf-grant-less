@@ -1,0 +1,10 @@
+{
+    "aws_route53_delegation_set": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53:GetReusableDelegationSet"
+        ],
+        "update": []
+    }
+}

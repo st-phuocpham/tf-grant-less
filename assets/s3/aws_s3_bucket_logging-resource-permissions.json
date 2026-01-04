@@ -1,0 +1,16 @@
+{
+    "aws_s3_bucket_logging": {
+        "create": [
+            "s3:GetBucketLogging",
+            "s3:PutBucketLogging"
+        ],
+        "delete": [
+            "s3:PutBucketLogging"
+        ],
+        "read": [],
+        "update": [
+            "s3:GetBucketLogging",
+            "s3:PutBucketLogging"
+        ]
+    }
+}

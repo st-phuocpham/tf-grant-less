@@ -1,15 +1,15 @@
 {
-    "aws_datasync_agent": "/assets/datasync/aws_datasync_agent-permissions.json",
-    "aws_datasync_location_azure_blob": "/assets/datasync/aws_datasync_location_azure_blob-permissions.json",
-    "aws_datasync_location_efs": "/assets/datasync/aws_datasync_location_efs-permissions.json",
-    "aws_datasync_location_f_sx_lustre_file_system": "/assets/datasync/aws_datasync_location_f_sx_lustre_file_system-permissions.json",
-    "aws_datasync_location_f_sx_ontap_file_system": "/assets/datasync/aws_datasync_location_f_sx_ontap_file_system-permissions.json",
-    "aws_datasync_location_f_sx_open_zfs_file_system": "/assets/datasync/aws_datasync_location_f_sx_open_zfs_file_system-permissions.json",
-    "aws_datasync_location_f_sx_windows_file_system": "/assets/datasync/aws_datasync_location_f_sx_windows_file_system-permissions.json",
-    "aws_datasync_location_hdfs": "/assets/datasync/aws_datasync_location_hdfs-permissions.json",
-    "aws_datasync_location_nfs": "/assets/datasync/aws_datasync_location_nfs-permissions.json",
-    "aws_datasync_location_object_storage": "/assets/datasync/aws_datasync_location_object_storage-permissions.json",
-    "aws_datasync_location_s3": "/assets/datasync/aws_datasync_location_s3-permissions.json",
-    "aws_datasync_location_smb": "/assets/datasync/aws_datasync_location_smb-permissions.json",
-    "aws_datasync_task": "/assets/datasync/aws_datasync_task-permissions.json"
+    "aws_datasync_agent-resource-permissions": "/assets/datasync/aws_datasync_agent-resource-permissions.json",
+    "aws_datasync_location_azure_blob-resource-permissions": "/assets/datasync/aws_datasync_location_azure_blob-resource-permissions.json",
+    "aws_datasync_location_efs-resource-permissions": "/assets/datasync/aws_datasync_location_efs-resource-permissions.json",
+    "aws_datasync_location_fsx_lustre_file_system-resource-permissions": "/assets/datasync/aws_datasync_location_fsx_lustre_file_system-resource-permissions.json",
+    "aws_datasync_location_fsx_ontap_file_system-resource-permissions": "/assets/datasync/aws_datasync_location_fsx_ontap_file_system-resource-permissions.json",
+    "aws_datasync_location_fsx_openzfs_file_system-resource-permissions": "/assets/datasync/aws_datasync_location_fsx_openzfs_file_system-resource-permissions.json",
+    "aws_datasync_location_fsx_windows_file_system-resource-permissions": "/assets/datasync/aws_datasync_location_fsx_windows_file_system-resource-permissions.json",
+    "aws_datasync_location_hdfs-resource-permissions": "/assets/datasync/aws_datasync_location_hdfs-resource-permissions.json",
+    "aws_datasync_location_nfs-resource-permissions": "/assets/datasync/aws_datasync_location_nfs-resource-permissions.json",
+    "aws_datasync_location_object_storage-resource-permissions": "/assets/datasync/aws_datasync_location_object_storage-resource-permissions.json",
+    "aws_datasync_location_s3-resource-permissions": "/assets/datasync/aws_datasync_location_s3-resource-permissions.json",
+    "aws_datasync_location_smb-resource-permissions": "/assets/datasync/aws_datasync_location_smb-resource-permissions.json",
+    "aws_datasync_task-resource-permissions": "/assets/datasync/aws_datasync_task-resource-permissions.json"
 }

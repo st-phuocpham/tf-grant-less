@@ -1,0 +1,11 @@
+{
+    "aws_cloudfront_response_headers_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetResponseHeadersPolicy",
+            "cloudfront:ListResponseHeadersPolicies"
+        ],
+        "update": []
+    }
+}

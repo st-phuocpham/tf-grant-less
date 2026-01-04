@@ -1,0 +1,11 @@
+{
+    "aws_ecs_service": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecs:DescribeServices",
+            "ecs:Options"
+        ],
+        "update": []
+    }
+}

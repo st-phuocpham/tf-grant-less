@@ -1,0 +1,10 @@
+{
+    "aws_acm_certificate_validation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "acm:DescribeCertificate"
+        ],
+        "update": []
+    }
+}

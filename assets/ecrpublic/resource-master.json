@@ -1,6 +1,0 @@
-{
-    "aws_ecrpublic_data_source_authorization_token": "/assets/ecrpublic/aws_ecrpublic_data_source_authorization_token-permissions.json",
-    "aws_ecrpublic_data_source_images.": "/assets/ecrpublic/aws_ecrpublic_data_source_images.-permissions.json",
-    "aws_ecrpublic_repository": "/assets/ecrpublic/aws_ecrpublic_repository-permissions.json",
-    "aws_ecrpublic_repository_policy": "/assets/ecrpublic/aws_ecrpublic_repository_policy-permissions.json"
-}

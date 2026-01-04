@@ -1,0 +1,20 @@
+{
+    "aws_appstream_fleet": {
+        "create": [
+            "appstream:AssociateFleet",
+            "appstream:ListAssociatedStacks"
+        ],
+        "delete": [
+            "appstream:DisassociateFleet"
+        ],
+        "read": [
+            "appstream:ListAssociatedStacks"
+        ],
+        "update": [
+            "appstream:DescribeFleets",
+            "appstream:StartFleet",
+            "appstream:StopFleet",
+            "appstream:UpdateFleet"
+        ]
+    }
+}

@@ -1,4 +1,4 @@
 {
-    "aws_fis_experiment_template": "/assets/fis/aws_fis_experiment_template-permissions.json",
-    "aws_fis_target_account_configuration.": "/assets/fis/aws_fis_target_account_configuration.-permissions.json"
+    "aws_fis_experiment_template-resource-permissions": "/assets/fis/aws_fis_experiment_template-resource-permissions.json",
+    "aws_fis_target_account_configuration-resource-permissions": "/assets/fis/aws_fis_target_account_configuration-resource-permissions.json"
 }

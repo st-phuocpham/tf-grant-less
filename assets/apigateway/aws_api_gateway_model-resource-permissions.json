@@ -1,0 +1,17 @@
+{
+    "aws_api_gateway_model": {
+        "create": [
+            "apigateway:CreateModel"
+        ],
+        "delete": [
+            "apigateway:DeleteModel"
+        ],
+        "read": [
+            "apigateway:GetModel"
+        ],
+        "update": [
+            "apigateway:GetModel",
+            "apigateway:UpdateModel"
+        ]
+    }
+}

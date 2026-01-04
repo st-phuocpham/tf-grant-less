@@ -1,8 +1,7 @@
 {
-    "aws_ram_data_source_resource_share": "/assets/ram/aws_ram_data_source_resource_share-permissions.json",
-    "aws_ram_principal_association": "/assets/ram/aws_ram_principal_association-permissions.json",
-    "aws_ram_resource_association": "/assets/ram/aws_ram_resource_association-permissions.json",
-    "aws_ram_resource_share": "/assets/ram/aws_ram_resource_share-permissions.json",
-    "aws_ram_resource_share_accepter": "/assets/ram/aws_ram_resource_share_accepter-permissions.json",
-    "aws_ram_sharing_with_organization": "/assets/ram/aws_ram_sharing_with_organization-permissions.json"
+    "aws_ram_principal_association-resource-permissions": "/assets/ram/aws_ram_principal_association-resource-permissions.json",
+    "aws_ram_resource_association-resource-permissions": "/assets/ram/aws_ram_resource_association-resource-permissions.json",
+    "aws_ram_resource_share-resource-permissions": "/assets/ram/aws_ram_resource_share-resource-permissions.json",
+    "aws_ram_resource_share_accepter-resource-permissions": "/assets/ram/aws_ram_resource_share_accepter-resource-permissions.json",
+    "aws_ram_sharing_with_organization-resource-permissions": "/assets/ram/aws_ram_sharing_with_organization-resource-permissions.json"
 }

@@ -1,5 +1,5 @@
 {
-    "aws_cloudhsmv2_cluster": "/assets/cloudhsmv2/aws_cloudhsmv2_cluster-permissions.json",
-    "aws_cloudhsmv2_data_source_cluster": "/assets/cloudhsmv2/aws_cloudhsmv2_data_source_cluster-permissions.json",
-    "aws_cloudhsmv2_hsm": "/assets/cloudhsmv2/aws_cloudhsmv2_hsm-permissions.json"
+    "aws_cloudhsm_v2_cluster-datasource-permissions": "/assets/cloudhsmv2/aws_cloudhsm_v2_cluster-datasource-permissions.json",
+    "aws_cloudhsm_v2_cluster-resource-permissions": "/assets/cloudhsmv2/aws_cloudhsm_v2_cluster-resource-permissions.json",
+    "aws_cloudhsm_v2_hsm-resource-permissions": "/assets/cloudhsmv2/aws_cloudhsm_v2_hsm-resource-permissions.json"
 }

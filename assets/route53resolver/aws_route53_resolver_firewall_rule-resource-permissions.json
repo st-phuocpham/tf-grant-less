@@ -1,0 +1,18 @@
+{
+    "aws_route53_resolver_firewall_rule": {
+        "create": [
+            "route53resolver:CreateFirewallRuleGroup",
+            "route53resolver:GetFirewallRuleGroup"
+        ],
+        "delete": [
+            "route53resolver:DeleteFirewallRuleGroup"
+        ],
+        "read": [
+            "route53resolver:ListFirewallRules"
+        ],
+        "update": [
+            "route53resolver:ListFirewallRules",
+            "route53resolver:UpdateFirewallRule"
+        ]
+    }
+}

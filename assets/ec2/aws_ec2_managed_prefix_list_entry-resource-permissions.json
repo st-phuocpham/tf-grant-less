@@ -1,0 +1,15 @@
+{
+    "aws_ec2_managed_prefix_list_entry": {
+        "create": [
+            "ec2:DescribeManagedPrefixLists",
+            "ec2:GetManagedPrefixListEntries",
+            "ec2:ModifyManagedPrefixList"
+        ],
+        "delete": [
+            "ec2:DescribeManagedPrefixLists",
+            "ec2:ModifyManagedPrefixList"
+        ],
+        "read": [],
+        "update": []
+    }
+}

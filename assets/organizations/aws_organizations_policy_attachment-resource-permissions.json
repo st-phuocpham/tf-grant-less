@@ -1,0 +1,10 @@
+{
+    "aws_organizations_policy_attachment": {
+        "create": [],
+        "delete": [
+            "organizations:DetachPolicy"
+        ],
+        "read": [],
+        "update": []
+    }
+}

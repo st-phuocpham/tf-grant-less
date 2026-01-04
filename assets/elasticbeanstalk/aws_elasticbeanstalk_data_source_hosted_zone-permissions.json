@@ -1,8 +1,0 @@
-{
-    "aws_elasticbeanstalk_data_source_hosted_zone": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
-    }
-}

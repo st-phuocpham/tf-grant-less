@@ -1,0 +1,8 @@
+{
+    "aws_medialive_input_security_group": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

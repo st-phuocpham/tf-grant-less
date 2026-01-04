@@ -1,0 +1,10 @@
+{
+    "aws_route53_resolver_firewall_domain_list": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:GetFirewallDomainList"
+        ],
+        "update": []
+    }
+}

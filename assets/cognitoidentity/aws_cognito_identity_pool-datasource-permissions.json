@@ -1,0 +1,11 @@
+{
+    "aws_cognito_identity_pool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cognitoidentity:DescribeIdentityPool",
+            "cognitoidentity:ListIdentityPools"
+        ],
+        "update": []
+    }
+}

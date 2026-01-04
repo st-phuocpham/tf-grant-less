@@ -1,9 +1,9 @@
 {
-    "aws_sfn_activity": "/assets/sfn/aws_sfn_activity-permissions.json",
-    "aws_sfn_alias": "/assets/sfn/aws_sfn_alias-permissions.json",
-    "aws_sfn_data_source_activity": "/assets/sfn/aws_sfn_data_source_activity-permissions.json",
-    "aws_sfn_data_source_alias": "/assets/sfn/aws_sfn_data_source_alias-permissions.json",
-    "aws_sfn_data_source_state_machine": "/assets/sfn/aws_sfn_data_source_state_machine-permissions.json",
-    "aws_sfn_data_source_state_machine_versions": "/assets/sfn/aws_sfn_data_source_state_machine_versions-permissions.json",
-    "aws_sfn_state_machine": "/assets/sfn/aws_sfn_state_machine-permissions.json"
+    "aws_sfn_activity-datasource-permissions": "/assets/sfn/aws_sfn_activity-datasource-permissions.json",
+    "aws_sfn_activity-resource-permissions": "/assets/sfn/aws_sfn_activity-resource-permissions.json",
+    "aws_sfn_alias-datasource-permissions": "/assets/sfn/aws_sfn_alias-datasource-permissions.json",
+    "aws_sfn_alias-resource-permissions": "/assets/sfn/aws_sfn_alias-resource-permissions.json",
+    "aws_sfn_state_machine-datasource-permissions": "/assets/sfn/aws_sfn_state_machine-datasource-permissions.json",
+    "aws_sfn_state_machine-resource-permissions": "/assets/sfn/aws_sfn_state_machine-resource-permissions.json",
+    "aws_sfn_state_machine_versions-datasource-permissions": "/assets/sfn/aws_sfn_state_machine_versions-datasource-permissions.json"
 }

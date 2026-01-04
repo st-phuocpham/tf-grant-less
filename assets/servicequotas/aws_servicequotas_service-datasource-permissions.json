@@ -1,0 +1,10 @@
+{
+    "aws_servicequotas_service": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicequotas:ListServices"
+        ],
+        "update": []
+    }
+}

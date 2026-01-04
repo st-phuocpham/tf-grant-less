@@ -1,0 +1,10 @@
+{
+    "aws_nat_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeNatGateways"
+        ],
+        "update": []
+    }
+}

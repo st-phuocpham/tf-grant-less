@@ -1,0 +1,48 @@
+{
+    "aws_s3_bucket": {
+        "create": [
+            "s3:GetBucketLocation",
+            "s3:GetBucketWebsite",
+            "s3:PutBucketWebsite"
+        ],
+        "delete": [
+            "s3:PutBucketVersioning"
+        ],
+        "read": [
+            "s3:GetBucketVersioning"
+        ],
+        "update": [
+            "s3:DeleteBucketCors",
+            "s3:DeleteBucketEncryption",
+            "s3:DeleteBucketLifecycle",
+            "s3:DeleteBucketPolicy",
+            "s3:DeleteBucketReplication",
+            "s3:DeleteBucketWebsite",
+            "s3:GetBucketAccelerateConfiguration",
+            "s3:GetBucketAcl",
+            "s3:GetBucketCors",
+            "s3:GetBucketEncryption",
+            "s3:GetBucketLifecycleConfiguration",
+            "s3:GetBucketLogging",
+            "s3:GetBucketPolicy",
+            "s3:GetBucketReplication",
+            "s3:GetBucketRequestPayment",
+            "s3:GetBucketVersioning",
+            "s3:GetBucketWebsite",
+            "s3:GetObjectLockConfiguration",
+            "s3:HeadBucket",
+            "s3:PutBucketAccelerateConfiguration",
+            "s3:PutBucketAcl",
+            "s3:PutBucketCors",
+            "s3:PutBucketEncryption",
+            "s3:PutBucketLifecycleConfiguration",
+            "s3:PutBucketLogging",
+            "s3:PutBucketPolicy",
+            "s3:PutBucketReplication",
+            "s3:PutBucketRequestPayment",
+            "s3:PutBucketVersioning",
+            "s3:PutBucketWebsite",
+            "s3:PutObjectLockConfiguration"
+        ]
+    }
+}

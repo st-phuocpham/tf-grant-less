@@ -1,0 +1,8 @@
+{
+    "aws_appstream_fleet_stack_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

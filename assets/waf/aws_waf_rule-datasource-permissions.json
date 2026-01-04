@@ -1,0 +1,10 @@
+{
+    "aws_waf_rule": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListRules"
+        ],
+        "update": []
+    }
+}

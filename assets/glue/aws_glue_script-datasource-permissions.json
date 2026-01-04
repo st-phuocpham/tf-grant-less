@@ -1,0 +1,10 @@
+{
+    "aws_glue_script": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "glue:CreateScript"
+        ],
+        "update": []
+    }
+}

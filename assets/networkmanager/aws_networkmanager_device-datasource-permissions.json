@@ -1,0 +1,10 @@
+{
+    "aws_networkmanager_device": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetDevices"
+        ],
+        "update": []
+    }
+}

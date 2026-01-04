@@ -1,0 +1,15 @@
+{
+    "aws_dx_gateway_association": {
+        "create": [
+            "directconnect:CreateDirectConnectGatewayAssociationProposal",
+            "directconnect:DescribeDirectConnectGatewayAssociationProposals",
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "delete": [
+            "directconnect:DeleteDirectConnectGatewayAssociation",
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "read": [],
+        "update": []
+    }
+}

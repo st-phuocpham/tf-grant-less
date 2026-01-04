@@ -1,11 +1,11 @@
 {
-    "aws_secretsmanager_data_source_random_password": "/assets/secretsmanager/aws_secretsmanager_data_source_random_password-permissions.json",
-    "aws_secretsmanager_data_source_secret": "/assets/secretsmanager/aws_secretsmanager_data_source_secret-permissions.json",
-    "aws_secretsmanager_data_source_secret_rotation": "/assets/secretsmanager/aws_secretsmanager_data_source_secret_rotation-permissions.json",
-    "aws_secretsmanager_data_source_secret_version": "/assets/secretsmanager/aws_secretsmanager_data_source_secret_version-permissions.json",
-    "aws_secretsmanager_data_source_secrets": "/assets/secretsmanager/aws_secretsmanager_data_source_secrets-permissions.json",
-    "aws_secretsmanager_secret": "/assets/secretsmanager/aws_secretsmanager_secret-permissions.json",
-    "aws_secretsmanager_secret_policy": "/assets/secretsmanager/aws_secretsmanager_secret_policy-permissions.json",
-    "aws_secretsmanager_secret_rotation": "/assets/secretsmanager/aws_secretsmanager_secret_rotation-permissions.json",
-    "aws_secretsmanager_secret_version": "/assets/secretsmanager/aws_secretsmanager_secret_version-permissions.json"
+    "aws_secretsmanager_random_password-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_random_password-datasource-permissions.json",
+    "aws_secretsmanager_secret-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret-datasource-permissions.json",
+    "aws_secretsmanager_secret-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret-resource-permissions.json",
+    "aws_secretsmanager_secret_policy-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_policy-resource-permissions.json",
+    "aws_secretsmanager_secret_rotation-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_rotation-datasource-permissions.json",
+    "aws_secretsmanager_secret_rotation-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_rotation-resource-permissions.json",
+    "aws_secretsmanager_secret_version-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_version-datasource-permissions.json",
+    "aws_secretsmanager_secret_version-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_version-resource-permissions.json",
+    "aws_secretsmanager_secrets-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secrets-datasource-permissions.json"
 }

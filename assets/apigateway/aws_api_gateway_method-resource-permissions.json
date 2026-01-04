@@ -1,0 +1,19 @@
+{
+    "aws_api_gateway_method": {
+        "create": [
+            "apigateway:PutMethod"
+        ],
+        "delete": [
+            "apigateway:UpdateStage"
+        ],
+        "read": [
+            "apigateway:GetStage"
+        ],
+        "update": [
+            "apigateway:GetIntegration",
+            "apigateway:GetMethod",
+            "apigateway:UpdateIntegration",
+            "apigateway:UpdateMethod"
+        ]
+    }
+}

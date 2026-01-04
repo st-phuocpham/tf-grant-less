@@ -1,0 +1,8 @@
+{
+    "aws_ec2_transit_gateway_dx_gateway_attachment": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

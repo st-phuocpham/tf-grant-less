@@ -1,0 +1,22 @@
+{
+    "aws_grafana_workspace": {
+        "create": [
+            "grafana:CreateWorkspace",
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration"
+        ],
+        "delete": [
+            "grafana:DeleteWorkspace",
+            "grafana:DescribeWorkspace"
+        ],
+        "read": [
+            "grafana:DescribeWorkspaceAuthentication"
+        ],
+        "update": [
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration",
+            "grafana:UpdateWorkspace",
+            "grafana:UpdateWorkspaceConfiguration"
+        ]
+    }
+}

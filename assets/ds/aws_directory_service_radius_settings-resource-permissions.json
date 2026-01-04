@@ -1,0 +1,14 @@
+{
+    "aws_directory_service_radius_settings": {
+        "create": [
+            "ds:EnableRadius"
+        ],
+        "delete": [
+            "ds:DisableRadius"
+        ],
+        "read": [],
+        "update": [
+            "ds:UpdateRadius"
+        ]
+    }
+}

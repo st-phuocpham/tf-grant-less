@@ -1,0 +1,13 @@
+{
+    "aws_s3_bucket_public_access_block": {
+        "create": [],
+        "delete": [
+            "s3:DeletePublicAccessBlock",
+            "s3:GetPublicAccessBlock"
+        ],
+        "read": [],
+        "update": [
+            "s3:PutPublicAccessBlock"
+        ]
+    }
+}

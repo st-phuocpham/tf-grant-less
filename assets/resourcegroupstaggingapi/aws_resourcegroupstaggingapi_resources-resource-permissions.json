@@ -1,0 +1,10 @@
+{
+    "aws_resourcegroupstaggingapi_resources": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "resourcegroupstaggingapi:GetResources"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "aws_iam_openid_connect_provider": {
+        "create": [
+            "iam:CreateOpenIDConnectProvider",
+            "iam:GetOpenIDConnectProvider",
+            "iam:TagOpenIDConnectProvider",
+            "iam:UntagOpenIDConnectProvider"
+        ],
+        "delete": [
+            "iam:DeleteOpenIDConnectProvider"
+        ],
+        "read": [
+            "iam:GetOpenIDConnectProvider"
+        ],
+        "update": [
+            "iam:AddClientIDToOpenIDConnectProvider",
+            "iam:GetOpenIDConnectProvider",
+            "iam:GetPolicyVersion",
+            "iam:ListAttachedRolePolicies",
+            "iam:ListPolicies",
+            "iam:ListRoles",
+            "iam:RemoveClientIDFromOpenIDConnectProvider",
+            "iam:UpdateOpenIDConnectProviderThumbprint"
+        ]
+    }
+}

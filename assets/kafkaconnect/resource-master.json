@@ -1,8 +1,8 @@
 {
-    "aws_kafkaconnect_connector": "/assets/kafkaconnect/aws_kafkaconnect_connector-permissions.json",
-    "aws_kafkaconnect_custom_plugin": "/assets/kafkaconnect/aws_kafkaconnect_custom_plugin-permissions.json",
-    "aws_kafkaconnect_data_source_connector": "/assets/kafkaconnect/aws_kafkaconnect_data_source_connector-permissions.json",
-    "aws_kafkaconnect_data_source_custom_plugin": "/assets/kafkaconnect/aws_kafkaconnect_data_source_custom_plugin-permissions.json",
-    "aws_kafkaconnect_data_source_worker_configuration": "/assets/kafkaconnect/aws_kafkaconnect_data_source_worker_configuration-permissions.json",
-    "aws_kafkaconnect_worker_configuration": "/assets/kafkaconnect/aws_kafkaconnect_worker_configuration-permissions.json"
+    "aws_mskconnect_connector-datasource-permissions": "/assets/kafkaconnect/aws_mskconnect_connector-datasource-permissions.json",
+    "aws_mskconnect_connector-resource-permissions": "/assets/kafkaconnect/aws_mskconnect_connector-resource-permissions.json",
+    "aws_mskconnect_custom_plugin-datasource-permissions": "/assets/kafkaconnect/aws_mskconnect_custom_plugin-datasource-permissions.json",
+    "aws_mskconnect_custom_plugin-resource-permissions": "/assets/kafkaconnect/aws_mskconnect_custom_plugin-resource-permissions.json",
+    "aws_mskconnect_worker_configuration-datasource-permissions": "/assets/kafkaconnect/aws_mskconnect_worker_configuration-datasource-permissions.json",
+    "aws_mskconnect_worker_configuration-resource-permissions": "/assets/kafkaconnect/aws_mskconnect_worker_configuration-resource-permissions.json"
 }

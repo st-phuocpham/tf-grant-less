@@ -1,0 +1,8 @@
+{
+    "aws_opensearch_package_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_organizations_delegated_services": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListDelegatedServicesForAccount"
+        ],
+        "update": []
+    }
+}

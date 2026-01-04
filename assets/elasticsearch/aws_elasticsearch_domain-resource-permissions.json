@@ -1,0 +1,24 @@
+{
+    "aws_elasticsearch_domain": {
+        "create": [
+            "elasticsearch:CreateElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomainConfig",
+            "elasticsearch:UpdateElasticsearchDomainConfig"
+        ],
+        "delete": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:UpdateElasticsearchDomainConfig"
+        ],
+        "read": [
+            "elasticsearch:DescribeElasticsearchDomain"
+        ],
+        "update": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomainConfig",
+            "elasticsearch:GetUpgradeStatus",
+            "elasticsearch:UpdateElasticsearchDomainConfig",
+            "elasticsearch:UpgradeElasticsearchDomain"
+        ]
+    }
+}

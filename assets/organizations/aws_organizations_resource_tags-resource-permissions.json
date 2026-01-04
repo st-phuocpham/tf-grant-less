@@ -1,0 +1,10 @@
+{
+    "aws_organizations_resource_tags": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

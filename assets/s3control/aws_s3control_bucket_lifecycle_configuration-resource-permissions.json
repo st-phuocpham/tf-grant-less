@@ -1,0 +1,8 @@
+{
+    "aws_s3control_bucket_lifecycle_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

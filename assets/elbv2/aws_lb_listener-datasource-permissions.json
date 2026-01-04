@@ -1,0 +1,8 @@
+{
+    "aws_lb_listener": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

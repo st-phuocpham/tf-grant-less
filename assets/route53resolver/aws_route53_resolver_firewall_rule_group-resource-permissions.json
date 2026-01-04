@@ -1,0 +1,8 @@
+{
+    "aws_route53_resolver_firewall_rule_group": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "aws_rds_cluster": {
+        "create": [
+            "rds:CreateDBClusterSnapshot",
+            "rds:DescribeDBClusterSnapshotAttributes",
+            "rds:DescribeDBClusterSnapshots",
+            "rds:ModifyDBClusterSnapshotAttribute"
+        ],
+        "delete": [
+            "rds:DeleteDBClusterSnapshot"
+        ],
+        "read": [
+            "rds:DescribeDBClusters"
+        ],
+        "update": [
+            "rds:AddRoleToDBCluster",
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters",
+            "rds:DisableHttpEndpoint",
+            "rds:EnableHttpEndpoint",
+            "rds:ModifyDBCluster",
+            "rds:PromoteReadReplicaDBCluster",
+            "rds:RemoveFromGlobalCluster",
+            "rds:RemoveRoleFromDBCluster"
+        ]
+    }
+}

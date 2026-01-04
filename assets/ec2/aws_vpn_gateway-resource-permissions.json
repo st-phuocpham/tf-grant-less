@@ -1,0 +1,22 @@
+{
+    "aws_vpn_gateway": {
+        "create": [
+            "ec2:AttachVpnGateway",
+            "ec2:CreateVpnGateway",
+            "ec2:DescribeVpnGateways"
+        ],
+        "delete": [
+            "ec2:DeleteVpnGateway",
+            "ec2:DescribeVpnGateways",
+            "ec2:DetachVpnGateway"
+        ],
+        "read": [
+            "ec2:DescribeVpnGateways"
+        ],
+        "update": [
+            "ec2:AttachVpnGateway",
+            "ec2:DescribeVpnGateways",
+            "ec2:DetachVpnGateway"
+        ]
+    }
+}

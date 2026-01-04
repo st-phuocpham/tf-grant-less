@@ -1,0 +1,10 @@
+{
+    "aws_backup_selection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:GetBackupSelection"
+        ],
+        "update": []
+    }
+}

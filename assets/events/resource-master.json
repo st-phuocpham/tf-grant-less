@@ -1,14 +1,14 @@
 {
-    "aws_events_api_destination": "/assets/events/aws_events_api_destination-permissions.json",
-    "aws_events_archive": "/assets/events/aws_events_archive-permissions.json",
-    "aws_events_bus": "/assets/events/aws_events_bus-permissions.json",
-    "aws_events_bus_policy": "/assets/events/aws_events_bus_policy-permissions.json",
-    "aws_events_connection": "/assets/events/aws_events_connection-permissions.json",
-    "aws_events_data_source_bus": "/assets/events/aws_events_data_source_bus-permissions.json",
-    "aws_events_data_source_connection": "/assets/events/aws_events_data_source_connection-permissions.json",
-    "aws_events_data_source_source": "/assets/events/aws_events_data_source_source-permissions.json",
-    "aws_events_endpoint": "/assets/events/aws_events_endpoint-permissions.json",
-    "aws_events_permission": "/assets/events/aws_events_permission-permissions.json",
-    "aws_events_rule": "/assets/events/aws_events_rule-permissions.json",
-    "aws_events_target": "/assets/events/aws_events_target-permissions.json"
+    "aws_cloudwatch_event_api_destination-resource-permissions": "/assets/events/aws_cloudwatch_event_api_destination-resource-permissions.json",
+    "aws_cloudwatch_event_archive-resource-permissions": "/assets/events/aws_cloudwatch_event_archive-resource-permissions.json",
+    "aws_cloudwatch_event_bus-datasource-permissions": "/assets/events/aws_cloudwatch_event_bus-datasource-permissions.json",
+    "aws_cloudwatch_event_bus-resource-permissions": "/assets/events/aws_cloudwatch_event_bus-resource-permissions.json",
+    "aws_cloudwatch_event_bus_policy-resource-permissions": "/assets/events/aws_cloudwatch_event_bus_policy-resource-permissions.json",
+    "aws_cloudwatch_event_connection-datasource-permissions": "/assets/events/aws_cloudwatch_event_connection-datasource-permissions.json",
+    "aws_cloudwatch_event_connection-resource-permissions": "/assets/events/aws_cloudwatch_event_connection-resource-permissions.json",
+    "aws_cloudwatch_event_endpoint-resource-permissions": "/assets/events/aws_cloudwatch_event_endpoint-resource-permissions.json",
+    "aws_cloudwatch_event_permission-resource-permissions": "/assets/events/aws_cloudwatch_event_permission-resource-permissions.json",
+    "aws_cloudwatch_event_rule-resource-permissions": "/assets/events/aws_cloudwatch_event_rule-resource-permissions.json",
+    "aws_cloudwatch_event_source-datasource-permissions": "/assets/events/aws_cloudwatch_event_source-datasource-permissions.json",
+    "aws_cloudwatch_event_target-resource-permissions": "/assets/events/aws_cloudwatch_event_target-resource-permissions.json"
 }

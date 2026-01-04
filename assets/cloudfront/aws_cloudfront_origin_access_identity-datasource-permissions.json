@@ -1,0 +1,10 @@
+{
+    "aws_cloudfront_origin_access_identity": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetCloudFrontOriginAccessIdentity"
+        ],
+        "update": []
+    }
+}

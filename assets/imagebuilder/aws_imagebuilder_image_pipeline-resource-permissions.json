@@ -1,0 +1,8 @@
+{
+    "aws_imagebuilder_image_pipeline": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

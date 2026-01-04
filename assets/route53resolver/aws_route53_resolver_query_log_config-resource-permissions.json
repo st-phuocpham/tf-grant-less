@@ -1,0 +1,18 @@
+{
+    "aws_route53_resolver_query_log_config": {
+        "create": [
+            "route53resolver:CreateResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfig"
+        ],
+        "delete": [
+            "route53resolver:DeleteResolverQueryLogConfig",
+            "route53resolver:GetResolverQueryLogConfig"
+        ],
+        "read": [
+            "route53resolver:GetResolverQueryLogConfig"
+        ],
+        "update": [
+            "route53resolver:GetResolverQueryLogConfig"
+        ]
+    }
+}

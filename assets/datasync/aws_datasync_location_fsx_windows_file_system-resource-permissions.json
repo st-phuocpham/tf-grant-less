@@ -1,0 +1,17 @@
+{
+    "aws_datasync_location_fsx_windows_file_system": {
+        "create": [
+            "datasync:CreateLocationFsxWindows",
+            "datasync:DescribeLocationFsxWindows"
+        ],
+        "delete": [
+            "datasync:DeleteLocation"
+        ],
+        "read": [
+            "datasync:DescribeLocationFsxWindows"
+        ],
+        "update": [
+            "datasync:DescribeLocationFsxWindows"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_cloudfront_realtime_log_config": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetRealtimeLogConfig"
+        ],
+        "update": []
+    }
+}

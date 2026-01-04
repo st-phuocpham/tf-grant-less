@@ -1,0 +1,11 @@
+{
+    "aws_sesv2_dedicated_ip_pool": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "sesv2:GetDedicatedIpPool",
+            "sesv2:GetDedicatedIps"
+        ],
+        "update": []
+    }
+}

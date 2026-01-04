@@ -1,0 +1,8 @@
+{
+    "aws_storagegateway_working_storage": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_signer_signing_profile_permission": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

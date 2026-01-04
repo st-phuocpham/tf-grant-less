@@ -1,0 +1,8 @@
+{
+    "aws_ssmcontacts_plan": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

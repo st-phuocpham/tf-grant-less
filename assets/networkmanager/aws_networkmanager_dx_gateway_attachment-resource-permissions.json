@@ -1,0 +1,21 @@
+{
+    "aws_networkmanager_dx_gateway_attachment": {
+        "create": [
+            "networkmanager:CreateDirectConnectGatewayAttachment",
+            "networkmanager:GetDirectConnectGatewayAttachment"
+        ],
+        "delete": [
+            "networkmanager:DeleteAttachment",
+            "networkmanager:GetDirectConnectGatewayAttachment",
+            "networkmanager:RejectAttachment"
+        ],
+        "read": [
+            "networkmanager:GetDirectConnectGatewayAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetDirectConnectGatewayAttachment",
+            "networkmanager:UpdateDirectConnectGatewayAttachment"
+        ]
+    }
+}

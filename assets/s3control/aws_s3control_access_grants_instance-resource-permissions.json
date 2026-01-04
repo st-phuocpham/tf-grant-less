@@ -1,0 +1,17 @@
+{
+    "aws_s3control_access_grants_instance": {
+        "create": [
+            "s3control:PutAccessGrantsInstanceResourcePolicy"
+        ],
+        "delete": [
+            "s3control:DeleteAccessGrantsInstance",
+            "s3control:DissociateAccessGrantsIdentityCenter"
+        ],
+        "read": [
+            "s3control:GetAccessGrantsInstance"
+        ],
+        "update": [
+            "s3control:PutAccessGrantsInstanceResourcePolicy"
+        ]
+    }
+}

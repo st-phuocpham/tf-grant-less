@@ -1,9 +1,9 @@
 {
-    "aws_codebuild_data_source_fleet": "/assets/codebuild/aws_codebuild_data_source_fleet-permissions.json",
-    "aws_codebuild_fleet": "/assets/codebuild/aws_codebuild_fleet-permissions.json",
-    "aws_codebuild_project": "/assets/codebuild/aws_codebuild_project-permissions.json",
-    "aws_codebuild_report_group": "/assets/codebuild/aws_codebuild_report_group-permissions.json",
-    "aws_codebuild_resource_policy": "/assets/codebuild/aws_codebuild_resource_policy-permissions.json",
-    "aws_codebuild_source_credential": "/assets/codebuild/aws_codebuild_source_credential-permissions.json",
-    "aws_codebuild_webhook": "/assets/codebuild/aws_codebuild_webhook-permissions.json"
+    "aws_codebuild_fleet-datasource-permissions": "/assets/codebuild/aws_codebuild_fleet-datasource-permissions.json",
+    "aws_codebuild_fleet-resource-permissions": "/assets/codebuild/aws_codebuild_fleet-resource-permissions.json",
+    "aws_codebuild_project-resource-permissions": "/assets/codebuild/aws_codebuild_project-resource-permissions.json",
+    "aws_codebuild_report_group-resource-permissions": "/assets/codebuild/aws_codebuild_report_group-resource-permissions.json",
+    "aws_codebuild_resource_policy-resource-permissions": "/assets/codebuild/aws_codebuild_resource_policy-resource-permissions.json",
+    "aws_codebuild_source_credential-resource-permissions": "/assets/codebuild/aws_codebuild_source_credential-resource-permissions.json",
+    "aws_codebuild_webhook-resource-permissions": "/assets/codebuild/aws_codebuild_webhook-resource-permissions.json"
 }

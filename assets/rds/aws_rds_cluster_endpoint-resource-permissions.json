@@ -1,0 +1,14 @@
+{
+    "aws_rds_cluster_endpoint": {
+        "create": [
+            "rds:CreateDBClusterEndpoint",
+            "rds:DescribeDBClusterEndpoints"
+        ],
+        "delete": [],
+        "read": [],
+        "update": [
+            "rds:DescribeDBClusterEndpoints",
+            "rds:ModifyDBClusterEndpoint"
+        ]
+    }
+}

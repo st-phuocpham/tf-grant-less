@@ -1,0 +1,10 @@
+{
+    "aws_licensemanager_received_license": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "licensemanager:ListReceivedLicenses"
+        ],
+        "update": []
+    }
+}

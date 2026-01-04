@@ -1,0 +1,11 @@
+{
+    "aws_db_proxy_endpoint": {
+        "create": [],
+        "delete": [
+            "rds:DeleteDBProxyEndpoint",
+            "rds:DescribeDBProxyEndpoints"
+        ],
+        "read": [],
+        "update": []
+    }
+}

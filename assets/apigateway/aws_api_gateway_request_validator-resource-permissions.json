@@ -1,0 +1,17 @@
+{
+    "aws_api_gateway_request_validator": {
+        "create": [
+            "apigateway:CreateRequestValidator"
+        ],
+        "delete": [
+            "apigateway:DeleteRequestValidator"
+        ],
+        "read": [
+            "apigateway:GetRequestValidator"
+        ],
+        "update": [
+            "apigateway:GetRequestValidator",
+            "apigateway:UpdateRequestValidator"
+        ]
+    }
+}

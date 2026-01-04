@@ -1,0 +1,18 @@
+{
+    "aws_ec2_local_gateway_route": {
+        "create": [
+            "ec2:CreateLocalGatewayRoute",
+            "ec2:SearchLocalGatewayRoutes"
+        ],
+        "delete": [
+            "ec2:DeleteLocalGatewayRoute",
+            "ec2:SearchLocalGatewayRoutes"
+        ],
+        "read": [
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ],
+        "update": [
+            "ec2:DescribeLocalGatewayRouteTableVpcAssociations"
+        ]
+    }
+}

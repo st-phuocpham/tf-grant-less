@@ -1,0 +1,18 @@
+{
+    "aws_api_gateway_documentation_version": {
+        "create": [
+            "apigateway:CreateDocumentationVersion",
+            "apigateway:GetDocumentationVersion"
+        ],
+        "delete": [
+            "apigateway:DeleteDocumentationVersion"
+        ],
+        "read": [
+            "apigateway:GetDocumentationVersion"
+        ],
+        "update": [
+            "apigateway:GetDocumentationVersion",
+            "apigateway:UpdateDocumentationVersion"
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "aws_acmpca_certificate": {
+        "create": [
+            "acmpca:GetCertificate",
+            "acmpca:IssueCertificate"
+        ],
+        "delete": [
+            "acmpca:DeleteCertificateAuthority",
+            "acmpca:UpdateCertificateAuthority"
+        ],
+        "read": [
+            "acmpca:GetCertificate"
+        ],
+        "update": [
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr",
+            "acmpca:UpdateCertificateAuthority"
+        ]
+    }
+}

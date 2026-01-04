@@ -1,0 +1,11 @@
+{
+    "aws_wafv2_web_acl_association": {
+        "create": [
+            "wafv2:AssociateWebACL",
+            "wafv2:GetWebACLForResource"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

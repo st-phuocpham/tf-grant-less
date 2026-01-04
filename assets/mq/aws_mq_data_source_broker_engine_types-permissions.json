@@ -1,8 +1,0 @@
-{
-    "aws_mq_data_source_broker_engine_types": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
-    }
-}

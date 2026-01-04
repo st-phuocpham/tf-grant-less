@@ -1,0 +1,11 @@
+{
+    "aws_dx_connection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeConnections",
+            "directconnect:DescribeTags"
+        ],
+        "update": []
+    }
+}

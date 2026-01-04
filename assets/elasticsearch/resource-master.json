@@ -1,7 +1,7 @@
 {
-    "aws_elasticsearch_data_source_domain": "/assets/elasticsearch/aws_elasticsearch_data_source_domain-permissions.json",
-    "aws_elasticsearch_domain": "/assets/elasticsearch/aws_elasticsearch_domain-permissions.json",
-    "aws_elasticsearch_domain_policy": "/assets/elasticsearch/aws_elasticsearch_domain_policy-permissions.json",
-    "aws_elasticsearch_domain_saml_options": "/assets/elasticsearch/aws_elasticsearch_domain_saml_options-permissions.json",
-    "aws_elasticsearch_vpc_endpoint": "/assets/elasticsearch/aws_elasticsearch_vpc_endpoint-permissions.json"
+    "aws_elasticsearch_domain-datasource-permissions": "/assets/elasticsearch/aws_elasticsearch_domain-datasource-permissions.json",
+    "aws_elasticsearch_domain-resource-permissions": "/assets/elasticsearch/aws_elasticsearch_domain-resource-permissions.json",
+    "aws_elasticsearch_domain_policy-resource-permissions": "/assets/elasticsearch/aws_elasticsearch_domain_policy-resource-permissions.json",
+    "aws_elasticsearch_domain_saml_options-resource-permissions": "/assets/elasticsearch/aws_elasticsearch_domain_saml_options-resource-permissions.json",
+    "aws_elasticsearch_vpc_endpoint-resource-permissions": "/assets/elasticsearch/aws_elasticsearch_vpc_endpoint-resource-permissions.json"
 }

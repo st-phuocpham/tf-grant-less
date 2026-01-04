@@ -1,0 +1,10 @@
+{
+    "aws_instance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInstanceTypes"
+        ],
+        "update": []
+    }
+}

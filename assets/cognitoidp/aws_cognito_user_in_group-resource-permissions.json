@@ -1,0 +1,10 @@
+{
+    "aws_cognito_user_in_group": {
+        "create": [
+            "cognitoidp:AdminAddUserToGroup"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

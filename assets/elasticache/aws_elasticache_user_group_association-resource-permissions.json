@@ -1,0 +1,8 @@
+{
+    "aws_elasticache_user_group_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

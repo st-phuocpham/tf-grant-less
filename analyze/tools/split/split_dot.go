@@ -7,34 +7,60 @@
 // to collect all reachable functions.
 //
 // Usage:
-//   split_dot -i input.dot -o output_directory
+//   split_dot -i input.dot -m terraform_resource_mapping.json -o output_directory
 //
-// The tool identifies Terraform resource/data source entry points by matching:
-// - resource*Create/Read/Update/Delete functions
-// - dataSource*Read functions
+// The tool identifies Terraform resource/data source entry points using three patterns:
+// 1. If JSON key starts with "dataSource": match nodes starting with the key + Create|Read|Update|Delete
+// 2. If JSON key starts with "resource": match nodes starting with the key + Create|Read|Update|Delete
+// 3. If JSON key starts with "new":
+//    3.1 If key ends with "Resource": remove "new" prefix, lowercase first character, and match nodes + Create|Read|Update|Delete
+//    3.2 If key ends with "DataSource": remove "new" prefix, lowercase first character, and match nodes + Create|Read|Update|Delete
 //
 // Output:
-// - Individual .dot files for each resource/data source subgraph
+// - Individual .dot files named with JSON key + action (e.g., resourceComputeEnvironmentCreate.dot)
 // - resource_list.txt containing all unique resource base names
 
 package main
 
 import (
 	"bufio"         // For line-by-line file reading
+	"encoding/json" // JSON parsing
 	"flag"          // Command-line argument parsing
 	"fmt"           // Formatted I/O operations
+	"io/ioutil"     // File reading utilities
 	"os"            // Operating system interface
 	"path/filepath" // File path manipulation
 	"regexp"        // Regular expression matching
 	"sort"          // Sorting utilities
+	"strings"       // String manipulation utilities
 )
 
 // DOT parser tailored for graphs produced by our callgraph tool.
 // This parser is specifically designed to handle the DOT format output
 // from intrafile_callgraph and similar tools.
+
+// loadTerraformResourceMapping reads and parses the terraform resource mapping JSON file
+// Returns a map where keys are start node label names and values are their corresponding values
+func loadTerraformResourceMapping(filename string) (map[string]string, error) {
+	// Read the entire file
+	data, err := ioutil.ReadFile(filename)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read mapping file %s: %w", filename, err)
+	}
+
+	// Parse JSON data
+	var mapping map[string]string
+	if err := json.Unmarshal(data, &mapping); err != nil {
+		return nil, fmt.Errorf("failed to parse JSON from %s: %w", filename, err)
+	}
+
+	return mapping, nil
+}
+
 func main() {
 	// Parse command line arguments
 	in := flag.String("i", "endpoint_group_pkg_callgraph.dot", "input DOT file path")
+	mappingFile := flag.String("m", "terraform_resource_mapping.json", "path to terraform resource mapping JSON file")
 	outDir := flag.String("o", ".", "output directory for split DOT files")
 	flag.Parse()
 
@@ -89,23 +115,72 @@ func main() {
 		}
 	}
 
-	// find start nodes matching either resource*Create/Read/Update/Delete, dataSource*Read, or *Resource.Create/Read/Update/Delete
-	// capture the base name (resourceXXX, dataSourceXXX, or *Resource) and leave off the action suffix
-	reRes := regexp.MustCompile(`^(resource[^\s]*?)(?:Create|Read|Update|Delete)$`)
-	reData := regexp.MustCompile(`^(dataSource[^\s]*?)Read$`)
-	reResourceDot := regexp.MustCompile(`^([^\s]*?)Resource\.(?:Create|Read|Update|Delete)$`)
+	// Load the terraform resource mapping from JSON file
+	resourceMapping, err := loadTerraformResourceMapping(*mappingFile)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "failed to load resource mapping: %s\n", err)
+		os.Exit(1)
+	}
+
+	// Find start nodes based on the terraform resource mapping
+	// Handle three different matching patterns based on JSON key prefixes
+	actionSuffixRegex := regexp.MustCompile(`(?:Create|Read|Update|Delete)$`)
 	starts := []string{}
 	bases := map[string]struct{}{}
+	nodeToKeyMapping := map[string]string{} // Track which JSON key matched each node
 	for n := range nodes {
-		if reRes.MatchString(n) || reData.MatchString(n) || reResourceDot.MatchString(n) {
-			starts = append(starts, n)
-			// extract base name without suffixes like Create/Read/Update/Delete
-			if m := reRes.FindStringSubmatch(n); m != nil {
-				bases[m[1]] = struct{}{}
-			} else if m := reData.FindStringSubmatch(n); m != nil {
-				bases[m[1]] = struct{}{}
-			} else if m := reResourceDot.FindStringSubmatch(n); m != nil {
-				bases[m[1]+"Resource"] = struct{}{}
+		// Check if node ends with the required action suffix
+		if !actionSuffixRegex.MatchString(n) {
+			continue
+		}
+
+		// Check each JSON key to see if it matches one of the three patterns
+		for keyPrefix := range resourceMapping {
+			matched := false
+			baseName := keyPrefix
+
+			if regexp.MustCompile(`^dataSource`).MatchString(keyPrefix) {
+				// Pattern 1: JSON key starts with "dataSource", match directly
+				if regexp.MustCompile(`^` + regexp.QuoteMeta(keyPrefix)).MatchString(n) {
+					matched = true
+				}
+			} else if regexp.MustCompile(`^resource`).MatchString(keyPrefix) {
+				// Pattern 2: JSON key starts with "resource", match directly
+				if regexp.MustCompile(`^` + regexp.QuoteMeta(keyPrefix)).MatchString(n) {
+					matched = true
+				}
+			} else if regexp.MustCompile(`^new`).MatchString(keyPrefix) {
+				// Pattern 3: JSON key starts with "new"
+				if regexp.MustCompile(`Resource$`).MatchString(keyPrefix) {
+					// Pattern 3.1: JSON key starts with "new" and ends with "Resource"
+					prefixWithoutNew := regexp.MustCompile(`^new`).ReplaceAllString(keyPrefix, "")
+					// Lowercase the first character
+					if len(prefixWithoutNew) > 0 {
+						prefixWithoutNew = strings.ToLower(string(prefixWithoutNew[0])) + prefixWithoutNew[1:]
+					}
+					if regexp.MustCompile(`^` + regexp.QuoteMeta(prefixWithoutNew)).MatchString(n) {
+						matched = true
+						baseName = prefixWithoutNew // Use the name without "new" and lowercased as base name
+					}
+				} else if regexp.MustCompile(`DataSource$`).MatchString(keyPrefix) {
+					// Pattern 3.2: JSON key starts with "new" and ends with "DataSource"
+					prefixWithoutNew := regexp.MustCompile(`^new`).ReplaceAllString(keyPrefix, "")
+					// Lowercase the first character
+					if len(prefixWithoutNew) > 0 {
+						prefixWithoutNew = strings.ToLower(string(prefixWithoutNew[0])) + prefixWithoutNew[1:]
+					}
+					if regexp.MustCompile(`^` + regexp.QuoteMeta(prefixWithoutNew)).MatchString(n) {
+						matched = true
+						baseName = prefixWithoutNew // Use the name without "new" and lowercased as base name
+					}
+				}
+			}
+
+			if matched {
+				starts = append(starts, n)
+				bases[baseName] = struct{}{}
+				nodeToKeyMapping[n] = keyPrefix // Store the original JSON key for this node
+				break                           // Stop checking other keys once we find a match
 			}
 		}
 	}
@@ -150,10 +225,13 @@ func main() {
 		}
 
 		// Generate a DOT file for this subgraph containing only reachable nodes/edges
-		// For *Resource.Action patterns, remove the dot from the filename
-		filename := s
-		if reResourceDot.MatchString(s) {
-			filename = regexp.MustCompile(`\.`).ReplaceAllString(s, "")
+		// Create filename using JSON key + extracted action from node name
+		jsonKey := nodeToKeyMapping[s]
+		action := actionSuffixRegex.FindString(s) // Extract Create/Read/Update/Delete from node name
+		filename := jsonKey + action
+		// Remove dots from the filename to make it filesystem-safe
+		if regexp.MustCompile(`\.`).MatchString(filename) {
+			filename = regexp.MustCompile(`\.`).ReplaceAllString(filename, "")
 		}
 		outName := filepath.Join(*outDir, fmt.Sprintf("%s.dot", filename))
 		of, err := os.Create(outName)

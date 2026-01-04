@@ -1,6 +1,6 @@
 {
-    "aws_controltower_baseline.": "/assets/controltower/aws_controltower_baseline.-permissions.json",
-    "aws_controltower_control": "/assets/controltower/aws_controltower_control-permissions.json",
-    "aws_controltower_data_source_controls": "/assets/controltower/aws_controltower_data_source_controls-permissions.json",
-    "aws_controltower_landing_zone": "/assets/controltower/aws_controltower_landing_zone-permissions.json"
+    "aws_controltower_baseline-resource-permissions": "/assets/controltower/aws_controltower_baseline-resource-permissions.json",
+    "aws_controltower_control-resource-permissions": "/assets/controltower/aws_controltower_control-resource-permissions.json",
+    "aws_controltower_controls-datasource-permissions": "/assets/controltower/aws_controltower_controls-datasource-permissions.json",
+    "aws_controltower_landing_zone-resource-permissions": "/assets/controltower/aws_controltower_landing_zone-resource-permissions.json"
 }

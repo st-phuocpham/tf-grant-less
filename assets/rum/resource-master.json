@@ -1,4 +1,4 @@
 {
-    "aws_rum_app_monitor": "/assets/rum/aws_rum_app_monitor-permissions.json",
-    "aws_rum_metrics_destination": "/assets/rum/aws_rum_metrics_destination-permissions.json"
+    "aws_rum_app_monitor-resource-permissions": "/assets/rum/aws_rum_app_monitor-resource-permissions.json",
+    "aws_rum_metrics_destination-resource-permissions": "/assets/rum/aws_rum_metrics_destination-resource-permissions.json"
 }

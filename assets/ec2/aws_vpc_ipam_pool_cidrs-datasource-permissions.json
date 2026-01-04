@@ -1,0 +1,10 @@
+{
+    "aws_vpc_ipam_pool_cidrs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:GetIpamPoolCidrs"
+        ],
+        "update": []
+    }
+}

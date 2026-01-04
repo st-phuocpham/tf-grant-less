@@ -1,0 +1,20 @@
+{
+    "aws_iam_user": {
+        "create": [
+            "iam:AddUserToGroup",
+            "iam:ListGroupsForUser"
+        ],
+        "delete": [
+            "iam:DeleteUserPolicy"
+        ],
+        "read": [
+            "iam:GetSSHPublicKey"
+        ],
+        "update": [
+            "iam:DeleteUserPermissionsBoundary",
+            "iam:GetUser",
+            "iam:PutUserPermissionsBoundary",
+            "iam:UpdateUser"
+        ]
+    }
+}

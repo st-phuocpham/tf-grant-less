@@ -1,0 +1,12 @@
+{
+    "aws_load_balancer_backend_server_policy": {
+        "create": [],
+        "delete": [
+            "elb:SetLoadBalancerPoliciesForBackendServer"
+        ],
+        "read": [
+            "elb:DescribeLoadBalancers"
+        ],
+        "update": []
+    }
+}

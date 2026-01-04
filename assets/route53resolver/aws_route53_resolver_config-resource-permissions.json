@@ -1,0 +1,16 @@
+{
+    "aws_route53_resolver_config": {
+        "create": [
+            "route53resolver:ListResolverConfigs",
+            "route53resolver:UpdateResolverConfig"
+        ],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverConfigs"
+        ],
+        "update": [
+            "route53resolver:ListResolverConfigs",
+            "route53resolver:UpdateResolverConfig"
+        ]
+    }
+}

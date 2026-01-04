@@ -1,0 +1,10 @@
+{
+    "aws_cloudformation_type": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudformation:DescribeType"
+        ],
+        "update": []
+    }
+}

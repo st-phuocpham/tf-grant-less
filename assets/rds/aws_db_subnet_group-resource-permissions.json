@@ -1,0 +1,19 @@
+{
+    "aws_db_subnet_group": {
+        "create": [
+            "rds:CreateDBSubnetGroup",
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "delete": [
+            "rds:DeleteDBSubnetGroup",
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "read": [
+            "rds:DescribeDBSubnetGroups"
+        ],
+        "update": [
+            "rds:DescribeDBSubnetGroups",
+            "rds:ModifyDBSubnetGroup"
+        ]
+    }
+}

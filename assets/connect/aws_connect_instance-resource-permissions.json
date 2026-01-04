@@ -1,0 +1,20 @@
+{
+    "aws_connect_instance": {
+        "create": [
+            "connect:AssociateInstanceStorageConfig",
+            "connect:DescribeInstanceStorageConfig"
+        ],
+        "delete": [
+            "connect:DeleteInstance",
+            "connect:DescribeInstance"
+        ],
+        "read": [
+            "connect:DescribeInstanceStorageConfig"
+        ],
+        "update": [
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute",
+            "connect:UpdateInstanceAttribute"
+        ]
+    }
+}

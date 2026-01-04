@@ -1,4 +1,0 @@
-{
-    "aws_elastictranscoder_pipeline": "/assets/elastictranscoder/aws_elastictranscoder_pipeline-permissions.json",
-    "aws_elastictranscoder_preset": "/assets/elastictranscoder/aws_elastictranscoder_preset-permissions.json"
-}

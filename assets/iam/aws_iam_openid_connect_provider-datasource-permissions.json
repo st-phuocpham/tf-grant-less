@@ -1,0 +1,11 @@
+{
+    "aws_iam_openid_connect_provider": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetOpenIDConnectProvider",
+            "iam:ListOpenIDConnectProviders"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "aws_msk_configuration": {
+        "create": [
+            "kafka:CreateConfiguration",
+            "kafka:DescribeConfiguration",
+            "kafka:DescribeConfigurationRevision"
+        ],
+        "delete": [
+            "kafka:DeleteConfiguration",
+            "kafka:DescribeConfiguration"
+        ],
+        "read": [
+            "kafka:DescribeConfiguration",
+            "kafka:DescribeConfigurationRevision"
+        ],
+        "update": [
+            "kafka:DescribeConfiguration",
+            "kafka:DescribeConfigurationRevision",
+            "kafka:UpdateConfiguration"
+        ]
+    }
+}

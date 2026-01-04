@@ -1,0 +1,10 @@
+{
+    "aws_controltower_controls": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "controltower:ListEnabledControls"
+        ],
+        "update": []
+    }
+}

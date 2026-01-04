@@ -1,4 +1,4 @@
 {
-    "aws_dsql_cluster": "/assets/dsql/aws_dsql_cluster-permissions.json",
-    "aws_dsql_cluster_peering": "/assets/dsql/aws_dsql_cluster_peering-permissions.json"
+    "aws_dsql_cluster-resource-permissions": "/assets/dsql/aws_dsql_cluster-resource-permissions.json",
+    "aws_dsql_cluster_peering-resource-permissions": "/assets/dsql/aws_dsql_cluster_peering-resource-permissions.json"
 }

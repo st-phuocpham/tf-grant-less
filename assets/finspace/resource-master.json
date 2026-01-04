@@ -1,9 +1,0 @@
-{
-    "aws_finspace_kx_cluster": "/assets/finspace/aws_finspace_kx_cluster-permissions.json",
-    "aws_finspace_kx_database": "/assets/finspace/aws_finspace_kx_database-permissions.json",
-    "aws_finspace_kx_dataview": "/assets/finspace/aws_finspace_kx_dataview-permissions.json",
-    "aws_finspace_kx_environment": "/assets/finspace/aws_finspace_kx_environment-permissions.json",
-    "aws_finspace_kx_scaling_group": "/assets/finspace/aws_finspace_kx_scaling_group-permissions.json",
-    "aws_finspace_kx_user": "/assets/finspace/aws_finspace_kx_user-permissions.json",
-    "aws_finspace_kx_volume": "/assets/finspace/aws_finspace_kx_volume-permissions.json"
-}

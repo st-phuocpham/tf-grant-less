@@ -1,0 +1,10 @@
+{
+    "aws_api_gateway_export": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetExport"
+        ],
+        "update": []
+    }
+}

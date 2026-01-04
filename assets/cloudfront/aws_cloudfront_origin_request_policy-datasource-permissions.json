@@ -1,0 +1,11 @@
+{
+    "aws_cloudfront_origin_request_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetOriginRequestPolicy",
+            "cloudfront:ListOriginRequestPolicies"
+        ],
+        "update": []
+    }
+}

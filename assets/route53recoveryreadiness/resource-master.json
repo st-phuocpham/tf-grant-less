@@ -1,6 +1,6 @@
 {
-    "aws_route53recoveryreadiness_cell": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_cell-permissions.json",
-    "aws_route53recoveryreadiness_readiness_check": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_readiness_check-permissions.json",
-    "aws_route53recoveryreadiness_recovery_group": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_recovery_group-permissions.json",
-    "aws_route53recoveryreadiness_resource_set": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_resource_set-permissions.json"
+    "aws_route53recoveryreadiness_cell-resource-permissions": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_cell-resource-permissions.json",
+    "aws_route53recoveryreadiness_readiness_check-resource-permissions": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_readiness_check-resource-permissions.json",
+    "aws_route53recoveryreadiness_recovery_group-resource-permissions": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_recovery_group-resource-permissions.json",
+    "aws_route53recoveryreadiness_resource_set-resource-permissions": "/assets/route53recoveryreadiness/aws_route53recoveryreadiness_resource_set-resource-permissions.json"
 }

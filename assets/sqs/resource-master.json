@@ -1,5 +1,8 @@
 {
-    "aws_sqs_data_source_queue": "/assets/sqs/aws_sqs_data_source_queue-permissions.json",
-    "aws_sqs_data_source_queues": "/assets/sqs/aws_sqs_data_source_queues-permissions.json",
-    "aws_sqs_queue": "/assets/sqs/aws_sqs_queue-permissions.json"
+    "aws_sqs_queue-datasource-permissions": "/assets/sqs/aws_sqs_queue-datasource-permissions.json",
+    "aws_sqs_queue-resource-permissions": "/assets/sqs/aws_sqs_queue-resource-permissions.json",
+    "aws_sqs_queue_policy-resource-permissions": "/assets/sqs/aws_sqs_queue_policy-resource-permissions.json",
+    "aws_sqs_queue_redrive_allow_policy-resource-permissions": "/assets/sqs/aws_sqs_queue_redrive_allow_policy-resource-permissions.json",
+    "aws_sqs_queue_redrive_policy-resource-permissions": "/assets/sqs/aws_sqs_queue_redrive_policy-resource-permissions.json",
+    "aws_sqs_queues-datasource-permissions": "/assets/sqs/aws_sqs_queues-datasource-permissions.json"
 }

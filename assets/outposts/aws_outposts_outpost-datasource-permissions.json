@@ -1,0 +1,10 @@
+{
+    "aws_outposts_outpost": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "outposts:ListOutposts"
+        ],
+        "update": []
+    }
+}

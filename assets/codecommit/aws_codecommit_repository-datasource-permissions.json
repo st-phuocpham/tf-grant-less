@@ -1,0 +1,10 @@
+{
+    "aws_codecommit_repository": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codecommit:GetRepository"
+        ],
+        "update": []
+    }
+}

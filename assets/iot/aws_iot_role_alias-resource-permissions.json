@@ -1,0 +1,8 @@
+{
+    "aws_iot_role_alias": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

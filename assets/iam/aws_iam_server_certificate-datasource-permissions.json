@@ -1,0 +1,11 @@
+{
+    "aws_iam_server_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetServerCertificate",
+            "iam:ListServerCertificates"
+        ],
+        "update": []
+    }
+}

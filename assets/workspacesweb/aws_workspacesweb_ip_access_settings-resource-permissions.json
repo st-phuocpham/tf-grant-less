@@ -1,0 +1,8 @@
+{
+    "aws_workspacesweb_ip_access_settings": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

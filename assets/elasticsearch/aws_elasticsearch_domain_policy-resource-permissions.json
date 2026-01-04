@@ -1,0 +1,8 @@
+{
+    "aws_elasticsearch_domain_policy": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

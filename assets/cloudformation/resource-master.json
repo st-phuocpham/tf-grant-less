@@ -1,10 +1,10 @@
 {
-    "aws_cloudformation_data_source_export": "/assets/cloudformation/aws_cloudformation_data_source_export-permissions.json",
-    "aws_cloudformation_data_source_stack": "/assets/cloudformation/aws_cloudformation_data_source_stack-permissions.json",
-    "aws_cloudformation_data_source_type": "/assets/cloudformation/aws_cloudformation_data_source_type-permissions.json",
-    "aws_cloudformation_stack": "/assets/cloudformation/aws_cloudformation_stack-permissions.json",
-    "aws_cloudformation_stack_instances": "/assets/cloudformation/aws_cloudformation_stack_instances-permissions.json",
-    "aws_cloudformation_stack_set": "/assets/cloudformation/aws_cloudformation_stack_set-permissions.json",
-    "aws_cloudformation_stack_set_instance": "/assets/cloudformation/aws_cloudformation_stack_set_instance-permissions.json",
-    "aws_cloudformation_type": "/assets/cloudformation/aws_cloudformation_type-permissions.json"
+    "aws_cloudformation_export-datasource-permissions": "/assets/cloudformation/aws_cloudformation_export-datasource-permissions.json",
+    "aws_cloudformation_stack-datasource-permissions": "/assets/cloudformation/aws_cloudformation_stack-datasource-permissions.json",
+    "aws_cloudformation_stack-resource-permissions": "/assets/cloudformation/aws_cloudformation_stack-resource-permissions.json",
+    "aws_cloudformation_stack_instances-resource-permissions": "/assets/cloudformation/aws_cloudformation_stack_instances-resource-permissions.json",
+    "aws_cloudformation_stack_set-resource-permissions": "/assets/cloudformation/aws_cloudformation_stack_set-resource-permissions.json",
+    "aws_cloudformation_stack_set_instance-resource-permissions": "/assets/cloudformation/aws_cloudformation_stack_set_instance-resource-permissions.json",
+    "aws_cloudformation_type-datasource-permissions": "/assets/cloudformation/aws_cloudformation_type-datasource-permissions.json",
+    "aws_cloudformation_type-resource-permissions": "/assets/cloudformation/aws_cloudformation_type-resource-permissions.json"
 }

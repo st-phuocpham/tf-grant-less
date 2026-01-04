@@ -1,0 +1,13 @@
+{
+    "aws_network_acl_association": {
+        "create": [],
+        "delete": [
+            "ec2:DescribeNetworkAcls",
+            "ec2:ReplaceNetworkAclAssociation"
+        ],
+        "read": [
+            "ec2:DescribeNetworkAcls"
+        ],
+        "update": []
+    }
+}

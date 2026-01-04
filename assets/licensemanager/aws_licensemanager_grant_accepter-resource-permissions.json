@@ -1,0 +1,8 @@
+{
+    "aws_licensemanager_grant_accepter": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,5 +1,5 @@
 {
-    "aws_route53profiles_association": "/assets/route53profiles/aws_route53profiles_association-permissions.json",
-    "aws_route53profiles_association_resource.": "/assets/route53profiles/aws_route53profiles_association_resource.-permissions.json",
-    "aws_route53profiles_profile": "/assets/route53profiles/aws_route53profiles_profile-permissions.json"
+    "aws_route53profiles_association-resource-permissions": "/assets/route53profiles/aws_route53profiles_association-resource-permissions.json",
+    "aws_route53profiles_profile-resource-permissions": "/assets/route53profiles/aws_route53profiles_profile-resource-permissions.json",
+    "aws_route53profiles_resource_association-resource-permissions": "/assets/route53profiles/aws_route53profiles_resource_association-resource-permissions.json"
 }

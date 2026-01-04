@@ -1,0 +1,8 @@
+{
+    "aws_appconfig_configuration_profiles": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

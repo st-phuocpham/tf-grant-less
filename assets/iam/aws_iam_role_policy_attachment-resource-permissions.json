@@ -1,0 +1,12 @@
+{
+    "aws_iam_role_policy_attachment": {
+        "create": [],
+        "delete": [
+            "iam:DetachRolePolicy"
+        ],
+        "read": [
+            "iam:ListAttachedRolePolicies"
+        ],
+        "update": []
+    }
+}

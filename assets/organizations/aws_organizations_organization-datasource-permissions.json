@@ -1,0 +1,10 @@
+{
+    "aws_organizations_organization": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
+        "update": []
+    }
+}

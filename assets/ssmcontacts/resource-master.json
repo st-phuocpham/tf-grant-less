@@ -1,9 +1,9 @@
 {
-    "aws_ssmcontacts_contact": "/assets/ssmcontacts/aws_ssmcontacts_contact-permissions.json",
-    "aws_ssmcontacts_contact_channel": "/assets/ssmcontacts/aws_ssmcontacts_contact_channel-permissions.json",
-    "aws_ssmcontacts_data_source_contact": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact-permissions.json",
-    "aws_ssmcontacts_data_source_contact_channel": "/assets/ssmcontacts/aws_ssmcontacts_data_source_contact_channel-permissions.json",
-    "aws_ssmcontacts_data_source_plan": "/assets/ssmcontacts/aws_ssmcontacts_data_source_plan-permissions.json",
-    "aws_ssmcontacts_plan": "/assets/ssmcontacts/aws_ssmcontacts_plan-permissions.json",
-    "aws_ssmcontacts_rotation": "/assets/ssmcontacts/aws_ssmcontacts_rotation-permissions.json"
+    "aws_ssmcontacts_contact-datasource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_contact-datasource-permissions.json",
+    "aws_ssmcontacts_contact-resource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_contact-resource-permissions.json",
+    "aws_ssmcontacts_contact_channel-datasource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_contact_channel-datasource-permissions.json",
+    "aws_ssmcontacts_contact_channel-resource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_contact_channel-resource-permissions.json",
+    "aws_ssmcontacts_plan-datasource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_plan-datasource-permissions.json",
+    "aws_ssmcontacts_plan-resource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_plan-resource-permissions.json",
+    "aws_ssmcontacts_rotation-resource-permissions": "/assets/ssmcontacts/aws_ssmcontacts_rotation-resource-permissions.json"
 }

@@ -1,0 +1,19 @@
+{
+    "aws_dx_hosted_public_virtual_interface_accepter": {
+        "create": [
+            "directconnect:ConfirmPublicVirtualInterface",
+            "directconnect:DescribeVirtualInterfaces",
+            "directconnect:TagResource",
+            "directconnect:UntagResource",
+            "directconnect:UpdateVirtualInterfaceAttributes"
+        ],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeVirtualInterfaces"
+        ],
+        "update": [
+            "directconnect:DescribeVirtualInterfaces",
+            "directconnect:UpdateVirtualInterfaceAttributes"
+        ]
+    }
+}

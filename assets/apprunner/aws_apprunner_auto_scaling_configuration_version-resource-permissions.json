@@ -1,0 +1,8 @@
+{
+    "aws_apprunner_auto_scaling_configuration_version": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

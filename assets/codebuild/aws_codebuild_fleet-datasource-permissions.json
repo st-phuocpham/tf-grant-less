@@ -1,0 +1,10 @@
+{
+    "aws_codebuild_fleet": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "codebuild:BatchGetFleets"
+        ],
+        "update": []
+    }
+}

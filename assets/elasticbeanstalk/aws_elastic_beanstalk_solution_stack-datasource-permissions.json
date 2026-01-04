@@ -1,0 +1,10 @@
+{
+    "aws_elastic_beanstalk_solution_stack": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticbeanstalk:ListAvailableSolutionStacks"
+        ],
+        "update": []
+    }
+}

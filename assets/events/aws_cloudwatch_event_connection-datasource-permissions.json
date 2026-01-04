@@ -1,0 +1,10 @@
+{
+    "aws_cloudwatch_event_connection": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "events:DescribeConnection"
+        ],
+        "update": []
+    }
+}

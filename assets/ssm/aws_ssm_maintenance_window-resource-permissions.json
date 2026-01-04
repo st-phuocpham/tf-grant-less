@@ -1,0 +1,18 @@
+{
+    "aws_ssm_maintenance_window": {
+        "create": [
+            "ssm:DescribeMaintenanceWindowTargets",
+            "ssm:RegisterTargetWithMaintenanceWindow"
+        ],
+        "delete": [
+            "ssm:DeregisterTargetFromMaintenanceWindow"
+        ],
+        "read": [
+            "ssm:GetMaintenanceWindowTask"
+        ],
+        "update": [
+            "ssm:GetMaintenanceWindow",
+            "ssm:UpdateMaintenanceWindow"
+        ]
+    }
+}

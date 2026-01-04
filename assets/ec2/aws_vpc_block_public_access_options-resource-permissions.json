@@ -1,0 +1,8 @@
+{
+    "aws_vpc_block_public_access_options": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

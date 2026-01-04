@@ -1,0 +1,8 @@
+{
+    "aws_sqs_queue_redrive_policy": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

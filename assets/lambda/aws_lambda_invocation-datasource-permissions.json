@@ -1,0 +1,10 @@
+{
+    "aws_lambda_invocation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lambda:Invoke"
+        ],
+        "update": []
+    }
+}

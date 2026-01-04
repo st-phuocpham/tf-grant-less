@@ -1,0 +1,10 @@
+{
+    "aws_vpclattice_listener": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "vpclattice:GetListener"
+        ],
+        "update": []
+    }
+}

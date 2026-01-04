@@ -1,4 +1,4 @@
 {
-    "aws_resourceexplorer2_index": "/assets/resourceexplorer2/aws_resourceexplorer2_index-permissions.json",
-    "aws_resourceexplorer2_view": "/assets/resourceexplorer2/aws_resourceexplorer2_view-permissions.json"
+    "aws_resourceexplorer2_index-resource-permissions": "/assets/resourceexplorer2/aws_resourceexplorer2_index-resource-permissions.json",
+    "aws_resourceexplorer2_view-resource-permissions": "/assets/resourceexplorer2/aws_resourceexplorer2_view-resource-permissions.json"
 }

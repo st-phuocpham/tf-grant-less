@@ -1,15 +1,14 @@
 {
-    "aws_appconfig_application": "/assets/appconfig/aws_appconfig_application-permissions.json",
-    "aws_appconfig_configuration_profile": "/assets/appconfig/aws_appconfig_configuration_profile-permissions.json",
-    "aws_appconfig_data_source_application.": "/assets/appconfig/aws_appconfig_data_source_application.-permissions.json",
-    "aws_appconfig_data_source_configuration_profile": "/assets/appconfig/aws_appconfig_data_source_configuration_profile-permissions.json",
-    "aws_appconfig_data_source_configuration_profiles": "/assets/appconfig/aws_appconfig_data_source_configuration_profiles-permissions.json",
-    "aws_appconfig_data_source_environment": "/assets/appconfig/aws_appconfig_data_source_environment-permissions.json",
-    "aws_appconfig_data_source_environments": "/assets/appconfig/aws_appconfig_data_source_environments-permissions.json",
-    "aws_appconfig_deployment": "/assets/appconfig/aws_appconfig_deployment-permissions.json",
-    "aws_appconfig_deployment_strategy": "/assets/appconfig/aws_appconfig_deployment_strategy-permissions.json",
-    "aws_appconfig_environment": "/assets/appconfig/aws_appconfig_environment-permissions.json",
-    "aws_appconfig_extension": "/assets/appconfig/aws_appconfig_extension-permissions.json",
-    "aws_appconfig_extension_association": "/assets/appconfig/aws_appconfig_extension_association-permissions.json",
-    "aws_appconfig_hosted_configuration_version": "/assets/appconfig/aws_appconfig_hosted_configuration_version-permissions.json"
+    "aws_appconfig_application-resource-permissions": "/assets/appconfig/aws_appconfig_application-resource-permissions.json",
+    "aws_appconfig_configuration_profile-datasource-permissions": "/assets/appconfig/aws_appconfig_configuration_profile-datasource-permissions.json",
+    "aws_appconfig_configuration_profile-resource-permissions": "/assets/appconfig/aws_appconfig_configuration_profile-resource-permissions.json",
+    "aws_appconfig_configuration_profiles-datasource-permissions": "/assets/appconfig/aws_appconfig_configuration_profiles-datasource-permissions.json",
+    "aws_appconfig_deployment-resource-permissions": "/assets/appconfig/aws_appconfig_deployment-resource-permissions.json",
+    "aws_appconfig_deployment_strategy-resource-permissions": "/assets/appconfig/aws_appconfig_deployment_strategy-resource-permissions.json",
+    "aws_appconfig_environment-datasource-permissions": "/assets/appconfig/aws_appconfig_environment-datasource-permissions.json",
+    "aws_appconfig_environment-resource-permissions": "/assets/appconfig/aws_appconfig_environment-resource-permissions.json",
+    "aws_appconfig_environments-datasource-permissions": "/assets/appconfig/aws_appconfig_environments-datasource-permissions.json",
+    "aws_appconfig_extension-resource-permissions": "/assets/appconfig/aws_appconfig_extension-resource-permissions.json",
+    "aws_appconfig_extension_association-resource-permissions": "/assets/appconfig/aws_appconfig_extension_association-resource-permissions.json",
+    "aws_appconfig_hosted_configuration_version-resource-permissions": "/assets/appconfig/aws_appconfig_hosted_configuration_version-resource-permissions.json"
 }

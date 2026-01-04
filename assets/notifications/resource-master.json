@@ -1,6 +1,6 @@
 {
-    "aws_notifications_channel_association": "/assets/notifications/aws_notifications_channel_association-permissions.json",
-    "aws_notifications_event_rule": "/assets/notifications/aws_notifications_event_rule-permissions.json",
-    "aws_notifications_notification_configuration": "/assets/notifications/aws_notifications_notification_configuration-permissions.json",
-    "aws_notifications_notification_hub": "/assets/notifications/aws_notifications_notification_hub-permissions.json"
+    "aws_notifications_channel_association-resource-permissions": "/assets/notifications/aws_notifications_channel_association-resource-permissions.json",
+    "aws_notifications_event_rule-resource-permissions": "/assets/notifications/aws_notifications_event_rule-resource-permissions.json",
+    "aws_notifications_notification_configuration-resource-permissions": "/assets/notifications/aws_notifications_notification_configuration-resource-permissions.json",
+    "aws_notifications_notification_hub-resource-permissions": "/assets/notifications/aws_notifications_notification_hub-resource-permissions.json"
 }

@@ -1,0 +1,10 @@
+{
+    "aws_redshift_subnet_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshift:DescribeClusterSubnetGroups"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "aws_config_retention_configuration": {
+        "create": [
+            "configservice:PutRetentionConfiguration"
+        ],
+        "delete": [
+            "configservice:DeleteRetentionConfiguration"
+        ],
+        "read": [
+            "configservice:DescribeRetentionConfigurations"
+        ],
+        "update": [
+            "configservice:PutRetentionConfiguration"
+        ]
+    }
+}

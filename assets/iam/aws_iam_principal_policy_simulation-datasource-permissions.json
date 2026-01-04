@@ -1,0 +1,14 @@
+{
+    "aws_iam_principal_policy_simulation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetPolicyVersion",
+            "iam:ListAttachedRolePolicies",
+            "iam:ListPolicies",
+            "iam:ListRoles",
+            "iam:SimulatePrincipalPolicy"
+        ],
+        "update": []
+    }
+}

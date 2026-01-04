@@ -1,0 +1,14 @@
+{
+    "aws_s3_bucket_cors_configuration": {
+        "create": [
+            "s3:GetBucketCors",
+            "s3:PutBucketCors"
+        ],
+        "delete": [],
+        "read": [],
+        "update": [
+            "s3:GetBucketCors",
+            "s3:PutBucketCors"
+        ]
+    }
+}

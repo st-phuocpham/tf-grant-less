@@ -1,5 +1,5 @@
 {
-    "aws_acm_certificate": "/assets/acm/aws_acm_certificate-permissions.json",
-    "aws_acm_certificate_validation": "/assets/acm/aws_acm_certificate_validation-permissions.json",
-    "aws_acm_data_source_certificate": "/assets/acm/aws_acm_data_source_certificate-permissions.json"
+    "aws_acm_certificate-datasource-permissions": "/assets/acm/aws_acm_certificate-datasource-permissions.json",
+    "aws_acm_certificate-resource-permissions": "/assets/acm/aws_acm_certificate-resource-permissions.json",
+    "aws_acm_certificate_validation-resource-permissions": "/assets/acm/aws_acm_certificate_validation-resource-permissions.json"
 }

@@ -1,7 +1,7 @@
 {
-    "aws_kinesis_data_source_stream": "/assets/kinesis/aws_kinesis_data_source_stream-permissions.json",
-    "aws_kinesis_data_source_stream_consumer": "/assets/kinesis/aws_kinesis_data_source_stream_consumer-permissions.json",
-    "aws_kinesis_policy_resource.": "/assets/kinesis/aws_kinesis_policy_resource.-permissions.json",
-    "aws_kinesis_stream": "/assets/kinesis/aws_kinesis_stream-permissions.json",
-    "aws_kinesis_stream_consumer": "/assets/kinesis/aws_kinesis_stream_consumer-permissions.json"
+    "aws_kinesis_resource_policy-resource-permissions": "/assets/kinesis/aws_kinesis_resource_policy-resource-permissions.json",
+    "aws_kinesis_stream-datasource-permissions": "/assets/kinesis/aws_kinesis_stream-datasource-permissions.json",
+    "aws_kinesis_stream-resource-permissions": "/assets/kinesis/aws_kinesis_stream-resource-permissions.json",
+    "aws_kinesis_stream_consumer-datasource-permissions": "/assets/kinesis/aws_kinesis_stream_consumer-datasource-permissions.json",
+    "aws_kinesis_stream_consumer-resource-permissions": "/assets/kinesis/aws_kinesis_stream_consumer-resource-permissions.json"
 }

@@ -1,0 +1,10 @@
+{
+    "aws_servicecatalog_portfolio": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribePortfolio"
+        ],
+        "update": []
+    }
+}

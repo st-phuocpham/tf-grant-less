@@ -1,0 +1,8 @@
+{
+    "aws_iam_instance_profiles": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

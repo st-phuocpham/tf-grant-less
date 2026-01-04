@@ -1,0 +1,18 @@
+{
+    "aws_signer_signing_profile": {
+        "create": [
+            "signer:AddProfilePermission",
+            "signer:ListProfilePermissions"
+        ],
+        "delete": [
+            "signer:ListProfilePermissions",
+            "signer:RemoveProfilePermission"
+        ],
+        "read": [
+            "signer:GetSigningProfile"
+        ],
+        "update": [
+            "signer:GetSigningProfile"
+        ]
+    }
+}

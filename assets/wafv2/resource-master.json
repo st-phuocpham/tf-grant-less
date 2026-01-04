@@ -1,14 +1,14 @@
 {
-    "aws_wafv2_api_key": "/assets/wafv2/aws_wafv2_api_key-permissions.json",
-    "aws_wafv2_data_source_ip_set": "/assets/wafv2/aws_wafv2_data_source_ip_set-permissions.json",
-    "aws_wafv2_data_source_regex_pattern_set": "/assets/wafv2/aws_wafv2_data_source_regex_pattern_set-permissions.json",
-    "aws_wafv2_data_source_rule_group": "/assets/wafv2/aws_wafv2_data_source_rule_group-permissions.json",
-    "aws_wafv2_data_source_web_acl": "/assets/wafv2/aws_wafv2_data_source_web_acl-permissions.json",
-    "aws_wafv2_ip_set": "/assets/wafv2/aws_wafv2_ip_set-permissions.json",
-    "aws_wafv2_regex_pattern_set": "/assets/wafv2/aws_wafv2_regex_pattern_set-permissions.json",
-    "aws_wafv2_rule_group": "/assets/wafv2/aws_wafv2_rule_group-permissions.json",
-    "aws_wafv2_web_acl": "/assets/wafv2/aws_wafv2_web_acl-permissions.json",
-    "aws_wafv2_web_acl_association": "/assets/wafv2/aws_wafv2_web_acl_association-permissions.json",
-    "aws_wafv2_web_acl_logging_configuration": "/assets/wafv2/aws_wafv2_web_acl_logging_configuration-permissions.json",
-    "aws_wafv2_web_acl_rule_group_association.": "/assets/wafv2/aws_wafv2_web_acl_rule_group_association.-permissions.json"
+    "aws_wafv2_api_key-resource-permissions": "/assets/wafv2/aws_wafv2_api_key-resource-permissions.json",
+    "aws_wafv2_ip_set-datasource-permissions": "/assets/wafv2/aws_wafv2_ip_set-datasource-permissions.json",
+    "aws_wafv2_ip_set-resource-permissions": "/assets/wafv2/aws_wafv2_ip_set-resource-permissions.json",
+    "aws_wafv2_regex_pattern_set-datasource-permissions": "/assets/wafv2/aws_wafv2_regex_pattern_set-datasource-permissions.json",
+    "aws_wafv2_regex_pattern_set-resource-permissions": "/assets/wafv2/aws_wafv2_regex_pattern_set-resource-permissions.json",
+    "aws_wafv2_rule_group-datasource-permissions": "/assets/wafv2/aws_wafv2_rule_group-datasource-permissions.json",
+    "aws_wafv2_rule_group-resource-permissions": "/assets/wafv2/aws_wafv2_rule_group-resource-permissions.json",
+    "aws_wafv2_web_acl-datasource-permissions": "/assets/wafv2/aws_wafv2_web_acl-datasource-permissions.json",
+    "aws_wafv2_web_acl-resource-permissions": "/assets/wafv2/aws_wafv2_web_acl-resource-permissions.json",
+    "aws_wafv2_web_acl_association-resource-permissions": "/assets/wafv2/aws_wafv2_web_acl_association-resource-permissions.json",
+    "aws_wafv2_web_acl_logging_configuration-resource-permissions": "/assets/wafv2/aws_wafv2_web_acl_logging_configuration-resource-permissions.json",
+    "aws_wafv2_web_acl_rule_group_association-resource-permissions": "/assets/wafv2/aws_wafv2_web_acl_rule_group_association-resource-permissions.json"
 }

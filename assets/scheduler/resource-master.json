@@ -1,4 +1,4 @@
 {
-    "aws_scheduler_schedule": "/assets/scheduler/aws_scheduler_schedule-permissions.json",
-    "aws_scheduler_schedule_group": "/assets/scheduler/aws_scheduler_schedule_group-permissions.json"
+    "aws_scheduler_schedule-resource-permissions": "/assets/scheduler/aws_scheduler_schedule-resource-permissions.json",
+    "aws_scheduler_schedule_group-resource-permissions": "/assets/scheduler/aws_scheduler_schedule_group-resource-permissions.json"
 }

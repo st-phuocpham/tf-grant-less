@@ -1,0 +1,11 @@
+{
+    "aws_lb_target_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elbv2:DescribeTags",
+            "elbv2:DescribeTargetGroupAttributes"
+        ],
+        "update": []
+    }
+}

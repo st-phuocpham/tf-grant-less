@@ -1,0 +1,8 @@
+{
+    "aws_vpc_route_server_vpc_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

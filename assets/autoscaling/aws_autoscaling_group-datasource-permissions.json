@@ -1,0 +1,10 @@
+{
+    "aws_autoscaling_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "autoscaling:DescribeAutoScalingGroups"
+        ],
+        "update": []
+    }
+}

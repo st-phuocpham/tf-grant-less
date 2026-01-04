@@ -1,0 +1,20 @@
+{
+    "aws_docdb_cluster": {
+        "create": [
+            "docdb:CreateDBClusterSnapshot",
+            "docdb:DescribeDBClusterSnapshots"
+        ],
+        "delete": [
+            "docdb:DeleteDBClusterSnapshot"
+        ],
+        "read": [
+            "docdb:DescribeDBClusterSnapshots"
+        ],
+        "update": [
+            "docdb:DescribeDBClusters",
+            "docdb:DescribeGlobalClusters",
+            "docdb:ModifyDBCluster",
+            "docdb:RemoveFromGlobalCluster"
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_quicksight_vpc_connection": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

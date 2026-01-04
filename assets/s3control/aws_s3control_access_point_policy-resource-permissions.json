@@ -1,0 +1,18 @@
+{
+    "aws_s3control_access_point_policy": {
+        "create": [
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus",
+            "s3control:PutAccessPointPolicy"
+        ],
+        "delete": [
+            "s3control:DeleteAccessPointPolicy"
+        ],
+        "read": [],
+        "update": [
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus",
+            "s3control:PutAccessPointPolicy"
+        ]
+    }
+}

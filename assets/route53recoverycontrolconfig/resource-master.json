@@ -1,6 +1,6 @@
 {
-    "aws_route53recoverycontrolconfig_cluster": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_cluster-permissions.json",
-    "aws_route53recoverycontrolconfig_control_panel": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_control_panel-permissions.json",
-    "aws_route53recoverycontrolconfig_routing_control": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_routing_control-permissions.json",
-    "aws_route53recoverycontrolconfig_safety_rule": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_safety_rule-permissions.json"
+    "aws_route53recoverycontrolconfig_cluster-resource-permissions": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_cluster-resource-permissions.json",
+    "aws_route53recoverycontrolconfig_control_panel-resource-permissions": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_control_panel-resource-permissions.json",
+    "aws_route53recoverycontrolconfig_routing_control-resource-permissions": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_routing_control-resource-permissions.json",
+    "aws_route53recoverycontrolconfig_safety_rule-resource-permissions": "/assets/route53recoverycontrolconfig/aws_route53recoverycontrolconfig_safety_rule-resource-permissions.json"
 }

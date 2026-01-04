@@ -1,0 +1,10 @@
+{
+    "aws_lbs": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elbv2:DescribeTags"
+        ],
+        "update": []
+    }
+}

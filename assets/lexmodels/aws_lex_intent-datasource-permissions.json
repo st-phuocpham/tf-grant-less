@@ -1,0 +1,10 @@
+{
+    "aws_lex_intent": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetIntent"
+        ],
+        "update": []
+    }
+}

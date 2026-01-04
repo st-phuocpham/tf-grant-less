@@ -1,0 +1,10 @@
+{
+    "aws_internet_gateway": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeInternetGateways"
+        ],
+        "update": []
+    }
+}

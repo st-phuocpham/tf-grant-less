@@ -1,0 +1,18 @@
+{
+    "aws_cognito_user_group": {
+        "create": [
+            "cognitoidp:CreateGroup",
+            "cognitoidp:GetGroup"
+        ],
+        "delete": [
+            "cognitoidp:DeleteGroup"
+        ],
+        "read": [
+            "cognitoidp:GetGroup"
+        ],
+        "update": [
+            "cognitoidp:GetGroup",
+            "cognitoidp:UpdateGroup"
+        ]
+    }
+}

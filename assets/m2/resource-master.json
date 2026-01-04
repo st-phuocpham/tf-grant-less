@@ -1,5 +1,5 @@
 {
-    "aws_m2_application": "/assets/m2/aws_m2_application-permissions.json",
-    "aws_m2_deployment": "/assets/m2/aws_m2_deployment-permissions.json",
-    "aws_m2_environment": "/assets/m2/aws_m2_environment-permissions.json"
+    "aws_m2_application-resource-permissions": "/assets/m2/aws_m2_application-resource-permissions.json",
+    "aws_m2_deployment-resource-permissions": "/assets/m2/aws_m2_deployment-resource-permissions.json",
+    "aws_m2_environment-resource-permissions": "/assets/m2/aws_m2_environment-resource-permissions.json"
 }

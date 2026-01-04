@@ -1,0 +1,19 @@
+{
+    "aws_guardduty_ipset": {
+        "create": [
+            "guardduty:CreateIPSet",
+            "guardduty:GetIPSet"
+        ],
+        "delete": [
+            "guardduty:DeleteIPSet",
+            "guardduty:GetIPSet"
+        ],
+        "read": [
+            "guardduty:GetIPSet"
+        ],
+        "update": [
+            "guardduty:GetIPSet",
+            "guardduty:UpdateIPSet"
+        ]
+    }
+}

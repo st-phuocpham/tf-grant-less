@@ -1,0 +1,10 @@
+{
+    "aws_ec2_transit_gateway_vpn_attachment": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayAttachments"
+        ],
+        "update": []
+    }
+}

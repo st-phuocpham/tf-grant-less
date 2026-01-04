@@ -1,0 +1,27 @@
+{
+    "aws_elastic_beanstalk_environment": {
+        "create": [
+            "elasticbeanstalk:CreateEnvironment",
+            "elasticbeanstalk:DescribeConfigurationSettings",
+            "elasticbeanstalk:DescribeEnvironmentResources",
+            "elasticbeanstalk:DescribeEnvironments",
+            "elasticbeanstalk:DescribeEvents"
+        ],
+        "delete": [
+            "elasticbeanstalk:DescribeEnvironments",
+            "elasticbeanstalk:TerminateEnvironment"
+        ],
+        "read": [
+            "elasticbeanstalk:DescribeConfigurationSettings",
+            "elasticbeanstalk:DescribeEnvironmentResources",
+            "elasticbeanstalk:DescribeEnvironments"
+        ],
+        "update": [
+            "elasticbeanstalk:DescribeConfigurationSettings",
+            "elasticbeanstalk:DescribeEnvironmentResources",
+            "elasticbeanstalk:DescribeEnvironments",
+            "elasticbeanstalk:DescribeEvents",
+            "elasticbeanstalk:UpdateEnvironment"
+        ]
+    }
+}

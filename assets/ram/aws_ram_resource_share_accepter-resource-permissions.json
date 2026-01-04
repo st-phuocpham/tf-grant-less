@@ -1,0 +1,12 @@
+{
+    "aws_ram_resource_share_accepter": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ram:GetResourceShareInvitations",
+            "ram:GetResourceShares",
+            "ram:ListResources"
+        ],
+        "update": []
+    }
+}

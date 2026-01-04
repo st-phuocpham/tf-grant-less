@@ -1,0 +1,10 @@
+{
+    "aws_quicksight_group": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeGroup"
+        ],
+        "update": []
+    }
+}

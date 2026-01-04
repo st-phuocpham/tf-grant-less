@@ -1,0 +1,8 @@
+{
+    "aws_networkfirewall_tls_inspection_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

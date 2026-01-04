@@ -1,0 +1,10 @@
+{
+    "aws_organizations_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "organizations:DescribePolicy"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "aws_connect_queue": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "connect:DescribeQueue",
+            "connect:ListQueues"
+        ],
+        "update": []
+    }
+}

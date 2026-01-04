@@ -1,0 +1,11 @@
+{
+    "aws_eip": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeAddresses",
+            "ec2:DescribeAddressesAttribute"
+        ],
+        "update": []
+    }
+}

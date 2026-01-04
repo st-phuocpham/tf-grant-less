@@ -1,0 +1,8 @@
+{
+    "aws_acmpca_certificate_authority_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

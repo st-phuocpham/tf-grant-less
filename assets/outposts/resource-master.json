@@ -1,8 +1,10 @@
 {
-    "aws_outposts_data_source_outpost": "/assets/outposts/aws_outposts_data_source_outpost-permissions.json",
-    "aws_outposts_data_source_outpost_instance_type": "/assets/outposts/aws_outposts_data_source_outpost_instance_type-permissions.json",
-    "aws_outposts_data_source_outpost_instance_types": "/assets/outposts/aws_outposts_data_source_outpost_instance_types-permissions.json",
-    "aws_outposts_data_source_outposts": "/assets/outposts/aws_outposts_data_source_outposts-permissions.json",
-    "aws_outposts_data_source_site": "/assets/outposts/aws_outposts_data_source_site-permissions.json",
-    "aws_outposts_data_source_sites": "/assets/outposts/aws_outposts_data_source_sites-permissions.json"
+    "aws_outposts_asset-datasource-permissions": "/assets/outposts/aws_outposts_asset-datasource-permissions.json",
+    "aws_outposts_assets-datasource-permissions": "/assets/outposts/aws_outposts_assets-datasource-permissions.json",
+    "aws_outposts_outpost-datasource-permissions": "/assets/outposts/aws_outposts_outpost-datasource-permissions.json",
+    "aws_outposts_outpost_instance_type-datasource-permissions": "/assets/outposts/aws_outposts_outpost_instance_type-datasource-permissions.json",
+    "aws_outposts_outpost_instance_types-datasource-permissions": "/assets/outposts/aws_outposts_outpost_instance_types-datasource-permissions.json",
+    "aws_outposts_outposts-datasource-permissions": "/assets/outposts/aws_outposts_outposts-datasource-permissions.json",
+    "aws_outposts_site-datasource-permissions": "/assets/outposts/aws_outposts_site-datasource-permissions.json",
+    "aws_outposts_sites-datasource-permissions": "/assets/outposts/aws_outposts_sites-datasource-permissions.json"
 }

@@ -1,8 +1,8 @@
 {
-    "aws_devicefarm_device_pool": "/assets/devicefarm/aws_devicefarm_device_pool-permissions.json",
-    "aws_devicefarm_instance_profile": "/assets/devicefarm/aws_devicefarm_instance_profile-permissions.json",
-    "aws_devicefarm_network_profile": "/assets/devicefarm/aws_devicefarm_network_profile-permissions.json",
-    "aws_devicefarm_project": "/assets/devicefarm/aws_devicefarm_project-permissions.json",
-    "aws_devicefarm_test_grid_project": "/assets/devicefarm/aws_devicefarm_test_grid_project-permissions.json",
-    "aws_devicefarm_upload": "/assets/devicefarm/aws_devicefarm_upload-permissions.json"
+    "aws_devicefarm_device_pool-resource-permissions": "/assets/devicefarm/aws_devicefarm_device_pool-resource-permissions.json",
+    "aws_devicefarm_instance_profile-resource-permissions": "/assets/devicefarm/aws_devicefarm_instance_profile-resource-permissions.json",
+    "aws_devicefarm_network_profile-resource-permissions": "/assets/devicefarm/aws_devicefarm_network_profile-resource-permissions.json",
+    "aws_devicefarm_project-resource-permissions": "/assets/devicefarm/aws_devicefarm_project-resource-permissions.json",
+    "aws_devicefarm_test_grid_project-resource-permissions": "/assets/devicefarm/aws_devicefarm_test_grid_project-resource-permissions.json",
+    "aws_devicefarm_upload-resource-permissions": "/assets/devicefarm/aws_devicefarm_upload-resource-permissions.json"
 }

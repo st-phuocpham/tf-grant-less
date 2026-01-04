@@ -1,0 +1,13 @@
+{
+    "aws_eip_association": {
+        "create": [
+            "ec2:AssociateAddress",
+            "ec2:DescribeAddresses"
+        ],
+        "delete": [
+            "ec2:DisassociateAddress"
+        ],
+        "read": [],
+        "update": []
+    }
+}

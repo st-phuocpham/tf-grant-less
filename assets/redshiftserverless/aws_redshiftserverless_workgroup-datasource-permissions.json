@@ -1,0 +1,10 @@
+{
+    "aws_redshiftserverless_workgroup": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshiftserverless:GetWorkgroup"
+        ],
+        "update": []
+    }
+}

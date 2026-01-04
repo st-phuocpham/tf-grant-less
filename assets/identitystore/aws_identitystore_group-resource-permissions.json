@@ -1,0 +1,18 @@
+{
+    "aws_identitystore_group": {
+        "create": [
+            "identitystore:CreateGroup",
+            "identitystore:DescribeGroup"
+        ],
+        "delete": [
+            "identitystore:DeleteGroupMembership"
+        ],
+        "read": [
+            "identitystore:DescribeGroup"
+        ],
+        "update": [
+            "identitystore:DescribeGroup",
+            "identitystore:UpdateGroup"
+        ]
+    }
+}

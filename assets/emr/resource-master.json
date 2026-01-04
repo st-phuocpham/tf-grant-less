@@ -1,11 +1,11 @@
 {
-    "aws_emr_block_public_access_configuration": "/assets/emr/aws_emr_block_public_access_configuration-permissions.json",
-    "aws_emr_cluster": "/assets/emr/aws_emr_cluster-permissions.json",
-    "aws_emr_data_source_release_labels": "/assets/emr/aws_emr_data_source_release_labels-permissions.json",
-    "aws_emr_instance_fleet": "/assets/emr/aws_emr_instance_fleet-permissions.json",
-    "aws_emr_instance_group": "/assets/emr/aws_emr_instance_group-permissions.json",
-    "aws_emr_managed_scaling_policy": "/assets/emr/aws_emr_managed_scaling_policy-permissions.json",
-    "aws_emr_security_configuration": "/assets/emr/aws_emr_security_configuration-permissions.json",
-    "aws_emr_studio": "/assets/emr/aws_emr_studio-permissions.json",
-    "aws_emr_studio_session_mapping": "/assets/emr/aws_emr_studio_session_mapping-permissions.json"
+    "aws_emr_block_public_access_configuration-resource-permissions": "/assets/emr/aws_emr_block_public_access_configuration-resource-permissions.json",
+    "aws_emr_cluster-resource-permissions": "/assets/emr/aws_emr_cluster-resource-permissions.json",
+    "aws_emr_instance_fleet-resource-permissions": "/assets/emr/aws_emr_instance_fleet-resource-permissions.json",
+    "aws_emr_instance_group-resource-permissions": "/assets/emr/aws_emr_instance_group-resource-permissions.json",
+    "aws_emr_managed_scaling_policy-resource-permissions": "/assets/emr/aws_emr_managed_scaling_policy-resource-permissions.json",
+    "aws_emr_release_labels-datasource-permissions": "/assets/emr/aws_emr_release_labels-datasource-permissions.json",
+    "aws_emr_security_configuration-resource-permissions": "/assets/emr/aws_emr_security_configuration-resource-permissions.json",
+    "aws_emr_studio-resource-permissions": "/assets/emr/aws_emr_studio-resource-permissions.json",
+    "aws_emr_studio_session_mapping-resource-permissions": "/assets/emr/aws_emr_studio_session_mapping-resource-permissions.json"
 }

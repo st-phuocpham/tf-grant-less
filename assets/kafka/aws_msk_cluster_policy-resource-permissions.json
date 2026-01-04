@@ -1,0 +1,10 @@
+{
+    "aws_msk_cluster_policy": {
+        "create": [],
+        "delete": [
+            "kafka:DeleteClusterPolicy"
+        ],
+        "read": [],
+        "update": []
+    }
+}

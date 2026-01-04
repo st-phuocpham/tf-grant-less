@@ -1,0 +1,10 @@
+{
+    "aws_rds_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeCertificates"
+        ],
+        "update": []
+    }
+}

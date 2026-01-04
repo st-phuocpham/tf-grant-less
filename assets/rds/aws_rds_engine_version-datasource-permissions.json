@@ -1,0 +1,10 @@
+{
+    "aws_rds_engine_version": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBEngineVersions"
+        ],
+        "update": []
+    }
+}

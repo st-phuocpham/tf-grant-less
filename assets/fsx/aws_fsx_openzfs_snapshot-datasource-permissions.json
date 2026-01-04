@@ -1,0 +1,8 @@
+{
+    "aws_fsx_openzfs_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,4 +1,4 @@
 {
-    "aws_keyspaces_keyspace": "/assets/keyspaces/aws_keyspaces_keyspace-permissions.json",
-    "aws_keyspaces_table": "/assets/keyspaces/aws_keyspaces_table-permissions.json"
+    "aws_keyspaces_keyspace-resource-permissions": "/assets/keyspaces/aws_keyspaces_keyspace-resource-permissions.json",
+    "aws_keyspaces_table-resource-permissions": "/assets/keyspaces/aws_keyspaces_table-resource-permissions.json"
 }

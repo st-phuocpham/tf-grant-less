@@ -1,0 +1,11 @@
+{
+    "aws_api_gateway_rest_api": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetResources",
+            "apigateway:GetRestApis"
+        ],
+        "update": []
+    }
+}

@@ -1,13 +1,12 @@
 {
-    "aws_opensearch_authorize_vpc_endpoint_access": "/assets/opensearch/aws_opensearch_authorize_vpc_endpoint_access-permissions.json",
-    "aws_opensearch_data_source_domain": "/assets/opensearch/aws_opensearch_data_source_domain-permissions.json",
-    "aws_opensearch_domain": "/assets/opensearch/aws_opensearch_domain-permissions.json",
-    "aws_opensearch_domain_policy": "/assets/opensearch/aws_opensearch_domain_policy-permissions.json",
-    "aws_opensearch_domain_saml_options": "/assets/opensearch/aws_opensearch_domain_saml_options-permissions.json",
-    "aws_opensearch_inbound_connection": "/assets/opensearch/aws_opensearch_inbound_connection-permissions.json",
-    "aws_opensearch_inbound_connection_accepter": "/assets/opensearch/aws_opensearch_inbound_connection_accepter-permissions.json",
-    "aws_opensearch_outbound_connection": "/assets/opensearch/aws_opensearch_outbound_connection-permissions.json",
-    "aws_opensearch_package": "/assets/opensearch/aws_opensearch_package-permissions.json",
-    "aws_opensearch_package_association": "/assets/opensearch/aws_opensearch_package_association-permissions.json",
-    "aws_opensearch_vpc_endpoint": "/assets/opensearch/aws_opensearch_vpc_endpoint-permissions.json"
+    "aws_opensearch_authorize_vpc_endpoint_access-resource-permissions": "/assets/opensearch/aws_opensearch_authorize_vpc_endpoint_access-resource-permissions.json",
+    "aws_opensearch_domain-datasource-permissions": "/assets/opensearch/aws_opensearch_domain-datasource-permissions.json",
+    "aws_opensearch_domain-resource-permissions": "/assets/opensearch/aws_opensearch_domain-resource-permissions.json",
+    "aws_opensearch_domain_policy-resource-permissions": "/assets/opensearch/aws_opensearch_domain_policy-resource-permissions.json",
+    "aws_opensearch_domain_saml_options-resource-permissions": "/assets/opensearch/aws_opensearch_domain_saml_options-resource-permissions.json",
+    "aws_opensearch_inbound_connection_accepter-resource-permissions": "/assets/opensearch/aws_opensearch_inbound_connection_accepter-resource-permissions.json",
+    "aws_opensearch_outbound_connection-resource-permissions": "/assets/opensearch/aws_opensearch_outbound_connection-resource-permissions.json",
+    "aws_opensearch_package-resource-permissions": "/assets/opensearch/aws_opensearch_package-resource-permissions.json",
+    "aws_opensearch_package_association-resource-permissions": "/assets/opensearch/aws_opensearch_package_association-resource-permissions.json",
+    "aws_opensearch_vpc_endpoint-resource-permissions": "/assets/opensearch/aws_opensearch_vpc_endpoint-resource-permissions.json"
 }

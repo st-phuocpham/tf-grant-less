@@ -1,0 +1,10 @@
+{
+    "aws_kms_public_key": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:GetPublicKey"
+        ],
+        "update": []
+    }
+}

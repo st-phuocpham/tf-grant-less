@@ -1,0 +1,10 @@
+{
+    "aws_ebs_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSnapshots"
+        ],
+        "update": []
+    }
+}

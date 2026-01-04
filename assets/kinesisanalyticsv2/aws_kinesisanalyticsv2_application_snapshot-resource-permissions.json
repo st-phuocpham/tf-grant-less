@@ -1,0 +1,8 @@
+{
+    "aws_kinesisanalyticsv2_application_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

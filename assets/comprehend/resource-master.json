@@ -1,4 +1,4 @@
 {
-    "aws_comprehend_document_classifier": "/assets/comprehend/aws_comprehend_document_classifier-permissions.json",
-    "aws_comprehend_entity_recognizer": "/assets/comprehend/aws_comprehend_entity_recognizer-permissions.json"
+    "aws_comprehend_document_classifier-resource-permissions": "/assets/comprehend/aws_comprehend_document_classifier-resource-permissions.json",
+    "aws_comprehend_entity_recognizer-resource-permissions": "/assets/comprehend/aws_comprehend_entity_recognizer-resource-permissions.json"
 }

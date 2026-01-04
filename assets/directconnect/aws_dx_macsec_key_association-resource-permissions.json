@@ -1,0 +1,12 @@
+{
+    "aws_dx_macsec_key_association": {
+        "create": [],
+        "delete": [
+            "directconnect:DisassociateMacSecKey"
+        ],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
+        "update": []
+    }
+}

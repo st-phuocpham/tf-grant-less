@@ -1,0 +1,10 @@
+{
+    "aws_memorydb_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeClusters"
+        ],
+        "update": []
+    }
+}

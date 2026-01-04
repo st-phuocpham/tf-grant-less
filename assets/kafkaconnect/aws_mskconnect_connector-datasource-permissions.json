@@ -1,0 +1,10 @@
+{
+    "aws_mskconnect_connector": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListConnectors"
+        ],
+        "update": []
+    }
+}

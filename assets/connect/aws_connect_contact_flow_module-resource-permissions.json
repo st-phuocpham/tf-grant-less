@@ -1,0 +1,8 @@
+{
+    "aws_connect_contact_flow_module": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

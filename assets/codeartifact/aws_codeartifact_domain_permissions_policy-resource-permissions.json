@@ -1,0 +1,8 @@
+{
+    "aws_codeartifact_domain_permissions_policy": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

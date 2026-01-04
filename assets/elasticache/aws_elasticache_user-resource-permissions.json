@@ -1,0 +1,21 @@
+{
+    "aws_elasticache_user": {
+        "create": [
+            "elasticache:AddTagsToResource",
+            "elasticache:CreateUserGroup",
+            "elasticache:DescribeUserGroups",
+            "elasticache:RemoveTagsFromResource"
+        ],
+        "delete": [
+            "elasticache:DeleteUserGroup",
+            "elasticache:DescribeUserGroups"
+        ],
+        "read": [
+            "elasticache:DescribeUsers"
+        ],
+        "update": [
+            "elasticache:DescribeUsers",
+            "elasticache:ModifyUser"
+        ]
+    }
+}

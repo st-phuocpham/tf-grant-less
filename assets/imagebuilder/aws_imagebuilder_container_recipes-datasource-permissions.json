@@ -1,0 +1,8 @@
+{
+    "aws_imagebuilder_container_recipes": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

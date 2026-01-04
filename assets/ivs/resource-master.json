@@ -1,6 +1,0 @@
-{
-    "aws_ivs_channel": "/assets/ivs/aws_ivs_channel-permissions.json",
-    "aws_ivs_data_source_stream_key": "/assets/ivs/aws_ivs_data_source_stream_key-permissions.json",
-    "aws_ivs_playback_key_pair": "/assets/ivs/aws_ivs_playback_key_pair-permissions.json",
-    "aws_ivs_recording_configuration": "/assets/ivs/aws_ivs_recording_configuration-permissions.json"
-}

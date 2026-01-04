@@ -1,0 +1,11 @@
+{
+    "aws_appmesh_mesh": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "appmesh:DescribeMesh",
+            "appmesh:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

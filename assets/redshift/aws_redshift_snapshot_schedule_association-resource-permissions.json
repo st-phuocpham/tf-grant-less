@@ -1,0 +1,8 @@
+{
+    "aws_redshift_snapshot_schedule_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

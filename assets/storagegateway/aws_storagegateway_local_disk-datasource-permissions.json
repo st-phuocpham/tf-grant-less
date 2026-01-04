@@ -1,0 +1,10 @@
+{
+    "aws_storagegateway_local_disk": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "storagegateway:ListLocalDisks"
+        ],
+        "update": []
+    }
+}

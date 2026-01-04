@@ -1,5 +1,5 @@
 {
-    "aws_s3vectors_index": "/assets/s3vectors/aws_s3vectors_index-permissions.json",
-    "aws_s3vectors_vector_bucket": "/assets/s3vectors/aws_s3vectors_vector_bucket-permissions.json",
-    "aws_s3vectors_vector_bucket_policy": "/assets/s3vectors/aws_s3vectors_vector_bucket_policy-permissions.json"
+    "aws_s3vectors_index-resource-permissions": "/assets/s3vectors/aws_s3vectors_index-resource-permissions.json",
+    "aws_s3vectors_vector_bucket-resource-permissions": "/assets/s3vectors/aws_s3vectors_vector_bucket-resource-permissions.json",
+    "aws_s3vectors_vector_bucket_policy-resource-permissions": "/assets/s3vectors/aws_s3vectors_vector_bucket_policy-resource-permissions.json"
 }

@@ -1,9 +1,9 @@
 {
-    "aws_elasticbeanstalk_application": "/assets/elasticbeanstalk/aws_elasticbeanstalk_application-permissions.json",
-    "aws_elasticbeanstalk_application_version": "/assets/elasticbeanstalk/aws_elasticbeanstalk_application_version-permissions.json",
-    "aws_elasticbeanstalk_configuration_template": "/assets/elasticbeanstalk/aws_elasticbeanstalk_configuration_template-permissions.json",
-    "aws_elasticbeanstalk_data_source_application": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_application-permissions.json",
-    "aws_elasticbeanstalk_data_source_hosted_zone": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_hosted_zone-permissions.json",
-    "aws_elasticbeanstalk_data_source_solution_stack": "/assets/elasticbeanstalk/aws_elasticbeanstalk_data_source_solution_stack-permissions.json",
-    "aws_elasticbeanstalk_environment": "/assets/elasticbeanstalk/aws_elasticbeanstalk_environment-permissions.json"
+    "aws_elastic_beanstalk_application-datasource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_application-datasource-permissions.json",
+    "aws_elastic_beanstalk_application-resource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_application-resource-permissions.json",
+    "aws_elastic_beanstalk_application_version-resource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_application_version-resource-permissions.json",
+    "aws_elastic_beanstalk_configuration_template-resource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_configuration_template-resource-permissions.json",
+    "aws_elastic_beanstalk_environment-resource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_environment-resource-permissions.json",
+    "aws_elastic_beanstalk_hosted_zone-datasource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_hosted_zone-datasource-permissions.json",
+    "aws_elastic_beanstalk_solution_stack-datasource-permissions": "/assets/elasticbeanstalk/aws_elastic_beanstalk_solution_stack-datasource-permissions.json"
 }

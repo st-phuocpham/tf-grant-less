@@ -1,0 +1,20 @@
+{
+    "aws_servicecatalog_tag_option": {
+        "create": [
+            "servicecatalog:CreateTagOption",
+            "servicecatalog:DescribeTagOption",
+            "servicecatalog:UpdateTagOption"
+        ],
+        "delete": [
+            "servicecatalog:DeleteTagOption",
+            "servicecatalog:DescribeTagOption"
+        ],
+        "read": [
+            "servicecatalog:ListResourcesForTagOption"
+        ],
+        "update": [
+            "servicecatalog:DescribeTagOption",
+            "servicecatalog:UpdateTagOption"
+        ]
+    }
+}

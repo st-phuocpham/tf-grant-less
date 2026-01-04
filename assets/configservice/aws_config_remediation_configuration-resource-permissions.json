@@ -1,0 +1,12 @@
+{
+    "aws_config_remediation_configuration": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteRemediationConfiguration"
+        ],
+        "read": [
+            "configservice:DescribeRemediationConfigurations"
+        ],
+        "update": []
+    }
+}

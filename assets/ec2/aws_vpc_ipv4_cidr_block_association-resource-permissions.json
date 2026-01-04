@@ -1,0 +1,13 @@
+{
+    "aws_vpc_ipv4_cidr_block_association": {
+        "create": [
+            "ec2:AssociateVpcCidrBlock",
+            "ec2:DescribeVpcs"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeVpcs"
+        ],
+        "update": []
+    }
+}

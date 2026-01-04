@@ -1,3 +1,3 @@
 {
-    "aws_ssmquicksetup_configuration_manager": "/assets/ssmquicksetup/aws_ssmquicksetup_configuration_manager-permissions.json"
+    "aws_ssmquicksetup_configuration_manager-resource-permissions": "/assets/ssmquicksetup/aws_ssmquicksetup_configuration_manager-resource-permissions.json"
 }

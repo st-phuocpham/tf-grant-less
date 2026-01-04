@@ -1,6 +1,0 @@
-{
-    "aws_codecatalyst_data_source_dev_environment": "/assets/codecatalyst/aws_codecatalyst_data_source_dev_environment-permissions.json",
-    "aws_codecatalyst_dev_environment": "/assets/codecatalyst/aws_codecatalyst_dev_environment-permissions.json",
-    "aws_codecatalyst_project": "/assets/codecatalyst/aws_codecatalyst_project-permissions.json",
-    "aws_codecatalyst_source_repository": "/assets/codecatalyst/aws_codecatalyst_source_repository-permissions.json"
-}

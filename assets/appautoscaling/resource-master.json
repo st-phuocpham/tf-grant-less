@@ -1,5 +1,5 @@
 {
-    "aws_appautoscaling_policy": "/assets/appautoscaling/aws_appautoscaling_policy-permissions.json",
-    "aws_appautoscaling_scheduled_action": "/assets/appautoscaling/aws_appautoscaling_scheduled_action-permissions.json",
-    "aws_appautoscaling_target": "/assets/appautoscaling/aws_appautoscaling_target-permissions.json"
+    "aws_appautoscaling_policy-resource-permissions": "/assets/appautoscaling/aws_appautoscaling_policy-resource-permissions.json",
+    "aws_appautoscaling_scheduled_action-resource-permissions": "/assets/appautoscaling/aws_appautoscaling_scheduled_action-resource-permissions.json",
+    "aws_appautoscaling_target-resource-permissions": "/assets/appautoscaling/aws_appautoscaling_target-resource-permissions.json"
 }

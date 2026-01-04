@@ -1,0 +1,10 @@
+{
+    "aws_batch_scheduling_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "batch:DescribeSchedulingPolicies"
+        ],
+        "update": []
+    }
+}

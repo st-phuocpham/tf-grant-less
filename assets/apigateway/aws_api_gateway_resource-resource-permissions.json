@@ -1,0 +1,10 @@
+{
+    "aws_api_gateway_resource": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetResources"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_ecr_repository_policy": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

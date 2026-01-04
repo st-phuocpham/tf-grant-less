@@ -1,6 +1,6 @@
 {
-    "aws_ssmincidents_data_source_replication_set": "/assets/ssmincidents/aws_ssmincidents_data_source_replication_set-permissions.json",
-    "aws_ssmincidents_data_source_response_plan": "/assets/ssmincidents/aws_ssmincidents_data_source_response_plan-permissions.json",
-    "aws_ssmincidents_replication_set": "/assets/ssmincidents/aws_ssmincidents_replication_set-permissions.json",
-    "aws_ssmincidents_response_plan": "/assets/ssmincidents/aws_ssmincidents_response_plan-permissions.json"
+    "aws_ssmincidents_replication_set-datasource-permissions": "/assets/ssmincidents/aws_ssmincidents_replication_set-datasource-permissions.json",
+    "aws_ssmincidents_replication_set-resource-permissions": "/assets/ssmincidents/aws_ssmincidents_replication_set-resource-permissions.json",
+    "aws_ssmincidents_response_plan-datasource-permissions": "/assets/ssmincidents/aws_ssmincidents_response_plan-datasource-permissions.json",
+    "aws_ssmincidents_response_plan-resource-permissions": "/assets/ssmincidents/aws_ssmincidents_response_plan-resource-permissions.json"
 }

@@ -1,3 +1,3 @@
 {
-    "aws_internetmonitor_monitor": "/assets/internetmonitor/aws_internetmonitor_monitor-permissions.json"
+    "aws_internetmonitor_monitor-resource-permissions": "/assets/internetmonitor/aws_internetmonitor_monitor-resource-permissions.json"
 }

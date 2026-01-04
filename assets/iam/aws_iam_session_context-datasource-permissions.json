@@ -1,0 +1,10 @@
+{
+    "aws_iam_session_context": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "iam:GetRole"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "aws_media_convert_queue": {
+        "create": [
+            "mediaconvert:CreateQueue",
+            "mediaconvert:GetQueue"
+        ],
+        "delete": [
+            "mediaconvert:DeleteQueue"
+        ],
+        "read": [
+            "mediaconvert:GetQueue"
+        ],
+        "update": [
+            "mediaconvert:GetQueue",
+            "mediaconvert:UpdateQueue"
+        ]
+    }
+}

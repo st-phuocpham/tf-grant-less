@@ -1,0 +1,10 @@
+{
+    "aws_backup_vault_policy": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:GetBackupVaultAccessPolicy"
+        ],
+        "update": []
+    }
+}

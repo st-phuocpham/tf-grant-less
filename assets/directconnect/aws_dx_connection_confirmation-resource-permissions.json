@@ -1,0 +1,10 @@
+{
+    "aws_dx_connection_confirmation": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
+        "update": []
+    }
+}

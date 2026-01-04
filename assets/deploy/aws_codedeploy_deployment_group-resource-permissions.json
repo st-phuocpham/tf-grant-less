@@ -1,0 +1,18 @@
+{
+    "aws_codedeploy_deployment_group": {
+        "create": [
+            "deploy:CreateDeploymentGroup",
+            "deploy:GetDeploymentGroup"
+        ],
+        "delete": [
+            "deploy:DeleteDeploymentGroup"
+        ],
+        "read": [
+            "deploy:GetDeploymentGroup"
+        ],
+        "update": [
+            "deploy:GetDeploymentGroup",
+            "deploy:UpdateDeploymentGroup"
+        ]
+    }
+}

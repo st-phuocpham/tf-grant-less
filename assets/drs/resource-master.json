@@ -1,3 +1,3 @@
 {
-    "aws_drs_replication_configuration_template": "/assets/drs/aws_drs_replication_configuration_template-permissions.json"
+    "aws_drs_replication_configuration_template-resource-permissions": "/assets/drs/aws_drs_replication_configuration_template-resource-permissions.json"
 }

@@ -1,0 +1,16 @@
+{
+    "aws_route53profiles_resource_association": {
+        "create": [
+            "route53profiles:AssociateResourceToProfile",
+            "route53profiles:GetProfileResourceAssociation"
+        ],
+        "delete": [
+            "route53profiles:DisassociateResourceFromProfile",
+            "route53profiles:GetProfileResourceAssociation"
+        ],
+        "read": [
+            "route53profiles:GetProfileResourceAssociation"
+        ],
+        "update": []
+    }
+}

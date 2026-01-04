@@ -1,0 +1,10 @@
+{
+    "aws_cloudfront_distribution": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudfront:GetDistribution"
+        ],
+        "update": []
+    }
+}

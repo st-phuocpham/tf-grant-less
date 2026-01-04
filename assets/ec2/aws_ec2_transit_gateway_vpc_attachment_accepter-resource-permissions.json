@@ -1,0 +1,21 @@
+{
+    "aws_ec2_transit_gateway_vpc_attachment_accepter": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeTransitGatewayVpcAttachments",
+            "ec2:DescribeTransitGateways",
+            "ec2:GetTransitGatewayRouteTableAssociations",
+            "ec2:GetTransitGatewayRouteTablePropagations"
+        ],
+        "update": [
+            "ec2:AssociateTransitGatewayRouteTable",
+            "ec2:DescribeTransitGateways",
+            "ec2:DisableTransitGatewayRouteTablePropagation",
+            "ec2:DisassociateTransitGatewayRouteTable",
+            "ec2:EnableTransitGatewayRouteTablePropagation",
+            "ec2:GetTransitGatewayRouteTableAssociations",
+            "ec2:GetTransitGatewayRouteTablePropagations"
+        ]
+    }
+}

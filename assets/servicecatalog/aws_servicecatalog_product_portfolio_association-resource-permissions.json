@@ -1,0 +1,8 @@
+{
+    "aws_servicecatalog_product_portfolio_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

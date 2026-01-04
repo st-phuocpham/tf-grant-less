@@ -1,4 +1,4 @@
 {
-    "aws_cur_data_source_report_definition": "/assets/cur/aws_cur_data_source_report_definition-permissions.json",
-    "aws_cur_report_definition": "/assets/cur/aws_cur_report_definition-permissions.json"
+    "aws_cur_report_definition-datasource-permissions": "/assets/cur/aws_cur_report_definition-datasource-permissions.json",
+    "aws_cur_report_definition-resource-permissions": "/assets/cur/aws_cur_report_definition-resource-permissions.json"
 }

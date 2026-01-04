@@ -1,8 +1,7 @@
 {
-    "aws_servicequotas_data_source_service": "/assets/servicequotas/aws_servicequotas_data_source_service-permissions.json",
-    "aws_servicequotas_data_source_service_quota": "/assets/servicequotas/aws_servicequotas_data_source_service_quota-permissions.json",
-    "aws_servicequotas_data_source_templates.": "/assets/servicequotas/aws_servicequotas_data_source_templates.-permissions.json",
-    "aws_servicequotas_service_quota": "/assets/servicequotas/aws_servicequotas_service_quota-permissions.json",
-    "aws_servicequotas_template": "/assets/servicequotas/aws_servicequotas_template-permissions.json",
-    "aws_servicequotas_template_association.": "/assets/servicequotas/aws_servicequotas_template_association.-permissions.json"
+    "aws_servicequotas_service-datasource-permissions": "/assets/servicequotas/aws_servicequotas_service-datasource-permissions.json",
+    "aws_servicequotas_service_quota-datasource-permissions": "/assets/servicequotas/aws_servicequotas_service_quota-datasource-permissions.json",
+    "aws_servicequotas_service_quota-resource-permissions": "/assets/servicequotas/aws_servicequotas_service_quota-resource-permissions.json",
+    "aws_servicequotas_template-resource-permissions": "/assets/servicequotas/aws_servicequotas_template-resource-permissions.json",
+    "aws_servicequotas_template_association-resource-permissions": "/assets/servicequotas/aws_servicequotas_template_association-resource-permissions.json"
 }

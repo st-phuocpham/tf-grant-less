@@ -1,5 +1,5 @@
 {
-    "aws_emrcontainers_data_source_virtual_cluster": "/assets/emrcontainers/aws_emrcontainers_data_source_virtual_cluster-permissions.json",
-    "aws_emrcontainers_job_template": "/assets/emrcontainers/aws_emrcontainers_job_template-permissions.json",
-    "aws_emrcontainers_virtual_cluster": "/assets/emrcontainers/aws_emrcontainers_virtual_cluster-permissions.json"
+    "aws_emrcontainers_job_template-resource-permissions": "/assets/emrcontainers/aws_emrcontainers_job_template-resource-permissions.json",
+    "aws_emrcontainers_virtual_cluster-datasource-permissions": "/assets/emrcontainers/aws_emrcontainers_virtual_cluster-datasource-permissions.json",
+    "aws_emrcontainers_virtual_cluster-resource-permissions": "/assets/emrcontainers/aws_emrcontainers_virtual_cluster-resource-permissions.json"
 }

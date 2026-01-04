@@ -1,5 +1,5 @@
 {
-    "aws_qldb_data_source_ledger": "/assets/qldb/aws_qldb_data_source_ledger-permissions.json",
-    "aws_qldb_ledger": "/assets/qldb/aws_qldb_ledger-permissions.json",
-    "aws_qldb_stream": "/assets/qldb/aws_qldb_stream-permissions.json"
+    "aws_qldb_ledger-datasource-permissions": "/assets/qldb/aws_qldb_ledger-datasource-permissions.json",
+    "aws_qldb_ledger-resource-permissions": "/assets/qldb/aws_qldb_ledger-resource-permissions.json",
+    "aws_qldb_stream-resource-permissions": "/assets/qldb/aws_qldb_stream-resource-permissions.json"
 }

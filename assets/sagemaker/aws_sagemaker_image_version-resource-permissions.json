@@ -1,0 +1,8 @@
+{
+    "aws_sagemaker_image_version": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

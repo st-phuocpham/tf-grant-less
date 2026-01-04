@@ -1,0 +1,10 @@
+{
+    "aws_ec2_spot_price": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeSpotPriceHistory"
+        ],
+        "update": []
+    }
+}

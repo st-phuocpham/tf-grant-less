@@ -1,0 +1,10 @@
+{
+    "aws_eks_access_entry": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "eks:DescribeAccessEntry"
+        ],
+        "update": []
+    }
+}

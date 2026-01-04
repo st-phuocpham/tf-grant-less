@@ -1,0 +1,10 @@
+{
+    "aws_lex_bot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "lexmodels:GetBot"
+        ],
+        "update": []
+    }
+}

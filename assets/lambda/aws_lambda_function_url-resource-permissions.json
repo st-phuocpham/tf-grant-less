@@ -1,0 +1,10 @@
+{
+    "aws_lambda_function_url": {
+        "create": [],
+        "delete": [
+            "lambda:DeleteFunctionUrlConfig"
+        ],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_api_gateway_authorizer": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "apigateway:GetAuthorizers"
+        ],
+        "update": []
+    }
+}

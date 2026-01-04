@@ -1,0 +1,12 @@
+{
+    "aws_quicksight_analysis": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeAnalysis",
+            "quicksight:DescribeAnalysisDefinition",
+            "quicksight:DescribeAnalysisPermissions"
+        ],
+        "update": []
+    }
+}

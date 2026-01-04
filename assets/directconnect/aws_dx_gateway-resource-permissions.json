@@ -1,0 +1,19 @@
+{
+    "aws_dx_gateway": {
+        "create": [
+            "directconnect:CreateDirectConnectGateway",
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "delete": [
+            "directconnect:DeleteDirectConnectGateway",
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "read": [
+            "directconnect:DescribeDirectConnectGateways"
+        ],
+        "update": [
+            "directconnect:DescribeDirectConnectGateways",
+            "directconnect:UpdateDirectConnectGateway"
+        ]
+    }
+}

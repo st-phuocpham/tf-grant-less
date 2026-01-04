@@ -1,0 +1,10 @@
+{
+    "aws_connect_instance_storage_config": {
+        "create": [],
+        "delete": [
+            "connect:DisassociateInstanceStorageConfig"
+        ],
+        "read": [],
+        "update": []
+    }
+}

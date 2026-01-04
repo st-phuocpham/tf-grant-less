@@ -1,0 +1,10 @@
+{
+    "aws_networkmanager_site": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetSites"
+        ],
+        "update": []
+    }
+}

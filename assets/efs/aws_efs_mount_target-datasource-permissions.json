@@ -1,0 +1,11 @@
+{
+    "aws_efs_mount_target": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "efs:DescribeMountTargetSecurityGroups",
+            "efs:DescribeMountTargets"
+        ],
+        "update": []
+    }
+}

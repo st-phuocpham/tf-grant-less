@@ -1,0 +1,8 @@
+{
+    "aws_lambda_functions": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

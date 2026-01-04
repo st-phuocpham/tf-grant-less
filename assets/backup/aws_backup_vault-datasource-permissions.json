@@ -1,0 +1,10 @@
+{
+    "aws_backup_vault": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "backup:DescribeBackupVault"
+        ],
+        "update": []
+    }
+}

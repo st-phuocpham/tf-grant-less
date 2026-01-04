@@ -1,0 +1,8 @@
+{
+    "aws_iam_group": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

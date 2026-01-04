@@ -1,0 +1,15 @@
+{
+    "aws_lambda_layer_version": {
+        "create": [
+            "lambda:AddLayerVersionPermission",
+            "lambda:GetLayerVersionPolicy"
+        ],
+        "delete": [
+            "lambda:RemoveLayerVersionPermission"
+        ],
+        "read": [
+            "lambda:GetLayerVersion"
+        ],
+        "update": []
+    }
+}

@@ -1,5 +1,5 @@
 {
-    "aws_fms_admin_account": "/assets/fms/aws_fms_admin_account-permissions.json",
-    "aws_fms_policy": "/assets/fms/aws_fms_policy-permissions.json",
-    "aws_fms_set_resource.": "/assets/fms/aws_fms_set_resource.-permissions.json"
+    "aws_fms_admin_account-resource-permissions": "/assets/fms/aws_fms_admin_account-resource-permissions.json",
+    "aws_fms_policy-resource-permissions": "/assets/fms/aws_fms_policy-resource-permissions.json",
+    "aws_fms_resource_set-resource-permissions": "/assets/fms/aws_fms_resource_set-resource-permissions.json"
 }

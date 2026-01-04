@@ -1,0 +1,10 @@
+{
+    "aws_workspaces_directory": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "workspaces:DescribeWorkspaceDirectories"
+        ],
+        "update": []
+    }
+}

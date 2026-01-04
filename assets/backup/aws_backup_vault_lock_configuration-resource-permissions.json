@@ -1,0 +1,8 @@
+{
+    "aws_backup_vault_lock_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

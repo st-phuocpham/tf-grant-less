@@ -1,0 +1,8 @@
+{
+    "aws_db_instances": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

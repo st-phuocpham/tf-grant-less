@@ -1,0 +1,22 @@
+{
+    "aws_connect_user": {
+        "create": [
+            "connect:CreateUserHierarchyGroup",
+            "connect:DescribeUserHierarchyGroup"
+        ],
+        "delete": [
+            "connect:DeleteUserHierarchyGroup"
+        ],
+        "read": [
+            "connect:DescribeUser"
+        ],
+        "update": [
+            "connect:DescribeUser",
+            "connect:UpdateUserHierarchy",
+            "connect:UpdateUserIdentityInfo",
+            "connect:UpdateUserPhoneConfig",
+            "connect:UpdateUserRoutingProfile",
+            "connect:UpdateUserSecurityProfiles"
+        ]
+    }
+}

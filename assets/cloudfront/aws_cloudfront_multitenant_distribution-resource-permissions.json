@@ -1,0 +1,22 @@
+{
+    "aws_cloudfront_multitenant_distribution": {
+        "create": [
+            "cloudfront:CreateDistributionWithTags",
+            "cloudfront:GetDistribution"
+        ],
+        "delete": [
+            "cloudfront:DeleteDistribution",
+            "cloudfront:GetDistribution",
+            "cloudfront:UpdateDistribution"
+        ],
+        "read": [
+            "cloudfront:GetDistribution"
+        ],
+        "update": [
+            "cloudfront:GetDistribution",
+            "cloudfront:TagResource",
+            "cloudfront:UntagResource",
+            "cloudfront:UpdateDistribution"
+        ]
+    }
+}

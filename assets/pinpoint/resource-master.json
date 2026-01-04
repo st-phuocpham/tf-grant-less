@@ -1,14 +1,14 @@
 {
-    "aws_pinpoint_adm_channel": "/assets/pinpoint/aws_pinpoint_adm_channel-permissions.json",
-    "aws_pinpoint_apns_channel": "/assets/pinpoint/aws_pinpoint_apns_channel-permissions.json",
-    "aws_pinpoint_apns_sandbox_channel": "/assets/pinpoint/aws_pinpoint_apns_sandbox_channel-permissions.json",
-    "aws_pinpoint_apns_vo_ip_channel": "/assets/pinpoint/aws_pinpoint_apns_vo_ip_channel-permissions.json",
-    "aws_pinpoint_apns_vo_ip_sandbox_channel": "/assets/pinpoint/aws_pinpoint_apns_vo_ip_sandbox_channel-permissions.json",
-    "aws_pinpoint_app": "/assets/pinpoint/aws_pinpoint_app-permissions.json",
-    "aws_pinpoint_baidu_channel": "/assets/pinpoint/aws_pinpoint_baidu_channel-permissions.json",
-    "aws_pinpoint_email_channel": "/assets/pinpoint/aws_pinpoint_email_channel-permissions.json",
-    "aws_pinpoint_email_template": "/assets/pinpoint/aws_pinpoint_email_template-permissions.json",
-    "aws_pinpoint_event_stream": "/assets/pinpoint/aws_pinpoint_event_stream-permissions.json",
-    "aws_pinpoint_gcm_channel": "/assets/pinpoint/aws_pinpoint_gcm_channel-permissions.json",
-    "aws_pinpoint_sms_channel": "/assets/pinpoint/aws_pinpoint_sms_channel-permissions.json"
+    "aws_pinpoint_adm_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_adm_channel-resource-permissions.json",
+    "aws_pinpoint_apns_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_apns_channel-resource-permissions.json",
+    "aws_pinpoint_apns_sandbox_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_apns_sandbox_channel-resource-permissions.json",
+    "aws_pinpoint_apns_voip_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_apns_voip_channel-resource-permissions.json",
+    "aws_pinpoint_apns_voip_sandbox_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_apns_voip_sandbox_channel-resource-permissions.json",
+    "aws_pinpoint_app-resource-permissions": "/assets/pinpoint/aws_pinpoint_app-resource-permissions.json",
+    "aws_pinpoint_baidu_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_baidu_channel-resource-permissions.json",
+    "aws_pinpoint_email_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_email_channel-resource-permissions.json",
+    "aws_pinpoint_email_template-resource-permissions": "/assets/pinpoint/aws_pinpoint_email_template-resource-permissions.json",
+    "aws_pinpoint_event_stream-resource-permissions": "/assets/pinpoint/aws_pinpoint_event_stream-resource-permissions.json",
+    "aws_pinpoint_gcm_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_gcm_channel-resource-permissions.json",
+    "aws_pinpoint_sms_channel-resource-permissions": "/assets/pinpoint/aws_pinpoint_sms_channel-resource-permissions.json"
 }

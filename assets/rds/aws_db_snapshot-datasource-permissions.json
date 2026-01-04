@@ -1,0 +1,10 @@
+{
+    "aws_db_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBSnapshots"
+        ],
+        "update": []
+    }
+}

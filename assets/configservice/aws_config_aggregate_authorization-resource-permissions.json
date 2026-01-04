@@ -1,0 +1,17 @@
+{
+    "aws_config_aggregate_authorization": {
+        "create": [
+            "configservice:DescribeAggregationAuthorizations",
+            "configservice:PutAggregationAuthorization"
+        ],
+        "delete": [
+            "configservice:DeleteAggregationAuthorization"
+        ],
+        "read": [
+            "configservice:DescribeAggregationAuthorizations"
+        ],
+        "update": [
+            "configservice:DescribeAggregationAuthorizations"
+        ]
+    }
+}

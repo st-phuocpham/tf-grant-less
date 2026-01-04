@@ -1,0 +1,10 @@
+{
+    "aws_kinesis_firehose_delivery_stream": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "firehose:DescribeDeliveryStream"
+        ],
+        "update": []
+    }
+}

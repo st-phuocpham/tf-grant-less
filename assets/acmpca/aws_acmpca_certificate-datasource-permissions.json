@@ -1,0 +1,10 @@
+{
+    "aws_acmpca_certificate": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "acmpca:GetCertificate"
+        ],
+        "update": []
+    }
+}

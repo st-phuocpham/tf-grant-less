@@ -1,0 +1,19 @@
+{
+    "aws_lex_slot_type": {
+        "create": [
+            "lexmodels:GetSlotType",
+            "lexmodels:PutSlotType"
+        ],
+        "delete": [
+            "lexmodels:DeleteSlotType",
+            "lexmodels:GetSlotType"
+        ],
+        "read": [
+            "lexmodels:GetSlotType"
+        ],
+        "update": [
+            "lexmodels:GetSlotType",
+            "lexmodels:PutSlotType"
+        ]
+    }
+}

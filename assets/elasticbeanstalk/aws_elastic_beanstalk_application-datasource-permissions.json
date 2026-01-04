@@ -1,0 +1,10 @@
+{
+    "aws_elastic_beanstalk_application": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticbeanstalk:DescribeApplications"
+        ],
+        "update": []
+    }
+}

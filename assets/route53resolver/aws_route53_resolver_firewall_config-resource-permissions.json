@@ -1,0 +1,18 @@
+{
+    "aws_route53_resolver_firewall_config": {
+        "create": [
+            "route53resolver:ListFirewallConfigs",
+            "route53resolver:UpdateFirewallConfig"
+        ],
+        "delete": [
+            "route53resolver:UpdateFirewallConfig"
+        ],
+        "read": [
+            "route53resolver:ListFirewallConfigs"
+        ],
+        "update": [
+            "route53resolver:ListFirewallConfigs",
+            "route53resolver:UpdateFirewallConfig"
+        ]
+    }
+}

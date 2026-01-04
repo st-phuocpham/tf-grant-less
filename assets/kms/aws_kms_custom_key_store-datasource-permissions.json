@@ -1,0 +1,10 @@
+{
+    "aws_kms_custom_key_store": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:DescribeCustomKeyStores"
+        ],
+        "update": []
+    }
+}

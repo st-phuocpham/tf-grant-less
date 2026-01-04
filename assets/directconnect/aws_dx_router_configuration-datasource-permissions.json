@@ -1,0 +1,10 @@
+{
+    "aws_dx_router_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "directconnect:DescribeRouterConfiguration"
+        ],
+        "update": []
+    }
+}

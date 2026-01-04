@@ -1,5 +1,0 @@
-{
-    "aws_budgets_budget": "/assets/budgets/aws_budgets_budget-permissions.json",
-    "aws_budgets_budget_action": "/assets/budgets/aws_budgets_budget_action-permissions.json",
-    "aws_budgets_data_source_budget": "/assets/budgets/aws_budgets_data_source_budget-permissions.json"
-}

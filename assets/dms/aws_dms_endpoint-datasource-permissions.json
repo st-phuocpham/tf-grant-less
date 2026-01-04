@@ -1,0 +1,10 @@
+{
+    "aws_dms_endpoint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeEndpoints"
+        ],
+        "update": []
+    }
+}

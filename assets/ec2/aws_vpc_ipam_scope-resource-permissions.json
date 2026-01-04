@@ -1,0 +1,16 @@
+{
+    "aws_vpc_ipam_scope": {
+        "create": [
+            "ec2:CreateIpamScope",
+            "ec2:DescribeIpamScopes"
+        ],
+        "delete": [],
+        "read": [
+            "ec2:DescribeIpamScopes"
+        ],
+        "update": [
+            "ec2:DescribeIpamScopes",
+            "ec2:ModifyIpamScope"
+        ]
+    }
+}

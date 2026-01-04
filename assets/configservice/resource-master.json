@@ -1,15 +1,15 @@
 {
-    "aws_configservice_aggregate_authorization": "/assets/configservice/aws_configservice_aggregate_authorization-permissions.json",
-    "aws_configservice_config_rule": "/assets/configservice/aws_configservice_config_rule-permissions.json",
-    "aws_configservice_configuration_aggregator": "/assets/configservice/aws_configservice_configuration_aggregator-permissions.json",
-    "aws_configservice_configuration_recorder": "/assets/configservice/aws_configservice_configuration_recorder-permissions.json",
-    "aws_configservice_configuration_recorder_status": "/assets/configservice/aws_configservice_configuration_recorder_status-permissions.json",
-    "aws_configservice_conformance_pack": "/assets/configservice/aws_configservice_conformance_pack-permissions.json",
-    "aws_configservice_delivery_channel": "/assets/configservice/aws_configservice_delivery_channel-permissions.json",
-    "aws_configservice_organization_conformance_pack": "/assets/configservice/aws_configservice_organization_conformance_pack-permissions.json",
-    "aws_configservice_organization_custom_policy_rule": "/assets/configservice/aws_configservice_organization_custom_policy_rule-permissions.json",
-    "aws_configservice_organization_custom_rule": "/assets/configservice/aws_configservice_organization_custom_rule-permissions.json",
-    "aws_configservice_organization_managed_rule": "/assets/configservice/aws_configservice_organization_managed_rule-permissions.json",
-    "aws_configservice_remediation_configuration": "/assets/configservice/aws_configservice_remediation_configuration-permissions.json",
-    "aws_configservice_retention_configuration": "/assets/configservice/aws_configservice_retention_configuration-permissions.json"
+    "aws_config_aggregate_authorization-resource-permissions": "/assets/configservice/aws_config_aggregate_authorization-resource-permissions.json",
+    "aws_config_config_rule-resource-permissions": "/assets/configservice/aws_config_config_rule-resource-permissions.json",
+    "aws_config_configuration_aggregator-resource-permissions": "/assets/configservice/aws_config_configuration_aggregator-resource-permissions.json",
+    "aws_config_configuration_recorder-resource-permissions": "/assets/configservice/aws_config_configuration_recorder-resource-permissions.json",
+    "aws_config_configuration_recorder_status-resource-permissions": "/assets/configservice/aws_config_configuration_recorder_status-resource-permissions.json",
+    "aws_config_conformance_pack-resource-permissions": "/assets/configservice/aws_config_conformance_pack-resource-permissions.json",
+    "aws_config_delivery_channel-resource-permissions": "/assets/configservice/aws_config_delivery_channel-resource-permissions.json",
+    "aws_config_organization_conformance_pack-resource-permissions": "/assets/configservice/aws_config_organization_conformance_pack-resource-permissions.json",
+    "aws_config_organization_custom_policy_rule-resource-permissions": "/assets/configservice/aws_config_organization_custom_policy_rule-resource-permissions.json",
+    "aws_config_organization_custom_rule-resource-permissions": "/assets/configservice/aws_config_organization_custom_rule-resource-permissions.json",
+    "aws_config_organization_managed_rule-resource-permissions": "/assets/configservice/aws_config_organization_managed_rule-resource-permissions.json",
+    "aws_config_remediation_configuration-resource-permissions": "/assets/configservice/aws_config_remediation_configuration-resource-permissions.json",
+    "aws_config_retention_configuration-resource-permissions": "/assets/configservice/aws_config_retention_configuration-resource-permissions.json"
 }

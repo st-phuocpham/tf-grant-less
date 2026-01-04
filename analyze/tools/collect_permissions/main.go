@@ -14,25 +14,28 @@ import (
 )
 
 // collect_permissions
-// Reads a master file of prefixes, scans a directory for files named
-// <prefix><Action>.dot.label.txt (Action is Create/Read/Update/Delete),
-// aggregates API names per action and writes <prefix>-permissions.json to output dir.
+// Reads a JSON master file with key-value pairs, scans a directory for files named
+// <key><Action>.dot.label.txt (Action is Create/Read/Update/Delete),
+// aggregates API names per action and writes JSON files to output dir.
+// Output filename format depends on key content:
+// - If key contains "resource" (case insensitive): <value>-resource-permissions.json
+// - If key contains "datasource" (case insensitive): <value>-datasource-permissions.json
 
 func main() {
-	master := flag.String("master", "", "master file containing prefixes (one per line)")
+	master := flag.String("master", "", "JSON master file containing key-value mappings")
 	inputDir := flag.String("d", "", "directory containing .dot.label.txt files")
 	outDir := flag.String("o", ".", "output directory for JSON files")
-	service := flag.String("service", "", "service name used in resource-master.json asset path")
+	service := flag.String("service", "", "service name for resource-master.json asset path")
 	flag.Parse()
 
 	if *master == "" || *inputDir == "" {
-		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.txt -d labels_dir -service name [-o out_dir]")
+		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir]")
 		os.Exit(2)
 	}
 
 	if *service == "" {
 		fmt.Fprintln(os.Stderr, "error: -service is required")
-		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.txt -d labels_dir -service name [-o out_dir]")
+		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir]")
 		os.Exit(2)
 	}
 
@@ -47,7 +50,8 @@ func main() {
 		os.Exit(1)
 	}
 
-	prefixes, err := readLines(*master)
+	// Read JSON master file
+	masterMapping, err := readJSONMaster(*master)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "failed to read master file %s: %s\n", *master, err)
 		os.Exit(1)
@@ -76,23 +80,10 @@ func main() {
 		return nil
 	})
 
-	for _, raw := range prefixes {
-		originalPrefix := strings.TrimSpace(raw)
-		if originalPrefix == "" {
+	for jsonKey, jsonValue := range masterMapping {
+		if strings.TrimSpace(jsonKey) == "" {
 			continue
 		}
-
-		// Remove "resource" word if it exists (prefix or suffix) for output formatting
-		processedPrefix := originalPrefix
-		if strings.HasPrefix(processedPrefix, "resource") {
-			processedPrefix = strings.TrimPrefix(processedPrefix, "resource")
-		} else if strings.HasSuffix(processedPrefix, "Resource") {
-			processedPrefix = strings.TrimSuffix(processedPrefix, "Resource")
-		}
-
-		// Convert camelCase to snake_case and prepend aws_<service>_
-		snakePrefix := camelToSnakeCase(processedPrefix)
-		formattedPrefix := fmt.Sprintf("aws_%s_%s", *service, snakePrefix)
 
 		res := map[string][]string{
 			"read":   {},
@@ -101,7 +92,7 @@ func main() {
 			"delete": {},
 		}
 
-		if acts, ok := index[originalPrefix]; ok {
+		if acts, ok := index[jsonKey]; ok {
 			for a, paths := range acts {
 				set := map[string]struct{}{}
 				for _, fp := range paths {
@@ -133,7 +124,19 @@ func main() {
 			}
 		}
 
-		outPath := filepath.Join(*outDir, fmt.Sprintf("%s-permissions.json", formattedPrefix))
+		// Determine output filename based on JSON key content
+		var outputFilename string
+		lowerKey := strings.ToLower(jsonKey)
+		if strings.Contains(lowerKey, "resource") {
+			outputFilename = fmt.Sprintf("%s-resource-permissions.json", jsonValue)
+		} else if strings.Contains(lowerKey, "datasource") {
+			outputFilename = fmt.Sprintf("%s-datasource-permissions.json", jsonValue)
+		} else {
+			// Fallback - use resource as default
+			outputFilename = fmt.Sprintf("%s-resource-permissions.json", jsonValue)
+		}
+
+		outPath := filepath.Join(*outDir, outputFilename)
 		f, err := os.Create(outPath)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "failed to create %s: %s\n", outPath, err)
@@ -141,7 +144,7 @@ func main() {
 		}
 		enc := json.NewEncoder(f)
 		enc.SetIndent("", "    ")
-		if err := enc.Encode(map[string]map[string][]string{formattedPrefix: res}); err != nil {
+		if err := enc.Encode(map[string]map[string][]string{jsonValue: res}); err != nil {
 			fmt.Fprintf(os.Stderr, "failed to write %s: %s\n", outPath, err)
 			f.Close()
 			continue
@@ -151,35 +154,27 @@ func main() {
 
 		// update resource-master.json in output directory
 		masterPath := filepath.Join(*outDir, "resource-master.json")
-		if err := upsertResourceMaster(masterPath, formattedPrefix, *service); err != nil {
+		// Use filename without extension as key
+		filenameWithoutExt := strings.TrimSuffix(outputFilename, ".json")
+		assetURL := fmt.Sprintf("/assets/%s/%s", *service, outputFilename)
+		if err := upsertResourceMaster(masterPath, filenameWithoutExt, assetURL); err != nil {
 			fmt.Fprintf(os.Stderr, "warning: failed to update %s: %s\n", masterPath, err)
 		}
 	}
 }
 
-func camelToSnakeCase(s string) string {
-	if s == "" {
-		return s
+func readJSONMaster(path string) (map[string]string, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return nil, err
 	}
 
-	var result strings.Builder
-	runes := []rune(s)
-
-	for i, r := range runes {
-		if i > 0 && r >= 'A' && r <= 'Z' {
-			// Check if the previous character is lowercase or if the next character is lowercase
-			// This handles cases like "APIMapping" -> "api_mapping" instead of "a_p_i_mapping"
-			prevIsLower := i > 0 && runes[i-1] >= 'a' && runes[i-1] <= 'z'
-			nextIsLower := i < len(runes)-1 && runes[i+1] >= 'a' && runes[i+1] <= 'z'
-
-			if prevIsLower || nextIsLower {
-				result.WriteByte('_')
-			}
-		}
-		result.WriteRune(r)
+	var mapping map[string]string
+	if err := json.Unmarshal(data, &mapping); err != nil {
+		return nil, fmt.Errorf("failed to parse JSON from %s: %w", path, err)
 	}
 
-	return strings.ToLower(result.String())
+	return mapping, nil
 }
 
 func readLines(path string) ([]string, error) {
@@ -199,7 +194,7 @@ func readLines(path string) ([]string, error) {
 	return res, nil
 }
 
-func upsertResourceMaster(path, prefix, service string) error {
+func upsertResourceMaster(path, filename, assetURL string) error {
 	m := map[string]string{}
 	if data, err := os.ReadFile(path); err == nil {
 		if len(data) > 0 {
@@ -211,7 +206,8 @@ func upsertResourceMaster(path, prefix, service string) error {
 		return err
 	}
 
-	m[prefix] = fmt.Sprintf("/assets/%s/%s-permissions.json", service, prefix)
+	// Use filename as key and asset URL as value
+	m[filename] = assetURL
 
 	// write back
 	tmpPath := path + ".tmp"

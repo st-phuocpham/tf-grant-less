@@ -1,0 +1,12 @@
+{
+    "aws_pinpoint_apns_voip_sandbox_channel": {
+        "create": [],
+        "delete": [
+            "pinpoint:DeleteApnsVoipSandboxChannel"
+        ],
+        "read": [
+            "pinpoint:GetApnsVoipSandboxChannel"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_dms_replication_task": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "dms:DescribeReplicationTasks"
+        ],
+        "update": []
+    }
+}

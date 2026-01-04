@@ -1,0 +1,10 @@
+{
+    "aws_ses_email_identity": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ses:GetIdentityNotificationAttributes"
+        ],
+        "update": []
+    }
+}

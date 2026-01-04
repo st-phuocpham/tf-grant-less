@@ -1,0 +1,12 @@
+{
+    "aws_elasticsearch_domain": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomainConfig",
+            "elasticsearch:ListTags"
+        ],
+        "update": []
+    }
+}

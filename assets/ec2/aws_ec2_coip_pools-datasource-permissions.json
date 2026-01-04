@@ -1,0 +1,10 @@
+{
+    "aws_ec2_coip_pools": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeCoipPools"
+        ],
+        "update": []
+    }
+}

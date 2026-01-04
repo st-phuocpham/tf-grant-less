@@ -1,6 +1,6 @@
 {
-    "aws_dataexchange_data_set": "/assets/dataexchange/aws_dataexchange_data_set-permissions.json",
-    "aws_dataexchange_event_action": "/assets/dataexchange/aws_dataexchange_event_action-permissions.json",
-    "aws_dataexchange_revision": "/assets/dataexchange/aws_dataexchange_revision-permissions.json",
-    "aws_dataexchange_revision_assets": "/assets/dataexchange/aws_dataexchange_revision_assets-permissions.json"
+    "aws_dataexchange_data_set-resource-permissions": "/assets/dataexchange/aws_dataexchange_data_set-resource-permissions.json",
+    "aws_dataexchange_event_action-resource-permissions": "/assets/dataexchange/aws_dataexchange_event_action-resource-permissions.json",
+    "aws_dataexchange_revision-resource-permissions": "/assets/dataexchange/aws_dataexchange_revision-resource-permissions.json",
+    "aws_dataexchange_revision_assets-resource-permissions": "/assets/dataexchange/aws_dataexchange_revision_assets-resource-permissions.json"
 }

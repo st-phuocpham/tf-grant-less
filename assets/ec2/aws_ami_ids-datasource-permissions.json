@@ -1,0 +1,10 @@
+{
+    "aws_ami_ids": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribeImages"
+        ],
+        "update": []
+    }
+}

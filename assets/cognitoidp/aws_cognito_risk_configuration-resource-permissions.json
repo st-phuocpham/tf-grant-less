@@ -1,0 +1,12 @@
+{
+    "aws_cognito_risk_configuration": {
+        "create": [],
+        "delete": [
+            "cognitoidp:SetRiskConfiguration"
+        ],
+        "read": [
+            "cognitoidp:DescribeRiskConfiguration"
+        ],
+        "update": []
+    }
+}

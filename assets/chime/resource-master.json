@@ -1,9 +1,0 @@
-{
-    "aws_chime_voice_connector": "/assets/chime/aws_chime_voice_connector-permissions.json",
-    "aws_chime_voice_connector_group": "/assets/chime/aws_chime_voice_connector_group-permissions.json",
-    "aws_chime_voice_connector_logging": "/assets/chime/aws_chime_voice_connector_logging-permissions.json",
-    "aws_chime_voice_connector_origination": "/assets/chime/aws_chime_voice_connector_origination-permissions.json",
-    "aws_chime_voice_connector_streaming": "/assets/chime/aws_chime_voice_connector_streaming-permissions.json",
-    "aws_chime_voice_connector_termination": "/assets/chime/aws_chime_voice_connector_termination-permissions.json",
-    "aws_chime_voice_connector_termination_credentials": "/assets/chime/aws_chime_voice_connector_termination_credentials-permissions.json"
-}

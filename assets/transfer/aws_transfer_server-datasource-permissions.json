@@ -1,0 +1,10 @@
+{
+    "aws_transfer_server": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "transfer:DescribeServer"
+        ],
+        "update": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "aws_wafregional_rule": {
+        "create": [
+            "wafregional:CreateRuleGroup",
+            "wafregional:GetRuleGroup",
+            "wafregional:ListActivatedRulesInRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ],
+        "delete": [
+            "wafregional:DeleteRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ],
+        "read": [
+            "wafregional:GetRule"
+        ],
+        "update": [
+            "wafregional:GetRule",
+            "wafregional:UpdateRule"
+        ]
+    }
+}

@@ -1,4 +1,4 @@
 {
-    "aws_mediaconvert_data_source_queue": "/assets/mediaconvert/aws_mediaconvert_data_source_queue-permissions.json",
-    "aws_mediaconvert_queue": "/assets/mediaconvert/aws_mediaconvert_queue-permissions.json"
+    "aws_media_convert_queue-datasource-permissions": "/assets/mediaconvert/aws_media_convert_queue-datasource-permissions.json",
+    "aws_media_convert_queue-resource-permissions": "/assets/mediaconvert/aws_media_convert_queue-resource-permissions.json"
 }

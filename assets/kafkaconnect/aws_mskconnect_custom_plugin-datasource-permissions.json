@@ -1,0 +1,10 @@
+{
+    "aws_mskconnect_custom_plugin": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:ListCustomPlugins"
+        ],
+        "update": []
+    }
+}

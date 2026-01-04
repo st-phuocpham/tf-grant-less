@@ -1,0 +1,8 @@
+{
+    "aws_lb_trust_store": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

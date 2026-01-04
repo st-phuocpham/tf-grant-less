@@ -1,0 +1,10 @@
+{
+    "aws_launch_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "autoscaling:DescribeLaunchConfigurations"
+        ],
+        "update": []
+    }
+}

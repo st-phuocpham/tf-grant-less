@@ -1,12 +1,12 @@
 {
-    "aws_efs_access_point": "/assets/efs/aws_efs_access_point-permissions.json",
-    "aws_efs_backup_policy": "/assets/efs/aws_efs_backup_policy-permissions.json",
-    "aws_efs_data_source_access_point": "/assets/efs/aws_efs_data_source_access_point-permissions.json",
-    "aws_efs_data_source_access_points": "/assets/efs/aws_efs_data_source_access_points-permissions.json",
-    "aws_efs_data_source_file_system": "/assets/efs/aws_efs_data_source_file_system-permissions.json",
-    "aws_efs_data_source_mount_target": "/assets/efs/aws_efs_data_source_mount_target-permissions.json",
-    "aws_efs_file_system": "/assets/efs/aws_efs_file_system-permissions.json",
-    "aws_efs_file_system_policy": "/assets/efs/aws_efs_file_system_policy-permissions.json",
-    "aws_efs_mount_target": "/assets/efs/aws_efs_mount_target-permissions.json",
-    "aws_efs_replication_configuration": "/assets/efs/aws_efs_replication_configuration-permissions.json"
+    "aws_efs_access_point-datasource-permissions": "/assets/efs/aws_efs_access_point-datasource-permissions.json",
+    "aws_efs_access_point-resource-permissions": "/assets/efs/aws_efs_access_point-resource-permissions.json",
+    "aws_efs_access_points-datasource-permissions": "/assets/efs/aws_efs_access_points-datasource-permissions.json",
+    "aws_efs_backup_policy-resource-permissions": "/assets/efs/aws_efs_backup_policy-resource-permissions.json",
+    "aws_efs_file_system-datasource-permissions": "/assets/efs/aws_efs_file_system-datasource-permissions.json",
+    "aws_efs_file_system-resource-permissions": "/assets/efs/aws_efs_file_system-resource-permissions.json",
+    "aws_efs_file_system_policy-resource-permissions": "/assets/efs/aws_efs_file_system_policy-resource-permissions.json",
+    "aws_efs_mount_target-datasource-permissions": "/assets/efs/aws_efs_mount_target-datasource-permissions.json",
+    "aws_efs_mount_target-resource-permissions": "/assets/efs/aws_efs_mount_target-resource-permissions.json",
+    "aws_efs_replication_configuration-resource-permissions": "/assets/efs/aws_efs_replication_configuration-resource-permissions.json"
 }

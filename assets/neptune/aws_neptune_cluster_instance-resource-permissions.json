@@ -1,0 +1,12 @@
+{
+    "aws_neptune_cluster_instance": {
+        "create": [
+            "neptune:CreateDBInstance",
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeDBInstances"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "aws_lakeformation_resource": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

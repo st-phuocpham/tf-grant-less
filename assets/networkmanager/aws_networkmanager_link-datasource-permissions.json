@@ -1,0 +1,10 @@
+{
+    "aws_networkmanager_link": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "networkmanager:GetLinks"
+        ],
+        "update": []
+    }
+}

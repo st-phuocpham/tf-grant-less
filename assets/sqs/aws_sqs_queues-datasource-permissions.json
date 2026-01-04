@@ -1,0 +1,8 @@
+{
+    "aws_sqs_queues": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

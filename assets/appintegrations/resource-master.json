@@ -1,5 +1,5 @@
 {
-    "aws_appintegrations_data_integration": "/assets/appintegrations/aws_appintegrations_data_integration-permissions.json",
-    "aws_appintegrations_data_source_event_integration": "/assets/appintegrations/aws_appintegrations_data_source_event_integration-permissions.json",
-    "aws_appintegrations_event_integration": "/assets/appintegrations/aws_appintegrations_event_integration-permissions.json"
+    "aws_appintegrations_data_integration-resource-permissions": "/assets/appintegrations/aws_appintegrations_data_integration-resource-permissions.json",
+    "aws_appintegrations_event_integration-datasource-permissions": "/assets/appintegrations/aws_appintegrations_event_integration-datasource-permissions.json",
+    "aws_appintegrations_event_integration-resource-permissions": "/assets/appintegrations/aws_appintegrations_event_integration-resource-permissions.json"
 }

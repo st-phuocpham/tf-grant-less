@@ -1,10 +1,10 @@
 {
-    "aws_globalaccelerator_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_accelerator-permissions.json",
-    "aws_globalaccelerator_cross_account_attachment": "/assets/globalaccelerator/aws_globalaccelerator_cross_account_attachment-permissions.json",
-    "aws_globalaccelerator_custom_routing_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_accelerator-permissions.json",
-    "aws_globalaccelerator_custom_routing_endpoint_group": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_endpoint_group-permissions.json",
-    "aws_globalaccelerator_custom_routing_listener": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_listener-permissions.json",
-    "aws_globalaccelerator_data_source_custom_routing_accelerator": "/assets/globalaccelerator/aws_globalaccelerator_data_source_custom_routing_accelerator-permissions.json",
-    "aws_globalaccelerator_endpoint_group": "/assets/globalaccelerator/aws_globalaccelerator_endpoint_group-permissions.json",
-    "aws_globalaccelerator_listener": "/assets/globalaccelerator/aws_globalaccelerator_listener-permissions.json"
+    "aws_globalaccelerator_accelerator-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_accelerator-resource-permissions.json",
+    "aws_globalaccelerator_cross_account_attachment-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_cross_account_attachment-resource-permissions.json",
+    "aws_globalaccelerator_custom_routing_accelerator-datasource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_accelerator-datasource-permissions.json",
+    "aws_globalaccelerator_custom_routing_accelerator-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_accelerator-resource-permissions.json",
+    "aws_globalaccelerator_custom_routing_endpoint_group-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_endpoint_group-resource-permissions.json",
+    "aws_globalaccelerator_custom_routing_listener-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_custom_routing_listener-resource-permissions.json",
+    "aws_globalaccelerator_endpoint_group-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_endpoint_group-resource-permissions.json",
+    "aws_globalaccelerator_listener-resource-permissions": "/assets/globalaccelerator/aws_globalaccelerator_listener-resource-permissions.json"
 }

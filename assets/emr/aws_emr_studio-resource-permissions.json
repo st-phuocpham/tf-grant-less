@@ -1,0 +1,18 @@
+{
+    "aws_emr_studio": {
+        "create": [
+            "emr:CreateStudio",
+            "emr:DescribeStudio"
+        ],
+        "delete": [
+            "emr:DeleteStudioSessionMapping"
+        ],
+        "read": [
+            "emr:GetStudioSessionMapping"
+        ],
+        "update": [
+            "emr:DescribeStudio",
+            "emr:UpdateStudio"
+        ]
+    }
+}

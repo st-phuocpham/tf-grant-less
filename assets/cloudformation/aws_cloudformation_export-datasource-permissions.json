@@ -1,0 +1,10 @@
+{
+    "aws_cloudformation_export": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "cloudformation:ListExports"
+        ],
+        "update": []
+    }
+}

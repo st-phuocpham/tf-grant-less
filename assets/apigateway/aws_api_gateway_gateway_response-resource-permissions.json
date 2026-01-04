@@ -1,0 +1,12 @@
+{
+    "aws_api_gateway_gateway_response": {
+        "create": [],
+        "delete": [
+            "apigateway:DeleteGatewayResponse"
+        ],
+        "read": [
+            "apigateway:GetGatewayResponse"
+        ],
+        "update": []
+    }
+}

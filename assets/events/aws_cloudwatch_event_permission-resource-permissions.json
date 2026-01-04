@@ -1,0 +1,18 @@
+{
+    "aws_cloudwatch_event_permission": {
+        "create": [
+            "events:DescribeEventBus",
+            "events:PutPermission"
+        ],
+        "delete": [
+            "events:RemovePermission"
+        ],
+        "read": [
+            "events:DescribeEventBus"
+        ],
+        "update": [
+            "events:DescribeEventBus",
+            "events:PutPermission"
+        ]
+    }
+}

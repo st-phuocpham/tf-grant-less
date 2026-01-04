@@ -1,0 +1,10 @@
+{
+    "aws_memorydb_user": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeUsers"
+        ],
+        "update": []
+    }
+}

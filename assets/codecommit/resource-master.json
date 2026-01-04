@@ -1,8 +1,8 @@
 {
-    "aws_codecommit_approval_rule_template": "/assets/codecommit/aws_codecommit_approval_rule_template-permissions.json",
-    "aws_codecommit_approval_rule_template_association": "/assets/codecommit/aws_codecommit_approval_rule_template_association-permissions.json",
-    "aws_codecommit_data_source_approval_rule_template": "/assets/codecommit/aws_codecommit_data_source_approval_rule_template-permissions.json",
-    "aws_codecommit_data_source_repository": "/assets/codecommit/aws_codecommit_data_source_repository-permissions.json",
-    "aws_codecommit_repository": "/assets/codecommit/aws_codecommit_repository-permissions.json",
-    "aws_codecommit_trigger": "/assets/codecommit/aws_codecommit_trigger-permissions.json"
+    "aws_codecommit_approval_rule_template-datasource-permissions": "/assets/codecommit/aws_codecommit_approval_rule_template-datasource-permissions.json",
+    "aws_codecommit_approval_rule_template-resource-permissions": "/assets/codecommit/aws_codecommit_approval_rule_template-resource-permissions.json",
+    "aws_codecommit_approval_rule_template_association-resource-permissions": "/assets/codecommit/aws_codecommit_approval_rule_template_association-resource-permissions.json",
+    "aws_codecommit_repository-datasource-permissions": "/assets/codecommit/aws_codecommit_repository-datasource-permissions.json",
+    "aws_codecommit_repository-resource-permissions": "/assets/codecommit/aws_codecommit_repository-resource-permissions.json",
+    "aws_codecommit_trigger-resource-permissions": "/assets/codecommit/aws_codecommit_trigger-resource-permissions.json"
 }

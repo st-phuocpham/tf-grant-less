@@ -1,0 +1,18 @@
+{
+    "aws_quicksight_group": {
+        "create": [
+            "quicksight:CreateGroupMembership",
+            "quicksight:ListGroupMemberships"
+        ],
+        "delete": [
+            "quicksight:DeleteGroupMembership"
+        ],
+        "read": [
+            "quicksight:DescribeGroup"
+        ],
+        "update": [
+            "quicksight:DescribeGroup",
+            "quicksight:UpdateGroup"
+        ]
+    }
+}

@@ -1,8 +1,8 @@
 {
-    "aws_lexv2models_bot": "/assets/lexv2models/aws_lexv2models_bot-permissions.json",
-    "aws_lexv2models_bot_locale": "/assets/lexv2models/aws_lexv2models_bot_locale-permissions.json",
-    "aws_lexv2models_bot_version": "/assets/lexv2models/aws_lexv2models_bot_version-permissions.json",
-    "aws_lexv2models_intent": "/assets/lexv2models/aws_lexv2models_intent-permissions.json",
-    "aws_lexv2models_slot": "/assets/lexv2models/aws_lexv2models_slot-permissions.json",
-    "aws_lexv2models_slot_type": "/assets/lexv2models/aws_lexv2models_slot_type-permissions.json"
+    "aws_lexv2models_bot-resource-permissions": "/assets/lexv2models/aws_lexv2models_bot-resource-permissions.json",
+    "aws_lexv2models_bot_locale-resource-permissions": "/assets/lexv2models/aws_lexv2models_bot_locale-resource-permissions.json",
+    "aws_lexv2models_bot_version-resource-permissions": "/assets/lexv2models/aws_lexv2models_bot_version-resource-permissions.json",
+    "aws_lexv2models_intent-resource-permissions": "/assets/lexv2models/aws_lexv2models_intent-resource-permissions.json",
+    "aws_lexv2models_slot-resource-permissions": "/assets/lexv2models/aws_lexv2models_slot-resource-permissions.json",
+    "aws_lexv2models_slot_type-resource-permissions": "/assets/lexv2models/aws_lexv2models_slot_type-resource-permissions.json"
 }

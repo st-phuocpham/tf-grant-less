@@ -1,0 +1,14 @@
+{
+    "aws_sagemaker_model_package_group": {
+        "create": [],
+        "delete": [
+            "sagemaker:DeleteModelPackageGroupPolicy"
+        ],
+        "read": [
+            "sagemaker:DescribeModelPackageGroup"
+        ],
+        "update": [
+            "sagemaker:DescribeModelPackageGroup"
+        ]
+    }
+}

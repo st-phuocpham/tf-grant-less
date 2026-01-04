@@ -1,0 +1,8 @@
+{
+    "aws_cleanrooms_collaboration": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

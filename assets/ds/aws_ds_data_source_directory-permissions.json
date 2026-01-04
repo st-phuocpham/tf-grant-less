@@ -1,8 +1,0 @@
-{
-    "aws_ds_data_source_directory": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
-    }
-}

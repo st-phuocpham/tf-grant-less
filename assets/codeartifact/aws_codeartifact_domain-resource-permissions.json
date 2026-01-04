@@ -1,0 +1,17 @@
+{
+    "aws_codeartifact_domain": {
+        "create": [
+            "codeartifact:CreateDomain",
+            "codeartifact:DescribeDomain"
+        ],
+        "delete": [
+            "codeartifact:DeleteDomainPermissionsPolicy"
+        ],
+        "read": [
+            "codeartifact:DescribeDomain"
+        ],
+        "update": [
+            "codeartifact:DescribeDomain"
+        ]
+    }
+}

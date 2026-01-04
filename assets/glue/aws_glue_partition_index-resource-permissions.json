@@ -1,0 +1,8 @@
+{
+    "aws_glue_partition_index": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

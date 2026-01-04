@@ -1,0 +1,10 @@
+{
+    "aws_redshift_orderable_cluster": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "redshift:DescribeOrderableClusterOptions"
+        ],
+        "update": []
+    }
+}

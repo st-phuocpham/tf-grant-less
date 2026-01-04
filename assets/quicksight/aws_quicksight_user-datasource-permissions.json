@@ -1,0 +1,10 @@
+{
+    "aws_quicksight_user": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "quicksight:DescribeUser"
+        ],
+        "update": []
+    }
+}

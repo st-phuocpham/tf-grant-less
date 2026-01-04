@@ -1,10 +1,10 @@
 {
-    "aws_servicediscovery_data_source_dns_namespace": "/assets/servicediscovery/aws_servicediscovery_data_source_dns_namespace-permissions.json",
-    "aws_servicediscovery_data_source_http_namespace": "/assets/servicediscovery/aws_servicediscovery_data_source_http_namespace-permissions.json",
-    "aws_servicediscovery_data_source_service": "/assets/servicediscovery/aws_servicediscovery_data_source_service-permissions.json",
-    "aws_servicediscovery_http_namespace": "/assets/servicediscovery/aws_servicediscovery_http_namespace-permissions.json",
-    "aws_servicediscovery_instance": "/assets/servicediscovery/aws_servicediscovery_instance-permissions.json",
-    "aws_servicediscovery_private_dns_namespace": "/assets/servicediscovery/aws_servicediscovery_private_dns_namespace-permissions.json",
-    "aws_servicediscovery_public_dns_namespace": "/assets/servicediscovery/aws_servicediscovery_public_dns_namespace-permissions.json",
-    "aws_servicediscovery_service": "/assets/servicediscovery/aws_servicediscovery_service-permissions.json"
+    "aws_service_discovery_dns_namespace-datasource-permissions": "/assets/servicediscovery/aws_service_discovery_dns_namespace-datasource-permissions.json",
+    "aws_service_discovery_http_namespace-datasource-permissions": "/assets/servicediscovery/aws_service_discovery_http_namespace-datasource-permissions.json",
+    "aws_service_discovery_http_namespace-resource-permissions": "/assets/servicediscovery/aws_service_discovery_http_namespace-resource-permissions.json",
+    "aws_service_discovery_instance-resource-permissions": "/assets/servicediscovery/aws_service_discovery_instance-resource-permissions.json",
+    "aws_service_discovery_private_dns_namespace-resource-permissions": "/assets/servicediscovery/aws_service_discovery_private_dns_namespace-resource-permissions.json",
+    "aws_service_discovery_public_dns_namespace-resource-permissions": "/assets/servicediscovery/aws_service_discovery_public_dns_namespace-resource-permissions.json",
+    "aws_service_discovery_service-datasource-permissions": "/assets/servicediscovery/aws_service_discovery_service-datasource-permissions.json",
+    "aws_service_discovery_service-resource-permissions": "/assets/servicediscovery/aws_service_discovery_service-resource-permissions.json"
 }

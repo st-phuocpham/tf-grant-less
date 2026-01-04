@@ -1,0 +1,8 @@
+{
+    "aws_scheduler_schedule_group": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

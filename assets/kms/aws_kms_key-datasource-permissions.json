@@ -1,0 +1,10 @@
+{
+    "aws_kms_key": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kms:DescribeKey"
+        ],
+        "update": []
+    }
+}

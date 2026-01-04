@@ -1,0 +1,11 @@
+{
+    "aws_s3_object": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "s3:ListObjectsV2",
+            "s3:Options"
+        ],
+        "update": []
+    }
+}

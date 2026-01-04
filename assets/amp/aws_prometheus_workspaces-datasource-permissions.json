@@ -1,0 +1,10 @@
+{
+    "aws_prometheus_workspaces": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "amp:ListWorkspaces"
+        ],
+        "update": []
+    }
+}

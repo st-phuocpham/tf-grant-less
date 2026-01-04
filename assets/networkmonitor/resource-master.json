@@ -1,4 +1,4 @@
 {
-    "aws_networkmonitor_monitor": "/assets/networkmonitor/aws_networkmonitor_monitor-permissions.json",
-    "aws_networkmonitor_probe": "/assets/networkmonitor/aws_networkmonitor_probe-permissions.json"
+    "aws_networkmonitor_monitor-resource-permissions": "/assets/networkmonitor/aws_networkmonitor_monitor-resource-permissions.json",
+    "aws_networkmonitor_probe-resource-permissions": "/assets/networkmonitor/aws_networkmonitor_probe-resource-permissions.json"
 }

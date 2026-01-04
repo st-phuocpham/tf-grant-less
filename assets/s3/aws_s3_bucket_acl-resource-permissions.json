@@ -1,0 +1,8 @@
+{
+    "aws_s3_bucket_acl": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

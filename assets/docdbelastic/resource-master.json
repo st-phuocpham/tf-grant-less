@@ -1,3 +1,3 @@
 {
-    "aws_docdbelastic_cluster": "/assets/docdbelastic/aws_docdbelastic_cluster-permissions.json"
+    "aws_docdbelastic_cluster-resource-permissions": "/assets/docdbelastic/aws_docdbelastic_cluster-resource-permissions.json"
 }

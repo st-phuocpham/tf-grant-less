@@ -1,4 +1,4 @@
 {
-    "aws_costoptimizationhub_enrollment_status": "/assets/costoptimizationhub/aws_costoptimizationhub_enrollment_status-permissions.json",
-    "aws_costoptimizationhub_preferences": "/assets/costoptimizationhub/aws_costoptimizationhub_preferences-permissions.json"
+    "aws_costoptimizationhub_enrollment_status-resource-permissions": "/assets/costoptimizationhub/aws_costoptimizationhub_enrollment_status-resource-permissions.json",
+    "aws_costoptimizationhub_preferences-resource-permissions": "/assets/costoptimizationhub/aws_costoptimizationhub_preferences-resource-permissions.json"
 }

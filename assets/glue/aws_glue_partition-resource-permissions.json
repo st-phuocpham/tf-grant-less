@@ -1,0 +1,19 @@
+{
+    "aws_glue_partition": {
+        "create": [
+            "glue:CreatePartitionIndex",
+            "glue:GetPartitionIndexes"
+        ],
+        "delete": [
+            "glue:DeletePartitionIndex",
+            "glue:GetPartitionIndexes"
+        ],
+        "read": [
+            "glue:GetPartition"
+        ],
+        "update": [
+            "glue:GetPartition",
+            "glue:UpdatePartition"
+        ]
+    }
+}

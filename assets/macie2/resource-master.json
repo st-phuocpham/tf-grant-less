@@ -1,11 +1,11 @@
 {
-    "aws_macie2_account": "/assets/macie2/aws_macie2_account-permissions.json",
-    "aws_macie2_classification_export_configuration": "/assets/macie2/aws_macie2_classification_export_configuration-permissions.json",
-    "aws_macie2_classification_job": "/assets/macie2/aws_macie2_classification_job-permissions.json",
-    "aws_macie2_custom_data_identifier": "/assets/macie2/aws_macie2_custom_data_identifier-permissions.json",
-    "aws_macie2_findings_filter": "/assets/macie2/aws_macie2_findings_filter-permissions.json",
-    "aws_macie2_invitation_accepter": "/assets/macie2/aws_macie2_invitation_accepter-permissions.json",
-    "aws_macie2_member": "/assets/macie2/aws_macie2_member-permissions.json",
-    "aws_macie2_organization_admin_account": "/assets/macie2/aws_macie2_organization_admin_account-permissions.json",
-    "aws_macie2_organization_configuration": "/assets/macie2/aws_macie2_organization_configuration-permissions.json"
+    "aws_macie2_account-resource-permissions": "/assets/macie2/aws_macie2_account-resource-permissions.json",
+    "aws_macie2_classification_export_configuration-resource-permissions": "/assets/macie2/aws_macie2_classification_export_configuration-resource-permissions.json",
+    "aws_macie2_classification_job-resource-permissions": "/assets/macie2/aws_macie2_classification_job-resource-permissions.json",
+    "aws_macie2_custom_data_identifier-resource-permissions": "/assets/macie2/aws_macie2_custom_data_identifier-resource-permissions.json",
+    "aws_macie2_findings_filter-resource-permissions": "/assets/macie2/aws_macie2_findings_filter-resource-permissions.json",
+    "aws_macie2_invitation_accepter-resource-permissions": "/assets/macie2/aws_macie2_invitation_accepter-resource-permissions.json",
+    "aws_macie2_member-resource-permissions": "/assets/macie2/aws_macie2_member-resource-permissions.json",
+    "aws_macie2_organization_admin_account-resource-permissions": "/assets/macie2/aws_macie2_organization_admin_account-resource-permissions.json",
+    "aws_macie2_organization_configuration-resource-permissions": "/assets/macie2/aws_macie2_organization_configuration-resource-permissions.json"
 }

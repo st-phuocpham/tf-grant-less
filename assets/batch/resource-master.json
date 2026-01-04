@@ -1,10 +1,9 @@
 {
-    "aws_batch_compute_environment": "/assets/batch/aws_batch_compute_environment-permissions.json",
-    "aws_batch_data_source_compute_environment": "/assets/batch/aws_batch_data_source_compute_environment-permissions.json",
-    "aws_batch_data_source_job_queue": "/assets/batch/aws_batch_data_source_job_queue-permissions.json",
-    "aws_batch_data_source_scheduling_policy": "/assets/batch/aws_batch_data_source_scheduling_policy-permissions.json",
-    "aws_batch_job_definition": "/assets/batch/aws_batch_job_definition-permissions.json",
-    "aws_batch_job_queue": "/assets/batch/aws_batch_job_queue-permissions.json",
-    "aws_batch_job_queue_resource": "/assets/batch/aws_batch_job_queue_resource-permissions.json",
-    "aws_batch_scheduling_policy": "/assets/batch/aws_batch_scheduling_policy-permissions.json"
+    "aws_batch_compute_environment-datasource-permissions": "/assets/batch/aws_batch_compute_environment-datasource-permissions.json",
+    "aws_batch_compute_environment-resource-permissions": "/assets/batch/aws_batch_compute_environment-resource-permissions.json",
+    "aws_batch_job_definition-resource-permissions": "/assets/batch/aws_batch_job_definition-resource-permissions.json",
+    "aws_batch_job_queue-datasource-permissions": "/assets/batch/aws_batch_job_queue-datasource-permissions.json",
+    "aws_batch_job_queue-resource-permissions": "/assets/batch/aws_batch_job_queue-resource-permissions.json",
+    "aws_batch_scheduling_policy-datasource-permissions": "/assets/batch/aws_batch_scheduling_policy-datasource-permissions.json",
+    "aws_batch_scheduling_policy-resource-permissions": "/assets/batch/aws_batch_scheduling_policy-resource-permissions.json"
 }

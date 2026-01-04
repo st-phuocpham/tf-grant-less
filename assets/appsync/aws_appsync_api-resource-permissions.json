@@ -1,0 +1,8 @@
+{
+    "aws_appsync_api": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

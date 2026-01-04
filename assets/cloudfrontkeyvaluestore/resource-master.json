@@ -1,4 +1,4 @@
 {
-    "aws_cloudfrontkeyvaluestore_key": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_key-permissions.json",
-    "aws_cloudfrontkeyvaluestore_keys_exclusive": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_keys_exclusive-permissions.json"
+    "aws_cloudfrontkeyvaluestore_key-resource-permissions": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_key-resource-permissions.json",
+    "aws_cloudfrontkeyvaluestore_keys_exclusive-resource-permissions": "/assets/cloudfrontkeyvaluestore/aws_cloudfrontkeyvaluestore_keys_exclusive-resource-permissions.json"
 }

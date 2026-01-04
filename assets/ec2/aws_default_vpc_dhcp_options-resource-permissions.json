@@ -1,0 +1,10 @@
+{
+    "aws_default_vpc_dhcp_options": {
+        "create": [
+            "ec2:DescribeDhcpOptions"
+        ],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "aws_db_proxy_target": {
+        "create": [
+            "rds:DescribeDBProxyTargets",
+            "rds:RegisterDBProxyTargets"
+        ],
+        "delete": [],
+        "read": [
+            "rds:DescribeDBProxyTargets"
+        ],
+        "update": []
+    }
+}

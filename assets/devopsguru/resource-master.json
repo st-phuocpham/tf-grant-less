@@ -1,7 +1,6 @@
 {
-    "aws_devopsguru_collection_data_source.": "/assets/devopsguru/aws_devopsguru_collection_data_source.-permissions.json",
-    "aws_devopsguru_collection_resource.": "/assets/devopsguru/aws_devopsguru_collection_resource.-permissions.json",
-    "aws_devopsguru_event_sources_config": "/assets/devopsguru/aws_devopsguru_event_sources_config-permissions.json",
-    "aws_devopsguru_notification_channel": "/assets/devopsguru/aws_devopsguru_notification_channel-permissions.json",
-    "aws_devopsguru_service_integration": "/assets/devopsguru/aws_devopsguru_service_integration-permissions.json"
+    "aws_devopsguru_event_sources_config-resource-permissions": "/assets/devopsguru/aws_devopsguru_event_sources_config-resource-permissions.json",
+    "aws_devopsguru_notification_channel-resource-permissions": "/assets/devopsguru/aws_devopsguru_notification_channel-resource-permissions.json",
+    "aws_devopsguru_resource_collection-resource-permissions": "/assets/devopsguru/aws_devopsguru_resource_collection-resource-permissions.json",
+    "aws_devopsguru_service_integration-resource-permissions": "/assets/devopsguru/aws_devopsguru_service_integration-resource-permissions.json"
 }

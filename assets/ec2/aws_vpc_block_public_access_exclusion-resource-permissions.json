@@ -1,0 +1,8 @@
+{
+    "aws_vpc_block_public_access_exclusion": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

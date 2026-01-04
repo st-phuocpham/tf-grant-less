@@ -1,0 +1,16 @@
+{
+    "aws_kinesis_resource_policy": {
+        "create": [
+            "kinesis:PutResourcePolicy"
+        ],
+        "delete": [
+            "kinesis:DeleteResourcePolicy"
+        ],
+        "read": [
+            "kinesis:GetResourcePolicy"
+        ],
+        "update": [
+            "kinesis:PutResourcePolicy"
+        ]
+    }
+}

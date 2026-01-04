@@ -1,0 +1,10 @@
+{
+    "aws_schemas_registry_policy": {
+        "create": [],
+        "delete": [
+            "schemas:DeleteResourcePolicy"
+        ],
+        "read": [],
+        "update": []
+    }
+}

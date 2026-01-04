@@ -1,7 +1,7 @@
 {
-    "aws_amplify_app": "/assets/amplify/aws_amplify_app-permissions.json",
-    "aws_amplify_backend_environment": "/assets/amplify/aws_amplify_backend_environment-permissions.json",
-    "aws_amplify_branch": "/assets/amplify/aws_amplify_branch-permissions.json",
-    "aws_amplify_domain_association": "/assets/amplify/aws_amplify_domain_association-permissions.json",
-    "aws_amplify_webhook": "/assets/amplify/aws_amplify_webhook-permissions.json"
+    "aws_amplify_app-resource-permissions": "/assets/amplify/aws_amplify_app-resource-permissions.json",
+    "aws_amplify_backend_environment-resource-permissions": "/assets/amplify/aws_amplify_backend_environment-resource-permissions.json",
+    "aws_amplify_branch-resource-permissions": "/assets/amplify/aws_amplify_branch-resource-permissions.json",
+    "aws_amplify_domain_association-resource-permissions": "/assets/amplify/aws_amplify_domain_association-resource-permissions.json",
+    "aws_amplify_webhook-resource-permissions": "/assets/amplify/aws_amplify_webhook-resource-permissions.json"
 }

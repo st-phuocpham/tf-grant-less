@@ -1,6 +1,0 @@
-{
-    "aws_transcribe_language_model": "/assets/transcribe/aws_transcribe_language_model-permissions.json",
-    "aws_transcribe_medical_vocabulary": "/assets/transcribe/aws_transcribe_medical_vocabulary-permissions.json",
-    "aws_transcribe_vocabulary": "/assets/transcribe/aws_transcribe_vocabulary-permissions.json",
-    "aws_transcribe_vocabulary_filter": "/assets/transcribe/aws_transcribe_vocabulary_filter-permissions.json"
-}

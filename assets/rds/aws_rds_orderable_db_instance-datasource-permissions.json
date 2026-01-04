@@ -1,0 +1,10 @@
+{
+    "aws_rds_orderable_db_instance": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "rds:DescribeOrderableDBInstanceOptions"
+        ],
+        "update": []
+    }
+}

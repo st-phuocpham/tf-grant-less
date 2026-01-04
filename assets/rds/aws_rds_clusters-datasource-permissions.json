@@ -1,0 +1,8 @@
+{
+    "aws_rds_clusters": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_imagebuilder_distribution_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "imagebuilder:GetDistributionConfiguration"
+        ],
+        "update": []
+    }
+}

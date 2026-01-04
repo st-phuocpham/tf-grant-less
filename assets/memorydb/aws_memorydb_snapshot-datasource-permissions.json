@@ -1,0 +1,10 @@
+{
+    "aws_memorydb_snapshot": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "memorydb:DescribeSnapshots"
+        ],
+        "update": []
+    }
+}

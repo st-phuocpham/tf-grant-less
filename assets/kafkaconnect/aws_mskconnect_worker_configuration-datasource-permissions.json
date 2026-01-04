@@ -1,0 +1,11 @@
+{
+    "aws_mskconnect_worker_configuration": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "kafkaconnect:DescribeWorkerConfiguration",
+            "kafkaconnect:ListWorkerConfigurations"
+        ],
+        "update": []
+    }
+}

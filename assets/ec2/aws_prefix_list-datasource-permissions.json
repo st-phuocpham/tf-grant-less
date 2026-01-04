@@ -1,0 +1,10 @@
+{
+    "aws_prefix_list": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ec2:DescribePrefixLists"
+        ],
+        "update": []
+    }
+}

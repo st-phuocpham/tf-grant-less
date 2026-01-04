@@ -1,0 +1,11 @@
+{
+    "aws_ecr_image": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "ecr:DescribeImages",
+            "ecr:DescribeRepositories"
+        ],
+        "update": []
+    }
+}

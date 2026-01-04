@@ -1,5 +1,20 @@
 import { useState, useEffect } from 'react'
 
+// Function to format resource names for display
+const formatResourceName = (resourceName) => {
+  if (resourceName.endsWith('-resource-permissions')) {
+    const baseName = resourceName.replace('-resource-permissions', '')
+    return `[Resource] ${baseName}`
+  }
+  
+  if (resourceName.endsWith('-datasource-permissions')) {
+    const baseName = resourceName.replace('-datasource-permissions', '')
+    return `[Datasource] ${baseName}`
+  }
+  
+  return resourceName
+}
+
 const ResourceList = ({ service, onResourceSelect, onContentLoad, selectedResource }) => {
   const [resources, setResources] = useState({})
   const [loading, setLoading] = useState(false)
@@ -45,10 +60,12 @@ const ResourceList = ({ service, onResourceSelect, onContentLoad, selectedResour
     }
   }
 
-  // Filter resources based on search term
-  const filteredResources = Object.entries(resources).filter(([resourceName]) =>
-    resourceName.toLowerCase().includes(searchTerm.toLowerCase())
-  )
+  // Filter and sort resources based on search term
+  const filteredResources = Object.entries(resources)
+    .filter(([resourceName]) =>
+      resourceName.toLowerCase().includes(searchTerm.toLowerCase())
+    )
+    .sort(([a], [b]) => a.localeCompare(b))
 
   if (!service) return null
   if (loading) return <div className="loading">Loading resources...</div>
@@ -88,7 +105,7 @@ const ResourceList = ({ service, onResourceSelect, onContentLoad, selectedResour
                 className={`resource-item ${selectedResource === resourceName ? 'selected' : ''}`}
                 onClick={() => handleResourceClick(resourceName, resourceUrl)}
               >
-                {resourceName}
+                {formatResourceName(resourceName)}
               </li>
             ))}
           </ul>

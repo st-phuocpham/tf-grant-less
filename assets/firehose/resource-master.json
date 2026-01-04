@@ -1,4 +1,4 @@
 {
-    "aws_firehose_data_source_delivery_stream": "/assets/firehose/aws_firehose_data_source_delivery_stream-permissions.json",
-    "aws_firehose_delivery_stream": "/assets/firehose/aws_firehose_delivery_stream-permissions.json"
+    "aws_kinesis_firehose_delivery_stream-datasource-permissions": "/assets/firehose/aws_kinesis_firehose_delivery_stream-datasource-permissions.json",
+    "aws_kinesis_firehose_delivery_stream-resource-permissions": "/assets/firehose/aws_kinesis_firehose_delivery_stream-resource-permissions.json"
 }

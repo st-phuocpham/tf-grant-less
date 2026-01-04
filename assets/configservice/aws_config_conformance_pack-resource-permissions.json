@@ -1,0 +1,13 @@
+{
+    "aws_config_conformance_pack": {
+        "create": [],
+        "delete": [
+            "configservice:DeleteConformancePack",
+            "configservice:DescribeConformancePackStatus"
+        ],
+        "read": [
+            "configservice:DescribeConformancePacks"
+        ],
+        "update": []
+    }
+}

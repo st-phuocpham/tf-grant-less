@@ -1,0 +1,18 @@
+{
+    "aws_appsync_datasource": {
+        "create": [
+            "appsync:CreateDataSource",
+            "appsync:GetDataSource"
+        ],
+        "delete": [
+            "appsync:DeleteDataSource"
+        ],
+        "read": [
+            "appsync:GetDataSource"
+        ],
+        "update": [
+            "appsync:GetDataSource",
+            "appsync:UpdateDataSource"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "aws_route53_resolver_rules": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "route53resolver:ListResolverRules"
+        ],
+        "update": []
+    }
+}

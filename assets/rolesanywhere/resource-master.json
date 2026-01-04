@@ -1,4 +1,4 @@
 {
-    "aws_rolesanywhere_profile": "/assets/rolesanywhere/aws_rolesanywhere_profile-permissions.json",
-    "aws_rolesanywhere_trust_anchor": "/assets/rolesanywhere/aws_rolesanywhere_trust_anchor-permissions.json"
+    "aws_rolesanywhere_profile-resource-permissions": "/assets/rolesanywhere/aws_rolesanywhere_profile-resource-permissions.json",
+    "aws_rolesanywhere_trust_anchor-resource-permissions": "/assets/rolesanywhere/aws_rolesanywhere_trust_anchor-resource-permissions.json"
 }

@@ -1,4 +1,4 @@
 {
-    "aws_paymentcryptography_key": "/assets/paymentcryptography/aws_paymentcryptography_key-permissions.json",
-    "aws_paymentcryptography_key_alias": "/assets/paymentcryptography/aws_paymentcryptography_key_alias-permissions.json"
+    "aws_paymentcryptography_key-resource-permissions": "/assets/paymentcryptography/aws_paymentcryptography_key-resource-permissions.json",
+    "aws_paymentcryptography_key_alias-resource-permissions": "/assets/paymentcryptography/aws_paymentcryptography_key_alias-resource-permissions.json"
 }

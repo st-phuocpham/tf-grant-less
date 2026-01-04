@@ -1,0 +1,10 @@
+{
+    "aws_waf_web_acl": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "waf:ListWebACLs"
+        ],
+        "update": []
+    }
+}

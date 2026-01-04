@@ -1,0 +1,10 @@
+{
+    "aws_servicecatalog_constraint": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "servicecatalog:DescribeConstraint"
+        ],
+        "update": []
+    }
+}

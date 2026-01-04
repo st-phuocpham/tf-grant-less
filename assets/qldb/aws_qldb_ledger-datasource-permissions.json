@@ -1,0 +1,11 @@
+{
+    "aws_qldb_ledger": {
+        "create": [],
+        "delete": [],
+        "read": [
+            "qldb:DescribeLedger",
+            "qldb:ListTagsForResource"
+        ],
+        "update": []
+    }
+}

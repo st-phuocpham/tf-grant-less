@@ -1,4 +1,4 @@
 {
-    "aws_appflow_connector_profile": "/assets/appflow/aws_appflow_connector_profile-permissions.json",
-    "aws_appflow_flow": "/assets/appflow/aws_appflow_flow-permissions.json"
+    "aws_appflow_connector_profile-resource-permissions": "/assets/appflow/aws_appflow_connector_profile-resource-permissions.json",
+    "aws_appflow_flow-resource-permissions": "/assets/appflow/aws_appflow_flow-resource-permissions.json"
 }

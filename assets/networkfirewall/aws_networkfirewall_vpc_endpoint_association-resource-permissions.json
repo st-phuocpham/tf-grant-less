@@ -1,0 +1,8 @@
+{
+    "aws_networkfirewall_vpc_endpoint_association": {
+        "create": [],
+        "delete": [],
+        "read": [],
+        "update": []
+    }
+}

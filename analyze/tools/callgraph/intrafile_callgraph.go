@@ -15,6 +15,7 @@
 package main
 
 import (
+	"encoding/json"
 	"flag"
 	"fmt"
 	"go/ast"
@@ -140,6 +141,9 @@ func main() {
 	funcDecls := map[string]*ast.FuncDecl{} // Map full names to their AST declarations
 	// Track external functions that are called but not defined in our files
 	externalCallees := map[string]bool{}
+
+	// Mapping from factory/function name -> type name (optional JSON output)
+	mapping := map[string]string{}
 
 	// First pass: discover all function declarations
 	for _, node := range files {
@@ -299,4 +303,119 @@ func main() {
 
 	// Close the DOT graph
 	fmt.Fprintln(w, "}")
+
+	// Extract Factory->TypeName mappings from parsed files and write to the same folder as -o
+	{
+		for _, node := range files {
+			// Only process service_package_gen.go files
+			if !strings.HasSuffix(fset.Position(node.Pos()).Filename, "service_package_gen.go") {
+				continue
+			}
+
+			ast.Inspect(node, func(n ast.Node) bool {
+				// Look for function declarations
+				fd, ok := n.(*ast.FuncDecl)
+				if !ok {
+					return true
+				}
+
+				// Only process specific functions: FrameworkResources, SDKDataSources, SDKResources
+				if fd.Name == nil ||
+					(fd.Name.Name != "FrameworkResources" &&
+						fd.Name.Name != "SDKDataSources" &&
+						fd.Name.Name != "SDKResources") {
+					return true
+				}
+
+				// Only search within the body of these specific functions
+				if fd.Body == nil {
+					return true
+				}
+
+				ast.Inspect(fd.Body, func(inner ast.Node) bool {
+					// Look for composite literals (possibly slices of structs)
+					cl, ok := inner.(*ast.CompositeLit)
+					if !ok {
+						return true
+					}
+
+					// For each element in this composite literal, check if it's a composite literal
+					for _, elt := range cl.Elts {
+						innerCl, ok := elt.(*ast.CompositeLit)
+						if !ok {
+							continue
+						}
+
+						var factoryName string
+						var typeName string
+						for _, e := range innerCl.Elts {
+							kv, ok := e.(*ast.KeyValueExpr)
+							if !ok {
+								continue
+							}
+							keyIdent, ok := kv.Key.(*ast.Ident)
+							if !ok {
+								continue
+							}
+							switch keyIdent.Name {
+							case "Factory":
+								switch v := kv.Value.(type) {
+								case *ast.Ident:
+									factoryName = v.Name
+								case *ast.SelectorExpr:
+									if id, ok := v.X.(*ast.Ident); ok {
+										factoryName = id.Name + "." + v.Sel.Name
+									} else {
+										factoryName = v.Sel.Name
+									}
+								}
+							case "TypeName":
+								if bl, ok := kv.Value.(*ast.BasicLit); ok && bl.Kind == token.STRING {
+									typeName = strings.Trim(bl.Value, "\"")
+								}
+							}
+						}
+						if factoryName != "" && typeName != "" {
+							mapping[factoryName] = typeName
+						}
+					}
+					return true
+				})
+				return true
+			})
+		}
+
+		// Write mapping to terraform_resource_mapping.json in the same directory as the DOT output
+		if len(mapping) > 0 {
+			var outDir string
+			if *out == "-" {
+				outDir = "."
+			} else {
+				outDir = filepath.Dir(*out)
+				if outDir == "" {
+					outDir = "."
+				}
+			}
+			if outDir != "." {
+				_ = os.MkdirAll(outDir, 0o755)
+			}
+			outPath := filepath.Join(outDir, "terraform_resource_mapping.json")
+			f, err := os.Create(outPath)
+			if err != nil {
+				fmt.Fprintf(os.Stderr, "failed to create %s: %s\n", outPath, err)
+				os.Exit(1)
+			}
+			enc := json.NewEncoder(f)
+			enc.SetIndent("", "    ")
+			if err := enc.Encode(mapping); err != nil {
+				fmt.Fprintf(os.Stderr, "failed to write mapping json: %s\n", err)
+				f.Close()
+				os.Exit(1)
+			}
+			f.Close()
+			fmt.Fprintf(os.Stderr, "wrote %s with %d entries\n", outPath, len(mapping))
+		} else {
+			fmt.Fprintln(os.Stderr, "no mappings found to write")
+		}
+	}
 }
