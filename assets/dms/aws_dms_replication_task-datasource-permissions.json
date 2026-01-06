@@ -2,6 +2,7 @@
     "aws_dms_replication_task": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dms:DescribeReplicationTasks"
         ],

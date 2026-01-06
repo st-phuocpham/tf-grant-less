@@ -5,6 +5,11 @@
             "servicediscovery:DeregisterInstance",
             "servicediscovery:GetOperation"
         ],
+        "put": [
+            "servicediscovery:GetInstance",
+            "servicediscovery:GetOperation",
+            "servicediscovery:RegisterInstance"
+        ],
         "read": [
             "servicediscovery:GetInstance"
         ],

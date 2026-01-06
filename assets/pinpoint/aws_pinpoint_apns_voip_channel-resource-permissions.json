@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteApnsVoipChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetApnsVoipChannel"
         ],

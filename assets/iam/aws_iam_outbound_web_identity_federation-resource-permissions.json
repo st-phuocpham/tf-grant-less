@@ -6,6 +6,7 @@
         "delete": [
             "iam:DisableOutboundWebIdentityFederation"
         ],
+        "put": [],
         "read": [
             "iam:GetOutboundWebIdentityFederationInfo"
         ],

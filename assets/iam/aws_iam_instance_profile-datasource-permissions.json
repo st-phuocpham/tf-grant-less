@@ -2,8 +2,9 @@
     "aws_iam_instance_profile": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "iam:ListInstanceProfilesForRole"
+            "iam:GetInstanceProfile"
         ],
         "update": []
     }

@@ -5,6 +5,7 @@
             "securityhub:DescribeOrganizationConfiguration",
             "securityhub:UpdateOrganizationConfiguration"
         ],
+        "put": [],
         "read": [
             "securityhub:DescribeOrganizationConfiguration"
         ],

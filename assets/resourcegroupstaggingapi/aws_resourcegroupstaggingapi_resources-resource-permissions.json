@@ -2,6 +2,7 @@
     "aws_resourcegroupstaggingapi_resources": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "resourcegroupstaggingapi:GetResources"
         ],

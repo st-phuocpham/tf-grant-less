@@ -5,6 +5,7 @@
             "rds:DescribeDBInstances"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeDBInstances"
         ],

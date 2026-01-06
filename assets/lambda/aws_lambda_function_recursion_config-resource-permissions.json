@@ -6,6 +6,7 @@
         "delete": [
             "lambda:PutFunctionRecursionConfig"
         ],
+        "put": [],
         "read": [
             "lambda:GetFunctionRecursionConfig"
         ],

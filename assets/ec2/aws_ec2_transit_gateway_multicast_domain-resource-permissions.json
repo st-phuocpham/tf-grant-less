@@ -8,9 +8,12 @@
             "ec2:DisassociateTransitGatewayMulticastDomain",
             "ec2:GetTransitGatewayMulticastDomainAssociations"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeTransitGatewayMulticastDomains"
         ],
-        "update": []
+        "update": [
+            "ec2:DescribeTransitGatewayMulticastDomains"
+        ]
     }
 }

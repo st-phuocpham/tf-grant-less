@@ -2,6 +2,7 @@
     "aws_cleanrooms_configured_table": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

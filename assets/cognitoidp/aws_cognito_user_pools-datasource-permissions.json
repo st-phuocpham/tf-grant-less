@@ -2,6 +2,7 @@
     "aws_cognito_user_pools": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

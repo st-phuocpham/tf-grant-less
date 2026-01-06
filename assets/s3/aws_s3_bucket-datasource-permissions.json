@@ -2,6 +2,7 @@
     "aws_s3_bucket": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "s3:GetBucketWebsite",
             "s3:HeadBucket",

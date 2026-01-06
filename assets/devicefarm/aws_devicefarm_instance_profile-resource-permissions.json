@@ -9,6 +9,7 @@
         "delete": [
             "devicefarm:DeleteInstanceProfile"
         ],
+        "put": [],
         "read": [
             "devicefarm:GetInstanceProfile"
         ],

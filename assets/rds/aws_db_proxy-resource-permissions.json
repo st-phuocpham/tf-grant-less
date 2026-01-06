@@ -5,10 +5,15 @@
             "rds:DescribeDBProxyEndpoints"
         ],
         "delete": [
-            "rds:DeregisterDBProxyTargets"
+            "rds:DeleteDBProxyEndpoint",
+            "rds:DescribeDBProxyEndpoints"
+        ],
+        "put": [
+            "rds:DescribeDBProxyTargetGroups",
+            "rds:ModifyDBProxyTargetGroup"
         ],
         "read": [
-            "rds:DescribeDBProxies"
+            "rds:DescribeDBProxyTargets"
         ],
         "update": [
             "rds:DescribeDBProxies",

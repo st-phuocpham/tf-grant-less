@@ -9,6 +9,7 @@
             "kms:RetireGrant",
             "kms:RevokeGrant"
         ],
+        "put": [],
         "read": [
             "kms:ListGrants"
         ],

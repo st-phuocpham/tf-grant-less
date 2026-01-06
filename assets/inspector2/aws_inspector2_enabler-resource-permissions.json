@@ -2,6 +2,7 @@
     "aws_inspector2_enabler": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

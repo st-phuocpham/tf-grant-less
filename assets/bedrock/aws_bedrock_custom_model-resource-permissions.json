@@ -9,6 +9,7 @@
             "bedrock:GetModelCustomizationJob",
             "bedrock:StopModelCustomizationJob"
         ],
+        "put": [],
         "read": [
             "bedrock:GetCustomModel",
             "bedrock:GetModelCustomizationJob"

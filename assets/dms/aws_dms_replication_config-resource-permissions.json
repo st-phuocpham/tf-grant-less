@@ -11,6 +11,7 @@
             "dms:DescribeReplications",
             "dms:StopReplication"
         ],
+        "put": [],
         "read": [
             "dms:DescribeReplicationConfigs"
         ],

@@ -8,6 +8,7 @@
             "redshift:DeleteEndpointAccess",
             "redshift:DescribeEndpointAccess"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeEndpointAccess"
         ],

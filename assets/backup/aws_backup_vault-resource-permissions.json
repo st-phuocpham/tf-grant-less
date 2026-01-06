@@ -5,8 +5,9 @@
             "backup:PutBackupVaultNotifications"
         ],
         "delete": [
-            "backup:DeleteBackupVaultAccessPolicy"
+            "backup:DeleteBackupVaultLockConfiguration"
         ],
+        "put": [],
         "read": [
             "backup:DescribeBackupVault"
         ],

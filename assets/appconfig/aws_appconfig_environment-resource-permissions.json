@@ -6,6 +6,7 @@
         "delete": [
             "appconfig:DeleteEnvironment"
         ],
+        "put": [],
         "read": [
             "appconfig:GetEnvironment"
         ],

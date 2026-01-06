@@ -2,6 +2,7 @@
     "aws_cloudfront_origin_request_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:GetOriginRequestPolicy",
             "cloudfront:ListOriginRequestPolicies"

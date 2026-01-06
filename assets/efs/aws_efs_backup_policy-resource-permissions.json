@@ -8,6 +8,7 @@
             "efs:DescribeBackupPolicy",
             "efs:PutBackupPolicy"
         ],
+        "put": [],
         "read": [
             "efs:DescribeBackupPolicy"
         ],

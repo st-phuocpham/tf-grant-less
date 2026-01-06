@@ -2,6 +2,7 @@
     "aws_servicecatalog_launch_paths": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "servicecatalog:ListLaunchPaths"
         ],

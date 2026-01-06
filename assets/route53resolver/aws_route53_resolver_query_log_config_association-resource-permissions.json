@@ -2,6 +2,7 @@
     "aws_route53_resolver_query_log_config_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

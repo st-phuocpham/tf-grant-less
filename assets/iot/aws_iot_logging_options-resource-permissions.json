@@ -2,6 +2,10 @@
     "aws_iot_logging_options": {
         "create": [],
         "delete": [],
+        "put": [
+            "iot:GetV2LoggingOptions",
+            "iot:SetV2LoggingOptions"
+        ],
         "read": [
             "iot:GetV2LoggingOptions"
         ],

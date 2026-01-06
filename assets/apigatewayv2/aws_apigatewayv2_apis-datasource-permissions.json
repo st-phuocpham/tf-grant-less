@@ -2,9 +2,8 @@
     "aws_apigatewayv2_apis": {
         "create": [],
         "delete": [],
-        "read": [
-            "apigatewayv2:GetApis"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

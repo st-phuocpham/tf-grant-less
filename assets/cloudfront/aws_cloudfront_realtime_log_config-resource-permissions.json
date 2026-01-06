@@ -7,6 +7,7 @@
         "delete": [
             "cloudfront:DeleteRealtimeLogConfig"
         ],
+        "put": [],
         "read": [
             "cloudfront:GetRealtimeLogConfig"
         ],

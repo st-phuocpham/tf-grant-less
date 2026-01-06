@@ -8,6 +8,7 @@
             "elasticache:DeleteServerlessCache",
             "elasticache:DescribeServerlessCaches"
         ],
+        "put": [],
         "read": [
             "elasticache:DescribeServerlessCaches"
         ],

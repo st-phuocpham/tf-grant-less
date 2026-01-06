@@ -4,6 +4,7 @@
             "macie2:UpdateOrganizationConfiguration"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "macie2:DescribeOrganizationConfiguration"
         ],

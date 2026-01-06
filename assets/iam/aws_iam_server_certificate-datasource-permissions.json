@@ -2,6 +2,7 @@
     "aws_iam_server_certificate": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetServerCertificate",
             "iam:ListServerCertificates"

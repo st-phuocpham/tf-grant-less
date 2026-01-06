@@ -7,8 +7,9 @@
         "delete": [
             "apigatewayv2:DeleteIntegrationResponse"
         ],
+        "put": [],
         "read": [
-            "apigatewayv2:GetIntegration"
+            "apigatewayv2:GetIntegrationResponse"
         ],
         "update": [
             "apigatewayv2:GetIntegration",

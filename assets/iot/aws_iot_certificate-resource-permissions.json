@@ -11,6 +11,7 @@
             "iot:DeleteCertificate",
             "iot:UpdateCertificate"
         ],
+        "put": [],
         "read": [
             "iot:DescribeCertificate"
         ],

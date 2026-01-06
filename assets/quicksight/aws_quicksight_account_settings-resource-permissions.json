@@ -5,6 +5,7 @@
             "quicksight:UpdateAccountSettings"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "quicksight:DescribeAccountSettings"
         ],

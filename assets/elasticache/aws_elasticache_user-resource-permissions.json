@@ -10,6 +10,7 @@
             "elasticache:DeleteUserGroup",
             "elasticache:DescribeUserGroups"
         ],
+        "put": [],
         "read": [
             "elasticache:DescribeUsers"
         ],

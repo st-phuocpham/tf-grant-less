@@ -7,7 +7,14 @@
             "ec2:DescribeVpcPeeringConnections",
             "ec2:ModifyVpcPeeringConnectionOptions"
         ],
-        "delete": [],
+        "delete": [
+            "ec2:DescribeVpcs",
+            "ec2:DisassociateVpcCidrBlock"
+        ],
+        "put": [
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
         "read": [
             "ec2:DescribeNetworkAcls",
             "ec2:DescribeRouteTables",

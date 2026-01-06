@@ -2,6 +2,7 @@
     "aws_outposts_outpost": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "outposts:ListOutposts"
         ],

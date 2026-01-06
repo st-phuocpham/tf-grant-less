@@ -2,6 +2,7 @@
     "aws_api_gateway_export": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "apigateway:GetExport"
         ],

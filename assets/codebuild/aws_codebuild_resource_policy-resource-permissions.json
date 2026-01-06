@@ -4,6 +4,10 @@
         "delete": [
             "codebuild:DeleteResourcePolicy"
         ],
+        "put": [
+            "codebuild:GetResourcePolicy",
+            "codebuild:PutResourcePolicy"
+        ],
         "read": [
             "codebuild:GetResourcePolicy"
         ],

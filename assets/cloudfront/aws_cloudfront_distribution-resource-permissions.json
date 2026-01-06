@@ -11,6 +11,7 @@
             "cloudfront:UpdateContinuousDeploymentPolicy",
             "cloudfront:UpdateDistribution"
         ],
+        "put": [],
         "read": [
             "cloudfront:GetDistribution"
         ],

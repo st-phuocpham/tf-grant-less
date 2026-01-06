@@ -2,6 +2,7 @@
     "aws_iot_registration_code": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iot:GetRegistrationCode"
         ],

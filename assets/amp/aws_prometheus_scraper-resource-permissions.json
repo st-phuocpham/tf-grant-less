@@ -8,6 +8,7 @@
             "amp:DeleteScraper",
             "amp:DescribeScraper"
         ],
+        "put": [],
         "read": [
             "amp:DescribeScraper"
         ],

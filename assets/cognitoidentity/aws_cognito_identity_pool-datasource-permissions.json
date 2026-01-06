@@ -2,6 +2,7 @@
     "aws_cognito_identity_pool": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cognitoidentity:DescribeIdentityPool",
             "cognitoidentity:ListIdentityPools"

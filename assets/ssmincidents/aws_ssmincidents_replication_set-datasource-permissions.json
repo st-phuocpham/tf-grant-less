@@ -2,6 +2,7 @@
     "aws_ssmincidents_replication_set": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ssmincidents:GetReplicationSet",
             "ssmincidents:ListReplicationSets"

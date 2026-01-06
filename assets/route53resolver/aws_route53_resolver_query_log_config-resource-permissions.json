@@ -8,6 +8,7 @@
             "route53resolver:DeleteResolverQueryLogConfig",
             "route53resolver:GetResolverQueryLogConfig"
         ],
+        "put": [],
         "read": [
             "route53resolver:GetResolverQueryLogConfig"
         ],

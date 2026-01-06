@@ -7,6 +7,7 @@
         "delete": [
             "ecr:DeletePullThroughCacheRule"
         ],
+        "put": [],
         "read": [
             "ecr:DescribePullThroughCacheRules"
         ],

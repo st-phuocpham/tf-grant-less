@@ -2,6 +2,7 @@
     "aws_ssoadmin_instances": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ssoadmin:ListInstances"
         ],

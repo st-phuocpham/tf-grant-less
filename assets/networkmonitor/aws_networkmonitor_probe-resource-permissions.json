@@ -8,6 +8,7 @@
             "networkmonitor:DeleteProbe",
             "networkmonitor:GetProbe"
         ],
+        "put": [],
         "read": [
             "networkmonitor:GetProbe"
         ],

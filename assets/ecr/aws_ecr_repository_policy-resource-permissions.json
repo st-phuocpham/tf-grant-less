@@ -2,6 +2,7 @@
     "aws_ecr_repository_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

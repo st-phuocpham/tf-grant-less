@@ -6,6 +6,7 @@
         "delete": [
             "s3control:DeleteAccessGrant"
         ],
+        "put": [],
         "read": [
             "s3control:GetAccessGrant"
         ],

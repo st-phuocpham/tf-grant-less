@@ -8,6 +8,7 @@
             "apigatewayv2:DeleteVpcLink",
             "apigatewayv2:GetVpcLink"
         ],
+        "put": [],
         "read": [
             "apigatewayv2:GetVpcLink"
         ],

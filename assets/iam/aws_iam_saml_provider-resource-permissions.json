@@ -9,6 +9,7 @@
         "delete": [
             "iam:DeleteSAMLProvider"
         ],
+        "put": [],
         "read": [
             "iam:GetSAMLProvider"
         ],

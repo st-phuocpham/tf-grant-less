@@ -8,10 +8,9 @@
             "cloudformation:ListStackSetOperationResults"
         ],
         "delete": [
-            "cloudformation:DeleteStackInstances",
-            "cloudformation:DescribeStackSetOperation",
-            "cloudformation:ListStackSetOperationResults"
+            "cloudformation:DeleteStackSet"
         ],
+        "put": [],
         "read": [
             "cloudformation:DescribeStackSet"
         ],

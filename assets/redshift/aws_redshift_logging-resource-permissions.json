@@ -6,6 +6,7 @@
         "delete": [
             "redshift:DisableLogging"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeLoggingStatus"
         ],

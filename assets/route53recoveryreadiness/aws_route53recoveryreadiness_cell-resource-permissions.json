@@ -10,6 +10,7 @@
             "route53recoveryreadiness:DeleteCell",
             "route53recoveryreadiness:GetCell"
         ],
+        "put": [],
         "read": [
             "route53recoveryreadiness:GetCell"
         ],

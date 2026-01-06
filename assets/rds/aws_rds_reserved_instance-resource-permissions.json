@@ -5,6 +5,7 @@
             "rds:PurchaseReservedDBInstancesOffering"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeReservedDBInstances"
         ],

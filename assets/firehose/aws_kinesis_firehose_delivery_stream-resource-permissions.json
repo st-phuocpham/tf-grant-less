@@ -9,6 +9,7 @@
             "firehose:DeleteDeliveryStream",
             "firehose:DescribeDeliveryStream"
         ],
+        "put": [],
         "read": [
             "firehose:DescribeDeliveryStream"
         ],

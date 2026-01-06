@@ -2,6 +2,7 @@
     "aws_ec2_client_vpn_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeClientVpnEndpoints"
         ],

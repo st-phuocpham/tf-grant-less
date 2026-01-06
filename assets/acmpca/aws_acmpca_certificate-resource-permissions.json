@@ -8,14 +8,10 @@
             "acmpca:DeleteCertificateAuthority",
             "acmpca:UpdateCertificateAuthority"
         ],
+        "put": [],
         "read": [
             "acmpca:GetCertificate"
         ],
-        "update": [
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr",
-            "acmpca:UpdateCertificateAuthority"
-        ]
+        "update": []
     }
 }

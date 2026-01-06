@@ -8,6 +8,7 @@
             "appstream:DeleteStack",
             "appstream:DescribeStacks"
         ],
+        "put": [],
         "read": [
             "appstream:DescribeStacks"
         ],

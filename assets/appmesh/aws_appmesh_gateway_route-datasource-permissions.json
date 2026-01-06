@@ -2,6 +2,7 @@
     "aws_appmesh_gateway_route": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appmesh:DescribeGatewayRoute",
             "appmesh:ListTagsForResource"

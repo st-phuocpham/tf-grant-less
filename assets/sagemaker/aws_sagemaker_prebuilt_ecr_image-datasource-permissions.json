@@ -2,6 +2,7 @@
     "aws_sagemaker_prebuilt_ecr_image": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

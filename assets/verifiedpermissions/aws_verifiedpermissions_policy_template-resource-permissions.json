@@ -6,6 +6,7 @@
         "delete": [
             "verifiedpermissions:DeletePolicyTemplate"
         ],
+        "put": [],
         "read": [
             "verifiedpermissions:GetPolicyTemplate"
         ],

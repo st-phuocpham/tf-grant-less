@@ -2,6 +2,7 @@
     "aws_cloudfront_function": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:DescribeFunction",
             "cloudfront:GetFunction"

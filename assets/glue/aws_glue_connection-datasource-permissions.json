@@ -2,6 +2,7 @@
     "aws_glue_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "glue:GetConnection"
         ],

@@ -11,6 +11,7 @@
             "ssoadmin:DetachManagedPolicyFromPermissionSet",
             "ssoadmin:ProvisionPermissionSet"
         ],
+        "put": [],
         "read": [
             "ssoadmin:ListManagedPoliciesInPermissionSet"
         ],

@@ -8,6 +8,7 @@
             "storagegateway:DeleteFileShare",
             "storagegateway:DescribeSMBFileShares"
         ],
+        "put": [],
         "read": [
             "storagegateway:DescribeSMBFileShares"
         ],

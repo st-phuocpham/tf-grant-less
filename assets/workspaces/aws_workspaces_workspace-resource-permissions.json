@@ -8,6 +8,7 @@
             "workspaces:DescribeWorkspaces",
             "workspaces:TerminateWorkspaces"
         ],
+        "put": [],
         "read": [
             "workspaces:DescribeWorkspaces"
         ],

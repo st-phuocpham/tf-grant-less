@@ -2,6 +2,7 @@
     "aws_launch_template": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeInstanceTypes",
             "ec2:DescribeLaunchTemplateVersions",

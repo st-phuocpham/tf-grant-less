@@ -8,6 +8,7 @@
             "paymentcryptography:DeleteKey",
             "paymentcryptography:GetKey"
         ],
+        "put": [],
         "read": [
             "paymentcryptography:GetKey"
         ],

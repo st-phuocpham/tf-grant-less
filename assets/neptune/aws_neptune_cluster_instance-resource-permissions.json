@@ -5,8 +5,19 @@
             "neptune:DescribeDBClusters",
             "neptune:DescribeDBInstances"
         ],
-        "delete": [],
-        "read": [],
-        "update": []
+        "delete": [
+            "neptune:DeleteDBInstance",
+            "neptune:DescribeDBInstances"
+        ],
+        "put": [],
+        "read": [
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeDBInstances"
+        ],
+        "update": [
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeDBInstances",
+            "neptune:ModifyDBInstance"
+        ]
     }
 }

@@ -9,6 +9,7 @@
             "rds:DescribeGlobalClusters",
             "rds:RemoveFromGlobalCluster"
         ],
+        "put": [],
         "read": [
             "rds:DescribeGlobalClusters"
         ],

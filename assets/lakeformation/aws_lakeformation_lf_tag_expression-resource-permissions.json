@@ -2,6 +2,7 @@
     "aws_lakeformation_lf_tag_expression": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

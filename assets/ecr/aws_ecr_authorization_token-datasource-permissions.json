@@ -2,6 +2,7 @@
     "aws_ecr_authorization_token": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecr:GetAuthorizationToken"
         ],

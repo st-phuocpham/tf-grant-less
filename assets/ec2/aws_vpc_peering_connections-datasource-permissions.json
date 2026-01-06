@@ -2,9 +2,8 @@
     "aws_vpc_peering_connections": {
         "create": [],
         "delete": [],
-        "read": [
-            "ec2:DescribeVpcPeeringConnections"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

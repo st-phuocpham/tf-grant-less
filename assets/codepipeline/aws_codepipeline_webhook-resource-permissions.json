@@ -7,6 +7,7 @@
         "delete": [
             "codepipeline:DeleteWebhook"
         ],
+        "put": [],
         "read": [
             "codepipeline:ListWebhooks"
         ],

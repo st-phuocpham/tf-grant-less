@@ -1,15 +1,9 @@
 {
     "aws_sagemaker_endpoint_configuration": {
-        "create": [
-            "sagemaker:CreateEndpointConfig",
-            "sagemaker:DescribeEndpointConfig"
-        ],
-        "delete": [
-            "sagemaker:DeleteEndpointConfig"
-        ],
-        "read": [
-            "sagemaker:DescribeEndpointConfig"
-        ],
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

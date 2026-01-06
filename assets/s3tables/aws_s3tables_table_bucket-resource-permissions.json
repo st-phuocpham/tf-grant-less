@@ -14,6 +14,7 @@
             "s3tables:ListNamespaces",
             "s3tables:ListTables"
         ],
+        "put": [],
         "read": [
             "s3tables:GetTableBucket",
             "s3tables:GetTableBucketEncryption",

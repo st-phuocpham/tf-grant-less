@@ -2,6 +2,7 @@
     "aws_vpc_ipam_pool": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeIpamPools"
         ],

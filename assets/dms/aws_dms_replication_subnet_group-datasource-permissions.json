@@ -2,6 +2,7 @@
     "aws_dms_replication_subnet_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dms:DescribeReplicationSubnetGroups"
         ],

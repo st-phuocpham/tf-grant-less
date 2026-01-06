@@ -7,6 +7,7 @@
         "delete": [
             "appintegrations:DeleteDataIntegration"
         ],
+        "put": [],
         "read": [
             "appintegrations:GetDataIntegration"
         ],

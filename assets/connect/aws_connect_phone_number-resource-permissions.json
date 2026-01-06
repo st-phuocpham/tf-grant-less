@@ -9,6 +9,7 @@
             "connect:DescribePhoneNumber",
             "connect:ReleasePhoneNumber"
         ],
+        "put": [],
         "read": [
             "connect:DescribePhoneNumber"
         ],

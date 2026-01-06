@@ -6,6 +6,7 @@
         "delete": [
             "configservice:DeleteRetentionConfiguration"
         ],
+        "put": [],
         "read": [
             "configservice:DescribeRetentionConfigurations"
         ],

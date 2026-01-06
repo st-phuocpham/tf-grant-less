@@ -2,6 +2,7 @@
     "aws_transfer_server": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "transfer:DescribeServer"
         ],

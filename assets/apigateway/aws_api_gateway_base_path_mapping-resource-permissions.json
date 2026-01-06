@@ -7,6 +7,7 @@
         "delete": [
             "apigateway:DeleteBasePathMapping"
         ],
+        "put": [],
         "read": [
             "apigateway:GetBasePathMapping"
         ],

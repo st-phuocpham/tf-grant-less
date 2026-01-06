@@ -6,6 +6,7 @@
         "delete": [
             "securitylake:DeleteSubscriberNotification"
         ],
+        "put": [],
         "read": [
             "securitylake:GetSubscriber"
         ],

@@ -15,6 +15,7 @@
             "kms:DescribeKey",
             "kms:ScheduleKeyDeletion"
         ],
+        "put": [],
         "read": [
             "kms:DescribeKey",
             "kms:GetKeyPolicy",

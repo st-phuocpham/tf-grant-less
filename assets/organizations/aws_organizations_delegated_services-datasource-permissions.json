@@ -2,6 +2,7 @@
     "aws_organizations_delegated_services": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "organizations:ListDelegatedServicesForAccount"
         ],

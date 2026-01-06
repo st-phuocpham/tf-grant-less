@@ -8,6 +8,7 @@
             "datazone:DeleteEnvironment",
             "datazone:GetEnvironment"
         ],
+        "put": [],
         "read": [
             "datazone:GetEnvironment"
         ],

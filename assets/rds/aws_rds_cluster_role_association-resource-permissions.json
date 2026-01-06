@@ -2,6 +2,7 @@
     "aws_rds_cluster_role_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

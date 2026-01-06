@@ -9,6 +9,7 @@
             "apprunner:DeleteService",
             "apprunner:DescribeService"
         ],
+        "put": [],
         "read": [
             "apprunner:DescribeCustomDomains",
             "apprunner:DescribeService"

@@ -6,6 +6,7 @@
         "delete": [
             "costoptimizationhub:UpdateEnrollmentStatus"
         ],
+        "put": [],
         "read": [
             "costoptimizationhub:ListEnrollmentStatuses"
         ],

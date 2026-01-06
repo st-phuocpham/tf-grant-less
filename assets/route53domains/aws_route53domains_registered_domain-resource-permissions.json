@@ -15,6 +15,7 @@
             "route53domains:UpdateTagsForDomain"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "route53domains:GetDomainDetail"
         ],

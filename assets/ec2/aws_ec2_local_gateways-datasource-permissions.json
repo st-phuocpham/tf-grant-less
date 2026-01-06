@@ -2,6 +2,7 @@
     "aws_ec2_local_gateways": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -6,6 +6,7 @@
         "delete": [
             "servicequotas:DeleteServiceQuotaIncreaseRequestFromTemplate"
         ],
+        "put": [],
         "read": [
             "servicequotas:GetServiceQuotaIncreaseRequestFromTemplate"
         ],

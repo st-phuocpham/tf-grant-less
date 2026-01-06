@@ -2,6 +2,7 @@
     "aws_organizations_delegated_administrators": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "organizations:ListDelegatedAdministrators"
         ],

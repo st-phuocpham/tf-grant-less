@@ -1,9 +1,13 @@
 {
     "aws_iot_thing_principal_attachment": {
-        "create": [],
+        "create": [
+            "iot:AttachThingPrincipal",
+            "iot:ListThingPrincipalsV2"
+        ],
         "delete": [
             "iot:DetachThingPrincipal"
         ],
+        "put": [],
         "read": [
             "iot:ListThingPrincipalsV2"
         ],

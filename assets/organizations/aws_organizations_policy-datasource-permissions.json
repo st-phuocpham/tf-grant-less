@@ -2,6 +2,7 @@
     "aws_organizations_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "organizations:DescribePolicy"
         ],

@@ -8,6 +8,7 @@
             "rekognition:DeleteStreamProcessor",
             "rekognition:DescribeStreamProcessor"
         ],
+        "put": [],
         "read": [
             "rekognition:DescribeStreamProcessor"
         ],

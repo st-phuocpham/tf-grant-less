@@ -2,6 +2,7 @@
     "aws_rds_certificate": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeCertificates"
         ],

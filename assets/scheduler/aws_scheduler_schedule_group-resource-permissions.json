@@ -2,6 +2,7 @@
     "aws_scheduler_schedule_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

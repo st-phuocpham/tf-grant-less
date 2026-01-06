@@ -6,6 +6,7 @@
         "delete": [
             "auditmanager:BatchDeleteDelegationByAssessment"
         ],
+        "put": [],
         "read": [
             "auditmanager:GetDelegations"
         ],

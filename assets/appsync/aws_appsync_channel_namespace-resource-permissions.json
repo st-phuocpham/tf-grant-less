@@ -6,6 +6,7 @@
         "delete": [
             "appsync:DeleteChannelNamespace"
         ],
+        "put": [],
         "read": [
             "appsync:GetChannelNamespace"
         ],

@@ -4,6 +4,7 @@
         "delete": [
             "elb:SetLoadBalancerPoliciesOfListener"
         ],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancers"
         ],

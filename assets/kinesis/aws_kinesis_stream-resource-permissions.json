@@ -11,6 +11,7 @@
             "kinesis:DeleteStream",
             "kinesis:DescribeStreamSummary"
         ],
+        "put": [],
         "read": [
             "kinesis:DescribeStreamSummary"
         ],

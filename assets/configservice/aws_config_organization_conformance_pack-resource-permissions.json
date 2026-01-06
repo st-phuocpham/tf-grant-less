@@ -11,6 +11,7 @@
             "configservice:DescribeOrganizationConformancePackStatuses",
             "configservice:GetOrganizationConformancePackDetailedStatus"
         ],
+        "put": [],
         "read": [
             "configservice:DescribeOrganizationConformancePacks"
         ],

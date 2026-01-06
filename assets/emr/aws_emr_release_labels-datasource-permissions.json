@@ -2,6 +2,7 @@
     "aws_emr_release_labels": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "emr:ListReleaseLabels"
         ],

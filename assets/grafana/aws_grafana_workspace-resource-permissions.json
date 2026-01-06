@@ -9,6 +9,7 @@
             "grafana:DeleteWorkspace",
             "grafana:DescribeWorkspace"
         ],
+        "put": [],
         "read": [
             "grafana:DescribeWorkspaceAuthentication"
         ],

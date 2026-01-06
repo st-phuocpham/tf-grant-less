@@ -8,6 +8,7 @@
             "backup:DeleteReportPlan",
             "backup:DescribeReportPlan"
         ],
+        "put": [],
         "read": [
             "backup:DescribeReportPlan"
         ],

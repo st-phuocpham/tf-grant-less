@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteMemory",
             "bedrockagentcore:GetMemory"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetMemory"
         ],

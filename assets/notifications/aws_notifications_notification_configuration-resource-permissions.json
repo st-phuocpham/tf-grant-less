@@ -8,6 +8,7 @@
             "notifications:DeleteNotificationConfiguration",
             "notifications:GetNotificationConfiguration"
         ],
+        "put": [],
         "read": [
             "notifications:GetNotificationConfiguration"
         ],

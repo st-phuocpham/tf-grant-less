@@ -2,6 +2,7 @@
     "aws_connect_quick_connect": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:DescribeQuickConnect",
             "connect:ListQuickConnects"

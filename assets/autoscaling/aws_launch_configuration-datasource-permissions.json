@@ -2,6 +2,7 @@
     "aws_launch_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "autoscaling:DescribeLaunchConfigurations"
         ],

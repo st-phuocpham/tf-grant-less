@@ -5,8 +5,9 @@
             "sesv2:GetConfigurationSetEventDestinations"
         ],
         "delete": [
-            "sesv2:DeleteConfigurationSet"
+            "sesv2:DeleteConfigurationSetEventDestination"
         ],
+        "put": [],
         "read": [
             "sesv2:GetConfigurationSet"
         ],

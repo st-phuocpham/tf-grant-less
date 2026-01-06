@@ -5,8 +5,9 @@
             "vpclattice:GetListener"
         ],
         "delete": [
-            "vpclattice:DeleteRule"
+            "vpclattice:DeleteListener"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetListener"
         ],

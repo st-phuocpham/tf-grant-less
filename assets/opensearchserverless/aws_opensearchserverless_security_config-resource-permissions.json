@@ -6,6 +6,7 @@
         "delete": [
             "opensearchserverless:DeleteSecurityConfig"
         ],
+        "put": [],
         "read": [
             "opensearchserverless:GetSecurityConfig"
         ],

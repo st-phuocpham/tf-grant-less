@@ -2,6 +2,7 @@
     "aws_ses_email_identity": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ses:GetIdentityNotificationAttributes"
         ],

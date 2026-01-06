@@ -4,6 +4,10 @@
         "delete": [
             "ecs:PutAccountSettingDefault"
         ],
+        "put": [
+            "ecs:ListAccountSettings",
+            "ecs:PutAccountSettingDefault"
+        ],
         "read": [
             "ecs:ListAccountSettings"
         ],

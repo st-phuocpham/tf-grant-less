@@ -12,6 +12,7 @@
             "route53:GetHostedZone",
             "route53:ListResourceRecordSets"
         ],
+        "put": [],
         "read": [
             "route53:GetHostedZone",
             "route53:ListResourceRecordSets"

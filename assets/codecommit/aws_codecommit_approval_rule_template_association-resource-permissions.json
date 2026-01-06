@@ -2,9 +2,8 @@
     "aws_codecommit_approval_rule_template_association": {
         "create": [],
         "delete": [],
-        "read": [
-            "codecommit:ListRepositoriesForApprovalRuleTemplate"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

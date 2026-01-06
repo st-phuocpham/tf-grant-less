@@ -9,6 +9,7 @@
             "cloudwatch:DeleteInsightRules",
             "cloudwatch:ListManagedInsightRules"
         ],
+        "put": [],
         "read": [
             "cloudwatch:ListManagedInsightRules"
         ],

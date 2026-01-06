@@ -11,6 +11,7 @@
             "elasticache:DeleteGlobalReplicationGroup",
             "elasticache:DescribeGlobalReplicationGroups"
         ],
+        "put": [],
         "read": [
             "elasticache:DescribeGlobalReplicationGroups"
         ],

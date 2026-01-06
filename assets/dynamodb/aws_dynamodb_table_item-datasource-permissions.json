@@ -2,6 +2,7 @@
     "aws_dynamodb_table_item": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_efs_access_point": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "efs:DescribeAccessPoints"
         ],

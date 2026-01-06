@@ -1,10 +1,18 @@
 {
     "aws_lambda_function_url": {
-        "create": [],
+        "create": [
+            "lambda:AddPermission",
+            "lambda:CreateFunctionUrlConfig",
+            "lambda:GetFunctionUrlConfig"
+        ],
         "delete": [
             "lambda:DeleteFunctionUrlConfig"
         ],
+        "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "lambda:GetFunctionUrlConfig",
+            "lambda:UpdateFunctionUrlConfig"
+        ]
     }
 }

@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteAgentRuntime",
             "bedrockagentcore:GetAgentRuntime"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetAgentRuntime"
         ],

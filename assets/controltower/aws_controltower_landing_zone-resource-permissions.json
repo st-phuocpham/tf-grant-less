@@ -9,6 +9,7 @@
             "controltower:DeleteLandingZone",
             "controltower:GetLandingZoneOperation"
         ],
+        "put": [],
         "read": [
             "controltower:GetLandingZone"
         ],

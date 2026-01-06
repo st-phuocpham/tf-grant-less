@@ -10,6 +10,7 @@
             "route53recoveryreadiness:DeleteResourceSet",
             "route53recoveryreadiness:GetResourceSet"
         ],
+        "put": [],
         "read": [
             "route53recoveryreadiness:GetResourceSet"
         ],

@@ -9,7 +9,10 @@
             "ec2:DescribeManagedPrefixLists",
             "ec2:ModifyManagedPrefixList"
         ],
-        "read": [],
+        "put": [],
+        "read": [
+            "ec2:GetManagedPrefixListEntries"
+        ],
         "update": []
     }
 }

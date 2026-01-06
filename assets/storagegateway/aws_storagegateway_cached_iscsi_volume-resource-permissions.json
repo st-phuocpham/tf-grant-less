@@ -2,6 +2,7 @@
     "aws_storagegateway_cached_iscsi_volume": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

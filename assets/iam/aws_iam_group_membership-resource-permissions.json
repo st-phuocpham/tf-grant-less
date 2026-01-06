@@ -2,6 +2,7 @@
     "aws_iam_group_membership": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

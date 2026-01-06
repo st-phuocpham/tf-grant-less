@@ -2,6 +2,7 @@
     "aws_vpc_endpoint_private_dns": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

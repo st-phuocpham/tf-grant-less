@@ -9,6 +9,7 @@
             "servicecatalog:DisableAWSOrganizationsAccess",
             "servicecatalog:EnableAWSOrganizationsAccess"
         ],
+        "put": [],
         "read": [
             "servicecatalog:GetAWSOrganizationsAccessStatus"
         ],

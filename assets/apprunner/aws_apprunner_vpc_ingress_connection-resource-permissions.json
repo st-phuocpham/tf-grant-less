@@ -8,6 +8,7 @@
             "apprunner:DeleteVpcIngressConnection",
             "apprunner:DescribeVpcIngressConnection"
         ],
+        "put": [],
         "read": [
             "apprunner:DescribeVpcIngressConnection"
         ],

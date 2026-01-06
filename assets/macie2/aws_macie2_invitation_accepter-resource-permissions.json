@@ -8,6 +8,7 @@
         "delete": [
             "macie2:DisassociateFromAdministratorAccount"
         ],
+        "put": [],
         "read": [
             "macie2:GetAdministratorAccount"
         ],

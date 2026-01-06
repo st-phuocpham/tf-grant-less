@@ -2,7 +2,10 @@
     "aws_imagebuilder_image_pipeline": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "imagebuilder:ListImagePipelines"
+        ],
         "update": []
     }
 }

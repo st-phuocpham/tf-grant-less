@@ -7,6 +7,7 @@
         "delete": [
             "appsync:DeleteFunction"
         ],
+        "put": [],
         "read": [
             "appsync:GetFunction"
         ],

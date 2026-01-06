@@ -13,6 +13,7 @@
             "organizations:DescribeAccount",
             "organizations:RemoveAccountFromOrganization"
         ],
+        "put": [],
         "read": [
             "organizations:DescribeAccount",
             "organizations:ListParents"

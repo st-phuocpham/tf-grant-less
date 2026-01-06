@@ -6,6 +6,7 @@
         "delete": [
             "shield:UpdateSubscription"
         ],
+        "put": [],
         "read": [
             "shield:DescribeSubscription"
         ],

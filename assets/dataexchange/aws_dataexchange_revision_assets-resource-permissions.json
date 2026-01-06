@@ -12,6 +12,7 @@
             "dataexchange:DeleteRevision",
             "dataexchange:UpdateRevision"
         ],
+        "put": [],
         "read": [
             "dataexchange:GetRevision"
         ],

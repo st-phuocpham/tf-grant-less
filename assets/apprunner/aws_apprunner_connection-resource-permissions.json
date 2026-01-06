@@ -8,6 +8,7 @@
             "apprunner:DeleteConnection",
             "apprunner:ListConnections"
         ],
+        "put": [],
         "read": [
             "apprunner:ListConnections"
         ],

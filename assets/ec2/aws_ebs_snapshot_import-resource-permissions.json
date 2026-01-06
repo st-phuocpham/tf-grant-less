@@ -10,9 +10,8 @@
             "ec2:ModifySnapshotTier"
         ],
         "delete": [],
-        "read": [
-            "ec2:DescribeSnapshots"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

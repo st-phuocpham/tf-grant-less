@@ -2,6 +2,7 @@
     "aws_route": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeNetworkInterfaces"
         ],

@@ -6,6 +6,7 @@
         "delete": [
             "quicksight:DeleteTemplateAlias"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeTemplateAlias"
         ],

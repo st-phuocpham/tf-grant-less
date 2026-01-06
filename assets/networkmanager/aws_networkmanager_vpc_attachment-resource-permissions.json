@@ -10,6 +10,7 @@
             "networkmanager:GetVpcAttachment",
             "networkmanager:RejectAttachment"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetVpcAttachment",
             "networkmanager:ListAttachmentRoutingPolicyAssociations"

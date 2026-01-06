@@ -4,11 +4,13 @@
             "cognitoidentity:GetIdentityPoolRoles",
             "cognitoidentity:SetIdentityPoolRoles"
         ],
-        "delete": [],
-        "read": [],
-        "update": [
-            "cognitoidentity:GetIdentityPoolRoles",
+        "delete": [
             "cognitoidentity:SetIdentityPoolRoles"
-        ]
+        ],
+        "put": [],
+        "read": [
+            "cognitoidentity:GetIdentityPoolRoles"
+        ],
+        "update": []
     }
 }

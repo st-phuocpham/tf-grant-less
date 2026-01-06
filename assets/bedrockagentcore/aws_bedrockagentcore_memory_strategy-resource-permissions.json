@@ -2,6 +2,7 @@
     "aws_bedrockagentcore_memory_strategy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

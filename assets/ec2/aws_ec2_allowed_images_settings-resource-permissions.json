@@ -8,6 +8,7 @@
             "ec2:DisableAllowedImagesSettings",
             "ec2:ReplaceImageCriteriaInAllowedImagesSettings"
         ],
+        "put": [],
         "read": [
             "ec2:GetAllowedImagesSettings"
         ],

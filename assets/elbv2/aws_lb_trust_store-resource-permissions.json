@@ -1,13 +1,12 @@
 {
     "aws_lb_trust_store": {
         "create": [
-            "elbv2:AddTags",
-            "elbv2:CreateTrustStore",
-            "elbv2:RemoveTags"
+            "elbv2:AddTrustStoreRevocations"
         ],
         "delete": [
-            "elbv2:RemoveTrustStoreRevocations"
+            "elbv2:DeleteTrustStore"
         ],
+        "put": [],
         "read": [],
         "update": [
             "elbv2:ModifyTrustStore"

@@ -9,6 +9,7 @@
             "s3vectors:DeleteVectorBucket",
             "s3vectors:ListIndexes"
         ],
+        "put": [],
         "read": [
             "s3vectors:GetVectorBucket"
         ],

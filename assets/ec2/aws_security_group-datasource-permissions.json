@@ -2,6 +2,7 @@
     "aws_security_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeSecurityGroups"
         ],

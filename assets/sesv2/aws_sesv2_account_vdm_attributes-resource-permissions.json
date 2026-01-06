@@ -4,6 +4,7 @@
         "delete": [
             "sesv2:PutAccountVdmAttributes"
         ],
+        "put": [],
         "read": [
             "sesv2:GetAccount"
         ],

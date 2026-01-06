@@ -8,6 +8,7 @@
             "redshift:DeleteIntegration",
             "redshift:DescribeIntegrations"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeIntegrations"
         ],

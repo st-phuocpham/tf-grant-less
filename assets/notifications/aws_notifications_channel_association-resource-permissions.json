@@ -6,6 +6,7 @@
         "delete": [
             "notifications:DisassociateChannel"
         ],
+        "put": [],
         "read": [
             "notifications:ListChannels"
         ],

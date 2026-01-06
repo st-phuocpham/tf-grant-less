@@ -2,6 +2,7 @@
     "aws_elasticache_user": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticache:DescribeUsers"
         ],

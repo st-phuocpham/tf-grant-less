@@ -9,6 +9,7 @@
             "iot:DeleteThingType",
             "iot:DeprecateThingType"
         ],
+        "put": [],
         "read": [
             "iot:DescribeThingType"
         ],

@@ -2,6 +2,7 @@
     "aws_appmesh_route": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appmesh:DescribeRoute",
             "appmesh:ListTagsForResource"

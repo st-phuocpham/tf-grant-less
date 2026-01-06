@@ -10,6 +10,7 @@
             "controltower:DisableControl",
             "controltower:GetControlOperation"
         ],
+        "put": [],
         "read": [
             "controltower:GetEnabledControl",
             "controltower:ListEnabledControls"

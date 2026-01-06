@@ -5,8 +5,9 @@
             "connect:DescribeContactFlowModule"
         ],
         "delete": [
-            "connect:DeleteContactFlowModule"
+            "connect:DeleteContactFlow"
         ],
+        "put": [],
         "read": [
             "connect:DescribeContactFlow"
         ],

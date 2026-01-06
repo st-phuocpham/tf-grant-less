@@ -1,11 +1,15 @@
 {
     "aws_ec2_transit_gateway_peering_attachment_accepter": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": [
+        "create": [
+            "ec2:AcceptTransitGatewayPeeringAttachment",
+            "ec2:CreateTags",
+            "ec2:DeleteTags",
             "ec2:DescribeTransitGatewayPeeringAttachments",
             "ec2:DescribeTransitGateways"
-        ]
+        ],
+        "delete": [],
+        "put": [],
+        "read": [],
+        "update": []
     }
 }

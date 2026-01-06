@@ -4,6 +4,10 @@
         "delete": [
             "cloudwatch:DeleteDashboards"
         ],
+        "put": [
+            "cloudwatch:GetDashboard",
+            "cloudwatch:PutDashboard"
+        ],
         "read": [
             "cloudwatch:GetDashboard"
         ],

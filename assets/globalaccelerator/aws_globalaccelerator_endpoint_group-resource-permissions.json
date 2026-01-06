@@ -10,6 +10,7 @@
             "globalaccelerator:DeleteEndpointGroup",
             "globalaccelerator:DescribeAccelerator"
         ],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeEndpointGroup",
             "globalaccelerator:ListCrossAccountResources"

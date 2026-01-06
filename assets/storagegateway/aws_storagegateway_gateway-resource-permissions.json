@@ -18,6 +18,7 @@
         "delete": [
             "storagegateway:DeleteGateway"
         ],
+        "put": [],
         "read": [
             "storagegateway:DescribeBandwidthRateLimit",
             "storagegateway:DescribeGatewayInformation",

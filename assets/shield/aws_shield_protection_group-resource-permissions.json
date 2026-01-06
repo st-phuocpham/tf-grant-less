@@ -2,6 +2,7 @@
     "aws_shield_protection_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

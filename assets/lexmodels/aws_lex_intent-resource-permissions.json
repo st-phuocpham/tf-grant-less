@@ -8,6 +8,7 @@
             "lexmodels:DeleteIntent",
             "lexmodels:GetIntentVersions"
         ],
+        "put": [],
         "read": [
             "lexmodels:GetIntent"
         ],

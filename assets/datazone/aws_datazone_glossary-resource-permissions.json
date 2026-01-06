@@ -7,6 +7,7 @@
             "datazone:DeleteGlossary",
             "datazone:UpdateGlossary"
         ],
+        "put": [],
         "read": [
             "datazone:GetGlossary"
         ],

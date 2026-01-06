@@ -2,6 +2,7 @@
     "aws_lambda_alias": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lambda:GetAlias"
         ],

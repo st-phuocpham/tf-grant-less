@@ -2,6 +2,7 @@
     "aws_ram_resource_share_accepter": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ram:GetResourceShareInvitations",
             "ram:GetResourceShares",

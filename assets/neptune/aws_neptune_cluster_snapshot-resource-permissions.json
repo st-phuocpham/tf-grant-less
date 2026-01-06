@@ -2,7 +2,10 @@
     "aws_neptune_cluster_snapshot": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "neptune:DescribeDBClusterSnapshots"
+        ],
         "update": []
     }
 }

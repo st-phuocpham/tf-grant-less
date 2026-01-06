@@ -2,6 +2,7 @@
     "aws_waf_web_acl": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "waf:ListWebACLs"
         ],

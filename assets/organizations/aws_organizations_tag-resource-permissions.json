@@ -9,6 +9,7 @@
             "organizations:TagResource",
             "organizations:UntagResource"
         ],
+        "put": [],
         "read": [
             "organizations:ListTagsForResource"
         ],

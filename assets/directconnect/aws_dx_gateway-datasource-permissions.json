@@ -2,6 +2,7 @@
     "aws_dx_gateway": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "directconnect:DescribeDirectConnectGateways"
         ],

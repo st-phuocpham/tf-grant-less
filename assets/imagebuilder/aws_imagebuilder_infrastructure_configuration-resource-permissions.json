@@ -7,6 +7,7 @@
         "delete": [
             "imagebuilder:DeleteInfrastructureConfiguration"
         ],
+        "put": [],
         "read": [
             "imagebuilder:GetInfrastructureConfiguration"
         ],

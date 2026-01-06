@@ -2,6 +2,7 @@
     "aws_nat_gateway_eip_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

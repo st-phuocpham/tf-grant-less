@@ -8,6 +8,7 @@
             "cloudfront:DeleteTrustStore",
             "cloudfront:GetTrustStore"
         ],
+        "put": [],
         "read": [
             "cloudfront:GetTrustStore"
         ],

@@ -2,6 +2,7 @@
     "aws_signer_signing_job": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "signer:DescribeSigningJob"
         ],

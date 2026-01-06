@@ -9,6 +9,7 @@
             "networkmanager:GetDirectConnectGatewayAttachment",
             "networkmanager:RejectAttachment"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetDirectConnectGatewayAttachment",
             "networkmanager:ListAttachmentRoutingPolicyAssociations"

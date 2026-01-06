@@ -6,6 +6,7 @@
         "delete": [
             "devopsguru:RemoveNotificationChannel"
         ],
+        "put": [],
         "read": [
             "devopsguru:ListNotificationChannels"
         ],

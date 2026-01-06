@@ -4,6 +4,7 @@
             "kms:Encrypt"
         ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

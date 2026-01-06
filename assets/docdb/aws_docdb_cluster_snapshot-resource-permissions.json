@@ -2,6 +2,7 @@
     "aws_docdb_cluster_snapshot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -1,13 +1,14 @@
 {
     "aws_servicecatalog_product": {
         "create": [
-            "servicecatalog:AssociateProductWithPortfolio",
-            "servicecatalog:ListPortfoliosForProduct"
+            "servicecatalog:CreateProduct",
+            "servicecatalog:DescribeProductAsAdmin"
         ],
         "delete": [
-            "servicecatalog:DisassociateProductFromPortfolio",
-            "servicecatalog:ListPortfoliosForProduct"
+            "servicecatalog:DeleteProduct",
+            "servicecatalog:DescribeProductAsAdmin"
         ],
+        "put": [],
         "read": [
             "servicecatalog:DescribeProductAsAdmin"
         ],

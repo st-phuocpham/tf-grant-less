@@ -2,6 +2,7 @@
     "aws_directory_service_directory": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

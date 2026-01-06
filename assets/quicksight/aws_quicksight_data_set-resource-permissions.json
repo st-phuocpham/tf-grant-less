@@ -10,6 +10,7 @@
         "delete": [
             "quicksight:DeleteDataSet"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeDataSet",
             "quicksight:DescribeDataSetPermissions",

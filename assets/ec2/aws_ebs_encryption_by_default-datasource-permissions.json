@@ -2,6 +2,7 @@
     "aws_ebs_encryption_by_default": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:GetEbsEncryptionByDefault"
         ],

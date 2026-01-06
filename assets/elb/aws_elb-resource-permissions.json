@@ -19,6 +19,7 @@
         "delete": [
             "elb:DeleteLoadBalancer"
         ],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancerAttributes",
             "elb:DescribeLoadBalancers"

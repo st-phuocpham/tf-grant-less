@@ -2,7 +2,10 @@
     "aws_fsx_ontap_storage_virtual_machines": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "fsx:DescribeStorageVirtualMachines"
+        ],
         "update": []
     }
 }

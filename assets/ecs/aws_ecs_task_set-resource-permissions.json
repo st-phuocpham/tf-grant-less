@@ -11,6 +11,7 @@
             "ecs:DeleteTaskSet",
             "ecs:DescribeTaskSets"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeTaskSets",
             "ecs:Options"

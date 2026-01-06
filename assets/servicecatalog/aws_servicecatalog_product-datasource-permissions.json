@@ -2,6 +2,7 @@
     "aws_servicecatalog_product": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "servicecatalog:DescribeProductAsAdmin"
         ],

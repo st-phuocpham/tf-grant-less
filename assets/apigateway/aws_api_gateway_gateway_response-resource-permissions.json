@@ -4,6 +4,10 @@
         "delete": [
             "apigateway:DeleteGatewayResponse"
         ],
+        "put": [
+            "apigateway:GetGatewayResponse",
+            "apigateway:PutGatewayResponse"
+        ],
         "read": [
             "apigateway:GetGatewayResponse"
         ],

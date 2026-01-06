@@ -2,6 +2,7 @@
     "aws_opensearch_domain": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "opensearch:DescribeDomain",
             "opensearch:DescribeDomainConfig",

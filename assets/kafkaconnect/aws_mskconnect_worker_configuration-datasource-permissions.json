@@ -2,6 +2,7 @@
     "aws_mskconnect_worker_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafkaconnect:DescribeWorkerConfiguration",
             "kafkaconnect:ListWorkerConfigurations"

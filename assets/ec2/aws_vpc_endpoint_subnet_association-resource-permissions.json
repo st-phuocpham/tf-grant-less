@@ -5,6 +5,7 @@
             "ec2:DescribeVpcEndpoints",
             "ec2:ModifyVpcEndpoint"
         ],
+        "put": [],
         "read": [],
         "update": []
     }

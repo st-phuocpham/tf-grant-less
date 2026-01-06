@@ -8,6 +8,7 @@
             "networkmanager:DeleteConnectPeer",
             "networkmanager:GetConnectPeer"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetConnectPeer"
         ],

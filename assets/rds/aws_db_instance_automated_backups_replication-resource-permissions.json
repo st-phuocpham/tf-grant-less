@@ -1,8 +1,14 @@
 {
     "aws_db_instance_automated_backups_replication": {
-        "create": [],
+        "create": [
+            "rds:DescribeDBInstanceAutomatedBackups",
+            "rds:StartDBInstanceAutomatedBackupsReplication"
+        ],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "rds:DescribeDBInstanceAutomatedBackups"
+        ],
         "update": []
     }
 }

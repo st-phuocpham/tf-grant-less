@@ -6,6 +6,7 @@
         "delete": [
             "acm:DeleteCertificate"
         ],
+        "put": [],
         "read": [
             "acm:DescribeCertificate"
         ],

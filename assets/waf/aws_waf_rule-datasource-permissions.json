@@ -2,6 +2,7 @@
     "aws_waf_rule": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "waf:ListRules"
         ],

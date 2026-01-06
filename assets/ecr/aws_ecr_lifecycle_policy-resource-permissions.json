@@ -7,6 +7,7 @@
         "delete": [
             "ecr:DeleteLifecyclePolicy"
         ],
+        "put": [],
         "read": [
             "ecr:GetLifecyclePolicy"
         ],

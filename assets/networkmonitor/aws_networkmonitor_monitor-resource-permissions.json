@@ -8,6 +8,7 @@
             "networkmonitor:DeleteMonitor",
             "networkmonitor:GetMonitor"
         ],
+        "put": [],
         "read": [
             "networkmonitor:GetMonitor"
         ],

@@ -9,6 +9,7 @@
         "delete": [
             "workspacesweb:DeleteTrustStore"
         ],
+        "put": [],
         "read": [
             "workspacesweb:GetTrustStore",
             "workspacesweb:GetTrustStoreCertificate",

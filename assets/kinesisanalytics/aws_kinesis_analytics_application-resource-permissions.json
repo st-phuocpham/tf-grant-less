@@ -10,6 +10,7 @@
             "kinesisanalytics:DeleteApplication",
             "kinesisanalytics:DescribeApplication"
         ],
+        "put": [],
         "read": [
             "kinesisanalytics:DescribeApplication"
         ],

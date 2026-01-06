@@ -5,6 +5,7 @@
             "inspector:DescribeResourceGroups"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "inspector:DescribeResourceGroups"
         ],

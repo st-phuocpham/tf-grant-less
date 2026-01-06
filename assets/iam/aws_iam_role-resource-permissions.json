@@ -2,22 +2,13 @@
     "aws_iam_role": {
         "create": [
             "iam:AttachRolePolicy",
-            "iam:CreateRole",
-            "iam:DeleteRole",
-            "iam:DeleteRolePolicy",
-            "iam:DetachRolePolicy",
-            "iam:GetPolicyVersion",
-            "iam:GetRole",
-            "iam:GetRolePolicy",
+            "iam:DisableOrganizationsRootCredentialsManagement",
+            "iam:DisableOrganizationsRootSessions",
+            "iam:EnableOrganizationsRootCredentialsManagement",
+            "iam:EnableOrganizationsRootSessions",
+            "iam:EnableOutboundWebIdentityFederation",
             "iam:ListAttachedRolePolicies",
-            "iam:ListInstanceProfilesForRole",
-            "iam:ListPolicies",
-            "iam:ListRolePolicies",
-            "iam:ListRoles",
-            "iam:PutRolePolicy",
-            "iam:RemoveRoleFromInstanceProfile",
-            "iam:TagRole",
-            "iam:UntagRole"
+            "iam:ListOrganizationsFeatures"
         ],
         "delete": [
             "iam:DeleteRole",
@@ -27,6 +18,10 @@
             "iam:ListInstanceProfilesForRole",
             "iam:ListRolePolicies",
             "iam:RemoveRoleFromInstanceProfile"
+        ],
+        "put": [
+            "iam:GetRolePolicy",
+            "iam:PutRolePolicy"
         ],
         "read": [
             "iam:GetRole",

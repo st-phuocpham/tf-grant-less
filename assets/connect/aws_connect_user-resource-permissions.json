@@ -1,12 +1,13 @@
 {
     "aws_connect_user": {
         "create": [
-            "connect:CreateUserHierarchyGroup",
-            "connect:DescribeUserHierarchyGroup"
+            "connect:CreateUser",
+            "connect:DescribeUser"
         ],
         "delete": [
-            "connect:DeleteUserHierarchyGroup"
+            "connect:DeleteUser"
         ],
+        "put": [],
         "read": [
             "connect:DescribeUser"
         ],

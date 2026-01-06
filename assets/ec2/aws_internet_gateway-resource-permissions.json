@@ -10,6 +10,7 @@
             "ec2:DescribeInternetGateways",
             "ec2:DetachInternetGateway"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeInternetGateways"
         ],

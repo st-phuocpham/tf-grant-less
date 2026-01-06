@@ -1,18 +1,10 @@
 {
     "aws_iam_role_policy": {
-        "create": [
-            "iam:AttachRolePolicy",
-            "iam:DisableOrganizationsRootCredentialsManagement",
-            "iam:DisableOrganizationsRootSessions",
-            "iam:EnableOrganizationsRootCredentialsManagement",
-            "iam:EnableOrganizationsRootSessions",
-            "iam:EnableOutboundWebIdentityFederation",
-            "iam:ListAttachedRolePolicies",
-            "iam:ListOrganizationsFeatures"
-        ],
+        "create": [],
         "delete": [
             "iam:DeleteRolePolicy"
         ],
+        "put": [],
         "read": [
             "iam:GetRolePolicy"
         ],

@@ -7,6 +7,7 @@
         "delete": [
             "route53resolver:DeleteFirewallRuleGroup"
         ],
+        "put": [],
         "read": [
             "route53resolver:ListFirewallRules"
         ],

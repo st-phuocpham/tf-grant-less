@@ -6,6 +6,7 @@
         "delete": [
             "iam:DeleteAccountAlias"
         ],
+        "put": [],
         "read": [
             "iam:ListAccountAliases"
         ],

@@ -7,6 +7,7 @@
         "delete": [
             "ses:DeleteConfigurationSetEventDestination"
         ],
+        "put": [],
         "read": [
             "ses:DescribeConfigurationSet"
         ],

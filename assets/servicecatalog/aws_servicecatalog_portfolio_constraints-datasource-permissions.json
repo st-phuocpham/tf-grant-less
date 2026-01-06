@@ -2,9 +2,8 @@
     "aws_servicecatalog_portfolio_constraints": {
         "create": [],
         "delete": [],
-        "read": [
-            "servicecatalog:ListConstraintsForPortfolio"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

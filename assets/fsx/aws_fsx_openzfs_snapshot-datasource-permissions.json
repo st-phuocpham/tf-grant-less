@@ -2,6 +2,7 @@
     "aws_fsx_openzfs_snapshot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

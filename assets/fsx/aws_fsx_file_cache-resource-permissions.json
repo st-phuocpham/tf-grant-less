@@ -9,6 +9,7 @@
             "fsx:DeleteFileCache",
             "fsx:DescribeFileCaches"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeDataRepositoryAssociations",
             "fsx:DescribeFileCaches"

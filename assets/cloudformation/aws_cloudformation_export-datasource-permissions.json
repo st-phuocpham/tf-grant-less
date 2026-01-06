@@ -2,6 +2,7 @@
     "aws_cloudformation_export": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudformation:ListExports"
         ],

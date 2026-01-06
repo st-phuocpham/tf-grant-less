@@ -2,7 +2,10 @@
     "aws_route53_resolver_firewall_rule_group_association": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "route53resolver:GetFirewallRuleGroupAssociation"
+        ],
         "update": []
     }
 }

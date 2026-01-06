@@ -4,6 +4,10 @@
         "delete": [
             "rds:ModifyCertificates"
         ],
+        "put": [
+            "rds:DescribeCertificates",
+            "rds:ModifyCertificates"
+        ],
         "read": [
             "rds:DescribeCertificates"
         ],

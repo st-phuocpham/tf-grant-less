@@ -7,6 +7,7 @@
         "delete": [
             "lakeformation:RemoveLFTagsFromResource"
         ],
+        "put": [],
         "read": [
             "lakeformation:GetResourceLFTags"
         ],

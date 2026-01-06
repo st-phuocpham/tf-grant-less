@@ -2,6 +2,7 @@
     "aws_iam_policy_document": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetPolicyVersion",
             "iam:ListAttachedRolePolicies",

@@ -2,6 +2,7 @@
     "aws_efs_mount_target": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "efs:DescribeMountTargetSecurityGroups",
             "efs:DescribeMountTargets"

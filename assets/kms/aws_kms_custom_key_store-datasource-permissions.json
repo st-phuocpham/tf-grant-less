@@ -2,6 +2,7 @@
     "aws_kms_custom_key_store": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kms:DescribeCustomKeyStores"
         ],

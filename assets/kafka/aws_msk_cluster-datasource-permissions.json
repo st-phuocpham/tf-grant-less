@@ -2,6 +2,7 @@
     "aws_msk_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafka:GetBootstrapBrokers",
             "kafka:ListClusters"

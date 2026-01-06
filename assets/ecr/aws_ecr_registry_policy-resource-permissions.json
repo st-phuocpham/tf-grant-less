@@ -4,6 +4,10 @@
         "delete": [
             "ecr:DeleteRegistryPolicy"
         ],
+        "put": [
+            "ecr:GetRegistryPolicy",
+            "ecr:PutRegistryPolicy"
+        ],
         "read": [
             "ecr:GetRegistryPolicy"
         ],

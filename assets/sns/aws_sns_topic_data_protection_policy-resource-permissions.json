@@ -2,6 +2,7 @@
     "aws_sns_topic_data_protection_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

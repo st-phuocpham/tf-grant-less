@@ -2,6 +2,7 @@
     "aws_codebuild_fleet": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "codebuild:BatchGetFleets"
         ],

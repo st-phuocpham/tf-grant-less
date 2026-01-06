@@ -1,9 +1,10 @@
 {
     "aws_lb_trust_store_revocation": {
-        "create": [
-            "elbv2:AddTrustStoreRevocations"
+        "create": [],
+        "delete": [
+            "elbv2:RemoveTrustStoreRevocations"
         ],
-        "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

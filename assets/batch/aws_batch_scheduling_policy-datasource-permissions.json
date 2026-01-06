@@ -2,6 +2,7 @@
     "aws_batch_scheduling_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "batch:DescribeSchedulingPolicies"
         ],

@@ -2,6 +2,7 @@
     "aws_flow_log": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

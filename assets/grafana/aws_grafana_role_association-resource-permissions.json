@@ -4,6 +4,7 @@
         "delete": [
             "grafana:UpdatePermissions"
         ],
+        "put": [],
         "read": [
             "grafana:ListPermissions"
         ],

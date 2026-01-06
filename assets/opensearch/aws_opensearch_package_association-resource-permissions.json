@@ -1,7 +1,11 @@
 {
     "aws_opensearch_package_association": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "opensearch:DissociatePackage",
+            "opensearch:ListPackagesForDomain"
+        ],
+        "put": [],
         "read": [],
         "update": []
     }

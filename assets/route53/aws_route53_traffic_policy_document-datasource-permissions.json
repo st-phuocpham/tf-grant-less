@@ -2,6 +2,7 @@
     "aws_route53_traffic_policy_document": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

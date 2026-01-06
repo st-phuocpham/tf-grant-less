@@ -2,6 +2,7 @@
     "aws_cloudwatch_event_bus": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "events:DescribeEventBus"
         ],

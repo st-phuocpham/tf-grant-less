@@ -4,10 +4,8 @@
             "ec2:RegisterTransitGatewayMulticastGroupSources",
             "ec2:SearchTransitGatewayMulticastGroups"
         ],
-        "delete": [
-            "ec2:DeregisterTransitGatewayMulticastGroupSources",
-            "ec2:SearchTransitGatewayMulticastGroups"
-        ],
+        "delete": [],
+        "put": [],
         "read": [
             "ec2:SearchTransitGatewayMulticastGroups"
         ],

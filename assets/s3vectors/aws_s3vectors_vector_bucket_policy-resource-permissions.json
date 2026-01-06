@@ -6,6 +6,7 @@
         "delete": [
             "s3vectors:DeleteVectorBucketPolicy"
         ],
+        "put": [],
         "read": [
             "s3vectors:GetVectorBucketPolicy"
         ],

@@ -10,6 +10,7 @@
             "bedrockagent:GetAgent",
             "bedrockagent:PrepareAgent"
         ],
+        "put": [],
         "read": [
             "bedrockagent:GetAgentActionGroup"
         ],

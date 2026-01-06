@@ -2,6 +2,7 @@
     "aws_rds_clusters": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

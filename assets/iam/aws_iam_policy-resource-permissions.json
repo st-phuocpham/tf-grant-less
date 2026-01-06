@@ -12,6 +12,7 @@
             "iam:DeletePolicyVersion",
             "iam:ListPolicyVersions"
         ],
+        "put": [],
         "read": [
             "iam:GetPolicy",
             "iam:GetPolicyVersion"

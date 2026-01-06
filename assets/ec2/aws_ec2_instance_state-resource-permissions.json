@@ -7,14 +7,8 @@
             "ec2:StopInstances"
         ],
         "delete": [],
-        "read": [
-            "ec2:DescribeInstanceStatus"
-        ],
-        "update": [
-            "ec2:DescribeInstanceStatus",
-            "ec2:DescribeInstances",
-            "ec2:StartInstances",
-            "ec2:StopInstances"
-        ]
+        "put": [],
+        "read": [],
+        "update": []
     }
 }

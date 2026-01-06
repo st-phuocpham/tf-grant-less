@@ -8,9 +8,8 @@
             "ec2:DescribeVpnGateways",
             "ec2:DetachVpnGateway"
         ],
-        "read": [
-            "ec2:DescribeVpnGateways"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

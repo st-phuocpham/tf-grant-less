@@ -8,6 +8,7 @@
             "memorydb:DeleteACL",
             "memorydb:DescribeACLs"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeACLs"
         ],

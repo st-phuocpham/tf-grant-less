@@ -6,6 +6,7 @@
         "delete": [
             "pinpointsmsvoicev2:DeleteConfigurationSet"
         ],
+        "put": [],
         "read": [
             "pinpointsmsvoicev2:DescribeConfigurationSets"
         ],

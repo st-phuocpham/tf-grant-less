@@ -7,6 +7,7 @@
             "servicequotas:RequestServiceQuotaIncrease"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "servicequotas:GetAWSDefaultServiceQuota",
             "servicequotas:GetRequestedServiceQuotaChange",

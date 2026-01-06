@@ -2,6 +2,7 @@
     "aws_iam_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetPolicy",
             "iam:GetPolicyVersion",

@@ -2,6 +2,7 @@
     "aws_sfn_state_machine_versions": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

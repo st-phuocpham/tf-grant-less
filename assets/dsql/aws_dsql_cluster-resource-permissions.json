@@ -10,6 +10,7 @@
             "dsql:GetCluster",
             "dsql:UpdateCluster"
         ],
+        "put": [],
         "read": [
             "dsql:GetCluster",
             "dsql:GetVpcEndpointServiceName"

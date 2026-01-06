@@ -8,6 +8,7 @@
             "m2:DeleteEnvironment",
             "m2:GetEnvironment"
         ],
+        "put": [],
         "read": [
             "m2:GetEnvironment"
         ],

@@ -8,6 +8,7 @@
             "gamelift:DeleteGameServerGroup",
             "gamelift:DescribeGameServerGroup"
         ],
+        "put": [],
         "read": [
             "gamelift:DescribeGameServerGroup"
         ],

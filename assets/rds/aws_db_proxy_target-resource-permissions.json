@@ -4,10 +4,11 @@
             "rds:DescribeDBProxyTargets",
             "rds:RegisterDBProxyTargets"
         ],
-        "delete": [],
-        "read": [
-            "rds:DescribeDBProxyTargets"
+        "delete": [
+            "rds:DeregisterDBProxyTargets"
         ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

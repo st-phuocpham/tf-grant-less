@@ -8,6 +8,7 @@
             "fsx:DeleteSnapshot",
             "fsx:DescribeSnapshots"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeSnapshots"
         ],

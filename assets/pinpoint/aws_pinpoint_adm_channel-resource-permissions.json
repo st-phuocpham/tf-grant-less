@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteAdmChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetAdmChannel"
         ],

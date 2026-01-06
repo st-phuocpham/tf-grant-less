@@ -8,6 +8,7 @@
             "vpclattice:DeleteResourceGateway",
             "vpclattice:GetResourceGateway"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetResourceGateway"
         ],

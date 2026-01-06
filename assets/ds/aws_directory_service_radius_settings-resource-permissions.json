@@ -6,6 +6,7 @@
         "delete": [
             "ds:DisableRadius"
         ],
+        "put": [],
         "read": [],
         "update": [
             "ds:UpdateRadius"

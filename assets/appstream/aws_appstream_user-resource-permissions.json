@@ -1,15 +1,15 @@
 {
     "aws_appstream_user": {
         "create": [
-            "appstream:CreateUser",
-            "appstream:DescribeUsers",
-            "appstream:DisableUser"
+            "appstream:BatchAssociateUserStack",
+            "appstream:DescribeUserStackAssociations"
         ],
         "delete": [
             "appstream:BatchDisassociateUserStack"
         ],
+        "put": [],
         "read": [
-            "appstream:DescribeUserStackAssociations"
+            "appstream:DescribeUsers"
         ],
         "update": [
             "appstream:DisableUser",

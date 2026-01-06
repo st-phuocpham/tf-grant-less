@@ -2,6 +2,7 @@
     "aws_ecs_task_execution": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecs:RunTask"
         ],

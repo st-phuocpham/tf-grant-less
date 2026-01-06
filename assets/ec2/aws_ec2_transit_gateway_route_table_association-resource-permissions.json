@@ -1,12 +1,8 @@
 {
     "aws_ec2_transit_gateway_route_table_association": {
-        "create": [
-            "ec2:AssociateTransitGatewayRouteTable",
-            "ec2:DescribeTransitGatewayAttachments",
-            "ec2:DisassociateTransitGatewayRouteTable",
-            "ec2:GetTransitGatewayRouteTableAssociations"
-        ],
+        "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

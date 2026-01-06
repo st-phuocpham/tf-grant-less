@@ -7,6 +7,7 @@
         "delete": [
             "redshift:DeleteHsmConfiguration"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeHsmConfigurations"
         ],

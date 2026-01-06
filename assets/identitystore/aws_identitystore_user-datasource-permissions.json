@@ -2,6 +2,7 @@
     "aws_identitystore_user": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "identitystore:DescribeUser",
             "identitystore:GetUserId"

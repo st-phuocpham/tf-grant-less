@@ -16,6 +16,7 @@
         "delete": [
             "elbv2:DeleteLoadBalancer"
         ],
+        "put": [],
         "read": [
             "elbv2:DescribeCapacityReservation",
             "elbv2:DescribeLoadBalancerAttributes"

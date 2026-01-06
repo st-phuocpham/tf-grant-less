@@ -2,6 +2,7 @@
     "aws_inspector_rules_packages": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "inspector:ListRulesPackages"
         ],

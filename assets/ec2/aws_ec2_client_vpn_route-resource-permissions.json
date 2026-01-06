@@ -8,6 +8,7 @@
             "ec2:DeleteClientVpnRoute",
             "ec2:DescribeClientVpnRoutes"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeClientVpnRoutes"
         ],

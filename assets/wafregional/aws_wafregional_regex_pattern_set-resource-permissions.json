@@ -9,6 +9,7 @@
             "wafregional:DeleteRegexPatternSet",
             "wafregional:UpdateRegexPatternSet"
         ],
+        "put": [],
         "read": [
             "wafregional:GetRegexPatternSet"
         ],

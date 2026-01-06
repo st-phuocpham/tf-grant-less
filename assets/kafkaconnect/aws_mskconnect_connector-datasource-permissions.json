@@ -2,6 +2,7 @@
     "aws_mskconnect_connector": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafkaconnect:ListConnectors"
         ],

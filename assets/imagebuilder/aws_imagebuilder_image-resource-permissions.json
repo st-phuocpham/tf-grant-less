@@ -5,8 +5,9 @@
             "imagebuilder:GetImagePipeline"
         ],
         "delete": [
-            "imagebuilder:DeleteImagePipeline"
+            "imagebuilder:DeleteImageRecipe"
         ],
+        "put": [],
         "read": [
             "imagebuilder:GetImageRecipe"
         ],

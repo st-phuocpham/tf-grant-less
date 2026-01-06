@@ -1,10 +1,8 @@
 {
     "aws_identitystore_group_membership": {
-        "create": [
-            "identitystore:CreateGroupMembership",
-            "identitystore:DescribeGroupMembership"
-        ],
+        "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

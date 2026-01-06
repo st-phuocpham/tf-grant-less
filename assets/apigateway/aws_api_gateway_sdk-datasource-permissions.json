@@ -2,6 +2,7 @@
     "aws_api_gateway_sdk": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "apigateway:GetSdk"
         ],

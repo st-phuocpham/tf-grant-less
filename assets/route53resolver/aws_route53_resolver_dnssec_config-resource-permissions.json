@@ -8,6 +8,7 @@
             "route53resolver:ListResolverDnssecConfigs",
             "route53resolver:UpdateResolverDnssecConfig"
         ],
+        "put": [],
         "read": [
             "route53resolver:ListResolverDnssecConfigs"
         ],

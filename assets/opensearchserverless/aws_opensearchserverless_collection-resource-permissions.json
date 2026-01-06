@@ -8,6 +8,7 @@
             "opensearchserverless:BatchGetCollection",
             "opensearchserverless:DeleteCollection"
         ],
+        "put": [],
         "read": [
             "opensearchserverless:BatchGetCollection"
         ],

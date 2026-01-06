@@ -1,10 +1,10 @@
 {
     "aws_s3_bucket_versioning": {
-        "create": [
-            "s3:GetBucketVersioning",
+        "create": [],
+        "delete": [
             "s3:PutBucketVersioning"
         ],
-        "delete": [],
+        "put": [],
         "read": [],
         "update": [
             "s3:GetBucketVersioning",

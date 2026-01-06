@@ -7,6 +7,7 @@
         "delete": [
             "autoscaling:DeletePolicy"
         ],
+        "put": [],
         "read": [
             "autoscaling:DescribePolicies"
         ],

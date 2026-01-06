@@ -9,6 +9,7 @@
             "s3control:DeleteMultiRegionAccessPoint",
             "s3control:DescribeMultiRegionAccessPointOperation"
         ],
+        "put": [],
         "read": [
             "s3control:GetMultiRegionAccessPoint"
         ],

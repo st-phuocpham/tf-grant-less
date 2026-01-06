@@ -2,6 +2,7 @@
     "aws_servicecatalog_constraint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "servicecatalog:DescribeConstraint"
         ],

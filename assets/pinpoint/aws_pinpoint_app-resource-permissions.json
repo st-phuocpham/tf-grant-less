@@ -9,6 +9,7 @@
         "delete": [
             "pinpoint:DeleteApp"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetApp",
             "pinpoint:GetApplicationSettings"

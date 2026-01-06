@@ -1,26 +1,27 @@
 {
     "aws_ec2_transit_gateway": {
         "create": [
+            "ec2:CreateTransitGatewayRouteTable",
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
+        "delete": [
+            "ec2:DeleteTransitGatewayRouteTable",
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
+        "put": [],
+        "read": [
+            "ec2:DescribeTransitGateways"
+        ],
+        "update": [
             "ec2:AssociateTransitGatewayRouteTable",
-            "ec2:CreateTransitGatewayVpcAttachment",
             "ec2:DescribeTransitGatewayVpcAttachments",
             "ec2:DescribeTransitGateways",
             "ec2:DisableTransitGatewayRouteTablePropagation",
             "ec2:DisassociateTransitGatewayRouteTable",
             "ec2:EnableTransitGatewayRouteTablePropagation",
             "ec2:GetTransitGatewayRouteTableAssociations",
-            "ec2:GetTransitGatewayRouteTablePropagations"
-        ],
-        "delete": [
-            "ec2:DeleteTransitGatewayVpcAttachment",
-            "ec2:DescribeTransitGatewayVpcAttachments"
-        ],
-        "read": [
-            "ec2:SearchTransitGatewayRoutes"
-        ],
-        "update": [
-            "ec2:DescribeTransitGateways",
-            "ec2:ModifyTransitGateway"
+            "ec2:GetTransitGatewayRouteTablePropagations",
+            "ec2:ModifyTransitGatewayVpcAttachment"
         ]
     }
 }

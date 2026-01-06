@@ -9,6 +9,7 @@
             "ec2:DisableEbsEncryptionByDefault",
             "ec2:EnableEbsEncryptionByDefault"
         ],
+        "put": [],
         "read": [
             "ec2:GetEbsEncryptionByDefault"
         ],

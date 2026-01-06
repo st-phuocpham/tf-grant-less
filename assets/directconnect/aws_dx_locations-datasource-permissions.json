@@ -2,9 +2,8 @@
     "aws_dx_locations": {
         "create": [],
         "delete": [],
-        "read": [
-            "directconnect:DescribeLocations"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

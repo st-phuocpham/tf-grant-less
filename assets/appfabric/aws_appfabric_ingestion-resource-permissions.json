@@ -6,6 +6,7 @@
         "delete": [
             "appfabric:DeleteIngestion"
         ],
+        "put": [],
         "read": [
             "appfabric:GetIngestion"
         ],

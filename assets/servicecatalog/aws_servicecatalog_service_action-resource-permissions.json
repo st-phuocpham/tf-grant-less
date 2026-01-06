@@ -8,6 +8,7 @@
             "servicecatalog:DeleteServiceAction",
             "servicecatalog:DescribeServiceAction"
         ],
+        "put": [],
         "read": [
             "servicecatalog:DescribeServiceAction"
         ],

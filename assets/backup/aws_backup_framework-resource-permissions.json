@@ -8,6 +8,7 @@
             "backup:DeleteFramework",
             "backup:DescribeFramework"
         ],
+        "put": [],
         "read": [
             "backup:DescribeFramework"
         ],

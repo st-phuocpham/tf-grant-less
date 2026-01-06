@@ -7,6 +7,7 @@
         "delete": [
             "backup:DeleteBackupPlan"
         ],
+        "put": [],
         "read": [
             "backup:GetBackupPlan"
         ],

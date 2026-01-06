@@ -7,6 +7,7 @@
         "delete": [
             "glue:DeleteJob"
         ],
+        "put": [],
         "read": [
             "glue:GetJob"
         ],

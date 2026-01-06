@@ -1,8 +1,19 @@
 {
     "aws_apigatewayv2_route_response": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
+        "create": [
+            "apigatewayv2:CreateRouteResponse",
+            "apigatewayv2:GetRouteResponse"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteRouteResponse"
+        ],
+        "put": [],
+        "read": [
+            "apigatewayv2:GetRouteResponse"
+        ],
+        "update": [
+            "apigatewayv2:GetRouteResponse",
+            "apigatewayv2:UpdateRouteResponse"
+        ]
     }
 }

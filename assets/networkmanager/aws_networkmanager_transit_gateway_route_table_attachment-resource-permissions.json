@@ -9,6 +9,7 @@
             "networkmanager:DeleteAttachment",
             "networkmanager:GetTransitGatewayRouteTableAttachment"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetTransitGatewayRouteTableAttachment",
             "networkmanager:ListAttachmentRoutingPolicyAssociations"

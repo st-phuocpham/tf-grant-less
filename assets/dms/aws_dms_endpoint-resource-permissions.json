@@ -8,6 +8,7 @@
             "dms:DeleteEndpoint",
             "dms:DescribeEndpoints"
         ],
+        "put": [],
         "read": [
             "dms:DescribeEndpoints"
         ],

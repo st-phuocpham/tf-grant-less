@@ -2,6 +2,7 @@
     "aws_connect_contact_flow": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:DescribeContactFlow",
             "connect:ListContactFlows"

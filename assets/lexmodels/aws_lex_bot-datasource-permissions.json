@@ -2,6 +2,7 @@
     "aws_lex_bot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lexmodels:GetBot"
         ],

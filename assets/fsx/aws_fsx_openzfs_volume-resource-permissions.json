@@ -8,6 +8,7 @@
             "fsx:DeleteVolume",
             "fsx:DescribeVolumes"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeVolumes"
         ],

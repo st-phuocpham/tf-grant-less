@@ -2,7 +2,13 @@
     "aws_guardduty_organization_configuration_feature": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [
+            "guardduty:DescribeOrganizationConfiguration",
+            "guardduty:UpdateOrganizationConfiguration"
+        ],
+        "read": [
+            "guardduty:DescribeOrganizationConfiguration"
+        ],
         "update": []
     }
 }

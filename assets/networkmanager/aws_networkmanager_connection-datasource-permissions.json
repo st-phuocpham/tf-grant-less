@@ -2,6 +2,7 @@
     "aws_networkmanager_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "networkmanager:GetConnections"
         ],

@@ -7,8 +7,10 @@
         "delete": [
             "neptune:DeleteDBClusterSnapshot"
         ],
+        "put": [],
         "read": [
-            "neptune:DescribeDBClusterSnapshots"
+            "neptune:DescribeDBClusters",
+            "neptune:DescribeGlobalClusters"
         ],
         "update": [
             "neptune:AddRoleToDBCluster",

@@ -6,6 +6,7 @@
         "delete": [
             "apigateway:DeleteMethodResponse"
         ],
+        "put": [],
         "read": [
             "apigateway:GetMethodResponse"
         ],

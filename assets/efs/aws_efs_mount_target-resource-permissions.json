@@ -9,6 +9,7 @@
             "efs:DeleteMountTarget",
             "efs:DescribeMountTargets"
         ],
+        "put": [],
         "read": [
             "efs:DescribeMountTargetSecurityGroups",
             "efs:DescribeMountTargets"

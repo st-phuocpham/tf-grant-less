@@ -10,8 +10,13 @@
             "elasticsearch:DescribeElasticsearchDomain",
             "elasticsearch:UpdateElasticsearchDomainConfig"
         ],
+        "put": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:UpdateElasticsearchDomainConfig"
+        ],
         "read": [
-            "elasticsearch:DescribeElasticsearchDomain"
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomainConfig"
         ],
         "update": [
             "elasticsearch:DescribeElasticsearchDomain",

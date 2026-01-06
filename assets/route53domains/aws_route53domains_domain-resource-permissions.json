@@ -14,6 +14,7 @@
             "route53domains:DeleteDomain",
             "route53domains:GetOperationDetail"
         ],
+        "put": [],
         "read": [
             "route53domains:GetDomainDetail"
         ],

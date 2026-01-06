@@ -2,6 +2,7 @@
     "aws_iam_role": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetRole"
         ],

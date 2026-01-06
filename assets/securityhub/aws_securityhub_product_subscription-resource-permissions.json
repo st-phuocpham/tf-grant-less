@@ -7,6 +7,7 @@
         "delete": [
             "securityhub:DisableImportFindingsForProduct"
         ],
+        "put": [],
         "read": [
             "securityhub:ListEnabledProductsForImport"
         ],

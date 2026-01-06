@@ -2,7 +2,10 @@
     "aws_db_instances": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "rds:DescribeDBInstances"
+        ],
         "update": []
     }
 }

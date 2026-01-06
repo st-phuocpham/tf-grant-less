@@ -8,6 +8,7 @@
             "networkfirewall:DescribeLoggingConfiguration",
             "networkfirewall:UpdateLoggingConfiguration"
         ],
+        "put": [],
         "read": [
             "networkfirewall:DescribeLoggingConfiguration"
         ],

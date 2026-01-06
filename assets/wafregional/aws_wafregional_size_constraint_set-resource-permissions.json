@@ -9,6 +9,7 @@
             "wafregional:DeleteSizeConstraintSet",
             "wafregional:UpdateSizeConstraintSet"
         ],
+        "put": [],
         "read": [
             "wafregional:GetSizeConstraintSet"
         ],

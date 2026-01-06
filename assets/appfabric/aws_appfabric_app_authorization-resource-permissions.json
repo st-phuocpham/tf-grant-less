@@ -8,6 +8,7 @@
             "appfabric:DeleteAppAuthorization",
             "appfabric:GetAppAuthorization"
         ],
+        "put": [],
         "read": [
             "appfabric:GetAppAuthorization"
         ],

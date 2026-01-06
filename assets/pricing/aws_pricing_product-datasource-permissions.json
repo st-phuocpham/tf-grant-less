@@ -2,6 +2,7 @@
     "aws_pricing_product": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "pricing:GetProducts"
         ],

@@ -8,6 +8,7 @@
             "s3control:DeletePublicAccessBlock",
             "s3control:GetPublicAccessBlock"
         ],
+        "put": [],
         "read": [
             "s3control:GetPublicAccessBlock"
         ],

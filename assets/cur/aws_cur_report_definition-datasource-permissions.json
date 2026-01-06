@@ -2,6 +2,7 @@
     "aws_cur_report_definition": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cur:DescribeReportDefinitions"
         ],

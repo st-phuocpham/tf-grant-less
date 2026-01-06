@@ -9,6 +9,7 @@
         "delete": [
             "quicksight:DeleteTemplate"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeTemplate",
             "quicksight:DescribeTemplateDefinition",

@@ -8,6 +8,7 @@
             "codestarnotifications:DeleteNotificationRule",
             "codestarnotifications:DeleteTarget"
         ],
+        "put": [],
         "read": [
             "codestarnotifications:DescribeNotificationRule"
         ],

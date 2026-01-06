@@ -9,6 +9,7 @@
             "route53domains:DisassociateDelegationSignerFromDomain",
             "route53domains:GetOperationDetail"
         ],
+        "put": [],
         "read": [
             "route53domains:GetDomainDetail"
         ],

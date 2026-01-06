@@ -5,7 +5,11 @@
             "iam:ListAttachedGroupPolicies"
         ],
         "delete": [
-            "iam:DetachGroupPolicy"
+            "iam:DeleteGroupPolicy"
+        ],
+        "put": [
+            "iam:GetGroupPolicy",
+            "iam:PutGroupPolicy"
         ],
         "read": [
             "iam:GetGroup"

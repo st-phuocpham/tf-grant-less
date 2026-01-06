@@ -8,6 +8,7 @@
             "lambda:GetPolicy",
             "lambda:RemovePermission"
         ],
+        "put": [],
         "read": [
             "lambda:GetPolicy"
         ],

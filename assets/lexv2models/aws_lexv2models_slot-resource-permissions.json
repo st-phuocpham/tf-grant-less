@@ -6,6 +6,7 @@
         "delete": [
             "lexv2models:DeleteSlot"
         ],
+        "put": [],
         "read": [
             "lexv2models:DescribeSlot"
         ],

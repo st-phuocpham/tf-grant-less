@@ -1,10 +1,8 @@
 {
     "aws_vpc_endpoint_policy": {
         "create": [],
-        "delete": [
-            "ec2:DescribeVpcEndpoints",
-            "ec2:ModifyVpcEndpoint"
-        ],
+        "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

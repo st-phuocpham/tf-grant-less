@@ -2,6 +2,7 @@
     "aws_vpc_encryption_control": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

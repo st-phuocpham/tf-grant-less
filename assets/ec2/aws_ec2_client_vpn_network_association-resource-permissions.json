@@ -8,6 +8,7 @@
             "ec2:DescribeClientVpnTargetNetworks",
             "ec2:DisassociateClientVpnTargetNetwork"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeClientVpnTargetNetworks"
         ],

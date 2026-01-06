@@ -8,6 +8,7 @@
             "inspector2:DisableDelegatedAdminAccount",
             "inspector2:ListDelegatedAdminAccounts"
         ],
+        "put": [],
         "read": [
             "inspector2:ListDelegatedAdminAccounts"
         ],

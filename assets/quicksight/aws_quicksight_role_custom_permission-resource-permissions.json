@@ -6,6 +6,7 @@
         "delete": [
             "quicksight:DeleteRoleCustomPermission"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeRoleCustomPermission"
         ],

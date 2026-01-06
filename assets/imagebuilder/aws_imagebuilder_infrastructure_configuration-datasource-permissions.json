@@ -2,6 +2,7 @@
     "aws_imagebuilder_infrastructure_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "imagebuilder:ListInfrastructureConfigurations"
         ],

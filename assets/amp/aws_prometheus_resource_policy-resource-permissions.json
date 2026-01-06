@@ -8,6 +8,7 @@
             "amp:DeleteResourcePolicy",
             "amp:DescribeResourcePolicy"
         ],
+        "put": [],
         "read": [
             "amp:DescribeResourcePolicy"
         ],

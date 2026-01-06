@@ -2,6 +2,7 @@
     "aws_kinesis_stream_consumer": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

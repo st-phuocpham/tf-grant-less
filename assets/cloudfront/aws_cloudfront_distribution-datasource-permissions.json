@@ -2,6 +2,7 @@
     "aws_cloudfront_distribution": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:GetDistribution"
         ],

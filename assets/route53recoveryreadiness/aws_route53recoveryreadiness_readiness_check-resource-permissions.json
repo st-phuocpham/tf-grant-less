@@ -10,6 +10,7 @@
             "route53recoveryreadiness:DeleteReadinessCheck",
             "route53recoveryreadiness:GetReadinessCheck"
         ],
+        "put": [],
         "read": [
             "route53recoveryreadiness:GetReadinessCheck"
         ],

@@ -7,6 +7,7 @@
         "delete": [
             "ssoadmin:DeleteInstanceAccessControlAttributeConfiguration"
         ],
+        "put": [],
         "read": [
             "ssoadmin:DescribeInstanceAccessControlAttributeConfiguration"
         ],

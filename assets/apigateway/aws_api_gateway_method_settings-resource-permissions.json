@@ -2,7 +2,13 @@
     "aws_api_gateway_method_settings": {
         "create": [],
         "delete": [],
-        "read": [],
-        "update": []
+        "put": [],
+        "read": [
+            "apigateway:GetStage"
+        ],
+        "update": [
+            "apigateway:GetStage",
+            "apigateway:UpdateStage"
+        ]
     }
 }

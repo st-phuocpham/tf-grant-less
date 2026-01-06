@@ -2,6 +2,7 @@
     "aws_sfn_alias": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "sfn:DescribeStateMachineAlias",
             "sfn:ListStateMachineAliases"

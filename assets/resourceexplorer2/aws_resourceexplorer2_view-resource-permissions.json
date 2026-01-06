@@ -7,6 +7,7 @@
         "delete": [
             "resourceexplorer2:DeleteView"
         ],
+        "put": [],
         "read": [
             "resourceexplorer2:GetDefaultView",
             "resourceexplorer2:GetView"

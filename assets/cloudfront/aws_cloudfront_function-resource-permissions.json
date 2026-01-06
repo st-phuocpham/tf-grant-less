@@ -9,6 +9,7 @@
         "delete": [
             "cloudfront:DeleteFunction"
         ],
+        "put": [],
         "read": [
             "cloudfront:DescribeFunction",
             "cloudfront:GetFunction"

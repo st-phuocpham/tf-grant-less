@@ -9,6 +9,7 @@
             "workspaces:DescribeWorkspaceDirectories",
             "workspaces:DisassociateIpGroups"
         ],
+        "put": [],
         "read": [
             "workspaces:DescribeIpGroups"
         ],

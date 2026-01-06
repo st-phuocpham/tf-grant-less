@@ -2,7 +2,12 @@
     "aws_config_configuration_recorder": {
         "create": [],
         "delete": [
-            "configservice:DeleteConfigurationRecorder"
+            "configservice:StopConfigurationRecorder"
+        ],
+        "put": [
+            "configservice:DescribeConfigurationRecorderStatus",
+            "configservice:StartConfigurationRecorder",
+            "configservice:StopConfigurationRecorder"
         ],
         "read": [
             "configservice:DescribeConfigurationRecorderStatus"

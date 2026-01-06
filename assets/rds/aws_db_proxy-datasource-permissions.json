@@ -2,6 +2,7 @@
     "aws_db_proxy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeDBProxies"
         ],

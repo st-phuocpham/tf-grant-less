@@ -2,6 +2,7 @@
     "aws_wafv2_web_acl": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "wafv2:GetWebACL",
             "wafv2:GetWebACLForResource",

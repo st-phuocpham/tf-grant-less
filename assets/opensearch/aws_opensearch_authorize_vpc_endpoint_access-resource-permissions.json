@@ -6,6 +6,7 @@
         "delete": [
             "opensearch:RevokeVpcEndpointAccess"
         ],
+        "put": [],
         "read": [
             "opensearch:ListVpcEndpointAccess"
         ],

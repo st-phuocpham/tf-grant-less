@@ -2,6 +2,7 @@
     "aws_backup_report_plan": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "backup:DescribeReportPlan"
         ],

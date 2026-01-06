@@ -2,6 +2,7 @@
     "aws_account_region": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "account:GetRegionOptStatus"
         ],

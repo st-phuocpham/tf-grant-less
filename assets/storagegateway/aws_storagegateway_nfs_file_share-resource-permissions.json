@@ -8,6 +8,7 @@
             "storagegateway:DeleteFileShare",
             "storagegateway:DescribeNFSFileShares"
         ],
+        "put": [],
         "read": [
             "storagegateway:DescribeNFSFileShares"
         ],

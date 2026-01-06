@@ -9,6 +9,7 @@
         "delete": [
             "devicefarm:DeleteTestGridProject"
         ],
+        "put": [],
         "read": [
             "devicefarm:GetTestGridProject"
         ],

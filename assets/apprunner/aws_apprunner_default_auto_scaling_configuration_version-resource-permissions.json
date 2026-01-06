@@ -4,6 +4,7 @@
             "apprunner:UpdateDefaultAutoScalingConfiguration"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "apprunner:ListAutoScalingConfigurations"
         ],

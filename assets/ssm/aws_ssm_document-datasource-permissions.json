@@ -2,6 +2,7 @@
     "aws_ssm_document": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

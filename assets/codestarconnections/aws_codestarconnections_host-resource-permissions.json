@@ -7,6 +7,7 @@
         "delete": [
             "codestarconnections:DeleteHost"
         ],
+        "put": [],
         "read": [
             "codestarconnections:GetHost"
         ],

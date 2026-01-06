@@ -2,6 +2,7 @@
     "aws_elasticsearch_domain": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticsearch:DescribeElasticsearchDomain",
             "elasticsearch:DescribeElasticsearchDomainConfig",

@@ -8,6 +8,7 @@
         "delete": [
             "connect:DeleteSecurityProfile"
         ],
+        "put": [],
         "read": [
             "connect:DescribeSecurityProfile",
             "connect:ListSecurityProfilePermissions"

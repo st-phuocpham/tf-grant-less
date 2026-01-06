@@ -10,6 +10,7 @@
             "rds:DescribeDBClusters",
             "rds:DescribeDBShardGroups"
         ],
+        "put": [],
         "read": [
             "rds:DescribeDBShardGroups"
         ],

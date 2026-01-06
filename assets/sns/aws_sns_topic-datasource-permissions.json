@@ -2,6 +2,7 @@
     "aws_sns_topic": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "sns:ListTopics"
         ],

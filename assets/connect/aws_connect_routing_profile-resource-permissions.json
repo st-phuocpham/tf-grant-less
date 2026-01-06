@@ -10,6 +10,7 @@
         "delete": [
             "connect:DeleteRoutingProfile"
         ],
+        "put": [],
         "read": [
             "connect:DescribeRoutingProfile",
             "connect:ListRoutingProfileQueues"

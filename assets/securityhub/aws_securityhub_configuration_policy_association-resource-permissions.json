@@ -2,6 +2,7 @@
     "aws_securityhub_configuration_policy_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_ssmcontacts_plan": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

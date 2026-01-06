@@ -5,6 +5,7 @@
             "amp:UpdateWorkspaceConfiguration"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "amp:DescribeWorkspaceConfiguration"
         ],

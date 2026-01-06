@@ -8,6 +8,7 @@
             "qldb:DeleteLedger",
             "qldb:DescribeLedger"
         ],
+        "put": [],
         "read": [
             "qldb:DescribeLedger"
         ],

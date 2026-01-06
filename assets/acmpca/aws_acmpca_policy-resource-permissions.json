@@ -4,6 +4,10 @@
         "delete": [
             "acmpca:DeletePolicy"
         ],
+        "put": [
+            "acmpca:GetPolicy",
+            "acmpca:PutPolicy"
+        ],
         "read": [
             "acmpca:GetPolicy"
         ],

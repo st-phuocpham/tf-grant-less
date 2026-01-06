@@ -1,8 +1,17 @@
 {
     "aws_servicecatalog_product_portfolio_association": {
-        "create": [],
-        "delete": [],
-        "read": [],
+        "create": [
+            "servicecatalog:AssociateProductWithPortfolio",
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
+        "delete": [
+            "servicecatalog:DisassociateProductFromPortfolio",
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
+        "put": [],
+        "read": [
+            "servicecatalog:ListPortfoliosForProduct"
+        ],
         "update": []
     }
 }

@@ -1,12 +1,13 @@
 {
     "aws_sagemaker_model": {
         "create": [
-            "sagemaker:CreateModelPackageGroup",
-            "sagemaker:DescribeModelPackageGroup"
+            "sagemaker:CreateModel",
+            "sagemaker:DescribeModel"
         ],
         "delete": [
             "sagemaker:DeleteModel"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeModel"
         ],

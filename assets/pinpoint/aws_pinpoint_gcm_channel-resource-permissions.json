@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteGcmChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetGcmChannel"
         ],

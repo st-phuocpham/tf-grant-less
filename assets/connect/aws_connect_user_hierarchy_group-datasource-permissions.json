@@ -2,6 +2,7 @@
     "aws_connect_user_hierarchy_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

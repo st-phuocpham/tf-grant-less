@@ -8,6 +8,7 @@
             "bedrockagent:DeleteKnowledgeBase",
             "bedrockagent:GetKnowledgeBase"
         ],
+        "put": [],
         "read": [
             "bedrockagent:GetKnowledgeBase"
         ],

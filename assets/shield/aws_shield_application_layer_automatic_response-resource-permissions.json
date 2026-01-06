@@ -8,6 +8,7 @@
             "shield:DescribeProtection",
             "shield:DisableApplicationLayerAutomaticResponse"
         ],
+        "put": [],
         "read": [
             "shield:DescribeProtection"
         ],

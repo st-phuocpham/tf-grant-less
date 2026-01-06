@@ -2,6 +2,7 @@
     "aws_iam_users": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListUsers"
         ],

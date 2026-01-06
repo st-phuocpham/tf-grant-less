@@ -2,6 +2,7 @@
     "aws_iam_security_token_service_preferences": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetAccountSummary"
         ],

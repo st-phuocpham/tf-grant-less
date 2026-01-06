@@ -5,6 +5,7 @@
             "ec2:ModifyDefaultCreditSpecification"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:GetDefaultCreditSpecification"
         ],

@@ -4,6 +4,7 @@
         "delete": [
             "ses:SetActiveReceiptRuleSet"
         ],
+        "put": [],
         "read": [
             "ses:DescribeActiveReceiptRuleSet"
         ],

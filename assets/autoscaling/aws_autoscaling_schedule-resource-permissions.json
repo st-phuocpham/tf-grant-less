@@ -4,6 +4,10 @@
         "delete": [
             "autoscaling:DeleteScheduledAction"
         ],
+        "put": [
+            "autoscaling:DescribeScheduledActions",
+            "autoscaling:PutScheduledUpdateGroupAction"
+        ],
         "read": [
             "autoscaling:DescribeScheduledActions"
         ],

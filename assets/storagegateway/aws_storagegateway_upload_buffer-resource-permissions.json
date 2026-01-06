@@ -6,6 +6,7 @@
             "storagegateway:ListLocalDisks"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "storagegateway:DescribeUploadBuffer",
             "storagegateway:ListLocalDisks"

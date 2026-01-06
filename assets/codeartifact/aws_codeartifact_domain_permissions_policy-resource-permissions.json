@@ -2,6 +2,7 @@
     "aws_codeartifact_domain_permissions_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

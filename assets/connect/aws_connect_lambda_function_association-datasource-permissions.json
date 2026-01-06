@@ -2,6 +2,7 @@
     "aws_connect_lambda_function_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:ListLambdaFunctions"
         ],

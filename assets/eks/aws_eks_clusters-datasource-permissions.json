@@ -2,6 +2,7 @@
     "aws_eks_clusters": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

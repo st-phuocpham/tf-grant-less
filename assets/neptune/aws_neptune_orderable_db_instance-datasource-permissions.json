@@ -2,6 +2,7 @@
     "aws_neptune_orderable_db_instance": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "neptune:DescribeOrderableDBInstanceOptions"
         ],

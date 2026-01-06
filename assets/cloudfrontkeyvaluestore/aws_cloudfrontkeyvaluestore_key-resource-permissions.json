@@ -8,6 +8,7 @@
             "cloudfrontkeyvaluestore:DeleteKey",
             "cloudfrontkeyvaluestore:DescribeKeyValueStore"
         ],
+        "put": [],
         "read": [
             "cloudfrontkeyvaluestore:GetKey"
         ],

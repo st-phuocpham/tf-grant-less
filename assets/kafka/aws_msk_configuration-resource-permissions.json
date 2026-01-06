@@ -9,6 +9,7 @@
             "kafka:DeleteConfiguration",
             "kafka:DescribeConfiguration"
         ],
+        "put": [],
         "read": [
             "kafka:DescribeConfiguration",
             "kafka:DescribeConfigurationRevision"

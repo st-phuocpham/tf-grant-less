@@ -2,6 +2,7 @@
     "aws_quicksight_user": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "quicksight:DescribeUser"
         ],

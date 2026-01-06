@@ -2,6 +2,7 @@
     "aws_connect_queue": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:DescribeQueue",
             "connect:ListQueues"

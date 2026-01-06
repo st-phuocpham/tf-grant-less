@@ -5,6 +5,7 @@
             "ec2:ModifyAvailabilityZoneGroup"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeAvailabilityZones"
         ],

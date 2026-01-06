@@ -7,6 +7,7 @@
         "delete": [
             "ssoadmin:DeleteApplication"
         ],
+        "put": [],
         "read": [
             "ssoadmin:DescribeApplication",
             "ssoadmin:ListTagsForResource"

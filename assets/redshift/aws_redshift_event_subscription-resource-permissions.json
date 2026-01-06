@@ -7,6 +7,7 @@
         "delete": [
             "redshift:DeleteEventSubscription"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeEventSubscriptions"
         ],

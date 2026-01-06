@@ -8,6 +8,7 @@
             "keyspaces:DeleteTable",
             "keyspaces:GetTable"
         ],
+        "put": [],
         "read": [
             "keyspaces:GetTable"
         ],

@@ -8,6 +8,7 @@
             "sagemaker:DeleteHub",
             "sagemaker:DescribeHub"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeHub"
         ],

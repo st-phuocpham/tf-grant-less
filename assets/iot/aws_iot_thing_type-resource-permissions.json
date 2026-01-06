@@ -2,10 +2,8 @@
     "aws_iot_thing_type": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
-        "update": [
-            "iot:DeprecateThingType",
-            "iot:DescribeThingType"
-        ]
+        "update": []
     }
 }

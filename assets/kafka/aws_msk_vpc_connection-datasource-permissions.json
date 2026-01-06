@@ -2,6 +2,7 @@
     "aws_msk_vpc_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafka:DescribeVpcConnection"
         ],

@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteSmsChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetSmsChannel"
         ],

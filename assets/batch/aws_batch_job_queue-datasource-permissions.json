@@ -2,6 +2,7 @@
     "aws_batch_job_queue": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "batch:DescribeJobQueues"
         ],

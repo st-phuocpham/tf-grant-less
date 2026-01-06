@@ -5,6 +5,7 @@
             "ses:VerifyDomainDkim"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ses:GetIdentityDkimAttributes"
         ],

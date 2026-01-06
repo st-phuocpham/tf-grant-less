@@ -8,6 +8,7 @@
             "memorydb:DeleteMultiRegionCluster",
             "memorydb:DescribeMultiRegionClusters"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeMultiRegionClusters"
         ],

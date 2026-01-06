@@ -10,6 +10,7 @@
             "medialive:DescribeChannel",
             "medialive:StopChannel"
         ],
+        "put": [],
         "read": [
             "medialive:DescribeChannel"
         ],

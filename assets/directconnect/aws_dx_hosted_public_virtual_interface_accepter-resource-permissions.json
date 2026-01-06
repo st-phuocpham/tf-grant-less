@@ -8,6 +8,7 @@
             "directconnect:UpdateVirtualInterfaceAttributes"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "directconnect:DescribeVirtualInterfaces"
         ],

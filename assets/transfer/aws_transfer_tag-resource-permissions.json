@@ -9,6 +9,7 @@
             "transfer:TagResource",
             "transfer:UntagResource"
         ],
+        "put": [],
         "read": [
             "transfer:ListTagsForResource"
         ],

@@ -8,6 +8,7 @@
             "vpclattice:DeleteTargetGroup",
             "vpclattice:GetTargetGroup"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetTargetGroup"
         ],

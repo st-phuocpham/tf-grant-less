@@ -2,6 +2,7 @@
     "aws_backup_framework": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "backup:DescribeFramework"
         ],

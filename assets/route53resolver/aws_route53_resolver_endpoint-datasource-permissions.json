@@ -2,6 +2,7 @@
     "aws_route53_resolver_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "route53resolver:ListResolverEndpointIpAddresses",
             "route53resolver:ListResolverEndpoints"

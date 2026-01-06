@@ -2,6 +2,7 @@
     "aws_eks_addon_version": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

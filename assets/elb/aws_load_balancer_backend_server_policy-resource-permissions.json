@@ -4,6 +4,7 @@
         "delete": [
             "elb:SetLoadBalancerPoliciesForBackendServer"
         ],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancers"
         ],

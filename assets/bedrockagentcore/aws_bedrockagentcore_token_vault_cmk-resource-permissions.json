@@ -4,6 +4,7 @@
             "bedrockagentcore:SetTokenVaultCMK"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "bedrockagentcore:GetTokenVault"
         ],

@@ -8,6 +8,7 @@
             "docdbelastic:DeleteCluster",
             "docdbelastic:GetCluster"
         ],
+        "put": [],
         "read": [
             "docdbelastic:GetCluster"
         ],

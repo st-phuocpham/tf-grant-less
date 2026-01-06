@@ -4,6 +4,7 @@
             "glue:GetCrawler"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "glue:GetCrawler"
         ],

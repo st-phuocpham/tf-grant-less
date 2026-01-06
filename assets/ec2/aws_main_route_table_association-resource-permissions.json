@@ -8,6 +8,7 @@
             "ec2:DescribeRouteTables",
             "ec2:ReplaceRouteTableAssociation"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeRouteTables"
         ],

@@ -2,6 +2,7 @@
     "aws_cloudfront_realtime_log_config": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:GetRealtimeLogConfig"
         ],

@@ -14,9 +14,10 @@
             "cloudsearch:UpdateScalingParameters"
         ],
         "delete": [
-            "cloudsearch:DescribeServiceAccessPolicies",
-            "cloudsearch:UpdateServiceAccessPolicies"
+            "cloudsearch:DeleteDomain",
+            "cloudsearch:DescribeDomains"
         ],
+        "put": [],
         "read": [
             "cloudsearch:DescribeServiceAccessPolicies"
         ],

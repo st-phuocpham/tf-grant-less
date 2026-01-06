@@ -2,6 +2,7 @@
     "aws_waf_subscribed_rule_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "waf:ListSubscribedRuleGroups"
         ],

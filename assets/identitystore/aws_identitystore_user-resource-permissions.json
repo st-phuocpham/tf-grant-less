@@ -7,6 +7,7 @@
         "delete": [
             "identitystore:DeleteUser"
         ],
+        "put": [],
         "read": [
             "identitystore:DescribeUser"
         ],

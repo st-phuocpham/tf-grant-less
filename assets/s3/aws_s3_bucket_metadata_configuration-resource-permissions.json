@@ -8,6 +8,7 @@
             "s3:DeleteBucketMetadataConfiguration",
             "s3:GetBucketMetadataConfiguration"
         ],
+        "put": [],
         "read": [
             "s3:GetBucketMetadataConfiguration"
         ],

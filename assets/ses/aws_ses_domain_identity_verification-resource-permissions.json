@@ -2,6 +2,7 @@
     "aws_ses_domain_identity_verification": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

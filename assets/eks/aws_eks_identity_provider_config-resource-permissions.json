@@ -8,6 +8,7 @@
             "eks:DescribeIdentityProviderConfig",
             "eks:DisassociateIdentityProviderConfig"
         ],
+        "put": [],
         "read": [
             "eks:DescribeIdentityProviderConfig"
         ],

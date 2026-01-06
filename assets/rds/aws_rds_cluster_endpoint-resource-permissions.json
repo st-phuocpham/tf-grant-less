@@ -4,11 +4,14 @@
             "rds:CreateDBClusterEndpoint",
             "rds:DescribeDBClusterEndpoints"
         ],
-        "delete": [],
-        "read": [],
-        "update": [
-            "rds:DescribeDBClusterEndpoints",
-            "rds:ModifyDBClusterEndpoint"
-        ]
+        "delete": [
+            "rds:DeleteDBClusterEndpoint",
+            "rds:DescribeDBClusterEndpoints"
+        ],
+        "put": [],
+        "read": [
+            "rds:DescribeDBClusterEndpoints"
+        ],
+        "update": []
     }
 }

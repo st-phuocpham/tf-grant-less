@@ -2,6 +2,7 @@
     "aws_appconfig_environments": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

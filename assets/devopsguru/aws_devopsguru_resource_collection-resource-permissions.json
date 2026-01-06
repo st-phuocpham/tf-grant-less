@@ -6,6 +6,7 @@
         "delete": [
             "devopsguru:UpdateResourceCollection"
         ],
+        "put": [],
         "read": [
             "devopsguru:GetResourceCollection"
         ],

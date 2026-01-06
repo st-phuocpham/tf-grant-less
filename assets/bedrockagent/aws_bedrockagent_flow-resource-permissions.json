@@ -6,6 +6,7 @@
         "delete": [
             "bedrockagent:DeleteFlow"
         ],
+        "put": [],
         "read": [
             "bedrockagent:GetFlow"
         ],

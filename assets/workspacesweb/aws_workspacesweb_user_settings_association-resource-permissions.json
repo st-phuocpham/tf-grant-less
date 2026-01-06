@@ -6,6 +6,7 @@
         "delete": [
             "workspacesweb:DisassociateUserSettings"
         ],
+        "put": [],
         "read": [
             "workspacesweb:GetUserSettings"
         ],

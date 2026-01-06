@@ -2,6 +2,7 @@
     "aws_lex_slot_type": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lexmodels:GetSlotType"
         ],

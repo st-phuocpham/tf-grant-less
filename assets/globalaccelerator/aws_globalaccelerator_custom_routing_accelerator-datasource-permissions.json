@@ -2,6 +2,7 @@
     "aws_globalaccelerator_custom_routing_accelerator": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeCustomRoutingAcceleratorAttributes",
             "globalaccelerator:ListCustomRoutingAccelerators",

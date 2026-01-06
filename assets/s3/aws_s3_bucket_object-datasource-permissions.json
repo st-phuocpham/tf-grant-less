@@ -2,6 +2,7 @@
     "aws_s3_bucket_object": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "s3:GetObject",
             "s3:HeadObject"

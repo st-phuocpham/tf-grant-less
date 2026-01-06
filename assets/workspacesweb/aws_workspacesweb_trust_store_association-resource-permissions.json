@@ -6,6 +6,7 @@
         "delete": [
             "workspacesweb:DisassociateTrustStore"
         ],
+        "put": [],
         "read": [
             "workspacesweb:GetTrustStore"
         ],

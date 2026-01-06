@@ -2,6 +2,7 @@
     "aws_quicksight_ip_restriction": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

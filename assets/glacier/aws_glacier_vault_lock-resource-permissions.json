@@ -2,6 +2,7 @@
     "aws_glacier_vault_lock": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -7,6 +7,7 @@
         "delete": [
             "connect:DisassociateBot"
         ],
+        "put": [],
         "read": [
             "connect:ListBots"
         ],

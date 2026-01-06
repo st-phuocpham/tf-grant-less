@@ -2,6 +2,7 @@
     "aws_lex_bot_alias": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

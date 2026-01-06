@@ -8,6 +8,7 @@
             "sagemaker:DeleteFeatureGroup",
             "sagemaker:DescribeFeatureGroup"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeFeatureGroup"
         ],

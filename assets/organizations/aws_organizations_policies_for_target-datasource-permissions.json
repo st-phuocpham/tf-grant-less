@@ -2,9 +2,8 @@
     "aws_organizations_policies_for_target": {
         "create": [],
         "delete": [],
-        "read": [
-            "organizations:ListPoliciesForTarget"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

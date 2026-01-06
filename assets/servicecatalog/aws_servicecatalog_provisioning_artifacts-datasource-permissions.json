@@ -2,6 +2,7 @@
     "aws_servicecatalog_provisioning_artifacts": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "servicecatalog:ListProvisioningArtifacts"
         ],

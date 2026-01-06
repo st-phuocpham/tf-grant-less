@@ -9,6 +9,7 @@
         "delete": [
             "events:DeleteRule"
         ],
+        "put": [],
         "read": [
             "events:DescribeRule"
         ],

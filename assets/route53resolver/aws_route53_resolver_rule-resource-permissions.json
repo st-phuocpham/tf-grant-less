@@ -8,6 +8,7 @@
             "route53resolver:DeleteResolverRule",
             "route53resolver:GetResolverRule"
         ],
+        "put": [],
         "read": [
             "route53resolver:GetResolverRule"
         ],

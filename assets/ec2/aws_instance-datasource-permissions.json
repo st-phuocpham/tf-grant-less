@@ -2,6 +2,7 @@
     "aws_instance": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeInstanceTypes"
         ],

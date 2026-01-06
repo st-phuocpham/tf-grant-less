@@ -8,6 +8,7 @@
             "neptunegraph:DeleteGraph",
             "neptunegraph:GetGraph"
         ],
+        "put": [],
         "read": [
             "neptunegraph:GetGraph"
         ],

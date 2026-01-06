@@ -9,6 +9,7 @@
             "redshift:DescribeSnapshotSchedules",
             "redshift:ModifyClusterSnapshotSchedule"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeSnapshotSchedules"
         ],

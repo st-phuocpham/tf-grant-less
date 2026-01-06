@@ -10,6 +10,7 @@
             "route53:DeleteKeySigningKey",
             "route53:GetChange"
         ],
+        "put": [],
         "read": [
             "route53:GetDNSSEC"
         ],

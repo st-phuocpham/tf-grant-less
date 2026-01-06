@@ -2,9 +2,8 @@
     "aws_networkmanager_devices": {
         "create": [],
         "delete": [],
-        "read": [
-            "networkmanager:GetDevices"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

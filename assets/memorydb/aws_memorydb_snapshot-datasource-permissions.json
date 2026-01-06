@@ -2,6 +2,7 @@
     "aws_memorydb_snapshot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "memorydb:DescribeSnapshots"
         ],

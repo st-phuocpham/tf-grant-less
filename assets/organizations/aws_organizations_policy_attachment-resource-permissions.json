@@ -1,10 +1,16 @@
 {
     "aws_organizations_policy_attachment": {
-        "create": [],
+        "create": [
+            "organizations:AttachPolicy",
+            "organizations:ListTargetsForPolicy"
+        ],
         "delete": [
             "organizations:DetachPolicy"
         ],
-        "read": [],
+        "put": [],
+        "read": [
+            "organizations:ListTargetsForPolicy"
+        ],
         "update": []
     }
 }

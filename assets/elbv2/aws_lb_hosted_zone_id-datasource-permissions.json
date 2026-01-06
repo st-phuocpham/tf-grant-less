@@ -2,6 +2,7 @@
     "aws_lb_hosted_zone_id": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

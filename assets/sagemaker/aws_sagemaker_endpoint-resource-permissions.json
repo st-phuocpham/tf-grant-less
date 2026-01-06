@@ -8,6 +8,7 @@
             "sagemaker:DeleteEndpoint",
             "sagemaker:DescribeEndpoint"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeEndpoint"
         ],

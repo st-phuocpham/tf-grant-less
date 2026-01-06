@@ -5,8 +5,9 @@
             "schemas:PutResourcePolicy"
         ],
         "delete": [
-            "schemas:DeleteRegistry"
+            "schemas:DeleteResourcePolicy"
         ],
+        "put": [],
         "read": [
             "schemas:DescribeRegistry"
         ],

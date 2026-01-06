@@ -8,6 +8,7 @@
             "codebuild:BatchGetFleets",
             "codebuild:DeleteFleet"
         ],
+        "put": [],
         "read": [
             "codebuild:BatchGetFleets"
         ],

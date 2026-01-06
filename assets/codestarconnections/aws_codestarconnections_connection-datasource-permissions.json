@@ -2,6 +2,7 @@
     "aws_codestarconnections_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "codestarconnections:GetConnection",
             "codestarconnections:ListConnections",

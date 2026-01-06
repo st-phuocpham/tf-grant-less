@@ -5,6 +5,7 @@
             "datazone:GetUserProfile"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "datazone:GetUserProfile"
         ],

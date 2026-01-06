@@ -9,6 +9,7 @@
             "securityhub:DeleteMembers",
             "securityhub:DisassociateMembers"
         ],
+        "put": [],
         "read": [
             "securityhub:GetMembers"
         ],

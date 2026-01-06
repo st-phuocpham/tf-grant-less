@@ -9,6 +9,7 @@
             "waf:DeleteByteMatchSet",
             "waf:UpdateByteMatchSet"
         ],
+        "put": [],
         "read": [
             "waf:GetByteMatchSet"
         ],

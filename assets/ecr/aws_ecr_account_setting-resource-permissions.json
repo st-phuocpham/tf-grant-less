@@ -4,6 +4,7 @@
             "ecr:PutAccountSetting"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ecr:GetAccountSetting"
         ],

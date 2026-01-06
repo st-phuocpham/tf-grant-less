@@ -6,6 +6,7 @@
         "delete": [
             "connect:DisassociatePhoneNumberContactFlow"
         ],
+        "put": [],
         "read": [
             "connect:DescribeContactFlow",
             "connect:DescribePhoneNumber",

@@ -1,8 +1,13 @@
 {
     "aws_sagemaker_model_package_group_policy": {
         "create": [],
-        "delete": [],
-        "read": [],
+        "delete": [
+            "sagemaker:DeleteModelPackageGroupPolicy"
+        ],
+        "put": [],
+        "read": [
+            "sagemaker:GetModelPackageGroupPolicy"
+        ],
         "update": []
     }
 }

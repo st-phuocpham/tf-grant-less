@@ -8,6 +8,7 @@
             "qldb:CancelJournalKinesisStream",
             "qldb:DescribeJournalKinesisStream"
         ],
+        "put": [],
         "read": [
             "qldb:DescribeJournalKinesisStream"
         ],

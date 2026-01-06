@@ -8,6 +8,7 @@
             "notifications:DeleteEventRule",
             "notifications:GetEventRule"
         ],
+        "put": [],
         "read": [
             "notifications:GetEventRule"
         ],

@@ -8,6 +8,7 @@
             "securityhub:BatchDisableStandards",
             "securityhub:GetEnabledStandards"
         ],
+        "put": [],
         "read": [
             "securityhub:GetEnabledStandards"
         ],

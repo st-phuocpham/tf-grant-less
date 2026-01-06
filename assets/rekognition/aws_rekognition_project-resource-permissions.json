@@ -8,6 +8,7 @@
             "rekognition:DeleteProject",
             "rekognition:DescribeProjects"
         ],
+        "put": [],
         "read": [
             "rekognition:DescribeProjects"
         ],

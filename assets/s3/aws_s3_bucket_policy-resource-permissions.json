@@ -5,6 +5,10 @@
             "s3:DeleteBucketPolicy",
             "s3:GetBucketPolicy"
         ],
+        "put": [
+            "s3:GetBucketPolicy",
+            "s3:PutBucketPolicy"
+        ],
         "read": [
             "s3:GetBucketPolicy"
         ],

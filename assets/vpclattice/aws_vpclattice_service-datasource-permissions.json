@@ -2,6 +2,7 @@
     "aws_vpclattice_service": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "vpclattice:GetService",
             "vpclattice:ListServices",

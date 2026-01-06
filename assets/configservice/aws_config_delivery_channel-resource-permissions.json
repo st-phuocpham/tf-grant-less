@@ -4,6 +4,10 @@
         "delete": [
             "configservice:DeleteDeliveryChannel"
         ],
+        "put": [
+            "configservice:DescribeDeliveryChannels",
+            "configservice:PutDeliveryChannel"
+        ],
         "read": [
             "configservice:DescribeDeliveryChannels"
         ],

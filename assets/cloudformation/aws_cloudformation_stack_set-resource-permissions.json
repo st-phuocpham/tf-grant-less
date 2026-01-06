@@ -1,12 +1,15 @@
 {
     "aws_cloudformation_stack_set": {
         "create": [],
-        "delete": [
-            "cloudformation:DeleteStackInstances",
-            "cloudformation:DescribeStackSetOperation",
-            "cloudformation:ListStackSetOperationResults"
-        ],
+        "delete": [],
+        "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "cloudformation:DescribeStackInstance",
+            "cloudformation:DescribeStackSetOperation",
+            "cloudformation:ListStackInstances",
+            "cloudformation:ListStackSetOperationResults",
+            "cloudformation:UpdateStackInstances"
+        ]
     }
 }

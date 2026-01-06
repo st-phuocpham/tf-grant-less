@@ -8,6 +8,7 @@
             "glue:DeleteRegistry",
             "glue:GetRegistry"
         ],
+        "put": [],
         "read": [
             "glue:GetRegistry"
         ],

@@ -8,6 +8,7 @@
             "guardduty:DeleteThreatIntelSet",
             "guardduty:GetThreatIntelSet"
         ],
+        "put": [],
         "read": [
             "guardduty:GetThreatIntelSet"
         ],

@@ -10,6 +10,7 @@
             "ec2:DescribeSnapshots",
             "ec2:DescribeVolumes"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeVolumes"
         ],

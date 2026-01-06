@@ -2,6 +2,7 @@
     "aws_iot_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iot:DescribeEndpoint"
         ],

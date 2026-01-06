@@ -7,7 +7,10 @@
         "delete": [
             "ec2:DisassociateAddress"
         ],
-        "read": [],
+        "put": [],
+        "read": [
+            "ec2:DescribeAddresses"
+        ],
         "update": []
     }
 }

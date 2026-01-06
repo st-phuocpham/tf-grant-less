@@ -2,6 +2,7 @@
     "aws_route53_resolver_query_log_config": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "route53resolver:ListResolverQueryLogConfigs",
             "route53resolver:ListTagsForResource"

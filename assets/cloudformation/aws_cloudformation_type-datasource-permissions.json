@@ -2,6 +2,7 @@
     "aws_cloudformation_type": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudformation:DescribeType"
         ],

@@ -9,6 +9,7 @@
             "ecs:TagResource",
             "ecs:UntagResource"
         ],
+        "put": [],
         "read": [
             "ecs:ListTagsForResource"
         ],

@@ -6,6 +6,7 @@
         "delete": [
             "opensearchserverless:DeleteLifecyclePolicy"
         ],
+        "put": [],
         "read": [
             "opensearchserverless:BatchGetLifecyclePolicy"
         ],

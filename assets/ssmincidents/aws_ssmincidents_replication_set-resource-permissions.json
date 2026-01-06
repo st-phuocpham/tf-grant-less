@@ -8,6 +8,7 @@
             "ssmincidents:DeleteReplicationSet",
             "ssmincidents:GetReplicationSet"
         ],
+        "put": [],
         "read": [
             "ssmincidents:GetReplicationSet"
         ],

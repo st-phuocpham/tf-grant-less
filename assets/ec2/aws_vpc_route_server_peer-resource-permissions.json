@@ -2,6 +2,7 @@
     "aws_vpc_route_server_peer": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

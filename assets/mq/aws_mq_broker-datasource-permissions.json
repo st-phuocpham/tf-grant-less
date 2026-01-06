@@ -2,6 +2,7 @@
     "aws_mq_broker": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "mq:DescribeBroker",
             "mq:DescribeUser",

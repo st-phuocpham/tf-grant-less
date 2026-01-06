@@ -10,8 +10,9 @@
             "ec2:DescribeVpnGateways",
             "ec2:DetachVpnGateway"
         ],
+        "put": [],
         "read": [
-            "ec2:DescribeVpnGateways"
+            "ec2:DescribeRouteTables"
         ],
         "update": [
             "ec2:AttachVpnGateway",

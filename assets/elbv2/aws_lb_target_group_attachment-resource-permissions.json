@@ -2,6 +2,7 @@
     "aws_lb_target_group_attachment": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

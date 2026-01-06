@@ -2,8 +2,9 @@
     "aws_imagebuilder_image": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "imagebuilder:GetImageRecipe"
+            "imagebuilder:GetImage"
         ],
         "update": []
     }

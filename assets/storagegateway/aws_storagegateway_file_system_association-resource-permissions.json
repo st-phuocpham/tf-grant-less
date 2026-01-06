@@ -8,6 +8,7 @@
             "storagegateway:DescribeFileSystemAssociations",
             "storagegateway:DisassociateFileSystem"
         ],
+        "put": [],
         "read": [
             "storagegateway:DescribeFileSystemAssociations"
         ],

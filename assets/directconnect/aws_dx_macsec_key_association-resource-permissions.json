@@ -4,6 +4,7 @@
         "delete": [
             "directconnect:DisassociateMacSecKey"
         ],
+        "put": [],
         "read": [
             "directconnect:DescribeConnections"
         ],

@@ -2,6 +2,7 @@
     "aws_networkmanager_link": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "networkmanager:GetLinks"
         ],

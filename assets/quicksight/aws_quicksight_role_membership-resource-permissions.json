@@ -6,6 +6,7 @@
         "delete": [
             "quicksight:DeleteRoleMembership"
         ],
+        "put": [],
         "read": [
             "quicksight:ListRoleMemberships"
         ],

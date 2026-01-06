@@ -6,6 +6,7 @@
         "delete": [
             "ssmcontacts:DeleteRotation"
         ],
+        "put": [],
         "read": [
             "ssmcontacts:GetRotation"
         ],

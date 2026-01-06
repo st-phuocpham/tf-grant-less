@@ -15,6 +15,7 @@
             "ecs:DescribeServices",
             "ecs:UpdateService"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeServices",
             "ecs:Options"

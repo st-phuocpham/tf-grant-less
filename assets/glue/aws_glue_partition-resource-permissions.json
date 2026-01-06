@@ -8,6 +8,7 @@
             "glue:DeletePartitionIndex",
             "glue:GetPartitionIndexes"
         ],
+        "put": [],
         "read": [
             "glue:GetPartition"
         ],

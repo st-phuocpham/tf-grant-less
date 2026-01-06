@@ -10,6 +10,7 @@
             "dynamodb:TagResource",
             "dynamodb:UntagResource"
         ],
+        "put": [],
         "read": [
             "dynamodb:ListTagsOfResource"
         ],

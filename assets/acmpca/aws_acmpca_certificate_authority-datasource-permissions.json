@@ -2,11 +2,8 @@
     "aws_acmpca_certificate_authority": {
         "create": [],
         "delete": [],
-        "read": [
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

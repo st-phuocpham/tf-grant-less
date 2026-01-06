@@ -7,6 +7,7 @@
         "delete": [
             "imagebuilder:DeleteComponent"
         ],
+        "put": [],
         "read": [
             "imagebuilder:GetComponent"
         ],

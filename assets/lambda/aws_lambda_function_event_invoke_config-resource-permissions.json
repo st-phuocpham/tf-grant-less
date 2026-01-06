@@ -4,7 +4,11 @@
         "delete": [
             "lambda:DeleteFunctionEventInvokeConfig"
         ],
+        "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "lambda:GetFunctionEventInvokeConfig",
+            "lambda:PutFunctionEventInvokeConfig"
+        ]
     }
 }

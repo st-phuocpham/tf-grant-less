@@ -2,6 +2,7 @@
     "aws_glue_script": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "glue:CreateScript"
         ],

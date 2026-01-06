@@ -2,6 +2,7 @@
     "aws_db_snapshot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeDBSnapshots"
         ],

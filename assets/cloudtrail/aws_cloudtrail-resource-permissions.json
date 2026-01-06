@@ -14,6 +14,7 @@
         "delete": [
             "cloudtrail:DeleteTrail"
         ],
+        "put": [],
         "read": [
             "cloudtrail:DescribeTrails",
             "cloudtrail:GetEventSelectors",

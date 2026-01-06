@@ -11,6 +11,7 @@
             "globalaccelerator:DescribeCustomRoutingAccelerator",
             "globalaccelerator:UpdateCustomRoutingAccelerator"
         ],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeCustomRoutingAccelerator",
             "globalaccelerator:DescribeCustomRoutingAcceleratorAttributes"

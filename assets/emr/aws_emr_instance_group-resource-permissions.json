@@ -7,6 +7,7 @@
         "delete": [
             "emr:ModifyInstanceGroups"
         ],
+        "put": [],
         "read": [
             "emr:ListInstanceGroups"
         ],

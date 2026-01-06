@@ -9,6 +9,7 @@
         "delete": [
             "appsync:DeleteGraphqlApi"
         ],
+        "put": [],
         "read": [
             "appsync:GetGraphqlApi"
         ],

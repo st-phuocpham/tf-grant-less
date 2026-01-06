@@ -8,6 +8,7 @@
             "cloud9:DeleteEnvironment",
             "cloud9:DescribeEnvironments"
         ],
+        "put": [],
         "read": [
             "cloud9:DescribeEnvironments"
         ],

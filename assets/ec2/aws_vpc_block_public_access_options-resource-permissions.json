@@ -2,6 +2,7 @@
     "aws_vpc_block_public_access_options": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

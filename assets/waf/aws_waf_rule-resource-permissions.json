@@ -1,14 +1,16 @@
 {
     "aws_waf_rule": {
         "create": [
-            "waf:CreateRule",
-            "waf:GetRule",
-            "waf:UpdateRule"
+            "waf:CreateRuleGroup",
+            "waf:GetRuleGroup",
+            "waf:ListActivatedRulesInRuleGroup",
+            "waf:UpdateRuleGroup"
         ],
         "delete": [
-            "waf:DeleteRule",
-            "waf:UpdateRule"
+            "waf:DeleteRuleGroup",
+            "waf:UpdateRuleGroup"
         ],
+        "put": [],
         "read": [
             "waf:GetRule"
         ],

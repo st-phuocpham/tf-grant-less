@@ -8,6 +8,7 @@
             "rds:DeleteDBSubnetGroup",
             "rds:DescribeDBSubnetGroups"
         ],
+        "put": [],
         "read": [
             "rds:DescribeDBSubnetGroups"
         ],

@@ -12,6 +12,7 @@
             "configservice:DescribeOrganizationConfigRuleStatuses",
             "configservice:GetOrganizationConfigRuleDetailedStatus"
         ],
+        "put": [],
         "read": [
             "configservice:DescribeOrganizationConfigRules",
             "configservice:GetOrganizationCustomRulePolicy"

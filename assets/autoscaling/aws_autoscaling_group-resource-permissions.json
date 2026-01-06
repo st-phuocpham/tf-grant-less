@@ -9,8 +9,9 @@
             "autoscaling:CreateOrUpdateTags",
             "autoscaling:DeleteTags"
         ],
+        "put": [],
         "read": [
-            "autoscaling:DescribeAutoScalingGroups"
+            "autoscaling:DescribeTags"
         ],
         "update": [
             "autoscaling:AttachLoadBalancerTargetGroups",

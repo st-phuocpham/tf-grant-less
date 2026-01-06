@@ -2,6 +2,7 @@
     "aws_glue_catalog_table": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "glue:GetPartitionIndexes",
             "glue:GetTable"

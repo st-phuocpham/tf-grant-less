@@ -7,6 +7,7 @@
         "delete": [
             "fis:DeleteExperimentTemplate"
         ],
+        "put": [],
         "read": [
             "fis:GetExperimentTemplate"
         ],

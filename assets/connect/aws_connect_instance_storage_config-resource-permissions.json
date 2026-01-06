@@ -1,10 +1,19 @@
 {
     "aws_connect_instance_storage_config": {
-        "create": [],
+        "create": [
+            "connect:AssociateInstanceStorageConfig",
+            "connect:DescribeInstanceStorageConfig"
+        ],
         "delete": [
             "connect:DisassociateInstanceStorageConfig"
         ],
-        "read": [],
-        "update": []
+        "put": [],
+        "read": [
+            "connect:DescribeInstanceStorageConfig"
+        ],
+        "update": [
+            "connect:DescribeInstanceStorageConfig",
+            "connect:UpdateInstanceStorageConfig"
+        ]
     }
 }

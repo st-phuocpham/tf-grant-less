@@ -8,6 +8,7 @@
             "appsync:DisassociateSourceGraphqlApi",
             "appsync:GetSourceApiAssociation"
         ],
+        "put": [],
         "read": [
             "appsync:GetSourceApiAssociation"
         ],

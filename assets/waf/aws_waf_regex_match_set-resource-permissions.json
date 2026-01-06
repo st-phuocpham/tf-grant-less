@@ -9,6 +9,7 @@
             "waf:DeleteRegexMatchSet",
             "waf:UpdateRegexMatchSet"
         ],
+        "put": [],
         "read": [
             "waf:GetRegexMatchSet"
         ],

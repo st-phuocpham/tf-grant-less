@@ -2,6 +2,7 @@
     "aws_sesv2_configuration_set": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "sesv2:GetConfigurationSet"
         ],

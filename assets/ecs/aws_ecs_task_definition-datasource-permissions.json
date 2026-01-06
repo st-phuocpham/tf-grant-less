@@ -2,6 +2,7 @@
     "aws_ecs_task_definition": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecs:DescribeTaskDefinition"
         ],

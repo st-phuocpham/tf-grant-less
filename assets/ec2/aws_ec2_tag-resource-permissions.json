@@ -9,6 +9,7 @@
             "ec2:CreateTags",
             "ec2:DeleteTags"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeTags"
         ],

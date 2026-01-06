@@ -8,6 +8,7 @@
             "chatbot:DeleteSlackChannelConfiguration",
             "chatbot:DescribeSlackChannelConfigurations"
         ],
+        "put": [],
         "read": [
             "chatbot:DescribeSlackChannelConfigurations"
         ],

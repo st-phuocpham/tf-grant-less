@@ -2,6 +2,7 @@
     "aws_ssm_maintenance_windows": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

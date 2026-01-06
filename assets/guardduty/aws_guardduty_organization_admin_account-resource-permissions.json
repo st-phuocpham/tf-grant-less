@@ -8,6 +8,7 @@
             "guardduty:DisableOrganizationAdminAccount",
             "guardduty:ListOrganizationAdminAccounts"
         ],
+        "put": [],
         "read": [
             "guardduty:ListOrganizationAdminAccounts"
         ],

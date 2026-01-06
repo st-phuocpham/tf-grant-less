@@ -7,6 +7,7 @@
         "delete": [
             "imagebuilder:DeleteWorkflow"
         ],
+        "put": [],
         "read": [
             "imagebuilder:GetWorkflow"
         ],

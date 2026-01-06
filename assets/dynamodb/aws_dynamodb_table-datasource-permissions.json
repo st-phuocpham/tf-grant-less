@@ -2,6 +2,7 @@
     "aws_dynamodb_table": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dynamodb:DescribeContinuousBackups",
             "dynamodb:DescribeTable",

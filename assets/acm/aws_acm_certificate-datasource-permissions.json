@@ -2,6 +2,7 @@
     "aws_acm_certificate": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "acm:DescribeCertificate",
             "acm:GetCertificate",

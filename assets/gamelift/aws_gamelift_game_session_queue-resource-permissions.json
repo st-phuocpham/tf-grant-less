@@ -8,6 +8,7 @@
             "gamelift:DeleteGameSessionQueue",
             "gamelift:DescribeGameSessionQueues"
         ],
+        "put": [],
         "read": [
             "gamelift:DescribeGameSessionQueues"
         ],

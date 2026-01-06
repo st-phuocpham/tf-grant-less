@@ -9,6 +9,7 @@
             "waf:DeleteSqlInjectionMatchSet",
             "waf:UpdateSqlInjectionMatchSet"
         ],
+        "put": [],
         "read": [
             "waf:GetSqlInjectionMatchSet"
         ],

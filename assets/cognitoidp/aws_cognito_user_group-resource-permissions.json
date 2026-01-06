@@ -7,6 +7,7 @@
         "delete": [
             "cognitoidp:DeleteGroup"
         ],
+        "put": [],
         "read": [
             "cognitoidp:GetGroup"
         ],

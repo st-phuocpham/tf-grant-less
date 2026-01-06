@@ -8,6 +8,7 @@
             "ec2:DeletePlacementGroup",
             "ec2:DescribePlacementGroups"
         ],
+        "put": [],
         "read": [
             "ec2:DescribePlacementGroups"
         ],

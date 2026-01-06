@@ -2,6 +2,7 @@
     "aws_sfn_activity": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "sfn:DescribeActivity",
             "sfn:ListActivities"

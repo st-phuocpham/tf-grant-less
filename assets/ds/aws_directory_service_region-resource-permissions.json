@@ -9,6 +9,7 @@
         "delete": [
             "ds:RemoveRegion"
         ],
+        "put": [],
         "read": [],
         "update": [
             "ds:AddTagsToResource",

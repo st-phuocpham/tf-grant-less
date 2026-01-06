@@ -9,6 +9,7 @@
         "delete": [
             "redshift:DeleteClusterParameterGroup"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeClusterParameterGroups",
             "redshift:DescribeClusterParameters"

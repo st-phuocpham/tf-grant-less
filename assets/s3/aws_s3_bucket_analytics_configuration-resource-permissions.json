@@ -5,6 +5,10 @@
             "s3:DeleteBucketAnalyticsConfiguration",
             "s3:GetBucketAnalyticsConfiguration"
         ],
+        "put": [
+            "s3:GetBucketAnalyticsConfiguration",
+            "s3:PutBucketAnalyticsConfiguration"
+        ],
         "read": [
             "s3:GetBucketAnalyticsConfiguration"
         ],

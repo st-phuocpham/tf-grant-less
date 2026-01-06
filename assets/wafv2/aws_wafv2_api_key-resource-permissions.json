@@ -2,6 +2,7 @@
     "aws_wafv2_api_key": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -4,6 +4,7 @@
         "delete": [
             "ecr:DeleteRepositoryCreationTemplate"
         ],
+        "put": [],
         "read": [],
         "update": []
     }

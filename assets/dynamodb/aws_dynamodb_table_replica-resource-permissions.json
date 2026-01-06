@@ -13,10 +13,16 @@
             "dynamodb:DescribeTable",
             "dynamodb:UpdateTable"
         ],
+        "put": [],
         "read": [
             "dynamodb:DescribeContinuousBackups",
             "dynamodb:DescribeTable"
         ],
-        "update": []
+        "update": [
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeTable",
+            "dynamodb:UpdateContinuousBackups",
+            "dynamodb:UpdateTable"
+        ]
     }
 }

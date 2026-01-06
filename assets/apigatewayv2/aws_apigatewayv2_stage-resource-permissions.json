@@ -8,6 +8,7 @@
         "delete": [
             "apigatewayv2:DeleteStage"
         ],
+        "put": [],
         "read": [
             "apigatewayv2:GetApi",
             "apigatewayv2:GetStage"

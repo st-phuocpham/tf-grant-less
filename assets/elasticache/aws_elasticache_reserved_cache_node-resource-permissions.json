@@ -5,6 +5,7 @@
             "elasticache:PurchaseReservedCacheNodesOffering"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "elasticache:DescribeReservedCacheNodes"
         ],

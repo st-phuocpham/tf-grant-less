@@ -8,6 +8,7 @@
             "fms:DeleteResourceSet",
             "fms:GetResourceSet"
         ],
+        "put": [],
         "read": [
             "fms:GetResourceSet"
         ],

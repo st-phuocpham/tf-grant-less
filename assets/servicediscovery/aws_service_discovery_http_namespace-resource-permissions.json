@@ -9,6 +9,7 @@
             "servicediscovery:DeleteNamespace",
             "servicediscovery:GetOperation"
         ],
+        "put": [],
         "read": [
             "servicediscovery:GetNamespace"
         ],

@@ -10,6 +10,7 @@
             "ec2:RevokeSecurityGroupEgress",
             "ec2:RevokeSecurityGroupIngress"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeSecurityGroupRules",
             "ec2:DescribeSecurityGroups"

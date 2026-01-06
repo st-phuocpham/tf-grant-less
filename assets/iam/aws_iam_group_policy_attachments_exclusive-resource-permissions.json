@@ -2,6 +2,7 @@
     "aws_iam_group_policy_attachments_exclusive": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListAttachedGroupPolicies"
         ],

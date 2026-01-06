@@ -2,6 +2,7 @@
     "aws_ssm_patch_baseline": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

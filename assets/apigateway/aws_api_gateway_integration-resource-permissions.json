@@ -7,6 +7,10 @@
         "delete": [
             "apigateway:DeleteIntegrationResponse"
         ],
+        "put": [
+            "apigateway:GetIntegrationResponse",
+            "apigateway:PutIntegrationResponse"
+        ],
         "read": [
             "apigateway:GetIntegrationResponse"
         ],

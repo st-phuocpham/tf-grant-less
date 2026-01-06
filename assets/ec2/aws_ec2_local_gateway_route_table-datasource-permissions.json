@@ -2,9 +2,8 @@
     "aws_ec2_local_gateway_route_table": {
         "create": [],
         "delete": [],
-        "read": [
-            "ec2:DescribeLocalGatewayRouteTables"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

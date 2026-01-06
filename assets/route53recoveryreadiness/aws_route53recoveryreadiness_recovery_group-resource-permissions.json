@@ -10,6 +10,7 @@
             "route53recoveryreadiness:DeleteRecoveryGroup",
             "route53recoveryreadiness:GetRecoveryGroup"
         ],
+        "put": [],
         "read": [
             "route53recoveryreadiness:GetRecoveryGroup"
         ],

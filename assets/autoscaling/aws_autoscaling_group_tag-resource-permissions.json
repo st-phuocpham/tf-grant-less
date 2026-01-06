@@ -2,9 +2,8 @@
     "aws_autoscaling_group_tag": {
         "create": [],
         "delete": [],
-        "read": [
-            "autoscaling:DescribeTags"
-        ],
+        "put": [],
+        "read": [],
         "update": [
             "autoscaling:CreateOrUpdateTags",
             "autoscaling:DeleteTags",

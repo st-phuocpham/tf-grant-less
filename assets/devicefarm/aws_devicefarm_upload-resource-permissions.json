@@ -7,6 +7,7 @@
         "delete": [
             "devicefarm:DeleteUpload"
         ],
+        "put": [],
         "read": [
             "devicefarm:GetUpload"
         ],

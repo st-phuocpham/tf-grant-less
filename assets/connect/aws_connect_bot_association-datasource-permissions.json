@@ -2,6 +2,7 @@
     "aws_connect_bot_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:ListBots"
         ],

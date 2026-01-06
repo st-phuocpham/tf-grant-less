@@ -2,6 +2,7 @@
     "aws_opensearchserverless_vpc_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

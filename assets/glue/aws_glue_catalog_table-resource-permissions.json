@@ -8,6 +8,7 @@
         "delete": [
             "glue:DeleteTable"
         ],
+        "put": [],
         "read": [
             "glue:GetPartitionIndexes",
             "glue:GetTable"

@@ -11,6 +11,7 @@
             "waf:DeleteWebACL",
             "waf:UpdateWebACL"
         ],
+        "put": [],
         "read": [
             "waf:GetLoggingConfiguration",
             "waf:GetWebACL"

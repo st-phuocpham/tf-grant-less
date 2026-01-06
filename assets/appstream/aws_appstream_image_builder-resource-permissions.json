@@ -8,6 +8,7 @@
             "appstream:DeleteImageBuilder",
             "appstream:DescribeImageBuilders"
         ],
+        "put": [],
         "read": [
             "appstream:DescribeImageBuilders"
         ],

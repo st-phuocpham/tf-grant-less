@@ -8,6 +8,7 @@
         "delete": [
             "route53:DeleteHealthCheck"
         ],
+        "put": [],
         "read": [
             "route53:GetHealthCheck"
         ],

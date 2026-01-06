@@ -6,6 +6,7 @@
         "delete": [
             "quicksight:UpdateKeyRegistration"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeKeyRegistration"
         ],

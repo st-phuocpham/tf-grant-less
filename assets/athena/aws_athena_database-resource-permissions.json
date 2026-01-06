@@ -11,6 +11,7 @@
             "athena:GetQueryResults",
             "athena:StartQueryExecution"
         ],
+        "put": [],
         "read": [
             "athena:GetDatabase"
         ],

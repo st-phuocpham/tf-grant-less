@@ -9,6 +9,7 @@
             "pinpointsmsvoicev2:DescribePhoneNumbers",
             "pinpointsmsvoicev2:ReleasePhoneNumber"
         ],
+        "put": [],
         "read": [
             "pinpointsmsvoicev2:DescribePhoneNumbers"
         ],

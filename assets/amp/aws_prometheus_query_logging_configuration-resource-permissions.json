@@ -8,6 +8,7 @@
             "amp:DeleteQueryLoggingConfiguration",
             "amp:DescribeQueryLoggingConfiguration"
         ],
+        "put": [],
         "read": [
             "amp:DescribeQueryLoggingConfiguration"
         ],

@@ -15,6 +15,7 @@
             "ec2:DescribeNetworkInterfaces",
             "ec2:DetachNetworkInterface"
         ],
+        "put": [],
         "read": [],
         "update": []
     }

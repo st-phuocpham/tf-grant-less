@@ -2,6 +2,7 @@
     "aws_dms_certificate": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dms:DescribeCertificates"
         ],

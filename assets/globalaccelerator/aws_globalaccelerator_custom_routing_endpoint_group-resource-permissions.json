@@ -10,6 +10,7 @@
             "globalaccelerator:DeleteCustomRoutingEndpointGroup",
             "globalaccelerator:DescribeCustomRoutingAccelerator"
         ],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeCustomRoutingEndpointGroup"
         ],

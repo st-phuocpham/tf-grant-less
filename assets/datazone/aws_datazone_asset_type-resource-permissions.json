@@ -7,6 +7,7 @@
         "delete": [
             "datazone:DeleteAssetType"
         ],
+        "put": [],
         "read": [
             "datazone:GetAssetType"
         ],

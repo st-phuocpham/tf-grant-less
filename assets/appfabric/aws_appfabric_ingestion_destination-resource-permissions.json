@@ -8,6 +8,7 @@
             "appfabric:DeleteIngestionDestination",
             "appfabric:GetIngestionDestination"
         ],
+        "put": [],
         "read": [
             "appfabric:GetIngestionDestination"
         ],

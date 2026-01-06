@@ -8,6 +8,7 @@
             "codegurureviewer:DescribeRepositoryAssociation",
             "codegurureviewer:DisassociateRepository"
         ],
+        "put": [],
         "read": [
             "codegurureviewer:DescribeRepositoryAssociation"
         ],

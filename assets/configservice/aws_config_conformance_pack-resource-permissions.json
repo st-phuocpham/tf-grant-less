@@ -5,6 +5,11 @@
             "configservice:DeleteConformancePack",
             "configservice:DescribeConformancePackStatus"
         ],
+        "put": [
+            "configservice:DescribeConformancePackStatus",
+            "configservice:DescribeConformancePacks",
+            "configservice:PutConformancePack"
+        ],
         "read": [
             "configservice:DescribeConformancePacks"
         ],

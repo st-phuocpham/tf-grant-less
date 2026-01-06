@@ -8,6 +8,7 @@
             "apprunner:DeleteObservabilityConfiguration",
             "apprunner:DescribeObservabilityConfiguration"
         ],
+        "put": [],
         "read": [
             "apprunner:DescribeObservabilityConfiguration"
         ],

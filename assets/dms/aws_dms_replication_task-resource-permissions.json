@@ -10,6 +10,7 @@
             "dms:DescribeReplicationTasks",
             "dms:StopReplicationTask"
         ],
+        "put": [],
         "read": [
             "dms:DescribeReplicationTasks"
         ],

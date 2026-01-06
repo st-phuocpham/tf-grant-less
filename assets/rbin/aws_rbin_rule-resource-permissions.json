@@ -8,6 +8,7 @@
             "rbin:DeleteRule",
             "rbin:GetRule"
         ],
+        "put": [],
         "read": [
             "rbin:GetRule"
         ],

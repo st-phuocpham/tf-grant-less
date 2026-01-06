@@ -2,6 +2,7 @@
     "aws_db_event_categories": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeEventCategories"
         ],

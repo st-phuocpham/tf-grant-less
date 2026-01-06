@@ -6,6 +6,7 @@
         "delete": [
             "securitylake:DeleteCustomLogSource"
         ],
+        "put": [],
         "read": [
             "securitylake:ListLogSources"
         ],

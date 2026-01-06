@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteGateway",
             "bedrockagentcore:GetGateway"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetGateway"
         ],

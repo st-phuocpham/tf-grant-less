@@ -2,6 +2,7 @@
     "aws_cloudfront_vpc_origin": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

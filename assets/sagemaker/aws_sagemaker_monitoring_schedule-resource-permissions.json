@@ -8,6 +8,7 @@
             "sagemaker:DeleteMonitoringSchedule",
             "sagemaker:DescribeMonitoringSchedule"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeMonitoringSchedule"
         ],

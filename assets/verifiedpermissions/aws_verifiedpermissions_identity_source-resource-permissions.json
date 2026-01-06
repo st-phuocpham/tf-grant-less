@@ -7,6 +7,7 @@
         "delete": [
             "verifiedpermissions:DeleteIdentitySource"
         ],
+        "put": [],
         "read": [
             "verifiedpermissions:GetIdentitySource"
         ],

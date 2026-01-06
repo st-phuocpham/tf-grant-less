@@ -2,8 +2,9 @@
     "aws_imagebuilder_container_recipe": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "imagebuilder:ListContainerRecipes"
+            "imagebuilder:GetContainerRecipe"
         ],
         "update": []
     }

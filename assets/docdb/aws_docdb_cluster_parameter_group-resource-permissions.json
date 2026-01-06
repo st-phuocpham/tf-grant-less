@@ -2,10 +2,12 @@
     "aws_docdb_cluster_parameter_group": {
         "create": [],
         "delete": [],
-        "read": [
+        "put": [],
+        "read": [],
+        "update": [
             "docdb:DescribeDBClusterParameterGroups",
-            "docdb:DescribeDBClusterParameters"
-        ],
-        "update": []
+            "docdb:DescribeDBClusterParameters",
+            "docdb:ModifyDBClusterParameterGroup"
+        ]
     }
 }

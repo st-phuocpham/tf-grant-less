@@ -2,6 +2,7 @@
     "aws_memorydb_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "memorydb:DescribeClusters"
         ],

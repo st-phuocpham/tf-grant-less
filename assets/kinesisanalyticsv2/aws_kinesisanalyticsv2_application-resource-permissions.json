@@ -8,6 +8,7 @@
             "kinesisanalyticsv2:DeleteApplicationSnapshot",
             "kinesisanalyticsv2:DescribeApplicationSnapshot"
         ],
+        "put": [],
         "read": [
             "kinesisanalyticsv2:DescribeApplicationSnapshot"
         ],

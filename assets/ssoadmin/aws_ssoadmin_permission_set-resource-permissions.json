@@ -8,6 +8,7 @@
         "delete": [
             "ssoadmin:DeletePermissionSet"
         ],
+        "put": [],
         "read": [
             "ssoadmin:DescribePermissionSet",
             "ssoadmin:ListTagsForResource"

@@ -9,6 +9,7 @@
             "waf:DeleteSizeConstraintSet",
             "waf:UpdateSizeConstraintSet"
         ],
+        "put": [],
         "read": [
             "waf:GetSizeConstraintSet"
         ],

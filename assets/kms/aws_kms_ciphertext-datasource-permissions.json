@@ -2,6 +2,7 @@
     "aws_kms_ciphertext": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kms:Encrypt"
         ],

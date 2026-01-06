@@ -6,6 +6,7 @@
         "delete": [
             "apigateway:DeleteRequestValidator"
         ],
+        "put": [],
         "read": [
             "apigateway:GetRequestValidator"
         ],

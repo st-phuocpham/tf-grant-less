@@ -1,9 +1,8 @@
 {
     "aws_lambda_function": {
         "create": [
-            "lambda:AddPermission",
-            "lambda:CreateFunctionUrlConfig",
-            "lambda:GetFunctionUrlConfig"
+            "lambda:GetFunctionEventInvokeConfig",
+            "lambda:PutFunctionEventInvokeConfig"
         ],
         "delete": [
             "lambda:DeleteFunction",
@@ -13,6 +12,7 @@
             "lambda:StopDurableExecution",
             "lambda:UpdateFunctionConfiguration"
         ],
+        "put": [],
         "read": [
             "lambda:GetFunctionUrlConfig"
         ],

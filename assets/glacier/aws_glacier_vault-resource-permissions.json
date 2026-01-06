@@ -8,6 +8,7 @@
         "delete": [
             "glacier:AbortVaultLock"
         ],
+        "put": [],
         "read": [
             "glacier:DescribeVault",
             "glacier:GetVaultAccessPolicy",

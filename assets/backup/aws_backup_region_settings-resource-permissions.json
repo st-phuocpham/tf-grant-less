@@ -2,6 +2,7 @@
     "aws_backup_region_settings": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "backup:DescribeRegionSettings"
         ],

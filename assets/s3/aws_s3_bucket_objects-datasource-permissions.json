@@ -2,6 +2,7 @@
     "aws_s3_bucket_objects": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

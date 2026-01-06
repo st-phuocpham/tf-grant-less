@@ -8,6 +8,7 @@
             "sagemaker:DeleteDomain",
             "sagemaker:DescribeDomain"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeDomain"
         ],

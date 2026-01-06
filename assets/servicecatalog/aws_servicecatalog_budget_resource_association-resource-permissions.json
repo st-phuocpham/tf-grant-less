@@ -8,6 +8,7 @@
             "servicecatalog:DisassociateBudgetFromResource",
             "servicecatalog:ListBudgetsForResource"
         ],
+        "put": [],
         "read": [
             "servicecatalog:ListBudgetsForResource"
         ],

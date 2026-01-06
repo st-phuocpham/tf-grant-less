@@ -2,6 +2,7 @@
     "aws_waf_rate_based_rule": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "waf:ListRateBasedRules"
         ],

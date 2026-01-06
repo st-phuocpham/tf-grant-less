@@ -6,6 +6,7 @@
             "kafka:GetBootstrapBrokers"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "kafka:DescribeClusterV2",
             "kafka:GetBootstrapBrokers"

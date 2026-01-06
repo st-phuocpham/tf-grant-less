@@ -2,6 +2,7 @@
     "aws_elasticache_replication_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticache:DescribeReplicationGroups"
         ],

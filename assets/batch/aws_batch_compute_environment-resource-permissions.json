@@ -10,6 +10,7 @@
             "batch:DescribeComputeEnvironments",
             "batch:UpdateComputeEnvironment"
         ],
+        "put": [],
         "read": [
             "batch:DescribeComputeEnvironments"
         ],

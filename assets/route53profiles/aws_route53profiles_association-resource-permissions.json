@@ -8,6 +8,7 @@
             "route53profiles:DisassociateProfile",
             "route53profiles:GetProfileAssociation"
         ],
+        "put": [],
         "read": [
             "route53profiles:GetProfileAssociation"
         ],

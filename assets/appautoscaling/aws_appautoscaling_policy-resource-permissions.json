@@ -4,6 +4,9 @@
         "delete": [
             "appautoscaling:DeleteScalingPolicy"
         ],
+        "put": [
+            "appautoscaling:PutScalingPolicy"
+        ],
         "read": [],
         "update": []
     }

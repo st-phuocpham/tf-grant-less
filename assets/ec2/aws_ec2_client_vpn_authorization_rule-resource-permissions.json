@@ -8,6 +8,7 @@
             "ec2:DescribeClientVpnAuthorizationRules",
             "ec2:RevokeClientVpnIngress"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeClientVpnAuthorizationRules"
         ],

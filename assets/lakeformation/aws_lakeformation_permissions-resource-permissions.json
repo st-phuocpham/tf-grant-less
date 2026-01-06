@@ -2,6 +2,7 @@
     "aws_lakeformation_permissions": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_docdb_engine_version": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "docdb:DescribeDBEngineVersions"
         ],

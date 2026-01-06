@@ -2,6 +2,7 @@
     "aws_appconfig_environment": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appconfig:ListEnvironments"
         ],

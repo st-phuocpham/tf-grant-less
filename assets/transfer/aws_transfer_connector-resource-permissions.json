@@ -8,6 +8,7 @@
             "transfer:DeleteConnector",
             "transfer:DescribeConnector"
         ],
+        "put": [],
         "read": [
             "transfer:DescribeConnector"
         ],

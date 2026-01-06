@@ -2,6 +2,7 @@
     "aws_autoscaling_groups": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

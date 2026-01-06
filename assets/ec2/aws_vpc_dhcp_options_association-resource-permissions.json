@@ -1,9 +1,8 @@
 {
     "aws_vpc_dhcp_options_association": {
         "create": [],
-        "delete": [
-            "ec2:AssociateDhcpOptions"
-        ],
+        "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

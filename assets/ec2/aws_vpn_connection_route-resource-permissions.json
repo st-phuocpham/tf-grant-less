@@ -1,7 +1,11 @@
 {
     "aws_vpn_connection_route": {
-        "create": [],
+        "create": [
+            "ec2:CreateVpnConnectionRoute",
+            "ec2:DescribeVpnConnections"
+        ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_appmesh_virtual_node": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appmesh:DescribeVirtualNode",
             "appmesh:ListTagsForResource"

@@ -8,6 +8,7 @@
             "qbusiness:DeleteApplication",
             "qbusiness:GetApplication"
         ],
+        "put": [],
         "read": [
             "qbusiness:GetApplication"
         ],

@@ -8,6 +8,7 @@
             "connect:DeleteVocabulary",
             "connect:DescribeVocabulary"
         ],
+        "put": [],
         "read": [
             "connect:DescribeVocabulary"
         ],

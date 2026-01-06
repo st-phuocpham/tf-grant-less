@@ -8,6 +8,7 @@
             "datazone:DeleteGlossaryTerm",
             "datazone:UpdateGlossaryTerm"
         ],
+        "put": [],
         "read": [
             "datazone:GetGlossaryTerm"
         ],

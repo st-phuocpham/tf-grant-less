@@ -2,6 +2,7 @@
     "aws_servicequotas_service_quota": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

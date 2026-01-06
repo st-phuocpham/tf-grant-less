@@ -8,6 +8,7 @@
             "directconnect:DeleteBGPPeer",
             "directconnect:DescribeVirtualInterfaces"
         ],
+        "put": [],
         "read": [
             "directconnect:DescribeVirtualInterfaces"
         ],

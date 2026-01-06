@@ -11,6 +11,7 @@
             "elasticbeanstalk:DescribeEnvironments",
             "elasticbeanstalk:TerminateEnvironment"
         ],
+        "put": [],
         "read": [
             "elasticbeanstalk:DescribeConfigurationSettings",
             "elasticbeanstalk:DescribeEnvironmentResources",

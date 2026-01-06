@@ -8,6 +8,7 @@
         "delete": [
             "ec2:DeleteVerifiedAccessGroup"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeVerifiedAccessGroups",
             "ec2:GetVerifiedAccessGroupPolicy"

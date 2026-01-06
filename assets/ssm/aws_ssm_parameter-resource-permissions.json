@@ -10,6 +10,7 @@
         "delete": [
             "ssm:DeleteParameter"
         ],
+        "put": [],
         "read": [
             "ssm:DescribeParameters",
             "ssm:GetParameter"

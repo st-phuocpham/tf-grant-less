@@ -2,6 +2,7 @@
     "aws_ec2_public_ipv4_pools": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribePublicIpv4Pools"
         ],

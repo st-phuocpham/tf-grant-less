@@ -9,6 +9,7 @@
             "eks:DeleteAddon",
             "eks:DescribeAddon"
         ],
+        "put": [],
         "read": [
             "eks:DescribeAddon",
             "eks:DescribePodIdentityAssociation"

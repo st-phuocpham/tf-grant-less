@@ -2,6 +2,7 @@
     "aws_redshiftserverless_workgroup": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "redshiftserverless:GetWorkgroup"
         ],

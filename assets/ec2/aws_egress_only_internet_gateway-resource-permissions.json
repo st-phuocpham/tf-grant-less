@@ -7,6 +7,7 @@
         "delete": [
             "ec2:DeleteEgressOnlyInternetGateway"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeEgressOnlyInternetGateways"
         ],

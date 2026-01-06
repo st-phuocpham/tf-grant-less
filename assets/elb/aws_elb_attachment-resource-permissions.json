@@ -6,6 +6,7 @@
         "delete": [
             "elb:DeregisterInstancesFromLoadBalancer"
         ],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancers"
         ],

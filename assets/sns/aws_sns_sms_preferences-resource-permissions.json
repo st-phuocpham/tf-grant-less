@@ -4,6 +4,7 @@
         "delete": [
             "sns:SetSMSAttributes"
         ],
+        "put": [],
         "read": [],
         "update": []
     }

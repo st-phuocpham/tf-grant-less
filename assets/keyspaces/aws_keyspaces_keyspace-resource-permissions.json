@@ -8,6 +8,7 @@
             "keyspaces:DeleteKeyspace",
             "keyspaces:GetKeyspace"
         ],
+        "put": [],
         "read": [
             "keyspaces:GetKeyspace"
         ],

@@ -8,6 +8,7 @@
             "timestreamquery:DeleteScheduledQuery",
             "timestreamquery:DescribeScheduledQuery"
         ],
+        "put": [],
         "read": [
             "timestreamquery:DescribeScheduledQuery"
         ],

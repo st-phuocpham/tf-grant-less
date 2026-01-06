@@ -2,7 +2,10 @@
     "aws_connect_instance_storage_config": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "connect:DescribeInstanceStorageConfig"
+        ],
         "update": []
     }
 }

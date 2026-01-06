@@ -8,6 +8,7 @@
         "delete": [
             "securityhub:DisableSecurityHub"
         ],
+        "put": [],
         "read": [
             "securityhub:DescribeHub"
         ],

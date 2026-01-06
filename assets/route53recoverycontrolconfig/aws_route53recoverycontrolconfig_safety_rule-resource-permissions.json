@@ -10,6 +10,7 @@
             "route53recoverycontrolconfig:DeleteSafetyRule",
             "route53recoverycontrolconfig:DescribeSafetyRule"
         ],
+        "put": [],
         "read": [
             "route53recoverycontrolconfig:DescribeSafetyRule"
         ],

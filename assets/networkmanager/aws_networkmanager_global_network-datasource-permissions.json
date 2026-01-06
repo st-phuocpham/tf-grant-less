@@ -2,6 +2,7 @@
     "aws_networkmanager_global_network": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "networkmanager:DescribeGlobalNetworks"
         ],

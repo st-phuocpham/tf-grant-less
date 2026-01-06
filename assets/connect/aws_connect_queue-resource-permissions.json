@@ -8,6 +8,7 @@
         "delete": [
             "connect:DeleteQueue"
         ],
+        "put": [],
         "read": [
             "connect:DescribeQueue",
             "connect:ListQueueQuickConnects"

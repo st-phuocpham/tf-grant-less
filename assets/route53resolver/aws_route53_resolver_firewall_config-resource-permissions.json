@@ -7,6 +7,7 @@
         "delete": [
             "route53resolver:UpdateFirewallConfig"
         ],
+        "put": [],
         "read": [
             "route53resolver:ListFirewallConfigs"
         ],

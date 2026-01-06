@@ -2,6 +2,7 @@
     "aws_iam_user_ssh_key": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetSSHPublicKey"
         ],

@@ -8,6 +8,7 @@
             "dms:DeleteReplicationInstance",
             "dms:DescribeReplicationInstances"
         ],
+        "put": [],
         "read": [
             "dms:DescribeReplicationInstances"
         ],

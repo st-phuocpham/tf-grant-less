@@ -7,6 +7,7 @@
         "delete": [
             "cur:DeleteReportDefinition"
         ],
+        "put": [],
         "read": [
             "cur:DescribeReportDefinitions"
         ],

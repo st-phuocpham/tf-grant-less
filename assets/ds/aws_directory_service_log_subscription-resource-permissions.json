@@ -6,6 +6,7 @@
         "delete": [
             "ds:DeleteLogSubscription"
         ],
+        "put": [],
         "read": [],
         "update": []
     }

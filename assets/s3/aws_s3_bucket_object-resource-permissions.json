@@ -1,13 +1,15 @@
 {
     "aws_s3_bucket_object": {
-        "create": [],
-        "delete": [
-            "s3:DeleteObject",
-            "s3:HeadObject",
-            "s3:ListObjectVersions",
-            "s3:PutObjectLegalHold"
+        "create": [
+            "s3:HeadObject"
         ],
-        "read": [],
+        "delete": [
+            "s3:PutObjectLockConfiguration"
+        ],
+        "put": [],
+        "read": [
+            "s3:HeadObject"
+        ],
         "update": []
     }
 }

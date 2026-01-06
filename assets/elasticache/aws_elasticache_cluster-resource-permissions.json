@@ -10,6 +10,7 @@
             "elasticache:DeleteCacheCluster",
             "elasticache:DescribeCacheClusters"
         ],
+        "put": [],
         "read": [
             "elasticache:DescribeCacheClusters"
         ],

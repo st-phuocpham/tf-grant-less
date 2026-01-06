@@ -2,8 +2,9 @@
     "aws_imagebuilder_distribution_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "imagebuilder:GetDistributionConfiguration"
+            "imagebuilder:ListDistributionConfigurations"
         ],
         "update": []
     }

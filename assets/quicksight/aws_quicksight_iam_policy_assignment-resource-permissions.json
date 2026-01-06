@@ -2,6 +2,7 @@
     "aws_quicksight_iam_policy_assignment": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

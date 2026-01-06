@@ -2,7 +2,10 @@
     "aws_route_tables": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "ec2:DescribeRouteTables"
+        ],
         "update": []
     }
 }

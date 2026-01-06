@@ -8,6 +8,7 @@
             "lexv2models:DeleteBotLocale",
             "lexv2models:DescribeBotLocale"
         ],
+        "put": [],
         "read": [
             "lexv2models:DescribeBotLocale"
         ],

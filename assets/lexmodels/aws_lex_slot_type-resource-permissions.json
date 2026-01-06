@@ -8,6 +8,7 @@
             "lexmodels:DeleteSlotType",
             "lexmodels:GetSlotType"
         ],
+        "put": [],
         "read": [
             "lexmodels:GetSlotType"
         ],

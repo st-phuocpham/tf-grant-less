@@ -8,6 +8,7 @@
             "emrserverless:DeleteApplication",
             "emrserverless:GetApplication"
         ],
+        "put": [],
         "read": [
             "emrserverless:GetApplication"
         ],

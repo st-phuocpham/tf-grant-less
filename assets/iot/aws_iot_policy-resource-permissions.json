@@ -9,6 +9,7 @@
             "iot:DeletePolicyVersion",
             "iot:ListPolicyVersions"
         ],
+        "put": [],
         "read": [
             "iot:GetPolicy"
         ],

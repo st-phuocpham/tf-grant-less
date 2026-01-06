@@ -2,6 +2,7 @@
     "aws_wafv2_web_acl_rule_group_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

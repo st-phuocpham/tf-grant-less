@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteAgentRuntimeEndpoint",
             "bedrockagentcore:GetAgentRuntimeEndpoint"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetAgentRuntimeEndpoint"
         ],

@@ -26,6 +26,7 @@
             "ec2:CancelSpotFleetRequests",
             "ec2:DescribeSpotFleetInstances"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeImages",
             "ec2:DescribeSpotFleetRequests"

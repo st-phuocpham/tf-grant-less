@@ -4,6 +4,10 @@
         "delete": [
             "ec2:DisableSnapshotBlockPublicAccess"
         ],
+        "put": [
+            "ec2:EnableSnapshotBlockPublicAccess",
+            "ec2:GetSnapshotBlockPublicAccessState"
+        ],
         "read": [
             "ec2:GetSnapshotBlockPublicAccessState"
         ],

@@ -9,6 +9,7 @@
         "delete": [
             "neptune:DeleteDBParameterGroup"
         ],
+        "put": [],
         "read": [
             "neptune:DescribeDBParameterGroups",
             "neptune:DescribeDBParameters"

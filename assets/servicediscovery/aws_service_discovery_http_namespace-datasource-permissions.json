@@ -2,6 +2,7 @@
     "aws_service_discovery_http_namespace": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "servicediscovery:GetNamespace",
             "servicediscovery:ListNamespaces",

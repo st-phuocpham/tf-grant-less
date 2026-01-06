@@ -2,10 +2,9 @@
     "aws_route53_resolver_rule": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "route53resolver:GetResolverRule",
-            "route53resolver:ListResolverRules",
-            "route53resolver:ListTagsForResource"
+            "route53resolver:ListResolverRules"
         ],
         "update": []
     }

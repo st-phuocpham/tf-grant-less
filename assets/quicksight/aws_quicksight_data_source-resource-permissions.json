@@ -8,6 +8,7 @@
         "delete": [
             "quicksight:DeleteDataSource"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeDataSource",
             "quicksight:DescribeDataSourcePermissions"

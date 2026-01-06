@@ -2,6 +2,7 @@
     "aws_sqs_queue_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

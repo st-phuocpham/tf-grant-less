@@ -9,6 +9,7 @@
             "ec2:DisableSerialConsoleAccess",
             "ec2:EnableSerialConsoleAccess"
         ],
+        "put": [],
         "read": [
             "ec2:GetSerialConsoleAccessStatus"
         ],

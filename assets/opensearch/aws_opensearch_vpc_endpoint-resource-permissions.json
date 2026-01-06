@@ -8,6 +8,7 @@
             "opensearch:DeleteVpcEndpoint",
             "opensearch:DescribeVpcEndpoints"
         ],
+        "put": [],
         "read": [
             "opensearch:DescribeVpcEndpoints"
         ],

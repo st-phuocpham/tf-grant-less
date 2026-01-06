@@ -4,6 +4,10 @@
         "delete": [
             "autoscaling:DeleteLifecycleHook"
         ],
+        "put": [
+            "autoscaling:DescribeLifecycleHooks",
+            "autoscaling:PutLifecycleHook"
+        ],
         "read": [
             "autoscaling:DescribeLifecycleHooks"
         ],

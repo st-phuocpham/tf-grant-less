@@ -6,6 +6,7 @@
         "delete": [
             "pinpointsmsvoicev2:DeleteOptOutList"
         ],
+        "put": [],
         "read": [
             "pinpointsmsvoicev2:DescribeOptOutLists"
         ],

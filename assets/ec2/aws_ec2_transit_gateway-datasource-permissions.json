@@ -2,8 +2,9 @@
     "aws_ec2_transit_gateway": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "ec2:DescribeTransitGatewayVpcAttachments"
+            "ec2:DescribeTransitGatewayAttachments"
         ],
         "update": []
     }

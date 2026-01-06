@@ -2,6 +2,7 @@
     "aws_sesv2_email_identity_mail_from_attributes": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

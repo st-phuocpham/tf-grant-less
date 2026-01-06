@@ -10,6 +10,7 @@
         "delete": [
             "inspector:DeleteAssessmentTemplate"
         ],
+        "put": [],
         "read": [
             "inspector:DescribeAssessmentTemplates",
             "inspector:ListEventSubscriptions"

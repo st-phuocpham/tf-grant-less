@@ -8,6 +8,7 @@
             "networkmanager:DeregisterTransitGateway",
             "networkmanager:GetTransitGatewayRegistrations"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetTransitGatewayRegistrations"
         ],

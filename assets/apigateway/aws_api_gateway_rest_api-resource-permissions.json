@@ -8,8 +8,9 @@
             "apigateway:UpdateRestApi"
         ],
         "delete": [
-            "apigateway:UpdateRestApi"
+            "apigateway:DeleteRestApi"
         ],
+        "put": [],
         "read": [
             "apigateway:GetResources",
             "apigateway:GetRestApi"

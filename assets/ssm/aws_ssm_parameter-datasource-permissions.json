@@ -2,6 +2,7 @@
     "aws_ssm_parameter": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

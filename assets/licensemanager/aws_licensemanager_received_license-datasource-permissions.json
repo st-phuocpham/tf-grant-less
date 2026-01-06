@@ -2,6 +2,7 @@
     "aws_licensemanager_received_license": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "licensemanager:ListReceivedLicenses"
         ],

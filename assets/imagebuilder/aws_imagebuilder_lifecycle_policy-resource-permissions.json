@@ -7,6 +7,7 @@
         "delete": [
             "imagebuilder:DeleteLifecyclePolicy"
         ],
+        "put": [],
         "read": [
             "imagebuilder:GetLifecyclePolicy"
         ],

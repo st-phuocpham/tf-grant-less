@@ -2,7 +2,10 @@
     "aws_outposts_outpost_instance_types": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "outposts:GetOutpostInstanceTypes"
+        ],
         "update": []
     }
 }

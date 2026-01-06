@@ -2,6 +2,7 @@
     "aws_datapipeline_pipeline": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "datapipeline:DescribePipelines"
         ],

@@ -9,6 +9,7 @@
             "neptune:DescribeGlobalClusters",
             "neptune:RemoveFromGlobalCluster"
         ],
+        "put": [],
         "read": [
             "neptune:DescribeGlobalClusters"
         ],

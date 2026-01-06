@@ -8,6 +8,7 @@
             "networkmanager:DisassociateTransitGatewayConnectPeer",
             "networkmanager:GetTransitGatewayConnectPeerAssociations"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetTransitGatewayConnectPeerAssociations"
         ],

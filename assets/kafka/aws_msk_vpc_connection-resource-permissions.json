@@ -8,6 +8,7 @@
             "kafka:DeleteVpcConnection",
             "kafka:DescribeVpcConnection"
         ],
+        "put": [],
         "read": [
             "kafka:DescribeVpcConnection"
         ],

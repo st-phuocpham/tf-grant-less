@@ -11,6 +11,7 @@
             "ssoadmin:DetachCustomerManagedPolicyReferenceFromPermissionSet",
             "ssoadmin:ProvisionPermissionSet"
         ],
+        "put": [],
         "read": [
             "ssoadmin:ListCustomerManagedPolicyReferencesInPermissionSet"
         ],

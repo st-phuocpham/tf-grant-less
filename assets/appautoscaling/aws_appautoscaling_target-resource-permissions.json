@@ -6,6 +6,7 @@
         "delete": [
             "appautoscaling:DeregisterScalableTarget"
         ],
+        "put": [],
         "read": [],
         "update": [
             "appautoscaling:RegisterScalableTarget"

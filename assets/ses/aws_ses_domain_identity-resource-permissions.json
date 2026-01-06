@@ -6,6 +6,7 @@
         "delete": [
             "ses:DeleteIdentity"
         ],
+        "put": [],
         "read": [
             "ses:GetIdentityVerificationAttributes"
         ],

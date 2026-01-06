@@ -2,6 +2,7 @@
     "aws_appconfig_extension_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

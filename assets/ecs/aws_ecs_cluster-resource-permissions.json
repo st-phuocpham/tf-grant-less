@@ -12,6 +12,7 @@
             "ecs:DescribeClusters",
             "ecs:Options"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeClusters",
             "ecs:Options"

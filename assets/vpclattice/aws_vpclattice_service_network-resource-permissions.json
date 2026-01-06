@@ -2,6 +2,7 @@
     "aws_vpclattice_service_network": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

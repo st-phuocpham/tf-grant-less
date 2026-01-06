@@ -26,6 +26,7 @@
             "ec2:GetPasswordData"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeInstanceAttribute",
             "ec2:DescribeInstanceCreditSpecifications",

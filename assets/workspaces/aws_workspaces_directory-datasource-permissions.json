@@ -2,6 +2,7 @@
     "aws_workspaces_directory": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "workspaces:DescribeWorkspaceDirectories"
         ],

@@ -10,6 +10,7 @@
         "delete": [
             "memorydb:DeleteParameterGroup"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeParameterGroups",
             "memorydb:DescribeParameters"

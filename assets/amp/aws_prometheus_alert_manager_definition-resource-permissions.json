@@ -8,6 +8,7 @@
             "amp:DeleteAlertManagerDefinition",
             "amp:DescribeAlertManagerDefinition"
         ],
+        "put": [],
         "read": [
             "amp:DescribeAlertManagerDefinition"
         ],

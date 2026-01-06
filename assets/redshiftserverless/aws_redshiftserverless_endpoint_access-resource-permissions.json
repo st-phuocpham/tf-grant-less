@@ -8,6 +8,7 @@
             "redshiftserverless:DeleteEndpointAccess",
             "redshiftserverless:GetEndpointAccess"
         ],
+        "put": [],
         "read": [
             "redshiftserverless:GetEndpointAccess"
         ],

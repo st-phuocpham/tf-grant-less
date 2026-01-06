@@ -2,6 +2,7 @@
     "aws_ami": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeImages",
             "ec2:GetInstanceUefiData"

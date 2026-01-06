@@ -2,6 +2,7 @@
     "aws_ebs_snapshot": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeSnapshots"
         ],

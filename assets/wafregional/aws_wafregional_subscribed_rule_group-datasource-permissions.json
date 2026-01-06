@@ -2,6 +2,7 @@
     "aws_wafregional_subscribed_rule_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "wafregional:ListSubscribedRuleGroups"
         ],

@@ -5,10 +5,11 @@
             "cognitoidentity:SetPrincipalTagAttributeMap"
         ],
         "delete": [
-            "cognitoidentity:SetIdentityPoolRoles"
+            "cognitoidentity:SetPrincipalTagAttributeMap"
         ],
+        "put": [],
         "read": [
-            "cognitoidentity:GetIdentityPoolRoles"
+            "cognitoidentity:DescribeIdentityPool"
         ],
         "update": [
             "cognitoidentity:DescribeIdentityPool",

@@ -2,6 +2,10 @@
     "aws_iot_event_configurations": {
         "create": [],
         "delete": [],
+        "put": [
+            "iot:DescribeEventConfigurations",
+            "iot:UpdateEventConfigurations"
+        ],
         "read": [
             "iot:DescribeEventConfigurations"
         ],

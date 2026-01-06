@@ -2,12 +2,8 @@
     "aws_apigatewayv2_api_mapping": {
         "create": [],
         "delete": [],
-        "read": [
-            "apigatewayv2:GetApiMapping"
-        ],
-        "update": [
-            "apigatewayv2:GetApiMapping",
-            "apigatewayv2:UpdateApiMapping"
-        ]
+        "put": [],
+        "read": [],
+        "update": []
     }
 }

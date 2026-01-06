@@ -1,8 +1,14 @@
 {
     "aws_vpclattice_target_group_attachment": {
         "create": [],
-        "delete": [],
-        "read": [],
+        "delete": [
+            "vpclattice:DeregisterTargets",
+            "vpclattice:ListTargets"
+        ],
+        "put": [],
+        "read": [
+            "vpclattice:ListTargets"
+        ],
         "update": []
     }
 }

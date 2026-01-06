@@ -8,6 +8,7 @@
             "iot:DeleteDomainConfiguration",
             "iot:UpdateDomainConfiguration"
         ],
+        "put": [],
         "read": [
             "iot:DescribeDomainConfiguration"
         ],

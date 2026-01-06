@@ -8,6 +8,7 @@
             "lexv2models:DeleteBot",
             "lexv2models:DescribeBot"
         ],
+        "put": [],
         "read": [
             "lexv2models:DescribeBot"
         ],

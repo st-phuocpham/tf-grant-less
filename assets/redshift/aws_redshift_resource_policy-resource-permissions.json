@@ -4,6 +4,10 @@
         "delete": [
             "redshift:DeleteResourcePolicy"
         ],
+        "put": [
+            "redshift:GetResourcePolicy",
+            "redshift:PutResourcePolicy"
+        ],
         "read": [
             "redshift:GetResourcePolicy"
         ],

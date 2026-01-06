@@ -24,6 +24,7 @@
             "ec2:ReplaceNetworkAclAssociation"
         ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": [
             "ec2:CreateNetworkAclEntry",

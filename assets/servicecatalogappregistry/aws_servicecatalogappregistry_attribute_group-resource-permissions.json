@@ -6,6 +6,7 @@
         "delete": [
             "servicecatalogappregistry:DeleteAttributeGroup"
         ],
+        "put": [],
         "read": [
             "servicecatalogappregistry:GetAttributeGroup"
         ],

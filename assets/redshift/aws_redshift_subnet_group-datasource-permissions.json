@@ -2,6 +2,7 @@
     "aws_redshift_subnet_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "redshift:DescribeClusterSubnetGroups"
         ],

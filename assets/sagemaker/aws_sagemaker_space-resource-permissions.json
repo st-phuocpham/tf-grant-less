@@ -8,6 +8,7 @@
             "sagemaker:DeleteSpace",
             "sagemaker:DescribeSpace"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeSpace"
         ],

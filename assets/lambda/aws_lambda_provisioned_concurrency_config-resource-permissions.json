@@ -7,6 +7,7 @@
         "delete": [
             "lambda:DeleteProvisionedConcurrencyConfig"
         ],
+        "put": [],
         "read": [
             "lambda:GetProvisionedConcurrencyConfig"
         ],

@@ -2,6 +2,7 @@
     "aws_eks_access_entry": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "eks:DescribeAccessEntry"
         ],

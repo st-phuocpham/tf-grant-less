@@ -8,6 +8,7 @@
             "emrcontainers:DeleteVirtualCluster",
             "emrcontainers:DescribeVirtualCluster"
         ],
+        "put": [],
         "read": [
             "emrcontainers:DescribeVirtualCluster"
         ],

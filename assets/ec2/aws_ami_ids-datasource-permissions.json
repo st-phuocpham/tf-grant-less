@@ -2,6 +2,7 @@
     "aws_ami_ids": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeImages"
         ],

@@ -4,6 +4,10 @@
         "delete": [
             "s3:PutBucketNotificationConfiguration"
         ],
+        "put": [
+            "s3:GetBucketNotificationConfiguration",
+            "s3:PutBucketNotificationConfiguration"
+        ],
         "read": [
             "s3:GetBucketNotificationConfiguration"
         ],

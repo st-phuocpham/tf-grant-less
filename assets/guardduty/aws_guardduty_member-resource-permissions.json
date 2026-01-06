@@ -8,6 +8,7 @@
         "delete": [
             "guardduty:DeleteMembers"
         ],
+        "put": [],
         "read": [
             "guardduty:GetMembers"
         ],

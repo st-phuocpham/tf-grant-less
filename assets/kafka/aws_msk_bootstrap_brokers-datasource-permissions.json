@@ -2,6 +2,7 @@
     "aws_msk_bootstrap_brokers": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafka:GetBootstrapBrokers"
         ],

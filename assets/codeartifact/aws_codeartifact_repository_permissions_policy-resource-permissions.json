@@ -1,12 +1,9 @@
 {
     "aws_codeartifact_repository_permissions_policy": {
         "create": [],
-        "delete": [
-            "codeartifact:DeleteRepositoryPermissionsPolicy"
-        ],
-        "read": [
-            "codeartifact:GetRepositoryPermissionsPolicy"
-        ],
+        "delete": [],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

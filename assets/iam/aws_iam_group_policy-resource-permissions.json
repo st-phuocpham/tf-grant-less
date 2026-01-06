@@ -2,9 +2,12 @@
     "aws_iam_group_policy": {
         "create": [],
         "delete": [
-            "iam:DeleteGroupPolicy"
+            "iam:DetachGroupPolicy"
         ],
-        "read": [],
+        "put": [],
+        "read": [
+            "iam:ListAttachedGroupPolicies"
+        ],
         "update": []
     }
 }

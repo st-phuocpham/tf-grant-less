@@ -2,6 +2,7 @@
     "aws_storagegateway_working_storage": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

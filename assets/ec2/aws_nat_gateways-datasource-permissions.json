@@ -2,6 +2,7 @@
     "aws_nat_gateways": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeNatGateways"
         ],

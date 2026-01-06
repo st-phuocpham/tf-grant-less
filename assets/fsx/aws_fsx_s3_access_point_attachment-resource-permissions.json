@@ -8,6 +8,7 @@
             "fsx:DescribeS3AccessPointAttachments",
             "fsx:DetachAndDeleteS3AccessPoint"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeS3AccessPointAttachments"
         ],

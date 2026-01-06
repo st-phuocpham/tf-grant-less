@@ -58,7 +58,7 @@ func main() {
 	}
 
 	// filename regex: ^(<prefix>)(Create|Read|Update|Delete)\.dot\.label\.txt$
-	fileRe := regexp.MustCompile(`^(?P<prefix>.+?)(?P<action>Create|Read|Update|Delete)\.dot\.label\.txt$`)
+	fileRe := regexp.MustCompile(`^(?P<prefix>.+?)(?P<action>Create|Read|Update|Delete|Put)\.dot\.label\.txt$`)
 
 	index := map[string]map[string][]string{} // prefix -> action -> []path
 	_ = filepath.WalkDir(*inputDir, func(path string, d fs.DirEntry, err error) error {
@@ -90,6 +90,7 @@ func main() {
 			"create": {},
 			"update": {},
 			"delete": {},
+			"put":    {},
 		}
 
 		if acts, ok := index[jsonKey]; ok {

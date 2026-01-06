@@ -6,6 +6,7 @@
         "delete": [
             "appfabric:DeleteAppBundle"
         ],
+        "put": [],
         "read": [
             "appfabric:GetAppBundle"
         ],

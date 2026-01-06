@@ -8,6 +8,7 @@
             "appsync:DeleteApiCache",
             "appsync:GetApiCache"
         ],
+        "put": [],
         "read": [
             "appsync:GetApiCache"
         ],

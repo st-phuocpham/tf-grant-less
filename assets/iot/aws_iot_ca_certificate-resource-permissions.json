@@ -8,6 +8,7 @@
             "iot:DeleteCACertificate",
             "iot:UpdateCACertificate"
         ],
+        "put": [],
         "read": [
             "iot:DescribeCACertificate"
         ],

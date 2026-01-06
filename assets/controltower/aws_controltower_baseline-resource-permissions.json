@@ -2,6 +2,7 @@
     "aws_controltower_baseline": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -4,6 +4,7 @@
         "delete": [
             "ses:SetIdentityNotificationTopic"
         ],
+        "put": [],
         "read": [
             "ses:GetIdentityNotificationAttributes"
         ],

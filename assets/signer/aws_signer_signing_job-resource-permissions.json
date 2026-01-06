@@ -5,6 +5,7 @@
             "signer:StartSigningJob"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "signer:DescribeSigningJob"
         ],

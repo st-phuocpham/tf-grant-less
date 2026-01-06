@@ -1,10 +1,8 @@
 {
     "aws_emr_studio_session_mapping": {
-        "create": [
-            "emr:CreateStudioSessionMapping",
-            "emr:GetStudioSessionMapping"
-        ],
+        "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

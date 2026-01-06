@@ -2,6 +2,7 @@
     "aws_connect_hours_of_operation": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:DescribeHoursOfOperation",
             "connect:ListHoursOfOperations"

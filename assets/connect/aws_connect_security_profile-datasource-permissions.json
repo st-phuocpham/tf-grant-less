@@ -2,6 +2,7 @@
     "aws_connect_security_profile": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:DescribeSecurityProfile",
             "connect:ListSecurityProfilePermissions",

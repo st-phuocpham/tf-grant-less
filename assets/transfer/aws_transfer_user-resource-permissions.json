@@ -8,6 +8,7 @@
             "transfer:DeleteUser",
             "transfer:DescribeUser"
         ],
+        "put": [],
         "read": [
             "transfer:DescribeUser"
         ],

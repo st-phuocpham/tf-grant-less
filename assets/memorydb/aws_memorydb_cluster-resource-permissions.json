@@ -9,6 +9,7 @@
             "memorydb:DeleteCluster",
             "memorydb:DescribeClusters"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeClusters"
         ],

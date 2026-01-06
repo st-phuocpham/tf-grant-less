@@ -2,6 +2,7 @@
     "aws_api_gateway_vpc_link": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "apigateway:GetVpcLinks"
         ],

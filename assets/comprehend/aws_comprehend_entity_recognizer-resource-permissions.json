@@ -10,6 +10,7 @@
             "comprehend:ListEntityRecognizers",
             "comprehend:StopTrainingEntityRecognizer"
         ],
+        "put": [],
         "read": [
             "comprehend:DescribeEntityRecognizer"
         ],

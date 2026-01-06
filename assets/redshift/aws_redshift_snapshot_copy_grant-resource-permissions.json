@@ -8,6 +8,7 @@
             "redshift:DeleteSnapshotCopyGrant",
             "redshift:DescribeSnapshotCopyGrants"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeSnapshotCopyGrants"
         ],

@@ -13,6 +13,7 @@
             "iam:DeleteInstanceProfile",
             "iam:RemoveRoleFromInstanceProfile"
         ],
+        "put": [],
         "read": [
             "iam:GetInstanceProfile",
             "iam:GetRole",

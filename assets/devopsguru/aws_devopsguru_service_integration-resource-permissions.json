@@ -5,6 +5,7 @@
             "devopsguru:UpdateServiceIntegration"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "devopsguru:DescribeServiceIntegration"
         ],

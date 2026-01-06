@@ -8,6 +8,7 @@
             "route53profiles:DisassociateResourceFromProfile",
             "route53profiles:GetProfileResourceAssociation"
         ],
+        "put": [],
         "read": [
             "route53profiles:GetProfileResourceAssociation"
         ],

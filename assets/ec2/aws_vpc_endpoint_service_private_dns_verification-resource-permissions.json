@@ -2,6 +2,7 @@
     "aws_vpc_endpoint_service_private_dns_verification": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

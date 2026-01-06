@@ -7,6 +7,7 @@
             "mediapackagev2:DeleteChannelGroup",
             "mediapackagev2:GetChannelGroup"
         ],
+        "put": [],
         "read": [
             "mediapackagev2:GetChannelGroup"
         ],

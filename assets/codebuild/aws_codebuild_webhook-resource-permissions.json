@@ -8,6 +8,7 @@
         "delete": [
             "codebuild:DeleteWebhook"
         ],
+        "put": [],
         "read": [
             "codebuild:BatchGetProjects"
         ],

@@ -8,6 +8,7 @@
             "vpclattice:DeleteResourceConfiguration",
             "vpclattice:GetResourceConfiguration"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetResourceConfiguration"
         ],

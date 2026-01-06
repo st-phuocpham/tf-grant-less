@@ -8,6 +8,7 @@
             "sagemaker:DeleteMlflowTrackingServer",
             "sagemaker:DescribeMlflowTrackingServer"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeMlflowTrackingServer"
         ],

@@ -9,6 +9,7 @@
             "mq:DeleteBroker",
             "mq:DescribeBroker"
         ],
+        "put": [],
         "read": [
             "mq:DescribeBroker",
             "mq:DescribeUser"

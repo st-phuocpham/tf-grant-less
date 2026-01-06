@@ -5,6 +5,7 @@
             "opensearch:DescribeInboundConnections"
         ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

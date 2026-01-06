@@ -2,6 +2,7 @@
     "aws_elastic_beanstalk_application": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticbeanstalk:DescribeApplications"
         ],

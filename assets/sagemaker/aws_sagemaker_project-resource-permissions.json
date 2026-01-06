@@ -8,6 +8,7 @@
             "sagemaker:DeleteProject",
             "sagemaker:DescribeProject"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeProject"
         ],

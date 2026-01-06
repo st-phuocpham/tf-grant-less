@@ -8,6 +8,7 @@
             "fsx:DeleteDataRepositoryAssociation",
             "fsx:DescribeDataRepositoryAssociations"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeDataRepositoryAssociations"
         ],

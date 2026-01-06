@@ -9,6 +9,7 @@
             "cloudcontrol:DeleteResource",
             "cloudcontrol:GetResourceRequestStatus"
         ],
+        "put": [],
         "read": [
             "cloudcontrol:GetResource"
         ],

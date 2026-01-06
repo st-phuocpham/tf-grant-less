@@ -4,6 +4,10 @@
         "delete": [
             "ecr:PutReplicationConfiguration"
         ],
+        "put": [
+            "ecr:DescribeRegistry",
+            "ecr:PutReplicationConfiguration"
+        ],
         "read": [
             "ecr:DescribeRegistry"
         ],

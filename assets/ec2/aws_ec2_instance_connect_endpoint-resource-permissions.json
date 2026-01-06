@@ -8,6 +8,7 @@
             "ec2:DeleteInstanceConnectEndpoint",
             "ec2:DescribeInstanceConnectEndpoints"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeInstanceConnectEndpoints"
         ],

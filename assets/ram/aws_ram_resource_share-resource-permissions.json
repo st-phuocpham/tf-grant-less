@@ -1,22 +1,12 @@
 {
     "aws_ram_resource_share": {
-        "create": [
-            "ram:CreateResourceShare",
-            "ram:GetResourceShares",
-            "ram:ListResourceSharePermissions"
-        ],
-        "delete": [
-            "ram:DeleteResourceShare",
-            "ram:GetResourceShares"
-        ],
+        "create": [],
+        "delete": [],
+        "put": [],
         "read": [
             "ram:GetResourceShares",
-            "ram:ListResourceSharePermissions"
+            "ram:ListResources"
         ],
-        "update": [
-            "ram:GetResourceShares",
-            "ram:ListResourceSharePermissions",
-            "ram:UpdateResourceShare"
-        ]
+        "update": []
     }
 }

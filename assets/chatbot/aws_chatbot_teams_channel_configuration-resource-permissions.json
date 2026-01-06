@@ -8,6 +8,7 @@
             "chatbot:DeleteMicrosoftTeamsChannelConfiguration",
             "chatbot:ListMicrosoftTeamsChannelConfigurations"
         ],
+        "put": [],
         "read": [
             "chatbot:ListMicrosoftTeamsChannelConfigurations"
         ],

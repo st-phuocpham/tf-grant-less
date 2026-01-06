@@ -10,6 +10,7 @@
             "elb:DeleteLoadBalancerPolicy",
             "elb:SetLoadBalancerPoliciesOfListener"
         ],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancerPolicies",
             "elb:DescribeLoadBalancers"

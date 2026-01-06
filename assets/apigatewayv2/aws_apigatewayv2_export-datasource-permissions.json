@@ -2,6 +2,7 @@
     "aws_apigatewayv2_export": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "apigatewayv2:ExportApi"
         ],

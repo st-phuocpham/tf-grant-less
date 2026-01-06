@@ -2,6 +2,7 @@
     "aws_grafana_workspace_saml_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -9,6 +9,7 @@
         "delete": [
             "ds:DeleteDirectory"
         ],
+        "put": [],
         "read": [],
         "update": [
             "ds:DisableSso",

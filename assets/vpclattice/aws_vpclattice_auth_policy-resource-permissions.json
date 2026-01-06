@@ -4,6 +4,10 @@
         "delete": [
             "vpclattice:DeleteAuthPolicy"
         ],
+        "put": [
+            "vpclattice:GetAuthPolicy",
+            "vpclattice:PutAuthPolicy"
+        ],
         "read": [
             "vpclattice:GetAuthPolicy"
         ],

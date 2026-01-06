@@ -10,6 +10,7 @@
             "route53recoverycontrolconfig:DeleteCluster",
             "route53recoverycontrolconfig:DescribeCluster"
         ],
+        "put": [],
         "read": [
             "route53recoverycontrolconfig:DescribeCluster"
         ],

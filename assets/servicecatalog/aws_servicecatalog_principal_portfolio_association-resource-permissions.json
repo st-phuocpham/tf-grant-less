@@ -8,6 +8,7 @@
             "servicecatalog:DisassociatePrincipalFromPortfolio",
             "servicecatalog:ListPrincipalsForPortfolio"
         ],
+        "put": [],
         "read": [
             "servicecatalog:ListPrincipalsForPortfolio"
         ],

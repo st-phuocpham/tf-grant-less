@@ -10,6 +10,7 @@
             "opensearch:DeleteOutboundConnection",
             "opensearch:DescribeOutboundConnections"
         ],
+        "put": [],
         "read": [
             "opensearch:DescribeOutboundConnections"
         ],

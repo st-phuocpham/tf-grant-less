@@ -2,6 +2,7 @@
     "aws_elasticache_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticache:DescribeCacheClusters",
             "elasticache:ListTagsForResource"

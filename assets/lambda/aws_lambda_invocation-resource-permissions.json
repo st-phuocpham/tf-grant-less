@@ -6,6 +6,7 @@
         "delete": [
             "lambda:Invoke"
         ],
+        "put": [],
         "read": [],
         "update": [
             "lambda:Invoke"

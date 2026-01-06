@@ -15,6 +15,7 @@
             "elasticache:DescribeReplicationGroups",
             "elasticache:DisassociateGlobalReplicationGroup"
         ],
+        "put": [],
         "read": [
             "elasticache:DescribeCacheClusters",
             "elasticache:DescribeReplicationGroups"

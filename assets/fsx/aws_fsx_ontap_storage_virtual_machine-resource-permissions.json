@@ -8,6 +8,7 @@
             "fsx:DeleteStorageVirtualMachine",
             "fsx:DescribeStorageVirtualMachines"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeStorageVirtualMachines"
         ],

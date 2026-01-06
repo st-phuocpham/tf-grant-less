@@ -1,10 +1,15 @@
 {
     "aws_s3_bucket_website_configuration": {
-        "create": [],
+        "create": [
+            "s3:GetBucketLocation",
+            "s3:GetBucketWebsite",
+            "s3:PutBucketWebsite"
+        ],
         "delete": [
             "s3:DeleteBucketWebsite",
             "s3:GetBucketWebsite"
         ],
+        "put": [],
         "read": [
             "s3:GetBucketLocation",
             "s3:GetBucketWebsite"

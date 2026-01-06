@@ -8,6 +8,7 @@
             "dms:DeleteEventSubscription",
             "dms:DescribeEventSubscriptions"
         ],
+        "put": [],
         "read": [
             "dms:DescribeEventSubscriptions"
         ],

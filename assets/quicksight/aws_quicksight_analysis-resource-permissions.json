@@ -9,6 +9,7 @@
         "delete": [
             "quicksight:DeleteAnalysis"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeAnalysis",
             "quicksight:DescribeAnalysisDefinition",

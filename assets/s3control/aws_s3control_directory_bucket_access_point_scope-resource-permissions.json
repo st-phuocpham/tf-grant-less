@@ -6,6 +6,7 @@
         "delete": [
             "s3control:DeleteAccessPointScope"
         ],
+        "put": [],
         "read": [
             "s3control:GetAccessPointScope"
         ],

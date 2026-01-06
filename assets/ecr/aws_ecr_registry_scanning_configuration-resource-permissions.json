@@ -4,6 +4,10 @@
         "delete": [
             "ecr:PutRegistryScanningConfiguration"
         ],
+        "put": [
+            "ecr:GetRegistryScanningConfiguration",
+            "ecr:PutRegistryScanningConfiguration"
+        ],
         "read": [
             "ecr:GetRegistryScanningConfiguration"
         ],

@@ -4,6 +4,10 @@
         "delete": [
             "rum:DeleteRumMetricsDestination"
         ],
+        "put": [
+            "rum:ListRumMetricsDestinations",
+            "rum:PutRumMetricsDestination"
+        ],
         "read": [
             "rum:ListRumMetricsDestinations"
         ],

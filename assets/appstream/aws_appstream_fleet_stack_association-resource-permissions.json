@@ -1,7 +1,10 @@
 {
     "aws_appstream_fleet_stack_association": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "appstream:DisassociateFleet"
+        ],
+        "put": [],
         "read": [],
         "update": []
     }

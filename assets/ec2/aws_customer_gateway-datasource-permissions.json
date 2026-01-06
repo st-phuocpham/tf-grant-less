@@ -2,6 +2,7 @@
     "aws_customer_gateway": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeCustomerGateways"
         ],

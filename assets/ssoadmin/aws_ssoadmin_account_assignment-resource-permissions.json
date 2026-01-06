@@ -9,6 +9,7 @@
             "ssoadmin:DeleteAccountAssignment",
             "ssoadmin:DescribeAccountAssignmentDeletionStatus"
         ],
+        "put": [],
         "read": [
             "ssoadmin:ListAccountAssignments"
         ],

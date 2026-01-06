@@ -2,7 +2,13 @@
     "aws_opensearch_domain_saml_options": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [
+            "opensearch:DescribeDomain",
+            "opensearch:UpdateDomainConfig"
+        ],
+        "read": [
+            "opensearch:DescribeDomain"
+        ],
         "update": []
     }
 }

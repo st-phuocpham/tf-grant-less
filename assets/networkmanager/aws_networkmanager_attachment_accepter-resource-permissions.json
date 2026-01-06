@@ -12,6 +12,7 @@
             "networkmanager:DeleteAttachment",
             "networkmanager:GetVpcAttachment"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetConnectAttachment",
             "networkmanager:GetDirectConnectGatewayAttachment",

@@ -2,6 +2,7 @@
     "aws_vpclattice_listener": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "vpclattice:GetListener"
         ],

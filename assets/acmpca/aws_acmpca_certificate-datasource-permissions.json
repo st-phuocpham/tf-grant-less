@@ -2,6 +2,7 @@
     "aws_acmpca_certificate": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "acmpca:GetCertificate"
         ],

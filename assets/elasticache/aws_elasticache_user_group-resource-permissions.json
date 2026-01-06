@@ -1,13 +1,9 @@
 {
     "aws_elasticache_user_group": {
-        "create": [
-            "elasticache:DescribeUserGroups",
-            "elasticache:ModifyUserGroup"
-        ],
+        "create": [],
         "delete": [],
-        "read": [
-            "elasticache:DescribeUserGroups"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

@@ -2,6 +2,7 @@
     "aws_kinesis_stream": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kinesis:DescribeStreamSummary",
             "kinesis:ListShards"

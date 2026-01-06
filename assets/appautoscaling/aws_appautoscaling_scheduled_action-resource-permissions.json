@@ -4,6 +4,9 @@
         "delete": [
             "appautoscaling:DeleteScheduledAction"
         ],
+        "put": [
+            "appautoscaling:PutScheduledAction"
+        ],
         "read": [],
         "update": []
     }

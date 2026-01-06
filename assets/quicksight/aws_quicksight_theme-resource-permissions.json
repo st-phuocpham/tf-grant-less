@@ -8,6 +8,7 @@
         "delete": [
             "quicksight:DeleteTheme"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeTheme",
             "quicksight:DescribeThemePermissions"

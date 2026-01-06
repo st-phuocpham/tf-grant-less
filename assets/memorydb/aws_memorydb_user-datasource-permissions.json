@@ -2,6 +2,7 @@
     "aws_memorydb_user": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "memorydb:DescribeUsers"
         ],

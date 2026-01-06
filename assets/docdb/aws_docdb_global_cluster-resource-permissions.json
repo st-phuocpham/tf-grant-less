@@ -9,6 +9,7 @@
             "docdb:DescribeGlobalClusters",
             "docdb:RemoveFromGlobalCluster"
         ],
+        "put": [],
         "read": [
             "docdb:DescribeGlobalClusters"
         ],

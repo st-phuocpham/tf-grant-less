@@ -2,6 +2,7 @@
     "aws_workspaces_bundle": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

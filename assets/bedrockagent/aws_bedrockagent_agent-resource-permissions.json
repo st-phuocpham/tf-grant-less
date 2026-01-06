@@ -9,6 +9,7 @@
             "bedrockagent:DeleteAgent",
             "bedrockagent:GetAgent"
         ],
+        "put": [],
         "read": [
             "bedrockagent:GetAgent"
         ],

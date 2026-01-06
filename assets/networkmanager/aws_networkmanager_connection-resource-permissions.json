@@ -8,6 +8,7 @@
             "networkmanager:DeleteConnection",
             "networkmanager:GetConnections"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetConnections"
         ],

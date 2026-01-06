@@ -2,6 +2,7 @@
     "aws_dms_replication_instance": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dms:DescribeReplicationInstances"
         ],

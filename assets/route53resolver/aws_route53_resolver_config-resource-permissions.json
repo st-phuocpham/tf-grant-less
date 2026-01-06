@@ -5,6 +5,7 @@
             "route53resolver:UpdateResolverConfig"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "route53resolver:ListResolverConfigs"
         ],

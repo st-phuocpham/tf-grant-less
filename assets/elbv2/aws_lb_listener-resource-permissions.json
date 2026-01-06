@@ -8,6 +8,7 @@
         "delete": [
             "elbv2:DeleteRule"
         ],
+        "put": [],
         "read": [],
         "update": [
             "elbv2:DescribeListenerAttributes",

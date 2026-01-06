@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteEventStream"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetEventStream"
         ],

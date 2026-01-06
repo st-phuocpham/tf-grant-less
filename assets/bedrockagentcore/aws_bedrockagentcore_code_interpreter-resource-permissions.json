@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteCodeInterpreter",
             "bedrockagentcore:GetCodeInterpreter"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetCodeInterpreter"
         ],

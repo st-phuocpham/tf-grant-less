@@ -9,6 +9,7 @@
             "servicecatalog:DeleteProvisioningArtifact",
             "servicecatalog:DescribeProvisioningArtifact"
         ],
+        "put": [],
         "read": [
             "servicecatalog:DescribeProvisioningArtifact"
         ],

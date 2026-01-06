@@ -5,8 +5,11 @@
             "appstream:ListAssociatedStacks"
         ],
         "delete": [
-            "appstream:DisassociateFleet"
+            "appstream:DeleteFleet",
+            "appstream:DescribeFleets",
+            "appstream:StopFleet"
         ],
+        "put": [],
         "read": [
             "appstream:ListAssociatedStacks"
         ],

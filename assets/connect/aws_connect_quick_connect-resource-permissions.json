@@ -7,6 +7,7 @@
         "delete": [
             "connect:DeleteQuickConnect"
         ],
+        "put": [],
         "read": [
             "connect:DescribeQuickConnect"
         ],

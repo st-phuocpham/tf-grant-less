@@ -9,6 +9,7 @@
             "wafregional:DeleteRateBasedRule",
             "wafregional:UpdateRateBasedRule"
         ],
+        "put": [],
         "read": [
             "wafregional:GetRateBasedRule"
         ],

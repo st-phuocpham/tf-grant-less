@@ -9,6 +9,7 @@
             "sfn:DeleteStateMachine",
             "sfn:DescribeStateMachine"
         ],
+        "put": [],
         "read": [
             "sfn:DescribeStateMachine",
             "sfn:ListStateMachineVersions"

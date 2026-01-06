@@ -2,6 +2,7 @@
     "aws_ec2_network_insights_analysis": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeNetworkInsightsAnalyses"
         ],

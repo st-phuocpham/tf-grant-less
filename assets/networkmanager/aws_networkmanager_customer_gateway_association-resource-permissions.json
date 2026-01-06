@@ -8,6 +8,7 @@
             "networkmanager:DisassociateCustomerGateway",
             "networkmanager:GetCustomerGatewayAssociations"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetCustomerGatewayAssociations"
         ],

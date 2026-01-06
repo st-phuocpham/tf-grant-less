@@ -2,6 +2,7 @@
     "aws_xray_encryption_config": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "xray:GetEncryptionConfig"
         ],

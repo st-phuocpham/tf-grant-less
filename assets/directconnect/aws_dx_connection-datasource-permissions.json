@@ -2,6 +2,7 @@
     "aws_dx_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "directconnect:DescribeConnections",
             "directconnect:DescribeTags"

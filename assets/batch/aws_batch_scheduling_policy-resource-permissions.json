@@ -9,6 +9,7 @@
         "delete": [
             "batch:DeleteSchedulingPolicy"
         ],
+        "put": [],
         "read": [
             "batch:DescribeSchedulingPolicies"
         ],

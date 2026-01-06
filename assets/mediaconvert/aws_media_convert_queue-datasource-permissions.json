@@ -2,6 +2,7 @@
     "aws_media_convert_queue": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "mediaconvert:GetQueue"
         ],

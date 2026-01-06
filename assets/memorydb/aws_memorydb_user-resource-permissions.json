@@ -8,6 +8,7 @@
             "memorydb:DeleteUser",
             "memorydb:DescribeUsers"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeUsers"
         ],

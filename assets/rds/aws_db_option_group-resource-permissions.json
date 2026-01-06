@@ -8,6 +8,7 @@
         "delete": [
             "rds:DeleteOptionGroup"
         ],
+        "put": [],
         "read": [
             "rds:DescribeOptionGroups"
         ],

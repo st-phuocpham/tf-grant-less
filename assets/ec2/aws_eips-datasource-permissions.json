@@ -2,9 +2,8 @@
     "aws_eips": {
         "create": [],
         "delete": [],
-        "read": [
-            "ec2:DescribeAddresses"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

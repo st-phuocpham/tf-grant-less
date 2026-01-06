@@ -2,6 +2,7 @@
     "aws_vpc_endpoint_service": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

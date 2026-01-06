@@ -8,6 +8,7 @@
         "delete": [
             "quicksight:DeleteFolder"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeFolder",
             "quicksight:DescribeFolderPermissions"

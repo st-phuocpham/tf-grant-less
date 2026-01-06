@@ -2,6 +2,7 @@
     "aws_mq_broker_engine_types": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

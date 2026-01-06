@@ -7,6 +7,7 @@
         "delete": [
             "cloud9:DeleteEnvironmentMembership"
         ],
+        "put": [],
         "read": [
             "cloud9:DescribeEnvironmentMemberships"
         ],

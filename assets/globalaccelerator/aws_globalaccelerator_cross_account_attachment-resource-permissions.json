@@ -6,6 +6,7 @@
         "delete": [
             "globalaccelerator:DeleteCrossAccountAttachment"
         ],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeCrossAccountAttachment"
         ],

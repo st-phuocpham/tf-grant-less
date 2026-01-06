@@ -2,6 +2,7 @@
     "aws_elb": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elb:DescribeLoadBalancerAttributes",
             "elb:DescribeLoadBalancers",

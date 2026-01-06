@@ -8,6 +8,7 @@
             "codeconnections:DeleteConnection",
             "codeconnections:GetConnection"
         ],
+        "put": [],
         "read": [
             "codeconnections:GetConnection"
         ],

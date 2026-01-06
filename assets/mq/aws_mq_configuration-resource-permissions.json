@@ -7,6 +7,7 @@
             "mq:UpdateConfiguration"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "mq:DescribeConfiguration",
             "mq:DescribeConfigurationRevision"

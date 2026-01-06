@@ -6,8 +6,9 @@
         "delete": [
             "apigateway:UpdateStage"
         ],
+        "put": [],
         "read": [
-            "apigateway:GetStage"
+            "apigateway:GetMethod"
         ],
         "update": [
             "apigateway:GetIntegration",

@@ -11,6 +11,7 @@
             "m2:GetApplication",
             "m2:StopApplication"
         ],
+        "put": [],
         "read": [
             "m2:GetApplication",
             "m2:GetDeployment"

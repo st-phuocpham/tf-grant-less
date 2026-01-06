@@ -2,6 +2,7 @@
     "aws_ecs_service": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecs:DescribeServices",
             "ecs:Options"

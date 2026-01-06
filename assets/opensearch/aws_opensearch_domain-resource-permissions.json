@@ -10,8 +10,10 @@
             "opensearch:DescribeDomain",
             "opensearch:UpdateDomainConfig"
         ],
+        "put": [],
         "read": [
-            "opensearch:DescribeDomain"
+            "opensearch:DescribeDomain",
+            "opensearch:DescribeDomainConfig"
         ],
         "update": [
             "opensearch:DescribeDomain",

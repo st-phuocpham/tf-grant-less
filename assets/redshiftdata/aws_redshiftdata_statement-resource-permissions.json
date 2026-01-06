@@ -5,6 +5,7 @@
             "redshiftdata:ExecuteStatement"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "redshiftdata:DescribeStatement"
         ],

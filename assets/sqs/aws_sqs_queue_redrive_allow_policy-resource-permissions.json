@@ -2,6 +2,7 @@
     "aws_sqs_queue_redrive_allow_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

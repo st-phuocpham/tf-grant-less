@@ -2,6 +2,7 @@
     "aws_fis_target_account_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

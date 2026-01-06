@@ -11,6 +11,7 @@
             "ec2:GetIpamPoolAllocations",
             "ec2:ReleaseAddress"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeAddresses",
             "ec2:DescribeAddressesAttribute"

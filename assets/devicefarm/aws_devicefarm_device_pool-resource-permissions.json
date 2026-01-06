@@ -9,6 +9,7 @@
         "delete": [
             "devicefarm:DeleteDevicePool"
         ],
+        "put": [],
         "read": [
             "devicefarm:GetDevicePool"
         ],

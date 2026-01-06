@@ -2,6 +2,7 @@
     "aws_appmesh_mesh": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appmesh:DescribeMesh",
             "appmesh:ListTagsForResource"

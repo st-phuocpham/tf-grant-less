@@ -5,8 +5,9 @@
             "ec2:DescribeVerifiedAccessInstances"
         ],
         "delete": [
-            "ec2:ModifyVerifiedAccessInstanceLoggingConfiguration"
+            "ec2:DetachVerifiedAccessTrustProvider"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeVerifiedAccessInstances"
         ],

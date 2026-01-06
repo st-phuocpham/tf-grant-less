@@ -7,6 +7,7 @@
         "delete": [
             "ds:DeleteConditionalForwarder"
         ],
+        "put": [],
         "read": [
             "ds:DescribeConditionalForwarders"
         ],

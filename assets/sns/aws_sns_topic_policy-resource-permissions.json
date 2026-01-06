@@ -2,6 +2,7 @@
     "aws_sns_topic_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

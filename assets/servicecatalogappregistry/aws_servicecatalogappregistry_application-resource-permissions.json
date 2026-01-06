@@ -6,6 +6,7 @@
         "delete": [
             "servicecatalogappregistry:DeleteApplication"
         ],
+        "put": [],
         "read": [
             "servicecatalogappregistry:GetApplication"
         ],

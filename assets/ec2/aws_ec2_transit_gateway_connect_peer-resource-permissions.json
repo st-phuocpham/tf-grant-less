@@ -1,16 +1,11 @@
 {
     "aws_ec2_transit_gateway_connect_peer": {
-        "create": [
-            "ec2:CreateTransitGatewayConnectPeer",
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [],
+        "update": [
             "ec2:DescribeTransitGatewayConnectPeers"
-        ],
-        "delete": [
-            "ec2:DeleteTransitGatewayConnectPeer",
-            "ec2:DescribeTransitGatewayConnectPeers"
-        ],
-        "read": [
-            "ec2:DescribeTransitGatewayConnectPeers"
-        ],
-        "update": []
+        ]
     }
 }

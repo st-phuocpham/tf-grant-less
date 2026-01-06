@@ -1,14 +1,14 @@
 {
     "aws_rds_cluster": {
         "create": [
-            "rds:CreateDBClusterSnapshot",
-            "rds:DescribeDBClusterSnapshotAttributes",
-            "rds:DescribeDBClusterSnapshots",
-            "rds:ModifyDBClusterSnapshotAttribute"
+            "rds:AddRoleToDBCluster",
+            "rds:DescribeDBClusters"
         ],
         "delete": [
-            "rds:DeleteDBClusterSnapshot"
+            "rds:DescribeDBClusters",
+            "rds:RemoveRoleFromDBCluster"
         ],
+        "put": [],
         "read": [
             "rds:DescribeDBClusters"
         ],

@@ -8,6 +8,7 @@
             "applicationinsights:DeleteApplication",
             "applicationinsights:DescribeApplication"
         ],
+        "put": [],
         "read": [
             "applicationinsights:DescribeApplication"
         ],

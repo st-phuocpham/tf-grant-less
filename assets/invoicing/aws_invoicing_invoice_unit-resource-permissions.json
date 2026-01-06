@@ -8,6 +8,7 @@
             "invoicing:DeleteInvoiceUnit",
             "invoicing:GetInvoiceUnit"
         ],
+        "put": [],
         "read": [
             "invoicing:GetInvoiceUnit"
         ],

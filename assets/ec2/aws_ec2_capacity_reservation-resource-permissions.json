@@ -8,6 +8,7 @@
             "ec2:CancelCapacityReservation",
             "ec2:DescribeCapacityReservations"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeCapacityReservations"
         ],

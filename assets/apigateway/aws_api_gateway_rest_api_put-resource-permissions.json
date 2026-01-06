@@ -5,6 +5,7 @@
             "apigateway:PutRestApi"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "apigateway:GetRestApi"
         ],

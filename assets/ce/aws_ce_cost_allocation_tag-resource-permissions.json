@@ -4,6 +4,7 @@
         "delete": [
             "ce:UpdateCostAllocationTagsStatus"
         ],
+        "put": [],
         "read": [
             "ce:ListCostAllocationTags"
         ],

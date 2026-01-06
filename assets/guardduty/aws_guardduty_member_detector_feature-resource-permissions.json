@@ -4,6 +4,7 @@
             "guardduty:UpdateMemberDetectors"
         ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": [
             "guardduty:UpdateMemberDetectors"

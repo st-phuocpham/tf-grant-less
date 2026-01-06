@@ -8,6 +8,7 @@
             "route53profiles:DeleteProfile",
             "route53profiles:GetProfile"
         ],
+        "put": [],
         "read": [
             "route53profiles:GetProfile"
         ],

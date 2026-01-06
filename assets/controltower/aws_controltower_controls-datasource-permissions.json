@@ -2,6 +2,7 @@
     "aws_controltower_controls": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "controltower:ListEnabledControls"
         ],

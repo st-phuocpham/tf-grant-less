@@ -1,7 +1,11 @@
 {
     "aws_dx_connection_association": {
-        "create": [],
+        "create": [
+            "directconnect:AssociateConnectionWithLag",
+            "directconnect:DescribeConnections"
+        ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

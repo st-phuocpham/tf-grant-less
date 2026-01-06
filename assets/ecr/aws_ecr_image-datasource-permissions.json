@@ -2,6 +2,7 @@
     "aws_ecr_image": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecr:DescribeImages",
             "ecr:DescribeRepositories"

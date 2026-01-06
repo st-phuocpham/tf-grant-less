@@ -2,6 +2,7 @@
     "aws_codecommit_repository": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "codecommit:GetRepository"
         ],

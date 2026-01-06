@@ -6,6 +6,7 @@
         "delete": [
             "opensearchserverless:DeleteSecurityPolicy"
         ],
+        "put": [],
         "read": [
             "opensearchserverless:GetSecurityPolicy"
         ],

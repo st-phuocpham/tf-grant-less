@@ -8,6 +8,7 @@
             "rds:CancelExportTask",
             "rds:DescribeExportTasks"
         ],
+        "put": [],
         "read": [
             "rds:DescribeExportTasks"
         ],

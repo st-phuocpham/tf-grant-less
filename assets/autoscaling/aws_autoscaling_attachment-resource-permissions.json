@@ -9,6 +9,7 @@
             "autoscaling:DetachLoadBalancerTargetGroups",
             "autoscaling:DetachLoadBalancers"
         ],
+        "put": [],
         "read": [
             "autoscaling:DescribeAutoScalingGroups"
         ],

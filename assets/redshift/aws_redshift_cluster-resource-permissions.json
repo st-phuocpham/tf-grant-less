@@ -1,15 +1,18 @@
 {
     "aws_redshift_cluster": {
         "create": [
+            "redshift:CreateCluster",
             "redshift:DescribeClusters",
-            "redshift:ModifyClusterIamRoles"
+            "redshift:ModifyCluster",
+            "redshift:RestoreFromClusterSnapshot"
         ],
         "delete": [
             "redshift:DescribeClusters",
             "redshift:ModifyClusterIamRoles"
         ],
+        "put": [],
         "read": [
-            "redshift:DescribeClusters"
+            "redshift:DescribeClusterSnapshots"
         ],
         "update": [
             "redshift:DescribeClusters",

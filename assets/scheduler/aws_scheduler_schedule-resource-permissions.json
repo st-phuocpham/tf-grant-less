@@ -8,6 +8,7 @@
             "scheduler:DeleteScheduleGroup",
             "scheduler:GetScheduleGroup"
         ],
+        "put": [],
         "read": [
             "scheduler:GetSchedule"
         ],

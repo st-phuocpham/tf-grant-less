@@ -2,6 +2,7 @@
     "aws_iam_account_alias": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListAccountAliases"
         ],

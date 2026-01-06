@@ -2,7 +2,10 @@
     "aws_organizations_organizational_units": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
         "update": []
     }
 }

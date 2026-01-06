@@ -2,6 +2,7 @@
     "aws_rds_orderable_db_instance": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeOrderableDBInstanceOptions"
         ],

@@ -2,6 +2,7 @@
     "aws_kms_public_key": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kms:GetPublicKey"
         ],

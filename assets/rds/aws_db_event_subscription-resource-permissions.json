@@ -8,6 +8,7 @@
             "rds:DeleteEventSubscription",
             "rds:DescribeEventSubscriptions"
         ],
+        "put": [],
         "read": [
             "rds:DescribeEventSubscriptions"
         ],

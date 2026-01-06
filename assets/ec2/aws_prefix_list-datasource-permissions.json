@@ -2,6 +2,7 @@
     "aws_prefix_list": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribePrefixLists"
         ],

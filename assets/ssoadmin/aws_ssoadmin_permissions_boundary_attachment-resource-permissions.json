@@ -11,6 +11,7 @@
             "ssoadmin:DescribePermissionSetProvisioningStatus",
             "ssoadmin:ProvisionPermissionSet"
         ],
+        "put": [],
         "read": [
             "ssoadmin:GetPermissionsBoundaryForPermissionSet"
         ],

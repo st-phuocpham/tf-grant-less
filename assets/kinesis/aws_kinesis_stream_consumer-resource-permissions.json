@@ -2,9 +2,10 @@
     "aws_kinesis_stream_consumer": {
         "create": [],
         "delete": [],
-        "read": [
+        "put": [],
+        "read": [],
+        "update": [
             "kinesis:DescribeStreamConsumer"
-        ],
-        "update": []
+        ]
     }
 }

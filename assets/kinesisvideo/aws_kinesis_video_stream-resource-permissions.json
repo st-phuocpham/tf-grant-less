@@ -8,6 +8,7 @@
             "kinesisvideo:DeleteStream",
             "kinesisvideo:DescribeStream"
         ],
+        "put": [],
         "read": [
             "kinesisvideo:DescribeStream"
         ],

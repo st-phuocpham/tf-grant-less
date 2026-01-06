@@ -11,6 +11,7 @@
             "directconnect:DescribeLags",
             "directconnect:DisassociateConnectionFromLag"
         ],
+        "put": [],
         "read": [
             "directconnect:DescribeLags"
         ],

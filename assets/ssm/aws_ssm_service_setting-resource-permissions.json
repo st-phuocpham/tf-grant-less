@@ -5,6 +5,7 @@
             "ssm:GetServiceSetting",
             "ssm:ResetServiceSetting"
         ],
+        "put": [],
         "read": [
             "ssm:GetServiceSetting"
         ],

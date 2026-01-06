@@ -8,6 +8,7 @@
             "glue:DeleteMLTransform",
             "glue:GetMLTransform"
         ],
+        "put": [],
         "read": [
             "glue:GetMLTransform"
         ],

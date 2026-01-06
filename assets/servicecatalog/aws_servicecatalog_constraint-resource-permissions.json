@@ -8,6 +8,7 @@
             "servicecatalog:DeleteConstraint",
             "servicecatalog:DescribeConstraint"
         ],
+        "put": [],
         "read": [
             "servicecatalog:DescribeConstraint"
         ],

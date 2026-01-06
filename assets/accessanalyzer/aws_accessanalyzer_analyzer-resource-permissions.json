@@ -7,6 +7,7 @@
         "delete": [
             "accessanalyzer:DeleteAnalyzer"
         ],
+        "put": [],
         "read": [
             "accessanalyzer:GetAnalyzer"
         ],

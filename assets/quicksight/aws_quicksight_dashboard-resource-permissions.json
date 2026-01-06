@@ -9,6 +9,7 @@
         "delete": [
             "quicksight:DeleteDashboard"
         ],
+        "put": [],
         "read": [
             "quicksight:DescribeDashboard",
             "quicksight:DescribeDashboardDefinition",

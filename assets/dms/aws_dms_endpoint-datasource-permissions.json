@@ -2,6 +2,7 @@
     "aws_dms_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "dms:DescribeEndpoints"
         ],

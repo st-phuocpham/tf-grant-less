@@ -5,6 +5,7 @@
             "appfabric:GetAppAuthorization"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "appfabric:GetAppAuthorization"
         ],

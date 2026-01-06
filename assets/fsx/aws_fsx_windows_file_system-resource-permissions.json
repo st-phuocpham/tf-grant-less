@@ -9,6 +9,7 @@
             "fsx:DeleteFileSystem",
             "fsx:DescribeFileSystems"
         ],
+        "put": [],
         "read": [
             "fsx:DescribeFileSystems"
         ],

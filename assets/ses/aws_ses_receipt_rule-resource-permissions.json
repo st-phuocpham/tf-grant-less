@@ -5,10 +5,11 @@
             "ses:DescribeReceiptRuleSet"
         ],
         "delete": [
-            "ses:DeleteReceiptRuleSet"
+            "ses:DeleteReceiptRule"
         ],
+        "put": [],
         "read": [
-            "ses:DescribeReceiptRuleSet"
+            "ses:DescribeReceiptRule"
         ],
         "update": [
             "ses:DescribeReceiptRule",

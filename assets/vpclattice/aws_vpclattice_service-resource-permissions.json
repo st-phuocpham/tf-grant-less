@@ -5,9 +5,9 @@
             "vpclattice:GetServiceNetworkServiceAssociation"
         ],
         "delete": [
-            "vpclattice:DeleteServiceNetworkVpcAssociation",
-            "vpclattice:GetServiceNetworkVpcAssociation"
+            "vpclattice:DeleteServiceNetwork"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetService"
         ],

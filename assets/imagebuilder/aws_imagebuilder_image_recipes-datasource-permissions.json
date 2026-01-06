@@ -2,9 +2,8 @@
     "aws_imagebuilder_image_recipes": {
         "create": [],
         "delete": [],
-        "read": [
-            "imagebuilder:ListImageRecipes"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

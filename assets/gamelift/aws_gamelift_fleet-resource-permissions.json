@@ -11,6 +11,7 @@
             "gamelift:DescribeFleetAttributes",
             "gamelift:DescribeFleetEvents"
         ],
+        "put": [],
         "read": [
             "gamelift:DescribeFleetAttributes",
             "gamelift:DescribeFleetPortSettings"

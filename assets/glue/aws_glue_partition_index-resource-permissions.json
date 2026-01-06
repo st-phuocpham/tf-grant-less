@@ -2,6 +2,7 @@
     "aws_glue_partition_index": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

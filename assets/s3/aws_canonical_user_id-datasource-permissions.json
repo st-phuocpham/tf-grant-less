@@ -2,6 +2,7 @@
     "aws_canonical_user_id": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "s3:ListBuckets"
         ],

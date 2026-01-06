@@ -5,7 +5,13 @@
             "s3:DeleteBucketMetricsConfiguration",
             "s3:GetBucketMetricsConfiguration"
         ],
-        "read": [],
+        "put": [
+            "s3:GetBucketMetricsConfiguration",
+            "s3:PutBucketMetricsConfiguration"
+        ],
+        "read": [
+            "s3:GetBucketMetricsConfiguration"
+        ],
         "update": []
     }
 }

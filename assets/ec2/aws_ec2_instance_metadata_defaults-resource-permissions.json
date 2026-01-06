@@ -6,6 +6,7 @@
         "delete": [
             "ec2:ModifyInstanceMetadataDefaults"
         ],
+        "put": [],
         "read": [
             "ec2:GetInstanceMetadataDefaults"
         ],

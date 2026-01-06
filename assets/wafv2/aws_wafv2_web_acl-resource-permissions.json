@@ -8,6 +8,10 @@
             "wafv2:GetWebACL",
             "wafv2:UpdateWebACL"
         ],
+        "put": [
+            "wafv2:GetLoggingConfiguration",
+            "wafv2:PutLoggingConfiguration"
+        ],
         "read": [
             "wafv2:GetWebACL"
         ],

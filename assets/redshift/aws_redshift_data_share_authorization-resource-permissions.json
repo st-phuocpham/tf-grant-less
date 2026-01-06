@@ -6,6 +6,7 @@
         "delete": [
             "redshift:DeauthorizeDataShare"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeDataShares"
         ],

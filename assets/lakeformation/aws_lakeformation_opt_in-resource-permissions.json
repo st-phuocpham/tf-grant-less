@@ -7,6 +7,7 @@
         "delete": [
             "lakeformation:DeleteLakeFormationOptIn"
         ],
+        "put": [],
         "read": [
             "lakeformation:ListLakeFormationOptIns"
         ],

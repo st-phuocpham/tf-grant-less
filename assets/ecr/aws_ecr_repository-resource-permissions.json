@@ -7,6 +7,10 @@
         "delete": [
             "ecr:DeleteRepositoryPolicy"
         ],
+        "put": [
+            "ecr:GetRepositoryPolicy",
+            "ecr:SetRepositoryPolicy"
+        ],
         "read": [
             "ecr:DescribeRepositories"
         ],

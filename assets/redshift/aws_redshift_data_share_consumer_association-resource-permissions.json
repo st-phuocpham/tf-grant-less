@@ -6,6 +6,7 @@
         "delete": [
             "redshift:DisassociateDataShareConsumer"
         ],
+        "put": [],
         "read": [
             "redshift:DescribeDataShares"
         ],

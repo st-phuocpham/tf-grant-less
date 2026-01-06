@@ -9,6 +9,7 @@
             "athena:DeleteCapacityReservation",
             "athena:GetCapacityReservation"
         ],
+        "put": [],
         "read": [
             "athena:GetCapacityReservation"
         ],

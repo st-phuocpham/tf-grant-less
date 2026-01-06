@@ -2,6 +2,7 @@
     "aws_ce_tags": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ce:GetTags"
         ],

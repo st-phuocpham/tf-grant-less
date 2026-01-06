@@ -6,6 +6,7 @@
         "delete": [
             "workspacesweb:DisassociateBrowserSettings"
         ],
+        "put": [],
         "read": [
             "workspacesweb:GetBrowserSettings"
         ],

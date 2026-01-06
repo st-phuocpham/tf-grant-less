@@ -7,6 +7,7 @@
         "delete": [
             "apigateway:DeleteDeployment"
         ],
+        "put": [],
         "read": [
             "apigateway:GetDeployment"
         ],

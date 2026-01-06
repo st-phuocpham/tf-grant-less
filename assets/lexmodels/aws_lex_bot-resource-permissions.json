@@ -8,6 +8,7 @@
             "lexmodels:DeleteBot",
             "lexmodels:GetBot"
         ],
+        "put": [],
         "read": [
             "lexmodels:GetBot"
         ],

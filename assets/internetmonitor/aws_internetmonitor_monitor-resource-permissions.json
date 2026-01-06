@@ -10,6 +10,7 @@
             "internetmonitor:GetMonitor",
             "internetmonitor:UpdateMonitor"
         ],
+        "put": [],
         "read": [
             "internetmonitor:GetMonitor"
         ],

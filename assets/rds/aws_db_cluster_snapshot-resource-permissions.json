@@ -1,11 +1,23 @@
 {
     "aws_db_cluster_snapshot": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "rds:CreateDBClusterSnapshot",
+            "rds:DescribeDBClusterSnapshotAttributes",
+            "rds:DescribeDBClusterSnapshots",
+            "rds:ModifyDBClusterSnapshotAttribute"
+        ],
+        "delete": [
+            "rds:DeleteDBClusterSnapshot"
+        ],
+        "put": [],
         "read": [
             "rds:DescribeDBClusterSnapshotAttributes",
             "rds:DescribeDBClusterSnapshots"
         ],
-        "update": []
+        "update": [
+            "rds:DescribeDBClusterSnapshotAttributes",
+            "rds:DescribeDBClusterSnapshots",
+            "rds:ModifyDBClusterSnapshotAttribute"
+        ]
     }
 }

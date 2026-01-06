@@ -2,6 +2,7 @@
     "aws_iam_role_policies_exclusive": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListRolePolicies"
         ],

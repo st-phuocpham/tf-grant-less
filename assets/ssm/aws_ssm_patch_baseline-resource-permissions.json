@@ -9,6 +9,7 @@
             "ssm:DescribePatchBaselines",
             "ssm:RegisterDefaultPatchBaseline"
         ],
+        "put": [],
         "read": [
             "ssm:GetPatchBaseline"
         ],

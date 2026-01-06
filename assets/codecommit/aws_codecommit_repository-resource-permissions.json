@@ -9,6 +9,7 @@
         "delete": [
             "codecommit:DeleteRepository"
         ],
+        "put": [],
         "read": [
             "codecommit:GetRepository"
         ],

@@ -2,6 +2,7 @@
     "aws_cloudformation_stack": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudformation:DescribeStacks",
             "cloudformation:GetTemplate"

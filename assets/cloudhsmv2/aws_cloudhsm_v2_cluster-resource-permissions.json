@@ -8,6 +8,7 @@
             "cloudhsmv2:DeleteCluster",
             "cloudhsmv2:DescribeClusters"
         ],
+        "put": [],
         "read": [
             "cloudhsmv2:DescribeClusters"
         ],

@@ -1,7 +1,11 @@
 {
     "aws_vpclattice_service_network_service_association": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "vpclattice:DeleteServiceNetworkServiceAssociation",
+            "vpclattice:GetServiceNetworkServiceAssociation"
+        ],
+        "put": [],
         "read": [],
         "update": []
     }

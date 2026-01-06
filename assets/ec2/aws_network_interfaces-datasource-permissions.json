@@ -2,9 +2,8 @@
     "aws_network_interfaces": {
         "create": [],
         "delete": [],
-        "read": [
-            "ec2:DescribeNetworkInterfaces"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

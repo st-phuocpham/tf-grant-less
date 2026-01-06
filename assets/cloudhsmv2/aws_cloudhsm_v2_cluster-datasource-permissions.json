@@ -2,6 +2,7 @@
     "aws_cloudhsm_v2_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudhsmv2:DescribeClusters"
         ],

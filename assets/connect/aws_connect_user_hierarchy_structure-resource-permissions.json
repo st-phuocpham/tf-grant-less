@@ -7,9 +7,8 @@
         "delete": [
             "connect:UpdateUserHierarchyStructure"
         ],
-        "read": [
-            "connect:DescribeUserHierarchyStructure"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

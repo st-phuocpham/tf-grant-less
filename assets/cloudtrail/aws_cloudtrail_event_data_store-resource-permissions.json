@@ -8,6 +8,7 @@
             "cloudtrail:DeleteEventDataStore",
             "cloudtrail:GetEventDataStore"
         ],
+        "put": [],
         "read": [
             "cloudtrail:GetEventDataStore"
         ],

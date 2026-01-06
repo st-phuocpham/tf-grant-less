@@ -8,6 +8,7 @@
             "vpclattice:DeleteServiceNetworkResourceAssociation",
             "vpclattice:GetServiceNetworkResourceAssociation"
         ],
+        "put": [],
         "read": [
             "vpclattice:GetServiceNetworkResourceAssociation"
         ],

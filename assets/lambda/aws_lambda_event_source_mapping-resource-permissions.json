@@ -9,6 +9,7 @@
             "lambda:DeleteEventSourceMapping",
             "lambda:GetEventSourceMapping"
         ],
+        "put": [],
         "read": [
             "lambda:GetEventSourceMapping"
         ],

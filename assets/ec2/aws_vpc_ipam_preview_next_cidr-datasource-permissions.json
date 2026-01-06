@@ -2,6 +2,7 @@
     "aws_vpc_ipam_preview_next_cidr": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:AllocateIpamPoolCidr"
         ],

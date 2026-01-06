@@ -8,6 +8,7 @@
             "guardduty:DeleteIPSet",
             "guardduty:GetIPSet"
         ],
+        "put": [],
         "read": [
             "guardduty:GetIPSet"
         ],

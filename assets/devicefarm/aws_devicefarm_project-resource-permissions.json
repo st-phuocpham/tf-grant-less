@@ -9,6 +9,7 @@
         "delete": [
             "devicefarm:DeleteProject"
         ],
+        "put": [],
         "read": [
             "devicefarm:GetProject"
         ],

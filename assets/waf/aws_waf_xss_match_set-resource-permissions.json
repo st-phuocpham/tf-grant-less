@@ -9,6 +9,7 @@
             "waf:DeleteXssMatchSet",
             "waf:UpdateXssMatchSet"
         ],
+        "put": [],
         "read": [
             "waf:GetXssMatchSet"
         ],

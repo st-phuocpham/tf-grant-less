@@ -2,6 +2,7 @@
     "aws_quicksight_theme": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "quicksight:DescribeTheme",
             "quicksight:DescribeThemePermissions"

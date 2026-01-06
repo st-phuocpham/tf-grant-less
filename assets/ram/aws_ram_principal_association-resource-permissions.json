@@ -8,6 +8,7 @@
             "ram:DisassociateResourceShare",
             "ram:GetResourceShareAssociations"
         ],
+        "put": [],
         "read": [
             "ram:GetResourceShareAssociations"
         ],

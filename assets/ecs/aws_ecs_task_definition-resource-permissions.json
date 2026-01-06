@@ -10,6 +10,7 @@
         "delete": [
             "ecs:DeregisterTaskDefinition"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeTaskDefinition",
             "ecs:Options"

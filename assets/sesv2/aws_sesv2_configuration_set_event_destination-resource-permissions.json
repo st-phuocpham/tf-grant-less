@@ -1,9 +1,8 @@
 {
     "aws_sesv2_configuration_set_event_destination": {
         "create": [],
-        "delete": [
-            "sesv2:DeleteConfigurationSetEventDestination"
-        ],
+        "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

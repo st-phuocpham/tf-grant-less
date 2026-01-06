@@ -4,6 +4,7 @@
             "ram:EnableSharingWithAwsOrganization"
         ],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

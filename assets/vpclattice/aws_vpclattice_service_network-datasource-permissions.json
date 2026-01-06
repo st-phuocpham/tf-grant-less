@@ -2,10 +2,8 @@
     "aws_vpclattice_service_network": {
         "create": [],
         "delete": [],
-        "read": [
-            "vpclattice:GetServiceNetwork",
-            "vpclattice:ListTagsForResource"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

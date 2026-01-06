@@ -8,6 +8,7 @@
             "directconnect:DeleteConnection",
             "directconnect:DescribeHostedConnections"
         ],
+        "put": [],
         "read": [
             "directconnect:DescribeHostedConnections"
         ],

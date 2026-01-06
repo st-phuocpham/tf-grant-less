@@ -9,6 +9,7 @@
             "globalaccelerator:DeleteCustomRoutingListener",
             "globalaccelerator:DescribeCustomRoutingAccelerator"
         ],
+        "put": [],
         "read": [
             "globalaccelerator:DescribeCustomRoutingListener"
         ],

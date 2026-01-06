@@ -2,6 +2,7 @@
     "aws_signer_signing_profile": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "signer:GetSigningProfile"
         ],

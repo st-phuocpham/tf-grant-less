@@ -1,16 +1,21 @@
 {
     "aws_kms_key": {
         "create": [
+            "kms:CreateKey",
             "kms:DescribeKey",
+            "kms:DisableKey",
+            "kms:DisableKeyRotation",
+            "kms:EnableKey",
+            "kms:EnableKeyRotation",
             "kms:GetKeyPolicy",
             "kms:GetKeyRotationStatus",
-            "kms:ListResourceTags",
-            "kms:PutKeyPolicy"
+            "kms:ListResourceTags"
         ],
         "delete": [
-            "kms:GetKeyPolicy",
-            "kms:PutKeyPolicy"
+            "kms:DescribeKey",
+            "kms:ScheduleKeyDeletion"
         ],
+        "put": [],
         "read": [
             "kms:DescribeKey",
             "kms:GetKeyPolicy",

@@ -8,6 +8,7 @@
             "ec2:DeleteCustomerGateway",
             "ec2:DescribeCustomerGateways"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeCustomerGateways"
         ],

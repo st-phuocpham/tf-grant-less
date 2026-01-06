@@ -4,6 +4,7 @@
             "sesv2:PutAccountSuppressionAttributes"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "sesv2:GetAccount"
         ],

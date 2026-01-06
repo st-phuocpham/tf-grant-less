@@ -7,6 +7,7 @@
         "delete": [
             "securityhub:DeleteInsight"
         ],
+        "put": [],
         "read": [
             "securityhub:GetInsights"
         ],

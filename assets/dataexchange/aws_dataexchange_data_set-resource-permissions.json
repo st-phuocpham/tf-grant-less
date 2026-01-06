@@ -7,6 +7,7 @@
         "delete": [
             "dataexchange:DeleteDataSet"
         ],
+        "put": [],
         "read": [
             "dataexchange:GetDataSet"
         ],

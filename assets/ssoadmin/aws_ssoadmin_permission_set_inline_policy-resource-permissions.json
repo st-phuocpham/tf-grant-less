@@ -6,7 +6,15 @@
             "ssoadmin:DescribePermissionSetProvisioningStatus",
             "ssoadmin:ProvisionPermissionSet"
         ],
-        "read": [],
+        "put": [
+            "ssoadmin:DescribePermissionSetProvisioningStatus",
+            "ssoadmin:GetInlinePolicyForPermissionSet",
+            "ssoadmin:ProvisionPermissionSet",
+            "ssoadmin:PutInlinePolicyToPermissionSet"
+        ],
+        "read": [
+            "ssoadmin:GetInlinePolicyForPermissionSet"
+        ],
         "update": []
     }
 }

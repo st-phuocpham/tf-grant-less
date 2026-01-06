@@ -2,6 +2,7 @@
     "aws_key_pair": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeKeyPairs"
         ],

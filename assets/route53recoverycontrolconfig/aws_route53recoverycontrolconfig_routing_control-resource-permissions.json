@@ -8,6 +8,7 @@
             "route53recoverycontrolconfig:DeleteRoutingControl",
             "route53recoverycontrolconfig:DescribeRoutingControl"
         ],
+        "put": [],
         "read": [
             "route53recoverycontrolconfig:DescribeRoutingControl"
         ],

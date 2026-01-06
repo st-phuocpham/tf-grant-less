@@ -5,6 +5,7 @@
             "dsql:UpdateCluster"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "dsql:GetCluster"
         ],

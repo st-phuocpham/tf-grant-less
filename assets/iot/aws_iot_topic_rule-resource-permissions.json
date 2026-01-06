@@ -6,8 +6,11 @@
             "iot:ListTopicRules"
         ],
         "delete": [
-            "iot:DeleteTopicRule"
+            "iot:DeleteTopicRuleDestination",
+            "iot:GetTopicRuleDestination",
+            "iot:ListTopicRuleDestinations"
         ],
+        "put": [],
         "read": [
             "iot:GetTopicRule",
             "iot:ListTopicRules"

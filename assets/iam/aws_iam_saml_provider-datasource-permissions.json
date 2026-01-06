@@ -2,6 +2,7 @@
     "aws_iam_saml_provider": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetSAMLProvider"
         ],

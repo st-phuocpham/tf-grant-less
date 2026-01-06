@@ -2,8 +2,9 @@
     "aws_prometheus_workspace": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "amp:DescribeWorkspace"
+            "amp:ListWorkspaces"
         ],
         "update": []
     }

@@ -5,6 +5,7 @@
             "s3:DeleteBucketIntelligentTieringConfiguration",
             "s3:GetBucketIntelligentTieringConfiguration"
         ],
+        "put": [],
         "read": [
             "s3:GetBucketIntelligentTieringConfiguration"
         ],

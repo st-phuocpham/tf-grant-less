@@ -2,7 +2,12 @@
     "aws_ec2_transit_gateway_multicast_domain": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "ec2:DescribeTransitGatewayMulticastDomains",
+            "ec2:GetTransitGatewayMulticastDomainAssociations",
+            "ec2:SearchTransitGatewayMulticastGroups"
+        ],
         "update": []
     }
 }

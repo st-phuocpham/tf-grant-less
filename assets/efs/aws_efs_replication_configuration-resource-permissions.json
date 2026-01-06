@@ -8,6 +8,7 @@
             "efs:DeleteReplicationConfiguration",
             "efs:DescribeReplicationConfigurations"
         ],
+        "put": [],
         "read": [
             "efs:DescribeReplicationConfigurations"
         ],

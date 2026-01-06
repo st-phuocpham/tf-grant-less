@@ -2,6 +2,7 @@
     "aws_s3_bucket_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "s3:GetBucketPolicy"
         ],

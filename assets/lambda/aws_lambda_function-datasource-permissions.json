@@ -2,8 +2,9 @@
     "aws_lambda_function": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "lambda:ListFunctions"
+            "lambda:GetFunctionUrlConfig"
         ],
         "update": []
     }

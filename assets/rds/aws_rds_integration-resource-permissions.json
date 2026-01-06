@@ -8,6 +8,7 @@
             "rds:DeleteIntegration",
             "rds:DescribeIntegrations"
         ],
+        "put": [],
         "read": [
             "rds:DescribeIntegrations"
         ],

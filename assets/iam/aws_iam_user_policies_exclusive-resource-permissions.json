@@ -2,6 +2,7 @@
     "aws_iam_user_policies_exclusive": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListUserPolicies"
         ],

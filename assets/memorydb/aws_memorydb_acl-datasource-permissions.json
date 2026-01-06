@@ -2,6 +2,7 @@
     "aws_memorydb_acl": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "memorydb:DescribeACLs"
         ],

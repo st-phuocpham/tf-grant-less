@@ -2,6 +2,7 @@
     "aws_emrcontainers_virtual_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "emrcontainers:DescribeVirtualCluster"
         ],

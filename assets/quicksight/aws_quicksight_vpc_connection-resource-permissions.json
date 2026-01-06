@@ -2,6 +2,7 @@
     "aws_quicksight_vpc_connection": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

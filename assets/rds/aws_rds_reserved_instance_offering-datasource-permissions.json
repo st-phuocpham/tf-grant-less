@@ -2,6 +2,7 @@
     "aws_rds_reserved_instance_offering": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeReservedDBInstancesOfferings"
         ],

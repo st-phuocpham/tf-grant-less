@@ -10,6 +10,7 @@
             "medialive:DescribeMultiplex",
             "medialive:StopMultiplex"
         ],
+        "put": [],
         "read": [
             "medialive:DescribeMultiplex"
         ],

@@ -8,6 +8,7 @@
             "securityhub:DisableOrganizationAdminAccount",
             "securityhub:ListOrganizationAdminAccounts"
         ],
+        "put": [],
         "read": [
             "securityhub:ListOrganizationAdminAccounts"
         ],

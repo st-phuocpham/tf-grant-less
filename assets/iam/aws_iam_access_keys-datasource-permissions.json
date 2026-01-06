@@ -2,6 +2,7 @@
     "aws_iam_access_keys": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListAccessKeys"
         ],

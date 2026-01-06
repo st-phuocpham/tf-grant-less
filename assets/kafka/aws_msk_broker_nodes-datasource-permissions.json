@@ -2,6 +2,7 @@
     "aws_msk_broker_nodes": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "kafka:ListNodes"
         ],

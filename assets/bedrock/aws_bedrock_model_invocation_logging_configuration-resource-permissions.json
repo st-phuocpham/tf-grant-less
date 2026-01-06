@@ -4,6 +4,7 @@
         "delete": [
             "bedrock:DeleteModelInvocationLoggingConfiguration"
         ],
+        "put": [],
         "read": [
             "bedrock:GetModelInvocationLoggingConfiguration"
         ],

@@ -8,6 +8,7 @@
             "dynamodb:DescribeContributorInsights",
             "dynamodb:UpdateContributorInsights"
         ],
+        "put": [],
         "read": [
             "dynamodb:DescribeContributorInsights"
         ],

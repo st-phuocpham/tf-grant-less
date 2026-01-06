@@ -5,10 +5,9 @@
             "ec2:DescribeNetworkAcls"
         ],
         "delete": [
-            "ec2:DeleteNetworkAcl",
-            "ec2:DescribeNetworkAcls",
-            "ec2:ReplaceNetworkAclAssociation"
+            "ec2:DeleteNetworkAclEntry"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeNetworkAcls"
         ],

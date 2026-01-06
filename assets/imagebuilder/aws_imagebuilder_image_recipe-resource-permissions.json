@@ -4,12 +4,9 @@
             "imagebuilder:CreateImageRecipe",
             "imagebuilder:GetImageRecipe"
         ],
-        "delete": [
-            "imagebuilder:DeleteImageRecipe"
-        ],
+        "delete": [],
+        "put": [],
         "read": [],
-        "update": [
-            "imagebuilder:GetImageRecipe"
-        ]
+        "update": []
     }
 }

@@ -8,6 +8,7 @@
             "account:DeleteAlternateContact",
             "account:GetAlternateContact"
         ],
+        "put": [],
         "read": [
             "account:GetAlternateContact"
         ],

@@ -9,6 +9,7 @@
             "servicecatalog:DescribeProvisionedProduct",
             "servicecatalog:TerminateProvisionedProduct"
         ],
+        "put": [],
         "read": [
             "servicecatalog:DescribeProvisionedProduct",
             "servicecatalog:DescribeRecord"

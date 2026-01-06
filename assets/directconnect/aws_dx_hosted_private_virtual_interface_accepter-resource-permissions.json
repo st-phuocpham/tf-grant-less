@@ -2,6 +2,7 @@
     "aws_dx_hosted_private_virtual_interface_accepter": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

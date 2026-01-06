@@ -6,6 +6,7 @@
         "delete": [
             "transfer:DeleteWebAppCustomization"
         ],
+        "put": [],
         "read": [
             "transfer:DescribeWebAppCustomization"
         ],

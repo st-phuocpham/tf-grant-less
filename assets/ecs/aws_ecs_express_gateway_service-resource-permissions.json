@@ -11,6 +11,7 @@
             "ecs:DeleteExpressGatewayService",
             "ecs:DescribeExpressGatewayService"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeExpressGatewayService",
             "ecs:Options"

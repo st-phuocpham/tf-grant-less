@@ -24,6 +24,7 @@
             "ec2:DeleteNatGateway",
             "ec2:DescribeNatGateways"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeNatGateways"
         ],

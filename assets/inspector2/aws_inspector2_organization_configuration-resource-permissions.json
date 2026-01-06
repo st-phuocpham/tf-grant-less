@@ -8,6 +8,7 @@
             "inspector2:DescribeOrganizationConfiguration",
             "inspector2:UpdateOrganizationConfiguration"
         ],
+        "put": [],
         "read": [
             "inspector2:DescribeOrganizationConfiguration"
         ],

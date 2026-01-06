@@ -2,6 +2,7 @@
     "aws_connect_prompt": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "connect:ListPrompts"
         ],

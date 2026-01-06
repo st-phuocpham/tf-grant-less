@@ -7,6 +7,7 @@
         "delete": [
             "athena:DeleteDataCatalog"
         ],
+        "put": [],
         "read": [
             "athena:GetDataCatalog"
         ],

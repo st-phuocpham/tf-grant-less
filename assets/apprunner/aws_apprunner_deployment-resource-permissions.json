@@ -5,6 +5,7 @@
             "apprunner:StartDeployment"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "apprunner:ListOperations"
         ],

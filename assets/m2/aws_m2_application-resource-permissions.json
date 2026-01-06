@@ -8,6 +8,7 @@
             "m2:DeleteApplication",
             "m2:GetApplication"
         ],
+        "put": [],
         "read": [
             "m2:GetApplication",
             "m2:GetApplicationVersion"

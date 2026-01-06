@@ -8,6 +8,7 @@
             "sagemaker:DeleteWorkforce",
             "sagemaker:DescribeWorkforce"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeWorkforce"
         ],

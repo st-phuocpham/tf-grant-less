@@ -4,6 +4,7 @@
             "securityhub:BatchUpdateStandardsControlAssociations"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "securityhub:ListStandardsControlAssociations"
         ],

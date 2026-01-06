@@ -2,6 +2,7 @@
     "aws_lakeformation_identity_center_configuration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

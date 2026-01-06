@@ -8,6 +8,7 @@
             "pipes:DeletePipe",
             "pipes:DescribePipe"
         ],
+        "put": [],
         "read": [
             "pipes:DescribePipe"
         ],

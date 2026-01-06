@@ -2,6 +2,7 @@
     "aws_waf_ipset": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "waf:ListIPSets"
         ],

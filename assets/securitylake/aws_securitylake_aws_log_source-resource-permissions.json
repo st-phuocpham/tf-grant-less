@@ -2,6 +2,7 @@
     "aws_securitylake_aws_log_source": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_ssm_instances": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ssm:DescribeInstanceInformation",
             "ssm:DescribeParameters",

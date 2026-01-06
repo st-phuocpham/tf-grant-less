@@ -1,10 +1,19 @@
 {
     "aws_api_gateway_resource": {
-        "create": [],
-        "delete": [],
-        "read": [
-            "apigateway:GetResources"
+        "create": [
+            "apigateway:CreateResource",
+            "apigateway:GetResource"
         ],
-        "update": []
+        "delete": [
+            "apigateway:DeleteResource"
+        ],
+        "put": [],
+        "read": [
+            "apigateway:GetResource"
+        ],
+        "update": [
+            "apigateway:GetResource",
+            "apigateway:UpdateResource"
+        ]
     }
 }

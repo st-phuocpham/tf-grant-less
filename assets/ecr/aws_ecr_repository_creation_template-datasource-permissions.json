@@ -2,6 +2,7 @@
     "aws_ecr_repository_creation_template": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

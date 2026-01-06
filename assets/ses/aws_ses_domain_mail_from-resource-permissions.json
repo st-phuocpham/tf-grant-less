@@ -4,6 +4,7 @@
         "delete": [
             "ses:SetIdentityMailFromDomain"
         ],
+        "put": [],
         "read": [
             "ses:GetIdentityMailFromDomainAttributes"
         ],

@@ -4,6 +4,10 @@
         "delete": [
             "configservice:DeleteConfigurationAggregator"
         ],
+        "put": [
+            "configservice:DescribeConfigurationAggregators",
+            "configservice:PutConfigurationAggregator"
+        ],
         "read": [
             "configservice:DescribeConfigurationAggregators"
         ],

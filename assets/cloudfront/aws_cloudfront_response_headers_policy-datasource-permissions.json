@@ -2,6 +2,7 @@
     "aws_cloudfront_response_headers_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:GetResponseHeadersPolicy",
             "cloudfront:ListResponseHeadersPolicies"

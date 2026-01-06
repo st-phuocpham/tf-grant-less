@@ -2,6 +2,7 @@
     "aws_route53_resolver_firewall_config": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "route53resolver:GetFirewallConfig"
         ],

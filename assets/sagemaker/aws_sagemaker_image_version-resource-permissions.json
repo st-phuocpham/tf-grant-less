@@ -1,8 +1,23 @@
 {
     "aws_sagemaker_image_version": {
-        "create": [],
-        "delete": [],
-        "read": [],
-        "update": []
+        "create": [
+            "sagemaker:CreateImageVersion",
+            "sagemaker:DescribeImageVersion",
+            "sagemaker:ListAliases"
+        ],
+        "delete": [
+            "sagemaker:DeleteImageVersion",
+            "sagemaker:DescribeImageVersion"
+        ],
+        "put": [],
+        "read": [
+            "sagemaker:DescribeImageVersion",
+            "sagemaker:ListAliases"
+        ],
+        "update": [
+            "sagemaker:DescribeImageVersion",
+            "sagemaker:ListAliases",
+            "sagemaker:UpdateImageVersion"
+        ]
     }
 }

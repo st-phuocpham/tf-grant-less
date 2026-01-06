@@ -11,6 +11,7 @@
             "s3:Options",
             "s3:PutObjectLegalHold"
         ],
+        "put": [],
         "read": [
             "s3:HeadObject",
             "s3:Options"

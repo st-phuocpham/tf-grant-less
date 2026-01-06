@@ -4,13 +4,12 @@
             "neptune:CreateDBClusterEndpoint",
             "neptune:DescribeDBClusterEndpoints"
         ],
-        "delete": [],
-        "read": [
+        "delete": [
+            "neptune:DeleteDBClusterEndpoint",
             "neptune:DescribeDBClusterEndpoints"
         ],
-        "update": [
-            "neptune:DescribeDBClusterEndpoints",
-            "neptune:ModifyDBClusterEndpoint"
-        ]
+        "put": [],
+        "read": [],
+        "update": []
     }
 }

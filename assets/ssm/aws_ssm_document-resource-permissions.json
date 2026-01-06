@@ -12,6 +12,7 @@
             "ssm:DescribeDocument",
             "ssm:ModifyDocumentPermission"
         ],
+        "put": [],
         "read": [
             "ssm:DescribeDocument",
             "ssm:DescribeDocumentPermission",

@@ -1,7 +1,11 @@
 {
     "aws_ec2_transit_gateway_vpc_attachment_accepter": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "ec2:DeleteTransitGatewayVpcAttachment",
+            "ec2:DescribeTransitGatewayVpcAttachments"
+        ],
+        "put": [],
         "read": [
             "ec2:DescribeTransitGatewayVpcAttachments",
             "ec2:DescribeTransitGateways",

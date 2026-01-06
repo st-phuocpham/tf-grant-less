@@ -9,6 +9,7 @@
         "delete": [
             "resourcegroups:DeleteGroup"
         ],
+        "put": [],
         "read": [
             "resourcegroups:GetGroup",
             "resourcegroups:GetGroupConfiguration",

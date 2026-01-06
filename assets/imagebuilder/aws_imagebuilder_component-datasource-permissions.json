@@ -2,8 +2,9 @@
     "aws_imagebuilder_component": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "imagebuilder:ListComponents"
+            "imagebuilder:GetComponent"
         ],
         "update": []
     }

@@ -1,19 +1,9 @@
 {
     "aws_waf_rule_group": {
-        "create": [
-            "waf:CreateRuleGroup",
-            "waf:GetRuleGroup",
-            "waf:ListActivatedRulesInRuleGroup",
-            "waf:UpdateRuleGroup"
-        ],
-        "delete": [
-            "waf:DeleteRuleGroup",
-            "waf:UpdateRuleGroup"
-        ],
-        "read": [
-            "waf:GetRuleGroup",
-            "waf:ListActivatedRulesInRuleGroup"
-        ],
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [],
         "update": [
             "waf:GetRuleGroup",
             "waf:ListActivatedRulesInRuleGroup",

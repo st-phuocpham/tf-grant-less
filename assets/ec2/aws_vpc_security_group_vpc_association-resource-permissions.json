@@ -8,6 +8,7 @@
             "ec2:DescribeSecurityGroupVpcAssociations",
             "ec2:DisassociateSecurityGroupVpc"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeSecurityGroupVpcAssociations"
         ],

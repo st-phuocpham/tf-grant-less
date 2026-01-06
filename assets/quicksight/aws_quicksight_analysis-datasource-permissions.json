@@ -2,6 +2,7 @@
     "aws_quicksight_analysis": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "quicksight:DescribeAnalysis",
             "quicksight:DescribeAnalysisDefinition",

@@ -8,6 +8,7 @@
         "delete": [
             "apigatewayv2:DeleteAuthorizer"
         ],
+        "put": [],
         "read": [
             "apigatewayv2:GetAuthorizer"
         ],

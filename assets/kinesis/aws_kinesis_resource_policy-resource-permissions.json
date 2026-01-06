@@ -6,6 +6,7 @@
         "delete": [
             "kinesis:DeleteResourcePolicy"
         ],
+        "put": [],
         "read": [
             "kinesis:GetResourcePolicy"
         ],

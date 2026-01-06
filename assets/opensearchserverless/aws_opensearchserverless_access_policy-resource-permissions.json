@@ -6,6 +6,7 @@
         "delete": [
             "opensearchserverless:DeleteAccessPolicy"
         ],
+        "put": [],
         "read": [
             "opensearchserverless:GetAccessPolicy"
         ],

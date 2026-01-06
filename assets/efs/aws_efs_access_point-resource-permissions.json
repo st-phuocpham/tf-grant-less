@@ -8,6 +8,7 @@
             "efs:DeleteAccessPoint",
             "efs:DescribeAccessPoints"
         ],
+        "put": [],
         "read": [
             "efs:DescribeAccessPoints"
         ],

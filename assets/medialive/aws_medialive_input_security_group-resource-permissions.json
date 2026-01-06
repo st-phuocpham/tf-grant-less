@@ -2,7 +2,11 @@
     "aws_medialive_input_security_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "medialive:DescribeInputSecurityGroup",
+            "medialive:UpdateInputSecurityGroup"
+        ]
     }
 }

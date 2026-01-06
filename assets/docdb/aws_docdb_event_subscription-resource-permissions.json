@@ -8,6 +8,7 @@
             "docdb:DeleteEventSubscription",
             "docdb:DescribeEventSubscriptions"
         ],
+        "put": [],
         "read": [
             "docdb:DescribeEventSubscriptions"
         ],

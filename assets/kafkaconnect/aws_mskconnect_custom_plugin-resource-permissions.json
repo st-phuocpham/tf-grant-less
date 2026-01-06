@@ -8,6 +8,7 @@
             "kafkaconnect:DeleteCustomPlugin",
             "kafkaconnect:DescribeCustomPlugin"
         ],
+        "put": [],
         "read": [
             "kafkaconnect:DescribeCustomPlugin"
         ],

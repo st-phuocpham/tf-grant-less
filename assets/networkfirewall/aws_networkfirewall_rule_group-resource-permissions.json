@@ -8,6 +8,7 @@
             "networkfirewall:DeleteRuleGroup",
             "networkfirewall:DescribeRuleGroup"
         ],
+        "put": [],
         "read": [
             "networkfirewall:DescribeRuleGroup"
         ],

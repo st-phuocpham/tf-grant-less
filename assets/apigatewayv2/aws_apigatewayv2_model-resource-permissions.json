@@ -7,6 +7,7 @@
         "delete": [
             "apigatewayv2:DeleteModel"
         ],
+        "put": [],
         "read": [
             "apigatewayv2:GetModel"
         ],

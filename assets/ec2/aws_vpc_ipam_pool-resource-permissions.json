@@ -1,10 +1,21 @@
 {
     "aws_vpc_ipam_pool": {
-        "create": [],
-        "delete": [],
-        "read": [
-            "ec2:GetIpamPoolCidrs"
+        "create": [
+            "ec2:CreateIpamPool",
+            "ec2:DescribeIpamPools",
+            "ec2:DescribeIpamScopes"
         ],
-        "update": []
+        "delete": [
+            "ec2:DeleteIpamPool",
+            "ec2:DescribeIpamPools"
+        ],
+        "put": [],
+        "read": [
+            "ec2:DescribeIpamPools"
+        ],
+        "update": [
+            "ec2:DescribeIpamPools",
+            "ec2:ModifyIpamPool"
+        ]
     }
 }

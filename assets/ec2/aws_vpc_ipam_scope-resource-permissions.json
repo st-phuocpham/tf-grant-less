@@ -4,7 +4,11 @@
             "ec2:CreateIpamScope",
             "ec2:DescribeIpamScopes"
         ],
-        "delete": [],
+        "delete": [
+            "ec2:DeleteIpamScope",
+            "ec2:DescribeIpamScopes"
+        ],
+        "put": [],
         "read": [
             "ec2:DescribeIpamScopes"
         ],

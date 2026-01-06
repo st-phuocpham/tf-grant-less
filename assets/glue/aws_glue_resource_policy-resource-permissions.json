@@ -4,6 +4,10 @@
         "delete": [
             "glue:DeleteResourcePolicy"
         ],
+        "put": [
+            "glue:GetResourcePolicy",
+            "glue:PutResourcePolicy"
+        ],
         "read": [
             "glue:GetResourcePolicy"
         ],

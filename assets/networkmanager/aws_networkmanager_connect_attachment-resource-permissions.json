@@ -9,6 +9,7 @@
             "networkmanager:DeleteAttachment",
             "networkmanager:GetConnectAttachment"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetConnectAttachment",
             "networkmanager:ListAttachmentRoutingPolicyAssociations"

@@ -10,6 +10,7 @@
             "route53resolver:DeleteFirewallDomainList",
             "route53resolver:GetFirewallDomainList"
         ],
+        "put": [],
         "read": [
             "route53resolver:GetFirewallDomainList",
             "route53resolver:ListFirewallDomains"

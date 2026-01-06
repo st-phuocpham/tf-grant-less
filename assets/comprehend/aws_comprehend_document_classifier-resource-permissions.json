@@ -10,6 +10,7 @@
             "comprehend:ListDocumentClassifiers",
             "comprehend:StopTrainingDocumentClassifier"
         ],
+        "put": [],
         "read": [
             "comprehend:DescribeDocumentClassifier"
         ],

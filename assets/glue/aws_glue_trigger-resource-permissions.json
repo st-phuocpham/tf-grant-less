@@ -9,6 +9,7 @@
             "glue:DeleteTrigger",
             "glue:GetTrigger"
         ],
+        "put": [],
         "read": [
             "glue:GetTrigger"
         ],

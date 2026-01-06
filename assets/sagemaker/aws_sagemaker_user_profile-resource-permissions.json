@@ -8,6 +8,7 @@
             "sagemaker:DeleteUserProfile",
             "sagemaker:DescribeUserProfile"
         ],
+        "put": [],
         "read": [
             "sagemaker:DescribeUserProfile"
         ],

@@ -9,6 +9,7 @@
         "delete": [
             "cloudwatch:DeleteAlarms"
         ],
+        "put": [],
         "read": [
             "cloudwatch:DescribeAlarms"
         ],

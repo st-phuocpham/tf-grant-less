@@ -2,6 +2,7 @@
     "aws_db_parameter_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "rds:DescribeDBParameterGroups"
         ],

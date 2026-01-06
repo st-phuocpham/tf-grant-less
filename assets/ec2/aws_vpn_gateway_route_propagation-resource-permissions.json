@@ -2,9 +2,8 @@
     "aws_vpn_gateway_route_propagation": {
         "create": [],
         "delete": [],
-        "read": [
-            "ec2:DescribeRouteTables"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

@@ -6,6 +6,7 @@
         "delete": [
             "apigateway:DeleteDomainNameAccessAssociation"
         ],
+        "put": [],
         "read": [
             "apigateway:GetDomainNameAccessAssociations"
         ],

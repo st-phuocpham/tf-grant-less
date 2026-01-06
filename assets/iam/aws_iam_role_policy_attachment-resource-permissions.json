@@ -4,6 +4,7 @@
         "delete": [
             "iam:DetachRolePolicy"
         ],
+        "put": [],
         "read": [
             "iam:ListAttachedRolePolicies"
         ],

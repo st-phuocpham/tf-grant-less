@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteBaiduChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetBaiduChannel"
         ],

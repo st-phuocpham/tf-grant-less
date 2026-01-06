@@ -8,6 +8,7 @@
             "auditmanager:ListAssessmentFrameworkShareRequests",
             "auditmanager:UpdateAssessmentFrameworkShare"
         ],
+        "put": [],
         "read": [
             "auditmanager:ListAssessmentFrameworkShareRequests"
         ],

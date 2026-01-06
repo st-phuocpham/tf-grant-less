@@ -9,6 +9,7 @@
         "delete": [
             "iam:DeleteServerCertificate"
         ],
+        "put": [],
         "read": [
             "iam:GetServerCertificate"
         ],

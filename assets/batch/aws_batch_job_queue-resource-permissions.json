@@ -9,6 +9,7 @@
             "batch:DescribeJobQueues",
             "batch:UpdateJobQueue"
         ],
+        "put": [],
         "read": [
             "batch:DescribeJobQueues"
         ],

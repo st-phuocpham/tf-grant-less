@@ -2,6 +2,7 @@
     "aws_elastic_beanstalk_solution_stack": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "elasticbeanstalk:ListAvailableSolutionStacks"
         ],

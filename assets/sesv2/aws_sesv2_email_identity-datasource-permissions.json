@@ -2,6 +2,7 @@
     "aws_sesv2_email_identity": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "sesv2:GetEmailIdentity"
         ],

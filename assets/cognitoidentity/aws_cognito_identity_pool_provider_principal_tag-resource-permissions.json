@@ -2,6 +2,7 @@
     "aws_cognito_identity_pool_provider_principal_tag": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

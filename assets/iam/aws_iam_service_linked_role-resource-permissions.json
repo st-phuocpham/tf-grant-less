@@ -10,6 +10,7 @@
             "iam:DeleteServiceLinkedRole",
             "iam:GetServiceLinkedRoleDeletionStatus"
         ],
+        "put": [],
         "read": [
             "iam:GetRole"
         ],

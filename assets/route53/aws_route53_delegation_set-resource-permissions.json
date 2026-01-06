@@ -7,6 +7,7 @@
         "delete": [
             "route53:DeleteReusableDelegationSet"
         ],
+        "put": [],
         "read": [
             "route53:GetReusableDelegationSet"
         ],

@@ -2,6 +2,7 @@
     "aws_eks_cluster_auth": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -1,11 +1,10 @@
 {
     "aws_s3control_object_lambda_access_point_policy": {
-        "create": [
-            "s3control:GetAccessPointPolicyForObjectLambda",
-            "s3control:GetAccessPointPolicyStatusForObjectLambda",
-            "s3control:PutAccessPointPolicyForObjectLambda"
+        "create": [],
+        "delete": [
+            "s3control:DeleteAccessPointPolicyForObjectLambda"
         ],
-        "delete": [],
+        "put": [],
         "read": [],
         "update": [
             "s3control:GetAccessPointPolicyForObjectLambda",

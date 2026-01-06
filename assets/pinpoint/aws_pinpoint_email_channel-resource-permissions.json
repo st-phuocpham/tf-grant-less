@@ -4,6 +4,7 @@
         "delete": [
             "pinpoint:DeleteEmailChannel"
         ],
+        "put": [],
         "read": [
             "pinpoint:GetEmailChannel"
         ],

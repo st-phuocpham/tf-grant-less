@@ -8,6 +8,7 @@
             "appflow:DeleteFlow",
             "appflow:DescribeFlow"
         ],
+        "put": [],
         "read": [
             "appflow:DescribeFlow"
         ],

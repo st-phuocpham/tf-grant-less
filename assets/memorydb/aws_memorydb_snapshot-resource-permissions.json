@@ -8,6 +8,7 @@
             "memorydb:DeleteSnapshot",
             "memorydb:DescribeSnapshots"
         ],
+        "put": [],
         "read": [
             "memorydb:DescribeSnapshots"
         ],

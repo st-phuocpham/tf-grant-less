@@ -9,6 +9,7 @@
             "glue:DeleteSchema",
             "glue:GetSchema"
         ],
+        "put": [],
         "read": [
             "glue:GetSchema",
             "glue:GetSchemaVersion"

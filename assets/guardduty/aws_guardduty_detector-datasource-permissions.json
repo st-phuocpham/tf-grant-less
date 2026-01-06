@@ -2,6 +2,7 @@
     "aws_guardduty_detector": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "guardduty:GetDetector",
             "guardduty:ListDetectors"

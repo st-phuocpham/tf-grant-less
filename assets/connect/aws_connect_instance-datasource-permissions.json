@@ -2,8 +2,11 @@
     "aws_connect_instance": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
-            "connect:DescribeInstanceStorageConfig"
+            "connect:DescribeInstance",
+            "connect:DescribeInstanceAttribute",
+            "connect:ListInstances"
         ],
         "update": []
     }

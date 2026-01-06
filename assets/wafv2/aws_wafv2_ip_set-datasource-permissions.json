@@ -2,6 +2,7 @@
     "aws_wafv2_ip_set": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "wafv2:GetIPSet",
             "wafv2:ListIPSets"

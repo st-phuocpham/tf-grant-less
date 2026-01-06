@@ -2,6 +2,7 @@
     "aws_iot_role_alias": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

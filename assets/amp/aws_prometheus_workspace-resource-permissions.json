@@ -10,6 +10,7 @@
             "amp:DeleteWorkspace",
             "amp:DescribeWorkspace"
         ],
+        "put": [],
         "read": [
             "amp:DescribeLoggingConfiguration",
             "amp:DescribeWorkspace"

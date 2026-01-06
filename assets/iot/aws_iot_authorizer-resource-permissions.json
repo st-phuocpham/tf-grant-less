@@ -8,6 +8,7 @@
             "iot:DeleteAuthorizer",
             "iot:UpdateAuthorizer"
         ],
+        "put": [],
         "read": [
             "iot:DescribeAuthorizer"
         ],

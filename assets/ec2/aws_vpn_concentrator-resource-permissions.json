@@ -2,6 +2,7 @@
     "aws_vpn_concentrator": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

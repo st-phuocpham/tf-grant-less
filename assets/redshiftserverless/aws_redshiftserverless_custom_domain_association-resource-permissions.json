@@ -6,6 +6,7 @@
         "delete": [
             "redshiftserverless:DeleteCustomDomainAssociation"
         ],
+        "put": [],
         "read": [
             "redshiftserverless:GetCustomDomainAssociation"
         ],

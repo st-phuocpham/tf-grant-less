@@ -2,6 +2,7 @@
     "aws_appconfig_configuration_profile": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appconfig:ListConfigurationProfiles"
         ],

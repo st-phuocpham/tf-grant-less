@@ -2,6 +2,7 @@
     "aws_iam_user": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:GetUser"
         ],

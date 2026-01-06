@@ -2,6 +2,7 @@
     "aws_ecr_pull_through_cache_rule": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecr:DescribePullThroughCacheRules"
         ],

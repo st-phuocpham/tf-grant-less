@@ -8,9 +8,8 @@
             "redshift:DeleteClusterSnapshot",
             "redshift:DescribeClusterSnapshots"
         ],
-        "read": [
-            "redshift:DescribeClusterSnapshots"
-        ],
+        "put": [],
+        "read": [],
         "update": [
             "redshift:DescribeClusterSnapshots",
             "redshift:ModifyClusterSnapshot"

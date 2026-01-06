@@ -4,7 +4,10 @@
             "vpclattice:CreateRule",
             "vpclattice:GetRule"
         ],
-        "delete": [],
+        "delete": [
+            "vpclattice:DeleteRule"
+        ],
+        "put": [],
         "read": [
             "vpclattice:GetRule"
         ],

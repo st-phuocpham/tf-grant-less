@@ -5,6 +5,10 @@
             "configservice:DeleteConfigRule",
             "configservice:DescribeConfigRules"
         ],
+        "put": [
+            "configservice:DescribeConfigRules",
+            "configservice:PutConfigRule"
+        ],
         "read": [
             "configservice:DescribeConfigRules"
         ],

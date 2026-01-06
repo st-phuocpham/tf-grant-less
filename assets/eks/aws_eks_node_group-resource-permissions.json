@@ -8,6 +8,7 @@
             "eks:DeleteNodegroup",
             "eks:DescribeNodegroup"
         ],
+        "put": [],
         "read": [
             "eks:DescribeNodegroup"
         ],

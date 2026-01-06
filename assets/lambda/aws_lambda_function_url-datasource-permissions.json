@@ -2,6 +2,7 @@
     "aws_lambda_function_url": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

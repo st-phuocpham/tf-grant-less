@@ -4,16 +4,11 @@
             "ec2:CreateTransitGatewayPrefixListReference",
             "ec2:GetTransitGatewayPrefixListReferences"
         ],
-        "delete": [
-            "ec2:DeleteTransitGatewayPrefixListReference",
-            "ec2:GetTransitGatewayPrefixListReferences"
-        ],
+        "delete": [],
+        "put": [],
         "read": [
             "ec2:GetTransitGatewayPrefixListReferences"
         ],
-        "update": [
-            "ec2:GetTransitGatewayPrefixListReferences",
-            "ec2:ModifyTransitGatewayPrefixListReference"
-        ]
+        "update": []
     }
 }

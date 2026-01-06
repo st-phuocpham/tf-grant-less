@@ -8,6 +8,7 @@
             "lexv2models:DeleteBotVersion",
             "lexv2models:DescribeBotVersion"
         ],
+        "put": [],
         "read": [
             "lexv2models:DescribeBotVersion"
         ],

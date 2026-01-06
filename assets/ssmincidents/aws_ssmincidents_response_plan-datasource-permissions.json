@@ -2,6 +2,7 @@
     "aws_ssmincidents_response_plan": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ssmincidents:ListTagsForResource"
         ],

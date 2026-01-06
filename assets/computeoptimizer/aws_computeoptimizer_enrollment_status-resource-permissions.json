@@ -5,6 +5,7 @@
             "computeoptimizer:UpdateEnrollmentStatus"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "computeoptimizer:GetEnrollmentStatus"
         ],

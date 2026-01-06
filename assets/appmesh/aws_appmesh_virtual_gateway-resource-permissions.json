@@ -7,6 +7,7 @@
         "delete": [
             "appmesh:DeleteVirtualGateway"
         ],
+        "put": [],
         "read": [
             "appmesh:DescribeVirtualGateway"
         ],

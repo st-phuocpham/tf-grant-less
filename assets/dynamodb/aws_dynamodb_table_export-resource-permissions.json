@@ -1,10 +1,8 @@
 {
     "aws_dynamodb_table_export": {
-        "create": [
-            "dynamodb:DescribeExport",
-            "dynamodb:ExportTableToPointInTime"
-        ],
+        "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -2,6 +2,7 @@
     "aws_fsx_ontap_file_system": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "fsx:DescribeFileSystems"
         ],

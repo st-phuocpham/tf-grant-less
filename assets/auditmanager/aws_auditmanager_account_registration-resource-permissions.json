@@ -4,6 +4,7 @@
         "delete": [
             "auditmanager:DeregisterAccount"
         ],
+        "put": [],
         "read": [
             "auditmanager:GetAccountStatus"
         ],

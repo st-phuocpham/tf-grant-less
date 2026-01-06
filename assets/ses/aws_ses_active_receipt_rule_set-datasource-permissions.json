@@ -2,6 +2,7 @@
     "aws_ses_active_receipt_rule_set": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ses:DescribeActiveReceiptRuleSet"
         ],

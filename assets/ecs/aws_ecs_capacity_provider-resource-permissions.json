@@ -12,6 +12,7 @@
             "ecs:DescribeCapacityProviders",
             "ecs:Options"
         ],
+        "put": [],
         "read": [
             "ecs:DescribeCapacityProviders",
             "ecs:Options"

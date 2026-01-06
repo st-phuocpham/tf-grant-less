@@ -2,6 +2,7 @@
     "aws_ecs_container_definition": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecs:DescribeTaskDefinition"
         ],

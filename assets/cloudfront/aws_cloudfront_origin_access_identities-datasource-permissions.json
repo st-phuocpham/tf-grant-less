@@ -2,6 +2,7 @@
     "aws_cloudfront_origin_access_identities": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "cloudfront:ListCloudFrontOriginAccessIdentities"
         ],

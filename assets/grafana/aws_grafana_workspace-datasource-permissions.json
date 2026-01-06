@@ -2,6 +2,7 @@
     "aws_grafana_workspace": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "grafana:DescribeWorkspace"
         ],

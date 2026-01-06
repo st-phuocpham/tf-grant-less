@@ -8,6 +8,7 @@
             "ec2:DescribeHosts",
             "ec2:ReleaseHosts"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeHosts"
         ],

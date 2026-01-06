@@ -2,6 +2,7 @@
     "aws_identitystore_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "identitystore:DescribeGroup",
             "identitystore:GetGroupId"

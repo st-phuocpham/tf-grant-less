@@ -6,6 +6,7 @@
         "delete": [
             "ds:DeleteTrust"
         ],
+        "put": [],
         "read": [
             "ds:DescribeConditionalForwarders"
         ],

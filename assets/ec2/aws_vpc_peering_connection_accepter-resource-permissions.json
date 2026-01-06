@@ -2,6 +2,7 @@
     "aws_vpc_peering_connection_accepter": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

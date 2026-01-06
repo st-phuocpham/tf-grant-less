@@ -6,7 +6,11 @@
             "codeartifact:DescribeRepository"
         ],
         "delete": [
-            "codeartifact:DeleteRepository"
+            "codeartifact:DeleteRepositoryPermissionsPolicy"
+        ],
+        "put": [
+            "codeartifact:GetRepositoryPermissionsPolicy",
+            "codeartifact:PutRepositoryPermissionsPolicy"
         ],
         "read": [
             "codeartifact:DescribeRepository"

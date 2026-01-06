@@ -1,14 +1,14 @@
 {
     "aws_route53_traffic_policy_instance": {
-        "create": [],
-        "delete": [
-            "route53:DeleteTrafficPolicyInstance",
+        "create": [
+            "route53:CreateTrafficPolicyInstance",
             "route53:GetTrafficPolicyInstance"
         ],
-        "read": [],
-        "update": [
-            "route53:GetTrafficPolicyInstance",
-            "route53:UpdateTrafficPolicyInstance"
-        ]
+        "delete": [],
+        "put": [],
+        "read": [
+            "route53:GetTrafficPolicyInstance"
+        ],
+        "update": []
     }
 }

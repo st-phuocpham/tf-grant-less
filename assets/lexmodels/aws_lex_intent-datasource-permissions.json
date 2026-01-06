@@ -2,6 +2,7 @@
     "aws_lex_intent": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lexmodels:GetIntent"
         ],

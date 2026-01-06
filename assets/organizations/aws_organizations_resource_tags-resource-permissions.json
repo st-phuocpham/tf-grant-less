@@ -2,6 +2,7 @@
     "aws_organizations_resource_tags": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "organizations:ListTagsForResource"
         ],

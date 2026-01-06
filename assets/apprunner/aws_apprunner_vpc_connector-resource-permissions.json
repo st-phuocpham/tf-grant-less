@@ -8,6 +8,7 @@
             "apprunner:DeleteVpcConnector",
             "apprunner:DescribeVpcConnector"
         ],
+        "put": [],
         "read": [
             "apprunner:DescribeVpcConnector"
         ],

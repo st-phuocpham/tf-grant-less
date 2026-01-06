@@ -2,9 +2,8 @@
     "aws_db_cluster_snapshot": {
         "create": [],
         "delete": [],
-        "read": [
-            "rds:DescribeDBClusterSnapshots"
-        ],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

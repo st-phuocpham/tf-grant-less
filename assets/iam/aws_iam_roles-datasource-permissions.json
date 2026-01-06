@@ -2,6 +2,7 @@
     "aws_iam_roles": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "iam:ListRoles"
         ],

@@ -2,6 +2,7 @@
     "aws_eks_node_groups": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

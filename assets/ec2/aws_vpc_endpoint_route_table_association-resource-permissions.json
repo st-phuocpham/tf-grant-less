@@ -1,7 +1,11 @@
 {
     "aws_vpc_endpoint_route_table_association": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
+        "put": [],
         "read": [
             "ec2:DescribeVpcEndpoints"
         ],

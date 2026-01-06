@@ -2,6 +2,10 @@
     "aws_securityhub_standards_control": {
         "create": [],
         "delete": [],
+        "put": [
+            "securityhub:DescribeStandardsControls",
+            "securityhub:UpdateStandardsControl"
+        ],
         "read": [
             "securityhub:DescribeStandardsControls"
         ],

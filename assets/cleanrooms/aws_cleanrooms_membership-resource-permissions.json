@@ -6,6 +6,7 @@
         "delete": [
             "cleanrooms:DeleteMembership"
         ],
+        "put": [],
         "read": [
             "cleanrooms:GetMembership"
         ],

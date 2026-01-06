@@ -2,6 +2,7 @@
     "aws_servicequotas_template_association": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

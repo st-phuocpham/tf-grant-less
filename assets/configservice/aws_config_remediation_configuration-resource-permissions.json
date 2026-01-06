@@ -4,6 +4,10 @@
         "delete": [
             "configservice:DeleteRemediationConfiguration"
         ],
+        "put": [
+            "configservice:DescribeRemediationConfigurations",
+            "configservice:PutRemediationConfigurations"
+        ],
         "read": [
             "configservice:DescribeRemediationConfigurations"
         ],

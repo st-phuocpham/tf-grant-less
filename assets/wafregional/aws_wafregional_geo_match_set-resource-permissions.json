@@ -9,6 +9,7 @@
             "wafregional:DeleteGeoMatchSet",
             "wafregional:UpdateGeoMatchSet"
         ],
+        "put": [],
         "read": [
             "wafregional:GetGeoMatchSet"
         ],

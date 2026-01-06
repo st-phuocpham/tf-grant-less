@@ -2,6 +2,7 @@
     "aws_memorydb_parameter_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "memorydb:DescribeParameterGroups",
             "memorydb:DescribeParameters"

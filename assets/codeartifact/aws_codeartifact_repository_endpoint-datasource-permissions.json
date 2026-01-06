@@ -2,6 +2,7 @@
     "aws_codeartifact_repository_endpoint": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "codeartifact:GetRepositoryEndpoint"
         ],

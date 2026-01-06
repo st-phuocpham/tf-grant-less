@@ -6,6 +6,7 @@
         "delete": [
             "s3tables:DeleteTablePolicy"
         ],
+        "put": [],
         "read": [
             "s3tables:GetTablePolicy"
         ],

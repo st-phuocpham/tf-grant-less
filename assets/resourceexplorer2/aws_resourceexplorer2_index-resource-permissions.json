@@ -9,6 +9,7 @@
             "resourceexplorer2:DeleteIndex",
             "resourceexplorer2:GetIndex"
         ],
+        "put": [],
         "read": [
             "resourceexplorer2:GetIndex"
         ],

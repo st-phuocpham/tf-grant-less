@@ -4,6 +4,7 @@
         "delete": [
             "iot:DetachPolicy"
         ],
+        "put": [],
         "read": [
             "iot:ListAttachedPolicies"
         ],

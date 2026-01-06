@@ -9,6 +9,7 @@
             "ec2:DeleteVerifiedAccessEndpoint",
             "ec2:DescribeVerifiedAccessEndpoints"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeVerifiedAccessEndpoints",
             "ec2:GetVerifiedAccessEndpointPolicy"

@@ -2,6 +2,7 @@
     "aws_ecs_cluster": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ecs:DescribeClusters",
             "ecs:Options"

@@ -7,6 +7,7 @@
         "delete": [
             "opensearch:DeletePackage"
         ],
+        "put": [],
         "read": [
             "opensearch:DescribePackages"
         ],

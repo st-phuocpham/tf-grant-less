@@ -8,6 +8,7 @@
             "docdb:DeleteDBSubnetGroup",
             "docdb:DescribeDBSubnetGroups"
         ],
+        "put": [],
         "read": [
             "docdb:DescribeDBSubnetGroups"
         ],

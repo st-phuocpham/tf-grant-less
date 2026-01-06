@@ -2,6 +2,7 @@
     "aws_eip_domain_name": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

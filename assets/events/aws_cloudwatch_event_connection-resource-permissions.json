@@ -8,6 +8,7 @@
             "events:DeleteConnection",
             "events:DescribeConnection"
         ],
+        "put": [],
         "read": [
             "events:DescribeConnection"
         ],

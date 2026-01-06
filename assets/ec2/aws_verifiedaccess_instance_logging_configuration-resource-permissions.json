@@ -2,7 +2,10 @@
     "aws_verifiedaccess_instance_logging_configuration": {
         "create": [],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "ec2:DescribeVerifiedAccessInstanceLoggingConfigurations"
+        ],
         "update": []
     }
 }

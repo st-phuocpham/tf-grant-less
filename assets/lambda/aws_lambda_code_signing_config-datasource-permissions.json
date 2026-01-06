@@ -2,6 +2,7 @@
     "aws_lambda_code_signing_config": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lambda:GetCodeSigningConfig"
         ],

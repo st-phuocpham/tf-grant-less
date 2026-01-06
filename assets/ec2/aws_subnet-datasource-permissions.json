@@ -2,6 +2,7 @@
     "aws_subnet": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeSubnets"
         ],

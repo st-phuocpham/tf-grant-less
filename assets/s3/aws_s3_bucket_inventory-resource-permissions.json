@@ -1,7 +1,14 @@
 {
     "aws_s3_bucket_inventory": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "s3:DeleteBucketInventoryConfiguration",
+            "s3:GetBucketInventoryConfiguration"
+        ],
+        "put": [
+            "s3:GetBucketInventoryConfiguration",
+            "s3:PutBucketInventoryConfiguration"
+        ],
         "read": [
             "s3:GetBucketInventoryConfiguration"
         ],

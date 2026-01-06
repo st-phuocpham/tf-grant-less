@@ -9,6 +9,7 @@
             "route53resolver:DeleteResolverEndpoint",
             "route53resolver:GetResolverEndpoint"
         ],
+        "put": [],
         "read": [
             "route53resolver:GetResolverEndpoint",
             "route53resolver:ListResolverEndpointIpAddresses"

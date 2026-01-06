@@ -1,8 +1,14 @@
 {
     "aws_ssm_maintenance_window_target": {
-        "create": [],
+        "create": [
+            "ssm:DescribeMaintenanceWindowTargets",
+            "ssm:RegisterTargetWithMaintenanceWindow"
+        ],
         "delete": [],
-        "read": [],
+        "put": [],
+        "read": [
+            "ssm:DescribeMaintenanceWindowTargets"
+        ],
         "update": []
     }
 }

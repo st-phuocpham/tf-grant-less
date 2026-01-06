@@ -8,6 +8,7 @@
             "networkmanager:DeleteLink",
             "networkmanager:GetLinks"
         ],
+        "put": [],
         "read": [
             "networkmanager:GetLinks"
         ],

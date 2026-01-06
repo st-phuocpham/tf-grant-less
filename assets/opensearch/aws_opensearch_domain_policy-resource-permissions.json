@@ -2,6 +2,7 @@
     "aws_opensearch_domain_policy": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [],
         "update": []
     }

@@ -9,6 +9,7 @@
             "cloudfront:GetDistribution",
             "cloudfront:UpdateDistribution"
         ],
+        "put": [],
         "read": [
             "cloudfront:GetDistribution"
         ],

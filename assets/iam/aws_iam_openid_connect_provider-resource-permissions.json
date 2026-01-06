@@ -9,6 +9,7 @@
         "delete": [
             "iam:DeleteOpenIDConnectProvider"
         ],
+        "put": [],
         "read": [
             "iam:GetOpenIDConnectProvider"
         ],

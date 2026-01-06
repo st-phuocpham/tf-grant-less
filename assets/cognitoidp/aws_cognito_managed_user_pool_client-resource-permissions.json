@@ -5,6 +5,7 @@
             "cognitoidp:UpdateUserPoolClient"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "cognitoidp:DescribeUserPoolClient"
         ],

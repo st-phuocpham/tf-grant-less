@@ -7,6 +7,7 @@
         "delete": [
             "datasync:DeleteTask"
         ],
+        "put": [],
         "read": [
             "datasync:DescribeTask"
         ],

@@ -4,6 +4,10 @@
         "delete": [
             "cognitoidp:SetRiskConfiguration"
         ],
+        "put": [
+            "cognitoidp:DescribeRiskConfiguration",
+            "cognitoidp:SetRiskConfiguration"
+        ],
         "read": [
             "cognitoidp:DescribeRiskConfiguration"
         ],

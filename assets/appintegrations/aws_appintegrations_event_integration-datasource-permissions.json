@@ -2,6 +2,7 @@
     "aws_appintegrations_event_integration": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "appintegrations:GetEventIntegration"
         ],

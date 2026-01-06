@@ -2,6 +2,7 @@
     "aws_eks_node_group": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "eks:ListNodegroups"
         ],

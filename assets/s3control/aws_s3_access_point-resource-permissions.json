@@ -10,6 +10,7 @@
         "delete": [
             "s3control:DeleteAccessPoint"
         ],
+        "put": [],
         "read": [
             "s3control:GetAccessPoint",
             "s3control:GetAccessPointPolicy",

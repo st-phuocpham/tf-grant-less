@@ -2,6 +2,7 @@
     "aws_athena_named_query": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "athena:BatchGetNamedQuery",
             "athena:ListNamedQueries"

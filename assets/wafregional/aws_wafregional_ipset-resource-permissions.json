@@ -9,6 +9,7 @@
             "wafregional:DeleteIPSet",
             "wafregional:UpdateIPSet"
         ],
+        "put": [],
         "read": [
             "wafregional:GetIPSet"
         ],

@@ -1,12 +1,9 @@
 {
     "aws_vpc_ipam_pool_cidr_allocation": {
         "create": [],
-        "delete": [
-            "ec2:ReleaseIpamPoolAllocation"
-        ],
-        "read": [
-            "ec2:GetIpamPoolAllocations"
-        ],
+        "delete": [],
+        "put": [],
+        "read": [],
         "update": []
     }
 }

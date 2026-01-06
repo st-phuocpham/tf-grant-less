@@ -9,6 +9,7 @@
         "delete": [
             "rds:DeleteDBSnapshot"
         ],
+        "put": [],
         "read": [
             "rds:DescribeDBSnapshotAttributes",
             "rds:DescribeDBSnapshots"

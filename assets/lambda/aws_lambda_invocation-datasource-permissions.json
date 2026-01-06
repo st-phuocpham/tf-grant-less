@@ -2,6 +2,7 @@
     "aws_lambda_invocation": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "lambda:Invoke"
         ],

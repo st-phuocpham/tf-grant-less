@@ -8,7 +8,10 @@
             "s3:DeleteBucketOwnershipControls",
             "s3:GetBucketOwnershipControls"
         ],
-        "read": [],
+        "put": [],
+        "read": [
+            "s3:GetBucketOwnershipControls"
+        ],
         "update": [
             "s3:GetBucketOwnershipControls",
             "s3:PutBucketOwnershipControls"

@@ -5,6 +5,7 @@
             "ec2:PurchaseCapacityBlock"
         ],
         "delete": [],
+        "put": [],
         "read": [
             "ec2:DescribeCapacityReservations"
         ],

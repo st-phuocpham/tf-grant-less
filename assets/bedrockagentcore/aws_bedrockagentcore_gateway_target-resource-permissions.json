@@ -8,6 +8,7 @@
             "bedrockagentcore:DeleteGatewayTarget",
             "bedrockagentcore:GetGatewayTarget"
         ],
+        "put": [],
         "read": [
             "bedrockagentcore:GetGatewayTarget"
         ],

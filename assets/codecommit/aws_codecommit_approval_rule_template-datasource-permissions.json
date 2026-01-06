@@ -2,6 +2,7 @@
     "aws_codecommit_approval_rule_template": {
         "create": [],
         "delete": [],
+        "put": [],
         "read": [
             "codecommit:GetApprovalRuleTemplate"
         ],

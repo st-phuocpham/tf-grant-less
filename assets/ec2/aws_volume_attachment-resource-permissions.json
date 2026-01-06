@@ -11,6 +11,7 @@
             "ec2:DetachVolume",
             "ec2:StopInstances"
         ],
+        "put": [],
         "read": [
             "ec2:DescribeVolumes"
         ],
