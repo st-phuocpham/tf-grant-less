@@ -15,6 +15,10 @@
             "rds:DescribeDBSnapshotAttributes",
             "rds:DescribeDBSnapshots"
         ],
-        "update": []
+        "update": [
+            "rds:DescribeDBSnapshotAttributes",
+            "rds:DescribeDBSnapshots",
+            "rds:ModifyDBSnapshotAttribute"
+        ]
     }
 }

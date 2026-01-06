@@ -11,6 +11,8 @@
         "read": [
             "organizations:ListTargetsForPolicy"
         ],
-        "update": []
+        "update": [
+            "organizations:ListTargetsForPolicy"
+        ]
     }
 }

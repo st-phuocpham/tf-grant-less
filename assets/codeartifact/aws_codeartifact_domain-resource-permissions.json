@@ -5,12 +5,9 @@
             "codeartifact:DescribeDomain"
         ],
         "delete": [
-            "codeartifact:DeleteDomainPermissionsPolicy"
+            "codeartifact:DeleteDomain"
         ],
-        "put": [
-            "codeartifact:GetDomainPermissionsPolicy",
-            "codeartifact:PutDomainPermissionsPolicy"
-        ],
+        "put": [],
         "read": [
             "codeartifact:DescribeDomain"
         ],

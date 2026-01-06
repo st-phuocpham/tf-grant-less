@@ -4,7 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "route53resolver:ListResolverRules"
+            "route53resolver:GetResolverRule",
+            "route53resolver:ListResolverRules",
+            "route53resolver:ListTagsForResource"
         ],
         "update": []
     }

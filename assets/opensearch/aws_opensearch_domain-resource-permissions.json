@@ -7,8 +7,9 @@
             "opensearch:UpdateDomainConfig"
         ],
         "delete": [
+            "opensearch:DeleteDomain",
             "opensearch:DescribeDomain",
-            "opensearch:UpdateDomainConfig"
+            "opensearch:DescribeDomainConfig"
         ],
         "put": [],
         "read": [

@@ -1,9 +1,13 @@
 {
     "aws_sns_topic_data_protection_policy": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "sns:PutDataProtectionPolicy"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "sns:GetDataProtectionPolicy"
+        ],
         "update": []
     }
 }

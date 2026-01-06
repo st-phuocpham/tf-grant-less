@@ -4,7 +4,7 @@
             "apigateway:PutMethod"
         ],
         "delete": [
-            "apigateway:UpdateStage"
+            "apigateway:DeleteMethod"
         ],
         "put": [],
         "read": [

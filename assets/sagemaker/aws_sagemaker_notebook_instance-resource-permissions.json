@@ -1,11 +1,13 @@
 {
     "aws_sagemaker_notebook_instance": {
         "create": [
-            "sagemaker:CreateNotebookInstanceLifecycleConfig",
-            "sagemaker:DescribeNotebookInstanceLifecycleConfig"
+            "sagemaker:CreateNotebookInstance",
+            "sagemaker:DescribeNotebookInstance"
         ],
         "delete": [
-            "sagemaker:DeleteNotebookInstanceLifecycleConfig"
+            "sagemaker:DeleteNotebookInstance",
+            "sagemaker:DescribeNotebookInstance",
+            "sagemaker:StopNotebookInstance"
         ],
         "put": [],
         "read": [

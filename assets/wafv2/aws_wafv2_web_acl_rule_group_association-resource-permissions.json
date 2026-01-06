@@ -1,9 +1,20 @@
 {
     "aws_wafv2_web_acl_rule_group_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "wafv2:GetWebACL",
+            "wafv2:UpdateWebACL"
+        ],
+        "delete": [
+            "wafv2:GetWebACL",
+            "wafv2:UpdateWebACL"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "wafv2:GetWebACL"
+        ],
+        "update": [
+            "wafv2:GetWebACL",
+            "wafv2:UpdateWebACL"
+        ]
     }
 }

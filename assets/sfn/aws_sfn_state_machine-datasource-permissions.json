@@ -4,7 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "sfn:ListStateMachineVersions"
+            "sfn:DescribeStateMachine",
+            "sfn:ListStateMachines"
         ],
         "update": []
     }

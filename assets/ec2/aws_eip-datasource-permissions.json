@@ -4,7 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "ec2:DescribeAddresses"
+            "ec2:DescribeAddresses",
+            "ec2:DescribeAddressesAttribute"
         ],
         "update": []
     }

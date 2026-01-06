@@ -1,17 +1,14 @@
 {
     "aws_wafv2_web_acl": {
         "create": [
-            "wafv2:GetWebACL",
-            "wafv2:UpdateWebACL"
+            "wafv2:CreateWebACL",
+            "wafv2:GetWebACL"
         ],
         "delete": [
-            "wafv2:GetWebACL",
-            "wafv2:UpdateWebACL"
+            "wafv2:DeleteWebACL",
+            "wafv2:GetWebACL"
         ],
-        "put": [
-            "wafv2:GetLoggingConfiguration",
-            "wafv2:PutLoggingConfiguration"
-        ],
+        "put": [],
         "read": [
             "wafv2:GetWebACL"
         ],

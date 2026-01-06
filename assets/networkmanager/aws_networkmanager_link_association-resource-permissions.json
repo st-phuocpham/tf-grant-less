@@ -1,9 +1,17 @@
 {
     "aws_networkmanager_link_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "networkmanager:AssociateLink",
+            "networkmanager:GetLinkAssociations"
+        ],
+        "delete": [
+            "networkmanager:DisassociateLink",
+            "networkmanager:GetLinkAssociations"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "networkmanager:GetLinkAssociations"
+        ],
         "update": []
     }
 }

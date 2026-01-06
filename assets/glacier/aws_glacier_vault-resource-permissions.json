@@ -1,12 +1,17 @@
 {
     "aws_glacier_vault": {
         "create": [
-            "glacier:CompleteVaultLock",
-            "glacier:GetVaultLock",
-            "glacier:InitiateVaultLock"
+            "glacier:AddTagsToVault",
+            "glacier:CreateVault",
+            "glacier:DescribeVault",
+            "glacier:GetVaultAccessPolicy",
+            "glacier:GetVaultNotifications",
+            "glacier:RemoveTagsFromVault",
+            "glacier:SetVaultAccessPolicy",
+            "glacier:SetVaultNotifications"
         ],
         "delete": [
-            "glacier:AbortVaultLock"
+            "glacier:DeleteVault"
         ],
         "put": [],
         "read": [

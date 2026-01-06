@@ -1,11 +1,16 @@
 {
     "aws_lb_listener_certificate": {
-        "create": [],
+        "create": [
+            "elbv2:AddListenerCertificates",
+            "elbv2:DescribeListenerCertificates"
+        ],
         "delete": [
             "elbv2:RemoveListenerCertificates"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "elbv2:DescribeListenerCertificates"
+        ],
         "update": []
     }
 }

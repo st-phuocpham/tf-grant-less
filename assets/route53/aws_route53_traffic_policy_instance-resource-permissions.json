@@ -4,11 +4,17 @@
             "route53:CreateTrafficPolicyInstance",
             "route53:GetTrafficPolicyInstance"
         ],
-        "delete": [],
+        "delete": [
+            "route53:DeleteTrafficPolicyInstance",
+            "route53:GetTrafficPolicyInstance"
+        ],
         "put": [],
         "read": [
             "route53:GetTrafficPolicyInstance"
         ],
-        "update": []
+        "update": [
+            "route53:GetTrafficPolicyInstance",
+            "route53:UpdateTrafficPolicyInstance"
+        ]
     }
 }

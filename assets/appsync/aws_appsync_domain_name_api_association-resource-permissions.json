@@ -1,9 +1,20 @@
 {
     "aws_appsync_domain_name_api_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "appsync:AssociateApi",
+            "appsync:GetApiAssociation"
+        ],
+        "delete": [
+            "appsync:DisassociateApi",
+            "appsync:GetApiAssociation"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "appsync:GetApiAssociation"
+        ],
+        "update": [
+            "appsync:AssociateApi",
+            "appsync:GetApiAssociation"
+        ]
     }
 }

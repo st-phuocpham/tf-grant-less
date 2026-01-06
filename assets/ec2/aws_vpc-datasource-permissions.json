@@ -4,6 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeVpcAttribute",
             "ec2:DescribeVpcs"
         ],
         "update": []

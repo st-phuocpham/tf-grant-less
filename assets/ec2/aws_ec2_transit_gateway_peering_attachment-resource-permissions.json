@@ -1,6 +1,9 @@
 {
     "aws_ec2_transit_gateway_peering_attachment": {
-        "create": [],
+        "create": [
+            "ec2:CreateTransitGatewayPeeringAttachment",
+            "ec2:DescribeTransitGatewayPeeringAttachments"
+        ],
         "delete": [
             "ec2:DeleteTransitGatewayPeeringAttachment",
             "ec2:DescribeTransitGatewayPeeringAttachments"
@@ -10,8 +13,7 @@
             "ec2:DescribeTransitGatewayPeeringAttachments"
         ],
         "update": [
-            "ec2:DescribeTransitGatewayPeeringAttachments",
-            "ec2:DescribeTransitGateways"
+            "ec2:DescribeTransitGatewayPeeringAttachments"
         ]
     }
 }

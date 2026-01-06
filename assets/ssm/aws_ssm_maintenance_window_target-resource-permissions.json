@@ -4,11 +4,15 @@
             "ssm:DescribeMaintenanceWindowTargets",
             "ssm:RegisterTargetWithMaintenanceWindow"
         ],
-        "delete": [],
+        "delete": [
+            "ssm:DeregisterTargetFromMaintenanceWindow"
+        ],
         "put": [],
         "read": [
             "ssm:DescribeMaintenanceWindowTargets"
         ],
-        "update": []
+        "update": [
+            "ssm:UpdateMaintenanceWindowTarget"
+        ]
     }
 }

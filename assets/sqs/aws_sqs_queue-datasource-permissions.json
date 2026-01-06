@@ -4,7 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "sqs:ListQueues"
+            "sqs:GetQueueAttributes",
+            "sqs:GetQueueUrl"
         ],
         "update": []
     }

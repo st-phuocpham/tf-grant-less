@@ -1,9 +1,13 @@
 {
     "aws_ses_domain_identity_verification": {
-        "create": [],
+        "create": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "ses:GetIdentityVerificationAttributes"
+        ],
         "update": []
     }
 }

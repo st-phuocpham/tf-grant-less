@@ -7,12 +7,9 @@
             "events:UntagResource"
         ],
         "delete": [
-            "events:RemovePermission"
+            "events:DeleteEventBus"
         ],
-        "put": [
-            "events:DescribeEventBus",
-            "events:PutPermission"
-        ],
+        "put": [],
         "read": [
             "events:DescribeEventBus"
         ],

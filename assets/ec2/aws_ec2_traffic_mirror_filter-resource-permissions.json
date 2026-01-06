@@ -1,11 +1,12 @@
 {
     "aws_ec2_traffic_mirror_filter": {
         "create": [
-            "ec2:CreateTrafficMirrorFilterRule",
-            "ec2:DescribeTrafficMirrorFilters"
+            "ec2:CreateTrafficMirrorFilter",
+            "ec2:DescribeTrafficMirrorFilters",
+            "ec2:ModifyTrafficMirrorFilterNetworkServices"
         ],
         "delete": [
-            "ec2:DeleteTrafficMirrorFilterRule"
+            "ec2:DeleteTrafficMirrorFilter"
         ],
         "put": [],
         "read": [

@@ -10,8 +10,7 @@
         ],
         "put": [],
         "read": [
-            "networkmanager:GetSiteToSiteVpnAttachment",
-            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+            "networkmanager:GetSites"
         ],
         "update": [
             "networkmanager:GetSites",

@@ -1,9 +1,15 @@
 {
     "aws_vpc_endpoint_private_dns": {
-        "create": [],
+        "create": [
+            "ec2:ModifyVpcEndpoint"
+        ],
         "delete": [],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeVpcEndpoints"
+        ],
+        "update": [
+            "ec2:ModifyVpcEndpoint"
+        ]
     }
 }

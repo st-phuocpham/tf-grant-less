@@ -77,9 +77,71 @@ func calleeBaseName(e ast.Expr) string {
 	}
 }
 
+// applyExceptionMappings reads exception-mapping.json and applies corrections to the mapping
+func applyExceptionMappings(mapping map[string]string, serviceName, outDir string) map[string]string {
+	if serviceName == "" {
+		return mapping // No service specified, return original mapping
+	}
+
+	// Look for exception-mapping.json in the current working directory
+	exceptionsPath := "exception-mapping.json"
+	if _, err := os.Stat(exceptionsPath); os.IsNotExist(err) {
+		// Try in the analyze directory (parent of service directories)
+		exceptionsPath = "../../exception-mapping.json"
+		if _, err := os.Stat(exceptionsPath); os.IsNotExist(err) {
+			fmt.Fprintf(os.Stderr, "no exception-mapping.json found, skipping corrections\n")
+			return mapping
+		}
+	}
+
+	// Read exception mappings
+	exceptionsData, err := os.ReadFile(exceptionsPath)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "failed to read exceptions file %s: %s\n", exceptionsPath, err)
+		return mapping
+	}
+
+	// Parse exception mappings
+	var exceptionMappings map[string]map[string]string
+	if err := json.Unmarshal(exceptionsData, &exceptionMappings); err != nil {
+		fmt.Fprintf(os.Stderr, "failed to parse exceptions JSON: %s\n", err)
+		return mapping
+	}
+
+	// Check if we have exceptions for this service
+	serviceExceptions, exists := exceptionMappings[serviceName]
+	if !exists {
+		fmt.Fprintf(os.Stderr, "no exceptions found for service '%s'\n", serviceName)
+		return mapping
+	}
+
+	// Apply corrections
+	correctedMapping := make(map[string]string)
+	correctionCount := 0
+
+	for oldKey, value := range mapping {
+		newKey := oldKey
+		if correctedKey, shouldCorrect := serviceExceptions[oldKey]; shouldCorrect {
+			newKey = correctedKey
+			correctionCount++
+			fmt.Fprintf(os.Stderr, "correcting: '%s' -> '%s' (value: %s)\n", oldKey, newKey, value)
+		}
+		correctedMapping[newKey] = value
+	}
+
+	if correctionCount > 0 {
+		fmt.Fprintf(os.Stderr, "applied %d corrections for service '%s'\n", correctionCount, serviceName)
+	} else {
+		fmt.Fprintf(os.Stderr, "no corrections needed for service '%s'\n", serviceName)
+	}
+
+	return correctedMapping
+}
+
 func main() {
 	// Parse command line flags
 	out := flag.String("o", "-", "output DOT file path (default stdout)")
+	service := flag.String("service", "", "service name for applying exception mappings")
 	flag.Parse()
 
 	// Validate that a Go file or directory path was provided
@@ -383,6 +445,20 @@ func main() {
 				})
 				return true
 			})
+		}
+
+		// Apply exception mappings if service name is provided
+		if *service != "" {
+			var outDir string
+			if *out == "-" {
+				outDir = "."
+			} else {
+				outDir = filepath.Dir(*out)
+				if outDir == "" {
+					outDir = "."
+				}
+			}
+			mapping = applyExceptionMappings(mapping, *service, outDir)
 		}
 
 		// Write mapping to terraform_resource_mapping.json in the same directory as the DOT output

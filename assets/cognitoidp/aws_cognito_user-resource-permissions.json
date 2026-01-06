@@ -1,11 +1,13 @@
 {
     "aws_cognito_user": {
         "create": [
-            "cognitoidp:AdminAddUserToGroup"
+            "cognitoidp:AdminCreateUser",
+            "cognitoidp:AdminDisableUser",
+            "cognitoidp:AdminGetUser",
+            "cognitoidp:AdminSetUserPassword"
         ],
         "delete": [
-            "cognitoidp:DeleteUserPoolDomain",
-            "cognitoidp:DescribeUserPoolDomain"
+            "cognitoidp:AdminDeleteUser"
         ],
         "put": [],
         "read": [

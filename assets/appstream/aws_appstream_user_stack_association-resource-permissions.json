@@ -1,7 +1,12 @@
 {
     "aws_appstream_user_stack_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "appstream:BatchAssociateUserStack",
+            "appstream:DescribeUserStackAssociations"
+        ],
+        "delete": [
+            "appstream:BatchDisassociateUserStack"
+        ],
         "put": [],
         "read": [
             "appstream:DescribeUserStackAssociations"

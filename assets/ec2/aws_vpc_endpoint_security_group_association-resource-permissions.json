@@ -1,9 +1,19 @@
 {
     "aws_vpc_endpoint_security_group_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
+        "delete": [
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeVpcEndpoints"
+        ],
         "update": []
     }
 }

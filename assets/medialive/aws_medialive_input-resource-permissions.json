@@ -1,16 +1,16 @@
 {
     "aws_medialive_input": {
         "create": [
-            "medialive:CreateInputSecurityGroup",
-            "medialive:DescribeInputSecurityGroup"
+            "medialive:CreateInput",
+            "medialive:DescribeInput"
         ],
         "delete": [
-            "medialive:DeleteInputSecurityGroup",
-            "medialive:DescribeInputSecurityGroup"
+            "medialive:DeleteInput",
+            "medialive:DescribeInput"
         ],
         "put": [],
         "read": [
-            "medialive:DescribeInputSecurityGroup"
+            "medialive:DescribeInput"
         ],
         "update": [
             "medialive:DescribeInput",

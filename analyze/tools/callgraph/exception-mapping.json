@@ -1,0 +1,5 @@
+{
+    "elbv2": {
+        "resourceTargetGroupAttachment": "resourceAttachment"
+    }
+}

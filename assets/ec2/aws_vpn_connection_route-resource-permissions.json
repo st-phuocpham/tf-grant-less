@@ -4,9 +4,14 @@
             "ec2:CreateVpnConnectionRoute",
             "ec2:DescribeVpnConnections"
         ],
-        "delete": [],
+        "delete": [
+            "ec2:DeleteVpnConnectionRoute",
+            "ec2:DescribeVpnConnections"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeVpnConnections"
+        ],
         "update": []
     }
 }

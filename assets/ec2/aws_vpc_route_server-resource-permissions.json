@@ -1,9 +1,20 @@
 {
     "aws_vpc_route_server": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:CreateRouteServer",
+            "ec2:DescribeRouteServers"
+        ],
+        "delete": [
+            "ec2:DeleteRouteServer",
+            "ec2:DescribeRouteServers"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeRouteServers"
+        ],
+        "update": [
+            "ec2:DescribeRouteServers",
+            "ec2:ModifyRouteServer"
+        ]
     }
 }

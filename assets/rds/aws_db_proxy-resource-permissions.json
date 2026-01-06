@@ -1,19 +1,16 @@
 {
     "aws_db_proxy": {
         "create": [
-            "rds:CreateDBProxyEndpoint",
-            "rds:DescribeDBProxyEndpoints"
+            "rds:CreateDBProxy",
+            "rds:DescribeDBProxies"
         ],
         "delete": [
-            "rds:DeleteDBProxyEndpoint",
-            "rds:DescribeDBProxyEndpoints"
+            "rds:DeleteDBProxy",
+            "rds:DescribeDBProxies"
         ],
-        "put": [
-            "rds:DescribeDBProxyTargetGroups",
-            "rds:ModifyDBProxyTargetGroup"
-        ],
+        "put": [],
         "read": [
-            "rds:DescribeDBProxyTargets"
+            "rds:DescribeDBProxies"
         ],
         "update": [
             "rds:DescribeDBProxies",

@@ -7,7 +7,9 @@ mkdir -p ./service/$SERVICE/label_only
 mkdir -p ./service/$SERVICE/permissions
 
 # Generate call graph for the service
-go run ./tools/callgraph -o ./service/$SERVICE/callgraph.dot ../internal/service/$SERVICE
+go run ./tools/callgraph \
+    -o ./service/$SERVICE/callgraph.dot \
+    -service $SERVICE ../internal/service/$SERVICE
 
 # Split the call graph into multiple files based on top-level labels
 go run ./tools/split/split_dot.go -i ./service/$SERVICE/callgraph.dot \

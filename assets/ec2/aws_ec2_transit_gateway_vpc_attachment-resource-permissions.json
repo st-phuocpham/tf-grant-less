@@ -22,6 +22,16 @@
             "ec2:GetTransitGatewayRouteTableAssociations",
             "ec2:GetTransitGatewayRouteTablePropagations"
         ],
-        "update": []
+        "update": [
+            "ec2:AssociateTransitGatewayRouteTable",
+            "ec2:DescribeTransitGatewayVpcAttachments",
+            "ec2:DescribeTransitGateways",
+            "ec2:DisableTransitGatewayRouteTablePropagation",
+            "ec2:DisassociateTransitGatewayRouteTable",
+            "ec2:EnableTransitGatewayRouteTablePropagation",
+            "ec2:GetTransitGatewayRouteTableAssociations",
+            "ec2:GetTransitGatewayRouteTablePropagations",
+            "ec2:ModifyTransitGatewayVpcAttachment"
+        ]
     }
 }

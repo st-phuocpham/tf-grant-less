@@ -5,14 +5,11 @@
             "apigateway:PutIntegration"
         ],
         "delete": [
-            "apigateway:DeleteIntegrationResponse"
+            "apigateway:DeleteIntegration"
         ],
-        "put": [
-            "apigateway:GetIntegrationResponse",
-            "apigateway:PutIntegrationResponse"
-        ],
+        "put": [],
         "read": [
-            "apigateway:GetIntegrationResponse"
+            "apigateway:GetIntegration"
         ],
         "update": [
             "apigateway:GetIntegration",

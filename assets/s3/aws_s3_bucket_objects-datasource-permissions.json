@@ -3,7 +3,9 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "s3:ListObjectsV2"
+        ],
         "update": []
     }
 }

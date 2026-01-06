@@ -32,7 +32,6 @@ import (
 	"path/filepath" // File path manipulation
 	"regexp"        // Regular expression matching
 	"sort"          // Sorting utilities
-	"strings"       // String manipulation utilities
 )
 
 // DOT parser tailored for graphs produced by our callgraph tool.
@@ -55,6 +54,40 @@ func loadTerraformResourceMapping(filename string) (map[string]string, error) {
 	}
 
 	return mapping, nil
+}
+
+// processNewPrefix processes a string after "new" prefix removal
+// Lowercases consecutive uppercase letters until first lowercase letter,
+// but keeps the last uppercase letter in the sequence uppercase
+// Example: "EBSFastSnapshotRestoreResource" -> "ebsFastSnapshotRestoreResource"
+func processNewPrefix(s string) string {
+	if len(s) == 0 {
+		return s
+	}
+
+	runes := []rune(s)
+	upperCount := 0
+
+	// Count consecutive uppercase letters from the start
+	for _, r := range runes {
+		if r >= 'A' && r <= 'Z' {
+			upperCount++
+		} else {
+			break
+		}
+	}
+
+	// If we have more than one uppercase letter, lowercase all but the last one
+	if upperCount > 1 {
+		for i := 0; i < upperCount-1; i++ {
+			runes[i] = runes[i] + 32 // Convert to lowercase
+		}
+	} else if upperCount == 1 {
+		// Just one uppercase letter, lowercase it
+		runes[0] = runes[0] + 32
+	}
+
+	return string(runes)
 }
 
 func main() {
@@ -124,20 +157,36 @@ func main() {
 
 	// Find start nodes based on the terraform resource mapping
 	// Handle three different matching patterns based on JSON key prefixes
-	actionSuffixRegex := regexp.MustCompile(`(?:Create|Read|Update|Delete)$`)
+	actionSuffixRegex := regexp.MustCompile(`(?i)(?:Create|Read|Update|Delete|Put)$`)
 	starts := []string{}
 	bases := map[string]struct{}{}
 	nodeToKeyMapping := map[string]string{} // Track which JSON key matched each node
+
+	// Sort nodes for consistent processing order
+	sortedNodes := make([]string, 0, len(nodes))
 	for n := range nodes {
+		sortedNodes = append(sortedNodes, n)
+	}
+	sort.Strings(sortedNodes)
+
+	for _, n := range sortedNodes {
 		// Check if node ends with the required action suffix
 		if !actionSuffixRegex.MatchString(n) {
 			continue
 		}
 
-		// Check each JSON key to see if it matches one of the three patterns
+		// Sort resource mapping keys for consistent processing order
+		sortedKeys := make([]string, 0, len(resourceMapping))
 		for keyPrefix := range resourceMapping {
+			sortedKeys = append(sortedKeys, keyPrefix)
+		}
+		sort.Strings(sortedKeys)
+
+		// Check each JSON key to see if it matches one of the three patterns
+		for _, keyPrefix := range sortedKeys {
 			matched := false
 			baseName := keyPrefix
+			matchedKeyName := keyPrefix // The key name that actually matches the node
 
 			if regexp.MustCompile(`^dataSource`).MatchString(keyPrefix) {
 				// Pattern 1: JSON key starts with "dataSource", match directly
@@ -154,24 +203,26 @@ func main() {
 				if regexp.MustCompile(`Resource$`).MatchString(keyPrefix) {
 					// Pattern 3.1: JSON key starts with "new" and ends with "Resource"
 					prefixWithoutNew := regexp.MustCompile(`^new`).ReplaceAllString(keyPrefix, "")
-					// Lowercase the first character
+					// Process consecutive uppercase letters
 					if len(prefixWithoutNew) > 0 {
-						prefixWithoutNew = strings.ToLower(string(prefixWithoutNew[0])) + prefixWithoutNew[1:]
+						prefixWithoutNew = processNewPrefix(prefixWithoutNew)
 					}
 					if regexp.MustCompile(`^` + regexp.QuoteMeta(prefixWithoutNew)).MatchString(n) {
 						matched = true
 						baseName = prefixWithoutNew // Use the name without "new" and lowercased as base name
+						matchedKeyName = keyPrefix  // Use original keyPrefix for filename
 					}
 				} else if regexp.MustCompile(`DataSource$`).MatchString(keyPrefix) {
 					// Pattern 3.2: JSON key starts with "new" and ends with "DataSource"
 					prefixWithoutNew := regexp.MustCompile(`^new`).ReplaceAllString(keyPrefix, "")
-					// Lowercase the first character
+					// Process consecutive uppercase letters
 					if len(prefixWithoutNew) > 0 {
-						prefixWithoutNew = strings.ToLower(string(prefixWithoutNew[0])) + prefixWithoutNew[1:]
+						prefixWithoutNew = processNewPrefix(prefixWithoutNew)
 					}
 					if regexp.MustCompile(`^` + regexp.QuoteMeta(prefixWithoutNew)).MatchString(n) {
 						matched = true
 						baseName = prefixWithoutNew // Use the name without "new" and lowercased as base name
+						matchedKeyName = keyPrefix  // Use original keyPrefix for filename
 					}
 				}
 			}
@@ -179,14 +230,20 @@ func main() {
 			if matched {
 				starts = append(starts, n)
 				bases[baseName] = struct{}{}
-				nodeToKeyMapping[n] = keyPrefix // Store the original JSON key for this node
-				break                           // Stop checking other keys once we find a match
+				nodeToKeyMapping[n] = matchedKeyName // Store the processed key name for this node
+				break                                // Stop checking other keys once we find a match
 			}
 		}
 	}
 
 	// Sort entry points for deterministic processing order
 	sort.Strings(starts)
+
+	// Print entry points found
+	fmt.Printf("found %d resource/data source start nodes:\n", len(starts))
+	for _, s := range starts {
+		fmt.Printf("  - %s\n", s)
+	}
 
 	// Validate that we found at least one entry point
 	if len(starts) == 0 {
@@ -225,10 +282,8 @@ func main() {
 		}
 
 		// Generate a DOT file for this subgraph containing only reachable nodes/edges
-		// Create filename using JSON key + extracted action from node name
-		jsonKey := nodeToKeyMapping[s]
-		action := actionSuffixRegex.FindString(s) // Extract Create/Read/Update/Delete from node name
-		filename := jsonKey + action
+		// Create filename using the actual node name to avoid collisions
+		filename := s
 		// Remove dots from the filename to make it filesystem-safe
 		if regexp.MustCompile(`\.`).MatchString(filename) {
 			filename = regexp.MustCompile(`\.`).ReplaceAllString(filename, "")
@@ -244,18 +299,29 @@ func main() {
 		fmt.Fprintln(of, "digraph G {")
 		fmt.Fprintln(of, "  rankdir=LR;") // Left-to-right layout
 
-		// Write all nodes in the subgraph
+		// Write all nodes in the subgraph (sorted for consistent output)
+		visitedNodes := make([]string, 0, len(visited))
 		for n := range visited {
+			visitedNodes = append(visitedNodes, n)
+		}
+		sort.Strings(visitedNodes)
+		for _, n := range visitedNodes {
 			fmt.Fprintf(of, "  \"%s\" [label=\"%s\"];\n", n, n)
 		}
 
-		// Write all edges within the subgraph
-		for n := range visited {
+		// Write all edges within the subgraph (sorted for consistent output)
+		for _, n := range visitedNodes {
 			// Only include edges where both source and destination are in our subgraph
+			// Sort destinations for consistent output
+			destinations := make([]string, 0)
 			for dst := range edges[n] {
 				if _, ok := visited[dst]; ok {
-					fmt.Fprintf(of, "  \"%s\" -> \"%s\";\n", n, dst)
+					destinations = append(destinations, dst)
 				}
+			}
+			sort.Strings(destinations)
+			for _, dst := range destinations {
+				fmt.Fprintf(of, "  \"%s\" -> \"%s\";\n", n, dst)
 			}
 		}
 
@@ -268,10 +334,19 @@ func main() {
 	}
 
 	// Generate a summary file containing all unique resource/data source base names
-	if len(bases) > 0 {
+	if len(starts) > 0 {
+		// Extract base resource names by removing action suffixes
+		resourceSet := map[string]struct{}{}
+		for _, s := range starts {
+			// Remove the action suffix (Create|Read|Update|Delete|Put) to get base resource name
+			// Handle both cases: with and without dots before the action
+			baseName := regexp.MustCompile(`(?i)\.?(?:Create|Read|Update|Delete|Put)$`).ReplaceAllString(s, "")
+			resourceSet[baseName] = struct{}{}
+		}
+
 		// Convert set to sorted slice for consistent output
-		list := make([]string, 0, len(bases))
-		for b := range bases {
+		list := make([]string, 0, len(resourceSet))
+		for b := range resourceSet {
 			list = append(list, b)
 		}
 		sort.Strings(list)
@@ -292,5 +367,23 @@ func main() {
 
 		// Report summary
 		fmt.Printf("wrote %s (%d entries)\n", rlPath, len(list))
+
+		// Compare counts and report
+		compareResourceCounts(len(list), len(resourceMapping))
+	}
+}
+
+// compareResourceCounts compares the number of resources found with the number defined in mapping
+func compareResourceCounts(resourceListCount, mappingCount int) {
+	fmt.Printf("\nResource count comparison:\n")
+	fmt.Printf("Resources in resource_list.txt: %d\n", resourceListCount)
+	fmt.Printf("Resources in mapping JSON: %d\n", mappingCount)
+
+	if resourceListCount == mappingCount {
+		// Green bold text for equal
+		fmt.Printf("\033[1;32mSTATUS: EQUAL\033[0m\n")
+	} else {
+		// Red bold text for not equal
+		fmt.Printf("\033[1;31mSTATUS: NOT EQUAL\033[0m\n")
 	}
 }

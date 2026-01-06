@@ -8,7 +8,12 @@
             "connect:UpdateUserHierarchyStructure"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "connect:DescribeUserHierarchyStructure"
+        ],
+        "update": [
+            "connect:DescribeUserHierarchyStructure",
+            "connect:UpdateUserHierarchyStructure"
+        ]
     }
 }

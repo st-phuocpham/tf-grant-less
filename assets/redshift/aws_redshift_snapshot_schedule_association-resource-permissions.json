@@ -1,12 +1,17 @@
 {
     "aws_redshift_snapshot_schedule_association": {
-        "create": [],
+        "create": [
+            "redshift:DescribeSnapshotSchedules",
+            "redshift:ModifyClusterSnapshotSchedule"
+        ],
         "delete": [
             "redshift:DescribeSnapshotSchedules",
             "redshift:ModifyClusterSnapshotSchedule"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "redshift:DescribeSnapshotSchedules"
+        ],
         "update": []
     }
 }

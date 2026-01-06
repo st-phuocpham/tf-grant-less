@@ -1,6 +1,9 @@
 {
     "aws_ses_receipt_rule_set": {
-        "create": [],
+        "create": [
+            "ses:CreateReceiptRuleSet",
+            "ses:DescribeReceiptRuleSet"
+        ],
         "delete": [
             "ses:DeleteReceiptRuleSet"
         ],

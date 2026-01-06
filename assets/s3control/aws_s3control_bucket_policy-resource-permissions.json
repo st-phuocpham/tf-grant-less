@@ -8,7 +8,12 @@
             "s3control:DeleteBucketPolicy"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "s3control:GetBucketPolicy"
+        ],
+        "update": [
+            "s3control:GetBucketPolicy",
+            "s3control:PutBucketPolicy"
+        ]
     }
 }

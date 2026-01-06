@@ -6,7 +6,10 @@
             "wafregional:ListActivatedRulesInRuleGroup",
             "wafregional:UpdateRuleGroup"
         ],
-        "delete": [],
+        "delete": [
+            "wafregional:DeleteRuleGroup",
+            "wafregional:UpdateRuleGroup"
+        ],
         "put": [],
         "read": [
             "wafregional:GetRuleGroup",

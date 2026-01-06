@@ -1,9 +1,27 @@
 {
     "aws_rds_cluster_instance": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "rds:CreateDBInstance",
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBInstances",
+            "rds:ModifyDBInstance",
+            "rds:RebootDBInstance"
+        ],
+        "delete": [
+            "rds:DeleteDBInstance",
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBInstances",
+            "rds:PromoteReadReplicaDBCluster"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBInstances"
+        ],
+        "update": [
+            "rds:DescribeDBClusters",
+            "rds:DescribeDBInstances",
+            "rds:ModifyDBInstance"
+        ]
     }
 }

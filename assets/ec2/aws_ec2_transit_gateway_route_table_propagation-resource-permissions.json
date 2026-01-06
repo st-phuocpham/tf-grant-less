@@ -1,7 +1,13 @@
 {
     "aws_ec2_transit_gateway_route_table_propagation": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:EnableTransitGatewayRouteTablePropagation",
+            "ec2:GetTransitGatewayRouteTablePropagations"
+        ],
+        "delete": [
+            "ec2:DisableTransitGatewayRouteTablePropagation",
+            "ec2:GetTransitGatewayRouteTablePropagations"
+        ],
         "put": [],
         "read": [
             "ec2:GetTransitGatewayRouteTablePropagations"

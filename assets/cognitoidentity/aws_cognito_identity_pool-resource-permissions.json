@@ -1,11 +1,11 @@
 {
     "aws_cognito_identity_pool": {
         "create": [
-            "cognitoidentity:GetPrincipalTagAttributeMap",
-            "cognitoidentity:SetPrincipalTagAttributeMap"
+            "cognitoidentity:CreateIdentityPool",
+            "cognitoidentity:DescribeIdentityPool"
         ],
         "delete": [
-            "cognitoidentity:SetPrincipalTagAttributeMap"
+            "cognitoidentity:DeleteIdentityPool"
         ],
         "put": [],
         "read": [

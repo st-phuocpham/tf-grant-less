@@ -1,19 +1,17 @@
 {
     "aws_ec2_transit_gateway_route": {
         "create": [
-            "ec2:EnableTransitGatewayRouteTablePropagation",
-            "ec2:GetTransitGatewayRouteTablePropagations"
+            "ec2:CreateTransitGatewayRoute",
+            "ec2:SearchTransitGatewayRoutes"
         ],
         "delete": [
-            "ec2:DisableTransitGatewayRouteTablePropagation",
-            "ec2:GetTransitGatewayRouteTablePropagations"
+            "ec2:DeleteTransitGatewayRoute",
+            "ec2:SearchTransitGatewayRoutes"
         ],
         "put": [],
         "read": [
-            "ec2:DescribeTransitGatewayRouteTables"
+            "ec2:SearchTransitGatewayRoutes"
         ],
-        "update": [
-            "ec2:DescribeTransitGatewayRouteTables"
-        ]
+        "update": []
     }
 }

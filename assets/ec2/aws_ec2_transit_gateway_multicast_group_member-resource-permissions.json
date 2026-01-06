@@ -1,12 +1,17 @@
 {
     "aws_ec2_transit_gateway_multicast_group_member": {
-        "create": [],
+        "create": [
+            "ec2:RegisterTransitGatewayMulticastGroupMembers",
+            "ec2:SearchTransitGatewayMulticastGroups"
+        ],
         "delete": [
             "ec2:DeregisterTransitGatewayMulticastGroupMembers",
             "ec2:SearchTransitGatewayMulticastGroups"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:SearchTransitGatewayMulticastGroups"
+        ],
         "update": []
     }
 }

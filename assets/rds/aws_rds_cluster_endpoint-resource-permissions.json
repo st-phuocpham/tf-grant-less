@@ -12,6 +12,9 @@
         "read": [
             "rds:DescribeDBClusterEndpoints"
         ],
-        "update": []
+        "update": [
+            "rds:DescribeDBClusterEndpoints",
+            "rds:ModifyDBClusterEndpoint"
+        ]
     }
 }

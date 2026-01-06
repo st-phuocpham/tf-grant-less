@@ -1,9 +1,13 @@
 {
     "aws_securityhub_configuration_policy_association": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "securityhub:StartConfigurationPolicyDisassociation"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "securityhub:GetConfigurationPolicyAssociation"
+        ],
         "update": []
     }
 }

@@ -1,9 +1,20 @@
 {
     "aws_vpc_block_public_access_exclusion": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:CreateVpcBlockPublicAccessExclusion",
+            "ec2:DescribeVpcBlockPublicAccessExclusions"
+        ],
+        "delete": [
+            "ec2:DeleteVpcBlockPublicAccessExclusion",
+            "ec2:DescribeVpcBlockPublicAccessExclusions"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeVpcBlockPublicAccessExclusions"
+        ],
+        "update": [
+            "ec2:DescribeVpcBlockPublicAccessExclusions",
+            "ec2:ModifyVpcBlockPublicAccessExclusion"
+        ]
     }
 }

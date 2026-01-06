@@ -3,9 +3,7 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [
-            "networkfirewall:DescribeFirewall"
-        ],
+        "read": [],
         "update": []
     }
 }

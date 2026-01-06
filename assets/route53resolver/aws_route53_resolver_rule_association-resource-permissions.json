@@ -9,7 +9,9 @@
             "route53resolver:GetResolverRuleAssociation"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "route53resolver:GetResolverRuleAssociation"
+        ],
         "update": []
     }
 }

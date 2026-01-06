@@ -1,11 +1,24 @@
 {
     "aws_dynamodb_table": {
         "create": [
-            "dynamodb:GetItem",
-            "dynamodb:PutItem"
+            "dynamodb:CreateTable",
+            "dynamodb:DescribeContinuousBackups",
+            "dynamodb:DescribeImport",
+            "dynamodb:DescribeTable",
+            "dynamodb:DescribeTimeToLive",
+            "dynamodb:ImportTable",
+            "dynamodb:ListTagsOfResource",
+            "dynamodb:RestoreTableToPointInTime",
+            "dynamodb:TagResource",
+            "dynamodb:UntagResource",
+            "dynamodb:UpdateContinuousBackups",
+            "dynamodb:UpdateTable",
+            "dynamodb:UpdateTimeToLive"
         ],
         "delete": [
-            "dynamodb:DeleteItem"
+            "dynamodb:DeleteTable",
+            "dynamodb:DescribeTable",
+            "dynamodb:UpdateTable"
         ],
         "put": [],
         "read": [

@@ -19,7 +19,11 @@
         ],
         "put": [],
         "read": [
-            "cloudsearch:DescribeServiceAccessPolicies"
+            "cloudsearch:DescribeAvailabilityOptions",
+            "cloudsearch:DescribeDomainEndpointOptions",
+            "cloudsearch:DescribeDomains",
+            "cloudsearch:DescribeIndexFields",
+            "cloudsearch:DescribeScalingParameters"
         ],
         "update": [
             "cloudsearch:DefineIndexField",

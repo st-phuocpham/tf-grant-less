@@ -1,20 +1,22 @@
 {
     "aws_elastic_beanstalk_application": {
         "create": [
-            "elasticbeanstalk:CreateApplicationVersion",
-            "elasticbeanstalk:DescribeApplicationVersions"
+            "elasticbeanstalk:CreateApplication",
+            "elasticbeanstalk:DescribeApplications",
+            "elasticbeanstalk:UpdateApplicationResourceLifecycle"
         ],
         "delete": [
-            "elasticbeanstalk:DeleteApplicationVersion",
-            "elasticbeanstalk:DescribeEnvironments"
+            "elasticbeanstalk:DeleteApplication",
+            "elasticbeanstalk:DescribeApplications"
         ],
         "put": [],
         "read": [
-            "elasticbeanstalk:DescribeApplicationVersions"
+            "elasticbeanstalk:DescribeApplications"
         ],
         "update": [
-            "elasticbeanstalk:DescribeApplicationVersions",
-            "elasticbeanstalk:UpdateApplicationVersion"
+            "elasticbeanstalk:DescribeApplications",
+            "elasticbeanstalk:UpdateApplication",
+            "elasticbeanstalk:UpdateApplicationResourceLifecycle"
         ]
     }
 }

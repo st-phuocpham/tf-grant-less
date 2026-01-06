@@ -1,9 +1,25 @@
 {
     "aws_rds_cluster_parameter_group": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "rds:CreateDBClusterParameterGroup",
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters",
+            "rds:ModifyDBClusterParameterGroup",
+            "rds:ResetDBClusterParameterGroup"
+        ],
+        "delete": [
+            "rds:DeleteDBClusterParameterGroup"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters"
+        ],
+        "update": [
+            "rds:DescribeDBClusterParameterGroups",
+            "rds:DescribeDBClusterParameters",
+            "rds:ModifyDBClusterParameterGroup",
+            "rds:ResetDBClusterParameterGroup"
+        ]
     }
 }

@@ -4,12 +4,20 @@
             "s3:HeadObject"
         ],
         "delete": [
-            "s3:PutObjectLockConfiguration"
+            "s3:DeleteObject",
+            "s3:HeadObject",
+            "s3:ListObjectVersions",
+            "s3:PutObjectLegalHold"
         ],
         "put": [],
         "read": [
             "s3:HeadObject"
         ],
-        "update": []
+        "update": [
+            "s3:HeadObject",
+            "s3:PutObjectAcl",
+            "s3:PutObjectLegalHold",
+            "s3:PutObjectRetention"
+        ]
     }
 }

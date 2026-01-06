@@ -1,7 +1,8 @@
 {
     "aws_ses_domain_identity": {
         "create": [
-            "ses:GetIdentityVerificationAttributes"
+            "ses:GetIdentityVerificationAttributes",
+            "ses:VerifyDomainIdentity"
         ],
         "delete": [
             "ses:DeleteIdentity"

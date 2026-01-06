@@ -1,12 +1,28 @@
 {
     "aws_vpc_ipam": {
         "create": [
-            "ec2:GetIpamPoolCidrs",
-            "ec2:ProvisionIpamPoolCidr"
+            "ec2:CreateIpam",
+            "ec2:DescribeInstanceAttribute",
+            "ec2:DescribeInstanceCreditSpecifications",
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeInstances",
+            "ec2:DescribeIpams",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeSpotInstanceRequests",
+            "ec2:DescribeSubnets",
+            "ec2:DescribeTags",
+            "ec2:DescribeVolumes",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcs",
+            "ec2:GetPasswordData"
         ],
         "delete": [
-            "ec2:DeprovisionIpamPoolCidr",
-            "ec2:GetIpamPoolCidrs"
+            "ec2:DeleteIpam",
+            "ec2:DescribeIpams"
         ],
         "put": [],
         "read": [

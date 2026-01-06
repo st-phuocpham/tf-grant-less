@@ -8,7 +8,9 @@
             "s3control:DeleteBucketLifecycleConfiguration"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "s3control:GetBucketLifecycleConfiguration"
+        ],
         "update": [
             "s3control:GetBucketLifecycleConfiguration",
             "s3control:PutBucketLifecycleConfiguration"

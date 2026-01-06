@@ -1,9 +1,19 @@
 {
     "aws_ec2_transit_gateway_route_table": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:CreateTransitGatewayRouteTable",
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
+        "delete": [
+            "ec2:DeleteTransitGatewayRouteTable",
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeTransitGatewayRouteTables"
+        ],
+        "update": [
+            "ec2:DescribeTransitGatewayRouteTables"
+        ]
     }
 }

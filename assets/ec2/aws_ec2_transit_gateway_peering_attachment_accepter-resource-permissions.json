@@ -7,9 +7,18 @@
             "ec2:DescribeTransitGatewayPeeringAttachments",
             "ec2:DescribeTransitGateways"
         ],
-        "delete": [],
+        "delete": [
+            "ec2:DeleteTransitGatewayPeeringAttachment",
+            "ec2:DescribeTransitGatewayPeeringAttachments"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeTransitGatewayPeeringAttachments",
+            "ec2:DescribeTransitGateways"
+        ],
+        "update": [
+            "ec2:DescribeTransitGatewayPeeringAttachments",
+            "ec2:DescribeTransitGateways"
+        ]
     }
 }

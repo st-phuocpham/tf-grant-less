@@ -1,7 +1,11 @@
 {
     "aws_vpc_ipam_organization_admin_account": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:EnableIpamOrganizationAdminAccount"
+        ],
+        "delete": [
+            "ec2:DisableIpamOrganizationAdminAccount"
+        ],
         "put": [],
         "read": [],
         "update": []

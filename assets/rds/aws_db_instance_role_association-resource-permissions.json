@@ -4,7 +4,10 @@
             "rds:AddRoleToDBInstance",
             "rds:DescribeDBInstances"
         ],
-        "delete": [],
+        "delete": [
+            "rds:DescribeDBInstances",
+            "rds:RemoveRoleFromDBInstance"
+        ],
         "put": [],
         "read": [
             "rds:DescribeDBInstances"

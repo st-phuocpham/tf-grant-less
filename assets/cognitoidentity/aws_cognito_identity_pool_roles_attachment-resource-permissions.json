@@ -11,6 +11,9 @@
         "read": [
             "cognitoidentity:GetIdentityPoolRoles"
         ],
-        "update": []
+        "update": [
+            "cognitoidentity:GetIdentityPoolRoles",
+            "cognitoidentity:SetIdentityPoolRoles"
+        ]
     }
 }

@@ -9,7 +9,12 @@
             "vpclattice:GetServiceNetworkVpcAssociation"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "vpclattice:GetServiceNetworkVpcAssociation"
+        ],
+        "update": [
+            "vpclattice:GetServiceNetworkVpcAssociation",
+            "vpclattice:UpdateServiceNetworkVpcAssociation"
+        ]
     }
 }

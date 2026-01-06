@@ -1,9 +1,20 @@
 {
     "aws_vpc_block_public_access_options": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:DescribeVpcBlockPublicAccessOptions",
+            "ec2:ModifyVpcBlockPublicAccessOptions"
+        ],
+        "delete": [
+            "ec2:DescribeVpcBlockPublicAccessOptions",
+            "ec2:ModifyVpcBlockPublicAccessOptions"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeVpcBlockPublicAccessOptions"
+        ],
+        "update": [
+            "ec2:DescribeVpcBlockPublicAccessOptions",
+            "ec2:ModifyVpcBlockPublicAccessOptions"
+        ]
     }
 }

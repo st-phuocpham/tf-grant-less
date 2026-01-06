@@ -1,9 +1,15 @@
 {
     "aws_wafv2_api_key": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "wafv2:CreateAPIKey"
+        ],
+        "delete": [
+            "wafv2:DeleteAPIKey"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "wafv2:ListAPIKeys"
+        ],
         "update": []
     }
 }

@@ -9,12 +9,10 @@
             "kafka:UpdateConnectivity"
         ],
         "delete": [
-            "kafka:DeleteClusterPolicy"
+            "kafka:DeleteCluster",
+            "kafka:DescribeClusterV2"
         ],
-        "put": [
-            "kafka:GetClusterPolicy",
-            "kafka:PutClusterPolicy"
-        ],
+        "put": [],
         "read": [
             "kafka:DescribeCluster",
             "kafka:GetBootstrapBrokers"

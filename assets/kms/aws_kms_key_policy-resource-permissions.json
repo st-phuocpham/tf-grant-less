@@ -12,7 +12,12 @@
             "kms:PutKeyPolicy"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "kms:DescribeKey",
+            "kms:GetKeyPolicy",
+            "kms:GetKeyRotationStatus",
+            "kms:ListResourceTags"
+        ],
         "update": [
             "kms:DescribeKey",
             "kms:GetKeyPolicy",

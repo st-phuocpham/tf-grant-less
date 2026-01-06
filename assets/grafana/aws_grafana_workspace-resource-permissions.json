@@ -11,7 +11,8 @@
         ],
         "put": [],
         "read": [
-            "grafana:DescribeWorkspaceAuthentication"
+            "grafana:DescribeWorkspace",
+            "grafana:DescribeWorkspaceConfiguration"
         ],
         "update": [
             "grafana:DescribeWorkspace",

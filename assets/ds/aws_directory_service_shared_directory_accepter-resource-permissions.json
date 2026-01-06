@@ -3,7 +3,9 @@
         "create": [
             "ds:AcceptSharedDirectory"
         ],
-        "delete": [],
+        "delete": [
+            "ds:DeleteDirectory"
+        ],
         "put": [],
         "read": [],
         "update": []

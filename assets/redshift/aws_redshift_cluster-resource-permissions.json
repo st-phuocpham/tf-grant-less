@@ -7,12 +7,12 @@
             "redshift:RestoreFromClusterSnapshot"
         ],
         "delete": [
-            "redshift:DescribeClusters",
-            "redshift:ModifyClusterIamRoles"
+            "redshift:DeleteCluster",
+            "redshift:DescribeClusters"
         ],
         "put": [],
         "read": [
-            "redshift:DescribeClusterSnapshots"
+            "redshift:DescribeClusters"
         ],
         "update": [
             "redshift:DescribeClusters",

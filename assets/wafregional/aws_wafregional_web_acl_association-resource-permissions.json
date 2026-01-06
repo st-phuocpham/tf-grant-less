@@ -1,9 +1,15 @@
 {
     "aws_wafregional_web_acl_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "wafregional:AssociateWebACL"
+        ],
+        "delete": [
+            "wafregional:DisassociateWebACL"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "wafregional:GetWebACLForResource"
+        ],
         "update": []
     }
 }

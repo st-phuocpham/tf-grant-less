@@ -9,7 +9,9 @@
             "cloudsearch:DescribeServiceAccessPolicies",
             "cloudsearch:UpdateServiceAccessPolicies"
         ],
-        "read": [],
+        "read": [
+            "cloudsearch:DescribeServiceAccessPolicies"
+        ],
         "update": []
     }
 }

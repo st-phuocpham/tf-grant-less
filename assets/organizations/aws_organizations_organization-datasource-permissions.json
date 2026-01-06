@@ -4,7 +4,10 @@
         "delete": [],
         "put": [],
         "read": [
-            "organizations:ListOrganizationalUnitsForParent"
+            "organizations:DescribeOrganization",
+            "organizations:ListAWSServiceAccessForOrganization",
+            "organizations:ListAccounts",
+            "organizations:ListRoots"
         ],
         "update": []
     }

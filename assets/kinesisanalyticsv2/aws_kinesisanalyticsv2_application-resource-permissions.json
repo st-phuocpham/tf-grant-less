@@ -1,16 +1,18 @@
 {
     "aws_kinesisanalyticsv2_application": {
         "create": [
-            "kinesisanalyticsv2:CreateApplicationSnapshot",
-            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+            "kinesisanalyticsv2:CreateApplication",
+            "kinesisanalyticsv2:DescribeApplication",
+            "kinesisanalyticsv2:DescribeApplicationOperation",
+            "kinesisanalyticsv2:StartApplication"
         ],
         "delete": [
-            "kinesisanalyticsv2:DeleteApplicationSnapshot",
-            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+            "kinesisanalyticsv2:DeleteApplication",
+            "kinesisanalyticsv2:DescribeApplication"
         ],
         "put": [],
         "read": [
-            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+            "kinesisanalyticsv2:DescribeApplication"
         ],
         "update": [
             "kinesisanalyticsv2:AddApplicationCloudWatchLoggingOption",

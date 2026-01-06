@@ -4,7 +4,10 @@
         "delete": [],
         "put": [],
         "read": [
-            "lambda:GetFunctionUrlConfig"
+            "lambda:GetFunction",
+            "lambda:GetFunctionCodeSigningConfig",
+            "lambda:GetFunctionConcurrency",
+            "lambda:ListVersionsByFunction"
         ],
         "update": []
     }

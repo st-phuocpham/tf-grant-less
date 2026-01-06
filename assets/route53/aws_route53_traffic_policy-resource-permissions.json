@@ -6,8 +6,8 @@
             "route53:ListTrafficPolicies"
         ],
         "delete": [
-            "route53:DeleteTrafficPolicyInstance",
-            "route53:GetTrafficPolicyInstance"
+            "route53:DeleteTrafficPolicy",
+            "route53:ListTrafficPolicyVersions"
         ],
         "put": [],
         "read": [

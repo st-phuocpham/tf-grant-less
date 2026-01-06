@@ -1,9 +1,17 @@
 {
     "aws_vpc_route_server_vpc_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:AssociateRouteServer",
+            "ec2:GetRouteServerAssociations"
+        ],
+        "delete": [
+            "ec2:DisassociateRouteServer",
+            "ec2:GetRouteServerAssociations"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:GetRouteServerAssociations"
+        ],
         "update": []
     }
 }

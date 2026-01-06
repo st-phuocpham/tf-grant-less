@@ -8,11 +8,7 @@
             "datapipeline:DeletePipeline",
             "datapipeline:DescribePipelines"
         ],
-        "put": [
-            "datapipeline:ActivatePipeline",
-            "datapipeline:GetPipelineDefinition",
-            "datapipeline:PutPipelineDefinition"
-        ],
+        "put": [],
         "read": [
             "datapipeline:DescribePipelines"
         ],

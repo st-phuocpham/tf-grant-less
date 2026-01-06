@@ -12,7 +12,7 @@
         ],
         "put": [],
         "read": [
-            "ec2:DescribeRouteTables"
+            "ec2:DescribeVpnGateways"
         ],
         "update": [
             "ec2:AttachVpnGateway",

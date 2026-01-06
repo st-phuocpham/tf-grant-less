@@ -4,9 +4,13 @@
             "s3:GetBucketLogging",
             "s3:PutBucketLogging"
         ],
-        "delete": [],
+        "delete": [
+            "s3:PutBucketLogging"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "s3:GetBucketLogging"
+        ],
         "update": [
             "s3:GetBucketLogging",
             "s3:PutBucketLogging"

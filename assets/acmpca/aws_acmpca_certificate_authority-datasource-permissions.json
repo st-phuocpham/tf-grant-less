@@ -3,7 +3,11 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "acmpca:DescribeCertificateAuthority",
+            "acmpca:GetCertificateAuthorityCertificate",
+            "acmpca:GetCertificateAuthorityCsr"
+        ],
         "update": []
     }
 }

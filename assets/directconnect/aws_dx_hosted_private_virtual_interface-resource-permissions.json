@@ -12,9 +12,6 @@
         "read": [
             "directconnect:DescribeVirtualInterfaces"
         ],
-        "update": [
-            "directconnect:DescribeVirtualInterfaces",
-            "directconnect:UpdateVirtualInterfaceAttributes"
-        ]
+        "update": []
     }
 }

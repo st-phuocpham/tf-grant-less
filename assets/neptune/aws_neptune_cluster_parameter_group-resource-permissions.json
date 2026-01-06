@@ -1,9 +1,19 @@
 {
     "aws_neptune_cluster_parameter_group": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "neptune:CreateDBClusterParameterGroup",
+            "neptune:DescribeDBClusterParameterGroups",
+            "neptune:DescribeDBClusterParameters",
+            "neptune:ModifyDBClusterParameterGroup"
+        ],
+        "delete": [
+            "neptune:DeleteDBClusterParameterGroup"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "neptune:DescribeDBClusterParameterGroups",
+            "neptune:DescribeDBClusterParameters"
+        ],
         "update": [
             "neptune:DescribeDBClusterParameterGroups",
             "neptune:DescribeDBClusterParameters",

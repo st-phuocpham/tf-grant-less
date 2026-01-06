@@ -9,7 +9,12 @@
             "neptune:DescribeDBClusterEndpoints"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "neptune:DescribeDBClusterEndpoints"
+        ],
+        "update": [
+            "neptune:DescribeDBClusterEndpoints",
+            "neptune:ModifyDBClusterEndpoint"
+        ]
     }
 }

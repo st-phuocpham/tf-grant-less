@@ -1,17 +1,29 @@
 {
     "aws_autoscaling_group": {
         "create": [
-            "autoscaling:CreateOrUpdateTags",
-            "autoscaling:DeleteTags",
-            "autoscaling:DescribeTags"
+            "autoscaling:CreateAutoScalingGroup",
+            "autoscaling:DescribeAutoScalingGroups",
+            "autoscaling:DescribeInstanceHealth",
+            "autoscaling:DescribeScalingActivities",
+            "autoscaling:DescribeTargetHealth",
+            "autoscaling:EnableMetricsCollection",
+            "autoscaling:PutLifecycleHook",
+            "autoscaling:PutWarmPool",
+            "autoscaling:SuspendProcesses",
+            "autoscaling:UpdateAutoScalingGroup"
         ],
         "delete": [
-            "autoscaling:CreateOrUpdateTags",
-            "autoscaling:DeleteTags"
+            "autoscaling:DeleteAutoScalingGroup",
+            "autoscaling:DeleteWarmPool",
+            "autoscaling:DescribeAutoScalingGroups",
+            "autoscaling:DescribeWarmPool",
+            "autoscaling:PutWarmPool",
+            "autoscaling:SetInstanceProtection",
+            "autoscaling:UpdateAutoScalingGroup"
         ],
         "put": [],
         "read": [
-            "autoscaling:DescribeTags"
+            "autoscaling:DescribeAutoScalingGroups"
         ],
         "update": [
             "autoscaling:AttachLoadBalancerTargetGroups",

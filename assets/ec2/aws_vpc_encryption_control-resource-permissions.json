@@ -1,9 +1,16 @@
 {
     "aws_vpc_encryption_control": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:CreateVpcEncryptionControl",
+            "ec2:ModifyVpcEncryptionControl"
+        ],
+        "delete": [
+            "ec2:DeleteVpcEncryptionControl"
+        ],
         "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "ec2:ModifyVpcEncryptionControl"
+        ]
     }
 }

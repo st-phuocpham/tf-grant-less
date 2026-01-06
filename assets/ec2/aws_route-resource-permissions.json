@@ -4,9 +4,7 @@
             "ec2:CreateRoute"
         ],
         "delete": [
-            "ec2:DeleteRouteTable",
-            "ec2:DescribeRouteTables",
-            "ec2:DisassociateRouteTable"
+            "ec2:DeleteRoute"
         ],
         "put": [],
         "read": [],

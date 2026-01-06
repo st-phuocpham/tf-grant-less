@@ -11,7 +11,13 @@
             "ec2:DescribeVpcPeeringConnections"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeVpcPeeringConnections"
+        ],
+        "update": [
+            "ec2:AcceptVpcPeeringConnection",
+            "ec2:DescribeVpcPeeringConnections",
+            "ec2:ModifyVpcPeeringConnectionOptions"
+        ]
     }
 }

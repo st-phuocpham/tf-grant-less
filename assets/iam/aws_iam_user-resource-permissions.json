@@ -1,11 +1,15 @@
 {
     "aws_iam_user": {
         "create": [
-            "iam:AttachUserPolicy",
-            "iam:ListAttachedUserPolicies"
+            "iam:CreateUser",
+            "iam:GetUser",
+            "iam:TagUser",
+            "iam:UntagUser"
         ],
         "delete": [
-            "iam:DeleteSSHPublicKey"
+            "iam:DeleteUser",
+            "iam:ListGroupsForUser",
+            "iam:RemoveUserFromGroup"
         ],
         "put": [],
         "read": [

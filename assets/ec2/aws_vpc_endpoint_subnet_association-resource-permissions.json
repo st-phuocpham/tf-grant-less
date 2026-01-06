@@ -1,12 +1,17 @@
 {
     "aws_vpc_endpoint_subnet_association": {
-        "create": [],
+        "create": [
+            "ec2:DescribeVpcEndpoints",
+            "ec2:ModifyVpcEndpoint"
+        ],
         "delete": [
             "ec2:DescribeVpcEndpoints",
             "ec2:ModifyVpcEndpoint"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeVpcEndpoints"
+        ],
         "update": []
     }
 }

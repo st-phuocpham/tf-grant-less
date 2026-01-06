@@ -1,9 +1,18 @@
 {
     "aws_storagegateway_cached_iscsi_volume": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "storagegateway:CreateCachediSCSIVolume",
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ],
+        "delete": [
+            "storagegateway:DeleteVolume"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ],
+        "update": [
+            "storagegateway:DescribeCachediSCSIVolumes"
+        ]
     }
 }

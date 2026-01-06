@@ -1,15 +1,15 @@
 {
     "aws_emr_studio": {
         "create": [
-            "emr:CreateStudioSessionMapping",
-            "emr:GetStudioSessionMapping"
+            "emr:CreateStudio",
+            "emr:DescribeStudio"
         ],
         "delete": [
-            "emr:DeleteStudioSessionMapping"
+            "emr:DeleteStudio"
         ],
         "put": [],
         "read": [
-            "emr:GetStudioSessionMapping"
+            "emr:DescribeStudio"
         ],
         "update": [
             "emr:DescribeStudio",

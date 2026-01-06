@@ -4,7 +4,10 @@
         "delete": [
             "iam:DeleteRolePolicy"
         ],
-        "put": [],
+        "put": [
+            "iam:GetRolePolicy",
+            "iam:PutRolePolicy"
+        ],
         "read": [
             "iam:GetRolePolicy"
         ],

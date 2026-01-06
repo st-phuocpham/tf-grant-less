@@ -1,9 +1,17 @@
 {
     "aws_s3_bucket_abac": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "s3:PutBucketAbac"
+        ],
+        "delete": [
+            "s3:PutBucketAbac"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "s3:GetBucketAbac"
+        ],
+        "update": [
+            "s3:PutBucketAbac"
+        ]
     }
 }

@@ -4,9 +4,16 @@
             "s3:GetObjectLockConfiguration",
             "s3:PutObjectLockConfiguration"
         ],
-        "delete": [],
+        "delete": [
+            "s3:PutObjectLockConfiguration"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "s3:GetObjectLockConfiguration"
+        ],
+        "update": [
+            "s3:GetObjectLockConfiguration",
+            "s3:PutObjectLockConfiguration"
+        ]
     }
 }

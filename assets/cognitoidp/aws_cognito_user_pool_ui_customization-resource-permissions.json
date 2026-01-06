@@ -1,12 +1,16 @@
 {
     "aws_cognito_user_pool_ui_customization": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "cognitoidp:SetUICustomization"
+        ],
         "put": [
             "cognitoidp:GetUICustomization",
             "cognitoidp:SetUICustomization"
         ],
-        "read": [],
+        "read": [
+            "cognitoidp:GetUICustomization"
+        ],
         "update": []
     }
 }

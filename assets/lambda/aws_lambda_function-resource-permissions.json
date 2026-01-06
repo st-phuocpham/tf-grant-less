@@ -1,8 +1,12 @@
 {
     "aws_lambda_function": {
         "create": [
-            "lambda:GetFunctionEventInvokeConfig",
-            "lambda:PutFunctionEventInvokeConfig"
+            "lambda:CreateFunction",
+            "lambda:GetFunction",
+            "lambda:GetFunctionCodeSigningConfig",
+            "lambda:GetFunctionConcurrency",
+            "lambda:ListVersionsByFunction",
+            "lambda:PutFunctionConcurrency"
         ],
         "delete": [
             "lambda:DeleteFunction",
@@ -14,7 +18,10 @@
         ],
         "put": [],
         "read": [
-            "lambda:GetFunctionUrlConfig"
+            "lambda:GetFunction",
+            "lambda:GetFunctionCodeSigningConfig",
+            "lambda:GetFunctionConcurrency",
+            "lambda:ListVersionsByFunction"
         ],
         "update": [
             "lambda:DeleteFunctionCodeSigningConfig",

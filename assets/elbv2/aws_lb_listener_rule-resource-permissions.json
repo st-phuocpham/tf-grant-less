@@ -1,9 +1,18 @@
 {
     "aws_lb_listener_rule": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "elbv2:AddTags",
+            "elbv2:CreateRule",
+            "elbv2:RemoveTags"
+        ],
+        "delete": [
+            "elbv2:DeleteRule"
+        ],
         "put": [],
         "read": [],
-        "update": []
+        "update": [
+            "elbv2:ModifyRule",
+            "elbv2:SetRulePriorities"
+        ]
     }
 }

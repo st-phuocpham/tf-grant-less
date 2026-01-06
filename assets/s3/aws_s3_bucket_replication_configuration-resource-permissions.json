@@ -4,7 +4,10 @@
             "s3:GetBucketReplication",
             "s3:PutBucketReplication"
         ],
-        "delete": [],
+        "delete": [
+            "s3:DeleteBucketReplication",
+            "s3:GetBucketReplication"
+        ],
         "put": [],
         "read": [
             "s3:GetBucketReplication"

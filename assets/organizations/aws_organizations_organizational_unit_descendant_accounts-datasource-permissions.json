@@ -3,7 +3,10 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "organizations:ListAccountsForParent",
+            "organizations:ListOrganizationalUnitsForParent"
+        ],
         "update": []
     }
 }

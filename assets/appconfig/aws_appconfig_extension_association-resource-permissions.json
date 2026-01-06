@@ -1,9 +1,19 @@
 {
     "aws_appconfig_extension_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "appconfig:CreateExtensionAssociation",
+            "appconfig:GetExtensionAssociation"
+        ],
+        "delete": [
+            "appconfig:DeleteExtensionAssociation"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "appconfig:GetExtensionAssociation"
+        ],
+        "update": [
+            "appconfig:GetExtensionAssociation",
+            "appconfig:UpdateExtensionAssociation"
+        ]
     }
 }

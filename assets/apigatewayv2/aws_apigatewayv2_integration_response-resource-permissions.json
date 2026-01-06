@@ -1,9 +1,19 @@
 {
     "aws_apigatewayv2_integration_response": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "apigatewayv2:CreateIntegrationResponse",
+            "apigatewayv2:GetIntegrationResponse"
+        ],
+        "delete": [
+            "apigatewayv2:DeleteIntegrationResponse"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "apigatewayv2:GetIntegrationResponse"
+        ],
+        "update": [
+            "apigatewayv2:GetIntegrationResponse",
+            "apigatewayv2:UpdateIntegrationResponse"
+        ]
     }
 }

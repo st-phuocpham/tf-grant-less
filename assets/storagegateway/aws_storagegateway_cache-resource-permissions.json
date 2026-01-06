@@ -1,18 +1,15 @@
 {
     "aws_storagegateway_cache": {
         "create": [
-            "storagegateway:CreateCachediSCSIVolume",
-            "storagegateway:DescribeCachediSCSIVolumes"
+            "storagegateway:AddCache",
+            "storagegateway:DescribeCache",
+            "storagegateway:ListLocalDisks"
         ],
-        "delete": [
-            "storagegateway:DeleteVolume"
-        ],
+        "delete": [],
         "put": [],
         "read": [
-            "storagegateway:DescribeCachediSCSIVolumes"
+            "storagegateway:DescribeCache"
         ],
-        "update": [
-            "storagegateway:DescribeCachediSCSIVolumes"
-        ]
+        "update": []
     }
 }

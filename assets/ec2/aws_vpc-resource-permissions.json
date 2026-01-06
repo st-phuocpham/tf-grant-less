@@ -1,20 +1,20 @@
 {
     "aws_vpc": {
         "create": [
-            "ec2:AcceptVpcPeeringConnection",
-            "ec2:CreateTags",
-            "ec2:DeleteTags",
-            "ec2:DescribeVpcPeeringConnections",
-            "ec2:ModifyVpcPeeringConnectionOptions"
+            "ec2:CreateVpc",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcs",
+            "ec2:ModifyVpcAttribute"
         ],
         "delete": [
+            "ec2:DeleteVpc",
             "ec2:DescribeVpcs",
-            "ec2:DisassociateVpcCidrBlock"
+            "ec2:GetIpamPoolAllocations"
         ],
-        "put": [
-            "ec2:DescribeVpcEndpoints",
-            "ec2:ModifyVpcEndpoint"
-        ],
+        "put": [],
         "read": [
             "ec2:DescribeNetworkAcls",
             "ec2:DescribeRouteTables",

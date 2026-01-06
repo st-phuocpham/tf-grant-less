@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "apigatewayv2:GetApis"
+            "apigatewayv2:GetApi"
         ],
         "update": []
     }

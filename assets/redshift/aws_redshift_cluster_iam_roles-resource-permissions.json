@@ -4,9 +4,14 @@
             "redshift:DescribeClusters",
             "redshift:ModifyClusterIamRoles"
         ],
-        "delete": [],
+        "delete": [
+            "redshift:DescribeClusters",
+            "redshift:ModifyClusterIamRoles"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "redshift:DescribeClusters"
+        ],
         "update": [
             "redshift:DescribeClusters",
             "redshift:ModifyClusterIamRoles"

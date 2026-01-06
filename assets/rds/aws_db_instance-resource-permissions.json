@@ -11,8 +11,9 @@
             "rds:RestoreDBInstanceToPointInTime"
         ],
         "delete": [
+            "rds:DeleteDBInstance",
             "rds:DescribeDBInstances",
-            "rds:RemoveRoleFromDBInstance"
+            "rds:ModifyDBInstance"
         ],
         "put": [],
         "read": [

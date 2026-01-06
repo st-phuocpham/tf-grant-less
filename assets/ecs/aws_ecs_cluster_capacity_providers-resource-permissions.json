@@ -11,7 +11,10 @@
             "ecs:Options",
             "ecs:PutClusterCapacityProviders"
         ],
-        "read": [],
+        "read": [
+            "ecs:DescribeClusters",
+            "ecs:Options"
+        ],
         "update": []
     }
 }

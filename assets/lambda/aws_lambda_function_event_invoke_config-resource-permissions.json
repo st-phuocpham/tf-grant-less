@@ -1,11 +1,16 @@
 {
     "aws_lambda_function_event_invoke_config": {
-        "create": [],
+        "create": [
+            "lambda:GetFunctionEventInvokeConfig",
+            "lambda:PutFunctionEventInvokeConfig"
+        ],
         "delete": [
             "lambda:DeleteFunctionEventInvokeConfig"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "lambda:GetFunctionEventInvokeConfig"
+        ],
         "update": [
             "lambda:GetFunctionEventInvokeConfig",
             "lambda:PutFunctionEventInvokeConfig"

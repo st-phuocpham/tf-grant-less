@@ -1,15 +1,13 @@
 {
     "aws_appconfig_deployment": {
         "create": [
-            "appconfig:CreateDeploymentStrategy",
-            "appconfig:GetDeploymentStrategy"
+            "appconfig:GetDeployment",
+            "appconfig:StartDeployment"
         ],
-        "delete": [
-            "appconfig:DeleteDeploymentStrategy"
-        ],
+        "delete": [],
         "put": [],
         "read": [
-            "appconfig:GetDeploymentStrategy"
+            "appconfig:GetDeployment"
         ],
         "update": [
             "appconfig:GetDeployment"

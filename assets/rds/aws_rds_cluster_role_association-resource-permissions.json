@@ -1,9 +1,17 @@
 {
     "aws_rds_cluster_role_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "rds:AddRoleToDBCluster",
+            "rds:DescribeDBClusters"
+        ],
+        "delete": [
+            "rds:DescribeDBClusters",
+            "rds:RemoveRoleFromDBCluster"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "rds:DescribeDBClusters"
+        ],
         "update": []
     }
 }

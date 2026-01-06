@@ -1,10 +1,8 @@
 {
     "aws_networkmanager_core_network": {
         "create": [
-            "networkmanager:ExecuteCoreNetworkChangeSet",
-            "networkmanager:GetCoreNetwork",
-            "networkmanager:GetCoreNetworkPolicy",
-            "networkmanager:PutCoreNetworkPolicy"
+            "networkmanager:CreateCoreNetwork",
+            "networkmanager:GetCoreNetwork"
         ],
         "delete": [
             "networkmanager:DeleteCoreNetwork",

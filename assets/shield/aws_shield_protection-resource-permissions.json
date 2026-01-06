@@ -1,11 +1,11 @@
 {
     "aws_shield_protection": {
         "create": [
-            "shield:CreateProtectionGroup",
-            "shield:DescribeProtectionGroup"
+            "shield:CreateProtection",
+            "shield:DescribeProtection"
         ],
         "delete": [
-            "shield:DeleteProtectionGroup"
+            "shield:DeleteProtection"
         ],
         "put": [],
         "read": [

@@ -1,18 +1,18 @@
 {
     "aws_sns_topic": {
         "create": [
-            "sns:GetSubscriptionAttributes",
-            "sns:ListSubscriptionsByTopic",
-            "sns:Subscribe"
+            "sns:CreateTopic",
+            "sns:GetTopicAttributes",
+            "sns:SetTopicAttributes",
+            "sns:TagResource",
+            "sns:UntagResource"
         ],
         "delete": [
-            "sns:GetSubscriptionAttributes",
-            "sns:Unsubscribe"
+            "sns:DeleteTopic"
         ],
         "put": [],
         "read": [
-            "sns:GetSubscriptionAttributes",
-            "sns:ListSubscriptionsByTopic"
+            "sns:GetTopicAttributes"
         ],
         "update": [
             "sns:GetTopicAttributes",

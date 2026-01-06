@@ -3,9 +3,7 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [
-            "s3control:GetMultiRegionAccessPoint"
-        ],
+        "read": [],
         "update": []
     }
 }

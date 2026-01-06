@@ -1,11 +1,11 @@
 {
     "aws_sesv2_configuration_set": {
         "create": [
-            "sesv2:CreateConfigurationSetEventDestination",
-            "sesv2:GetConfigurationSetEventDestinations"
+            "sesv2:CreateConfigurationSet",
+            "sesv2:GetConfigurationSet"
         ],
         "delete": [
-            "sesv2:DeleteConfigurationSetEventDestination"
+            "sesv2:DeleteConfigurationSet"
         ],
         "put": [],
         "read": [

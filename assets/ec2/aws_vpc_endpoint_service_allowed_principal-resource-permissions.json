@@ -1,9 +1,16 @@
 {
     "aws_vpc_endpoint_service_allowed_principal": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:DescribeVpcEndpointServicePermissions",
+            "ec2:ModifyVpcEndpointServicePermissions"
+        ],
+        "delete": [
+            "ec2:ModifyVpcEndpointServicePermissions"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeVpcEndpointServicePermissions"
+        ],
         "update": []
     }
 }

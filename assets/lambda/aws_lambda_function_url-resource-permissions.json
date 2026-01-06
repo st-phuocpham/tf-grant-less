@@ -9,7 +9,9 @@
             "lambda:DeleteFunctionUrlConfig"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "lambda:GetFunctionUrlConfig"
+        ],
         "update": [
             "lambda:GetFunctionUrlConfig",
             "lambda:UpdateFunctionUrlConfig"

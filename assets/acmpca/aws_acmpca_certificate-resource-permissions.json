@@ -4,10 +4,7 @@
             "acmpca:GetCertificate",
             "acmpca:IssueCertificate"
         ],
-        "delete": [
-            "acmpca:DeleteCertificateAuthority",
-            "acmpca:UpdateCertificateAuthority"
-        ],
+        "delete": [],
         "put": [],
         "read": [
             "acmpca:GetCertificate"

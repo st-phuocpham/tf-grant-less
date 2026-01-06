@@ -1,9 +1,20 @@
 {
     "aws_iam_group_membership": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "iam:AddUserToGroup",
+            "iam:GetGroup"
+        ],
+        "delete": [
+            "iam:RemoveUserFromGroup"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "iam:GetGroup"
+        ],
+        "update": [
+            "iam:AddUserToGroup",
+            "iam:GetGroup",
+            "iam:RemoveUserFromGroup"
+        ]
     }
 }

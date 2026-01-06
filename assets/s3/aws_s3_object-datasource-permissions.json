@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "s3:ListObjectsV2",
+            "s3:HeadObject",
             "s3:Options"
         ],
         "update": []

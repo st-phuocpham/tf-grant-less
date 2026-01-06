@@ -1,9 +1,16 @@
 {
     "aws_iam_group_policy_attachment": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "iam:AttachGroupPolicy",
+            "iam:ListAttachedGroupPolicies"
+        ],
+        "delete": [
+            "iam:DetachGroupPolicy"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "iam:ListAttachedGroupPolicies"
+        ],
         "update": []
     }
 }

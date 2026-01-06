@@ -1,7 +1,11 @@
 {
     "aws_vpc_security_group_egress_rule": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:AuthorizeSecurityGroupEgress"
+        ],
+        "delete": [
+            "ec2:RevokeSecurityGroupEgress"
+        ],
         "put": [],
         "read": [],
         "update": []

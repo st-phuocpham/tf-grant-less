@@ -1,9 +1,19 @@
 {
     "aws_iot_thing_group": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "iot:CreateThingGroup",
+            "iot:DescribeThingGroup"
+        ],
+        "delete": [
+            "iot:DeleteThingGroup"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "iot:DescribeThingGroup"
+        ],
+        "update": [
+            "iot:DescribeThingGroup",
+            "iot:UpdateThingGroup"
+        ]
     }
 }

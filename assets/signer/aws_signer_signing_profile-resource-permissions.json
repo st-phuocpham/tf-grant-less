@@ -5,8 +5,7 @@
             "signer:PutSigningProfile"
         ],
         "delete": [
-            "signer:ListProfilePermissions",
-            "signer:RemoveProfilePermission"
+            "signer:CancelSigningProfile"
         ],
         "put": [],
         "read": [

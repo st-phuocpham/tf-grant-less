@@ -3,7 +3,9 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeTransitGatewayVpcAttachments"
+        ],
         "update": []
     }
 }

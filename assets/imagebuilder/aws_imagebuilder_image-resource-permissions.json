@@ -1,15 +1,15 @@
 {
     "aws_imagebuilder_image": {
         "create": [
-            "imagebuilder:CreateImagePipeline",
-            "imagebuilder:GetImagePipeline"
+            "imagebuilder:CreateImage",
+            "imagebuilder:GetImage"
         ],
         "delete": [
-            "imagebuilder:DeleteImageRecipe"
+            "imagebuilder:DeleteImage"
         ],
         "put": [],
         "read": [
-            "imagebuilder:GetImageRecipe"
+            "imagebuilder:GetImage"
         ],
         "update": [
             "imagebuilder:GetImage"

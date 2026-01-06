@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "ec2:DescribeNetworkInterfaces"
+            "ec2:DescribeRouteTables"
         ],
         "update": []
     }

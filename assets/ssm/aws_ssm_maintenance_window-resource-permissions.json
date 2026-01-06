@@ -1,17 +1,16 @@
 {
     "aws_ssm_maintenance_window": {
         "create": [
-            "ssm:DescribeParameters",
-            "ssm:GetMaintenanceWindowTask",
-            "ssm:GetParameter",
-            "ssm:RegisterTaskWithMaintenanceWindow"
+            "ssm:CreateMaintenanceWindow",
+            "ssm:GetMaintenanceWindow",
+            "ssm:UpdateMaintenanceWindow"
         ],
         "delete": [
-            "ssm:DeregisterTaskFromMaintenanceWindow"
+            "ssm:DeleteMaintenanceWindow"
         ],
         "put": [],
         "read": [
-            "ssm:GetMaintenanceWindowTask"
+            "ssm:GetMaintenanceWindow"
         ],
         "update": [
             "ssm:GetMaintenanceWindow",

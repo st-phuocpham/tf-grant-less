@@ -5,7 +5,9 @@
             "iam:UpdateSSHPublicKey",
             "iam:UploadSSHPublicKey"
         ],
-        "delete": [],
+        "delete": [
+            "iam:DeleteSSHPublicKey"
+        ],
         "put": [],
         "read": [
             "iam:GetSSHPublicKey"

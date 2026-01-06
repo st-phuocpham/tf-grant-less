@@ -1,7 +1,14 @@
 {
     "aws_route53_zone_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "route53:AssociateVPCWithHostedZone",
+            "route53:GetChange",
+            "route53:ListHostedZonesByVPC"
+        ],
+        "delete": [
+            "route53:DisassociateVPCFromHostedZone",
+            "route53:GetChange"
+        ],
         "put": [],
         "read": [
             "route53:ListHostedZonesByVPC"

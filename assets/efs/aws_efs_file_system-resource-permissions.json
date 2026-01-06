@@ -8,12 +8,10 @@
             "efs:UpdateFileSystemProtection"
         ],
         "delete": [
-            "efs:DeleteFileSystemPolicy"
+            "efs:DeleteFileSystem",
+            "efs:DescribeFileSystems"
         ],
-        "put": [
-            "efs:DescribeFileSystemPolicy",
-            "efs:PutFileSystemPolicy"
-        ],
+        "put": [],
         "read": [
             "efs:DescribeFileSystems",
             "efs:DescribeLifecycleConfiguration"

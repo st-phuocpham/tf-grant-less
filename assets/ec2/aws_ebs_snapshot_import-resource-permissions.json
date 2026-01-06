@@ -11,7 +11,9 @@
         ],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeSnapshots"
+        ],
         "update": []
     }
 }

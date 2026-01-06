@@ -1,9 +1,16 @@
 {
     "aws_licensemanager_grant_accepter": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "licensemanager:AcceptGrant",
+            "licensemanager:ListReceivedGrants"
+        ],
+        "delete": [
+            "licensemanager:RejectGrant"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "licensemanager:ListReceivedGrants"
+        ],
         "update": []
     }
 }

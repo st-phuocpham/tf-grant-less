@@ -2,15 +2,24 @@
     "aws_rds_cluster": {
         "create": [
             "rds:AddRoleToDBCluster",
-            "rds:DescribeDBClusters"
+            "rds:CreateDBCluster",
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters",
+            "rds:ModifyDBCluster",
+            "rds:RestoreDBClusterFromS3",
+            "rds:RestoreDBClusterFromSnapshot",
+            "rds:RestoreDBClusterToPointInTime"
         ],
         "delete": [
+            "rds:DeleteDBCluster",
             "rds:DescribeDBClusters",
-            "rds:RemoveRoleFromDBCluster"
+            "rds:ModifyDBCluster",
+            "rds:RemoveFromGlobalCluster"
         ],
         "put": [],
         "read": [
-            "rds:DescribeDBClusters"
+            "rds:DescribeDBClusters",
+            "rds:DescribeGlobalClusters"
         ],
         "update": [
             "rds:AddRoleToDBCluster",

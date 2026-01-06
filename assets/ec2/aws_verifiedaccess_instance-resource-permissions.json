@@ -1,11 +1,11 @@
 {
     "aws_verifiedaccess_instance": {
         "create": [
-            "ec2:AttachVerifiedAccessTrustProvider",
+            "ec2:CreateVerifiedAccessInstance",
             "ec2:DescribeVerifiedAccessInstances"
         ],
         "delete": [
-            "ec2:DetachVerifiedAccessTrustProvider"
+            "ec2:DeleteVerifiedAccessInstance"
         ],
         "put": [],
         "read": [

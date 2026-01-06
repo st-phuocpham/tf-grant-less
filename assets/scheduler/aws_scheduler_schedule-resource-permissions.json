@@ -1,12 +1,11 @@
 {
     "aws_scheduler_schedule": {
         "create": [
-            "scheduler:CreateScheduleGroup",
-            "scheduler:GetScheduleGroup"
+            "scheduler:CreateSchedule",
+            "scheduler:GetSchedule"
         ],
         "delete": [
-            "scheduler:DeleteScheduleGroup",
-            "scheduler:GetScheduleGroup"
+            "scheduler:DeleteSchedule"
         ],
         "put": [],
         "read": [

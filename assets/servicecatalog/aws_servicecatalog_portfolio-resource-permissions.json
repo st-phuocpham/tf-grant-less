@@ -1,18 +1,15 @@
 {
     "aws_servicecatalog_portfolio": {
         "create": [
-            "servicecatalog:CreatePortfolioShare",
-            "servicecatalog:DescribePortfolioShareStatus",
-            "servicecatalog:DescribePortfolioShares"
+            "servicecatalog:CreatePortfolio",
+            "servicecatalog:DescribePortfolio"
         ],
         "delete": [
-            "servicecatalog:DeletePortfolioShare",
-            "servicecatalog:DescribePortfolioShareStatus",
-            "servicecatalog:DescribePortfolioShares"
+            "servicecatalog:DeletePortfolio"
         ],
         "put": [],
         "read": [
-            "servicecatalog:DescribePortfolioShares"
+            "servicecatalog:DescribePortfolio"
         ],
         "update": [
             "servicecatalog:DescribePortfolio",

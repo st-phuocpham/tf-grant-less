@@ -7,13 +7,10 @@
             "elasticsearch:UpdateElasticsearchDomainConfig"
         ],
         "delete": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:UpdateElasticsearchDomainConfig"
+            "elasticsearch:DeleteElasticsearchDomain",
+            "elasticsearch:DescribeElasticsearchDomain"
         ],
-        "put": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:UpdateElasticsearchDomainConfig"
-        ],
+        "put": [],
         "read": [
             "elasticsearch:DescribeElasticsearchDomain",
             "elasticsearch:DescribeElasticsearchDomainConfig"

@@ -1,6 +1,9 @@
 {
     "aws_iot_thing_group_membership": {
-        "create": [],
+        "create": [
+            "iot:AddThingToThingGroup",
+            "iot:ListThingGroupsForThing"
+        ],
         "delete": [
             "iot:RemoveThingFromThingGroup"
         ],

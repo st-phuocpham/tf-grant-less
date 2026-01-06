@@ -1,9 +1,16 @@
 {
     "aws_codeartifact_domain_permissions_policy": {
         "create": [],
-        "delete": [],
-        "put": [],
-        "read": [],
+        "delete": [
+            "codeartifact:DeleteDomainPermissionsPolicy"
+        ],
+        "put": [
+            "codeartifact:GetDomainPermissionsPolicy",
+            "codeartifact:PutDomainPermissionsPolicy"
+        ],
+        "read": [
+            "codeartifact:GetDomainPermissionsPolicy"
+        ],
         "update": []
     }
 }

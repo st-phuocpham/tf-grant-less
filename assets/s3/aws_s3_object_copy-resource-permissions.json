@@ -1,6 +1,10 @@
 {
     "aws_s3_object_copy": {
-        "create": [],
+        "create": [
+            "s3:CopyObject",
+            "s3:HeadObject",
+            "s3:Options"
+        ],
         "delete": [
             "s3:DeleteObject",
             "s3:HeadObject",

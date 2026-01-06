@@ -1,7 +1,9 @@
 {
     "aws_acm_certificate": {
         "create": [
-            "acm:DescribeCertificate"
+            "acm:DescribeCertificate",
+            "acm:ImportCertificate",
+            "acm:RequestCertificate"
         ],
         "delete": [
             "acm:DeleteCertificate"

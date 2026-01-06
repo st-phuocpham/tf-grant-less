@@ -3,11 +3,15 @@
         "create": [
             "s3control:PutAccessGrantsInstanceResourcePolicy"
         ],
-        "delete": [],
+        "delete": [
+            "s3control:DeleteAccessGrantsInstanceResourcePolicy"
+        ],
         "put": [],
         "read": [
             "s3control:GetAccessGrantsInstanceResourcePolicy"
         ],
-        "update": []
+        "update": [
+            "s3control:PutAccessGrantsInstanceResourcePolicy"
+        ]
     }
 }

@@ -22,7 +22,11 @@
             "ec2:EnableVgwRoutePropagation",
             "ec2:GetPasswordData"
         ],
-        "delete": [],
+        "delete": [
+            "ec2:DeleteRouteTable",
+            "ec2:DescribeRouteTables",
+            "ec2:DisassociateRouteTable"
+        ],
         "put": [],
         "read": [
             "ec2:DescribeInstanceAttribute",

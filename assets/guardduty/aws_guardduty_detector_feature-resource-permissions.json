@@ -6,7 +6,9 @@
             "guardduty:GetDetector",
             "guardduty:UpdateDetector"
         ],
-        "read": [],
+        "read": [
+            "guardduty:GetDetector"
+        ],
         "update": []
     }
 }

@@ -8,10 +8,7 @@
             "sagemaker:DeleteModelPackageGroup",
             "sagemaker:DescribeModelPackageGroup"
         ],
-        "put": [
-            "sagemaker:GetModelPackageGroupPolicy",
-            "sagemaker:PutModelPackageGroupPolicy"
-        ],
+        "put": [],
         "read": [
             "sagemaker:DescribeModelPackageGroup"
         ],

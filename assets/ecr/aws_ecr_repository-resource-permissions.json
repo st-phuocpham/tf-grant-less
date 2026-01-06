@@ -1,16 +1,16 @@
 {
     "aws_ecr_repository": {
         "create": [
-            "ecr:CreateRepositoryCreationTemplate",
-            "ecr:DescribeRepositoryCreationTemplates"
+            "ecr:CreateRepository",
+            "ecr:DescribeRepositories",
+            "ecr:TagResource",
+            "ecr:UntagResource"
         ],
         "delete": [
-            "ecr:DeleteRepositoryPolicy"
+            "ecr:DeleteRepository",
+            "ecr:DescribeRepositories"
         ],
-        "put": [
-            "ecr:GetRepositoryPolicy",
-            "ecr:SetRepositoryPolicy"
-        ],
+        "put": [],
         "read": [
             "ecr:DescribeRepositories"
         ],

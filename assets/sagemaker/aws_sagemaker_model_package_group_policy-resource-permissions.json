@@ -4,7 +4,10 @@
         "delete": [
             "sagemaker:DeleteModelPackageGroupPolicy"
         ],
-        "put": [],
+        "put": [
+            "sagemaker:GetModelPackageGroupPolicy",
+            "sagemaker:PutModelPackageGroupPolicy"
+        ],
         "read": [
             "sagemaker:GetModelPackageGroupPolicy"
         ],

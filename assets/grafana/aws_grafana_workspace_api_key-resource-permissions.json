@@ -3,7 +3,9 @@
         "create": [
             "grafana:CreateWorkspaceApiKey"
         ],
-        "delete": [],
+        "delete": [
+            "grafana:DeleteWorkspaceApiKey"
+        ],
         "put": [],
         "read": [],
         "update": []

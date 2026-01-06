@@ -1,9 +1,17 @@
 {
     "aws_kinesisanalyticsv2_application_snapshot": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "kinesisanalyticsv2:CreateApplicationSnapshot",
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
+        "delete": [
+            "kinesisanalyticsv2:DeleteApplicationSnapshot",
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "kinesisanalyticsv2:DescribeApplicationSnapshot"
+        ],
         "update": []
     }
 }

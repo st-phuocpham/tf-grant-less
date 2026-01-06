@@ -1,8 +1,8 @@
 {
     "aws_connect_contact_flow": {
         "create": [
-            "connect:CreateContactFlowModule",
-            "connect:DescribeContactFlowModule"
+            "connect:CreateContactFlow",
+            "connect:DescribeContactFlow"
         ],
         "delete": [
             "connect:DeleteContactFlow"

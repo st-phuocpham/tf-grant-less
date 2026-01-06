@@ -1,6 +1,9 @@
 {
     "aws_vpc_endpoint_service_private_dns_verification": {
-        "create": [],
+        "create": [
+            "ec2:DescribeVpcEndpointServiceConfigurations",
+            "ec2:StartVpcEndpointServicePrivateDnsVerification"
+        ],
         "delete": [],
         "put": [],
         "read": [],

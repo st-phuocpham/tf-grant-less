@@ -1,9 +1,16 @@
 {
     "aws_vpc_endpoint_connection_notification": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:CreateVpcEndpointConnectionNotification",
+            "ec2:DescribeVpcEndpointConnectionNotifications"
+        ],
+        "delete": [
+            "ec2:DeleteVpcEndpointConnectionNotifications"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeVpcEndpointConnectionNotifications"
+        ],
         "update": [
             "ec2:DescribeVpcEndpointConnectionNotifications",
             "ec2:ModifyVpcEndpointConnectionNotification"

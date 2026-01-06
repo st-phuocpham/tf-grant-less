@@ -9,7 +9,9 @@
             "ec2:ModifyNetworkInterfaceAttribute"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:DescribeNetworkInterfaces"
+        ],
         "update": []
     }
 }

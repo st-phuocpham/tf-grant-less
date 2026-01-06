@@ -1,9 +1,20 @@
 {
     "aws_eip_domain_name": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:DescribeAddressesAttribute",
+            "ec2:ModifyAddressAttribute"
+        ],
+        "delete": [
+            "ec2:DescribeAddressesAttribute",
+            "ec2:ResetAddressAttribute"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "ec2:DescribeAddressesAttribute"
+        ],
+        "update": [
+            "ec2:DescribeAddressesAttribute",
+            "ec2:ModifyAddressAttribute"
+        ]
     }
 }

@@ -10,7 +10,13 @@
             "networkmanager:GetSiteToSiteVpnAttachment"
         ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ],
+        "update": [
+            "networkmanager:GetSiteToSiteVpnAttachment",
+            "networkmanager:ListAttachmentRoutingPolicyAssociations"
+        ]
     }
 }

@@ -1,11 +1,14 @@
 {
     "aws_backup_vault": {
         "create": [
-            "backup:GetBackupVaultNotifications",
-            "backup:PutBackupVaultNotifications"
+            "backup:CreateBackupVault",
+            "backup:DescribeBackupVault"
         ],
         "delete": [
-            "backup:DeleteBackupVaultLockConfiguration"
+            "backup:DeleteBackupVault",
+            "backup:DeleteRecoveryPoint",
+            "backup:DescribeRecoveryPoint",
+            "backup:ListRecoveryPointsByBackupVault"
         ],
         "put": [],
         "read": [

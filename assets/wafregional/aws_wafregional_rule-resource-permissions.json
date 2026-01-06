@@ -6,8 +6,8 @@
             "wafregional:UpdateRule"
         ],
         "delete": [
-            "wafregional:DeleteRuleGroup",
-            "wafregional:UpdateRuleGroup"
+            "wafregional:DeleteRule",
+            "wafregional:UpdateRule"
         ],
         "put": [],
         "read": [

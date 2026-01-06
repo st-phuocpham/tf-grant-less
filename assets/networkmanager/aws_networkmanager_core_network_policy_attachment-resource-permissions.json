@@ -1,9 +1,22 @@
 {
     "aws_networkmanager_core_network_policy_attachment": {
-        "create": [],
+        "create": [
+            "networkmanager:ExecuteCoreNetworkChangeSet",
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy",
+            "networkmanager:PutCoreNetworkPolicy"
+        ],
         "delete": [],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy"
+        ],
+        "update": [
+            "networkmanager:ExecuteCoreNetworkChangeSet",
+            "networkmanager:GetCoreNetwork",
+            "networkmanager:GetCoreNetworkPolicy",
+            "networkmanager:PutCoreNetworkPolicy"
+        ]
     }
 }

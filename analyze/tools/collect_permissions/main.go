@@ -58,7 +58,7 @@ func main() {
 	}
 
 	// filename regex: ^(<prefix>)(Create|Read|Update|Delete)\.dot\.label\.txt$
-	fileRe := regexp.MustCompile(`^(?P<prefix>.+?)(?P<action>Create|Read|Update|Delete|Put)\.dot\.label\.txt$`)
+	fileRe := regexp.MustCompile(`(?i)^(?P<prefix>.+)(?P<action>Create|Read|Update|Delete|Put)\.dot\.label\.txt$`)
 
 	index := map[string]map[string][]string{} // prefix -> action -> []path
 	_ = filepath.WalkDir(*inputDir, func(path string, d fs.DirEntry, err error) error {
@@ -85,6 +85,17 @@ func main() {
 			continue
 		}
 
+		// Process prefix: if starts with "new", remove "new" and process consecutive uppercase letters
+		prefix := jsonKey
+		if strings.HasPrefix(strings.ToLower(jsonKey), "new") {
+			// Remove "new" prefix
+			remaining := jsonKey[3:] // Remove first 3 characters ("new")
+			if len(remaining) > 0 {
+				// Process consecutive uppercase letters
+				prefix = processNewPrefix(remaining)
+			}
+		}
+
 		res := map[string][]string{
 			"read":   {},
 			"create": {},
@@ -93,7 +104,7 @@ func main() {
 			"put":    {},
 		}
 
-		if acts, ok := index[jsonKey]; ok {
+		if acts, ok := index[prefix]; ok {
 			for a, paths := range acts {
 				set := map[string]struct{}{}
 				for _, fp := range paths {
@@ -137,6 +148,20 @@ func main() {
 			outputFilename = fmt.Sprintf("%s-resource-permissions.json", jsonValue)
 		}
 
+		// Check if there's any data in any of the actions
+		hasData := false
+		for _, actionList := range res {
+			if len(actionList) > 0 {
+				hasData = true
+				break
+			}
+		}
+
+		if !hasData {
+			fmt.Printf("NO DATA %s\n", outputFilename)
+			continue
+		}
+
 		outPath := filepath.Join(*outDir, outputFilename)
 		f, err := os.Create(outPath)
 		if err != nil {
@@ -162,6 +187,40 @@ func main() {
 			fmt.Fprintf(os.Stderr, "warning: failed to update %s: %s\n", masterPath, err)
 		}
 	}
+}
+
+// processNewPrefix processes a string after "new" prefix removal
+// Lowercases consecutive uppercase letters until first lowercase letter,
+// but keeps the last uppercase letter in the sequence uppercase
+// Example: "EBSFastSnapshotRestoreResource" -> "ebsFastSnapshotRestoreResource"
+func processNewPrefix(s string) string {
+	if len(s) == 0 {
+		return s
+	}
+
+	runes := []rune(s)
+	upperCount := 0
+
+	// Count consecutive uppercase letters from the start
+	for _, r := range runes {
+		if r >= 'A' && r <= 'Z' {
+			upperCount++
+		} else {
+			break
+		}
+	}
+
+	// If we have more than one uppercase letter, lowercase all but the last one
+	if upperCount > 1 {
+		for i := 0; i < upperCount-1; i++ {
+			runes[i] = runes[i] + 32 // Convert to lowercase
+		}
+	} else if upperCount == 1 {
+		// Just one uppercase letter, lowercase it
+		runes[0] = runes[0] + 32
+	}
+
+	return string(runes)
 }
 
 func readJSONMaster(path string) (map[string]string, error) {

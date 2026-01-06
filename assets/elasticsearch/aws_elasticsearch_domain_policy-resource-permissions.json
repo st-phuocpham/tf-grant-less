@@ -1,9 +1,14 @@
 {
     "aws_elasticsearch_domain_policy": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "elasticsearch:DescribeElasticsearchDomain",
+            "elasticsearch:UpdateElasticsearchDomainConfig"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "elasticsearch:DescribeElasticsearchDomain"
+        ],
         "update": []
     }
 }

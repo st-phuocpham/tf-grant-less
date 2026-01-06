@@ -1,16 +1,39 @@
 {
     "aws_vpc_endpoint": {
         "create": [
+            "ec2:AcceptVpcEndpointConnections",
+            "ec2:CreateTags",
+            "ec2:CreateVpcEndpoint",
+            "ec2:DeleteTags",
+            "ec2:DescribeInstanceAttribute",
+            "ec2:DescribeInstanceCreditSpecifications",
+            "ec2:DescribeInstanceTypes",
+            "ec2:DescribeInstances",
+            "ec2:DescribeLaunchTemplateVersions",
+            "ec2:DescribeLaunchTemplates",
+            "ec2:DescribeNetworkAcls",
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:DescribePrefixLists",
+            "ec2:DescribeRouteTables",
+            "ec2:DescribeSecurityGroups",
+            "ec2:DescribeSpotInstanceRequests",
+            "ec2:DescribeSubnets",
+            "ec2:DescribeTags",
+            "ec2:DescribeVolumes",
+            "ec2:DescribeVpcAttribute",
+            "ec2:DescribeVpcEndpointServiceConfigurations",
             "ec2:DescribeVpcEndpoints",
-            "ec2:ModifyVpcEndpoint"
+            "ec2:DescribeVpcs",
+            "ec2:GetPasswordData"
         ],
         "delete": [
-            "ec2:DescribeSecurityGroups",
-            "ec2:DescribeVpcEndpoints",
-            "ec2:ModifyVpcEndpoint"
+            "ec2:DeleteVpcEndpoints",
+            "ec2:DescribeVpcEndpoints"
         ],
         "put": [],
         "read": [
+            "ec2:DescribeNetworkInterfaces",
+            "ec2:DescribePrefixLists",
             "ec2:DescribeVpcEndpoints"
         ],
         "update": [

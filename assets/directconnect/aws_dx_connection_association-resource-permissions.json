@@ -4,9 +4,13 @@
             "directconnect:AssociateConnectionWithLag",
             "directconnect:DescribeConnections"
         ],
-        "delete": [],
+        "delete": [
+            "directconnect:DisassociateConnectionFromLag"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "directconnect:DescribeConnections"
+        ],
         "update": []
     }
 }

@@ -4,7 +4,11 @@
             "rds:DescribeDBInstanceAutomatedBackups",
             "rds:StartDBInstanceAutomatedBackupsReplication"
         ],
-        "delete": [],
+        "delete": [
+            "rds:DescribeDBInstanceAutomatedBackups",
+            "rds:DescribeDBInstances",
+            "rds:StopDBInstanceAutomatedBackupsReplication"
+        ],
         "put": [],
         "read": [
             "rds:DescribeDBInstanceAutomatedBackups"

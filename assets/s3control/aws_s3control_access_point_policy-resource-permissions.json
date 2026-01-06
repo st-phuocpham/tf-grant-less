@@ -9,7 +9,10 @@
             "s3control:DeleteAccessPointPolicy"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "s3control:GetAccessPointPolicy",
+            "s3control:GetAccessPointPolicyStatus"
+        ],
         "update": [
             "s3control:GetAccessPointPolicy",
             "s3control:GetAccessPointPolicyStatus",

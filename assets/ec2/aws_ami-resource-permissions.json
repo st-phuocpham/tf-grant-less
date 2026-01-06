@@ -25,7 +25,9 @@
             "ec2:RegisterImage"
         ],
         "delete": [
-            "ec2:ModifyImageAttribute"
+            "ec2:DeleteSnapshot",
+            "ec2:DeregisterImage",
+            "ec2:DescribeImages"
         ],
         "put": [],
         "read": [

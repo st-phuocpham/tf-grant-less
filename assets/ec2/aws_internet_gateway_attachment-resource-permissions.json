@@ -1,7 +1,13 @@
 {
     "aws_internet_gateway_attachment": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:AttachInternetGateway",
+            "ec2:DescribeInternetGateways"
+        ],
+        "delete": [
+            "ec2:DescribeInternetGateways",
+            "ec2:DetachInternetGateway"
+        ],
         "put": [],
         "read": [
             "ec2:DescribeInternetGateways"

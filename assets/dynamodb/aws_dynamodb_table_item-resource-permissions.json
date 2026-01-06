@@ -1,9 +1,20 @@
 {
     "aws_dynamodb_table_item": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "dynamodb:GetItem",
+            "dynamodb:PutItem"
+        ],
+        "delete": [
+            "dynamodb:DeleteItem"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "dynamodb:GetItem"
+        ],
+        "update": [
+            "dynamodb:DeleteItem",
+            "dynamodb:GetItem",
+            "dynamodb:UpdateItem"
+        ]
     }
 }

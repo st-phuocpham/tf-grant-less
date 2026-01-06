@@ -1,9 +1,17 @@
 {
     "aws_vpc_route_server_propagation": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "ec2:EnableRouteServerPropagation",
+            "ec2:GetRouteServerPropagations"
+        ],
+        "delete": [
+            "ec2:DisableRouteServerPropagation",
+            "ec2:GetRouteServerPropagations"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "ec2:GetRouteServerPropagations"
+        ],
         "update": []
     }
 }

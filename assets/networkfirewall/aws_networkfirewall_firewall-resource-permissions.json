@@ -1,12 +1,12 @@
 {
     "aws_networkfirewall_firewall": {
         "create": [
-            "networkfirewall:CreateFirewallPolicy",
-            "networkfirewall:DescribeFirewallPolicy"
+            "networkfirewall:CreateFirewall",
+            "networkfirewall:DescribeFirewall"
         ],
         "delete": [
-            "networkfirewall:DeleteFirewallPolicy",
-            "networkfirewall:DescribeFirewallPolicy"
+            "networkfirewall:DeleteFirewall",
+            "networkfirewall:DescribeFirewall"
         ],
         "put": [],
         "read": [

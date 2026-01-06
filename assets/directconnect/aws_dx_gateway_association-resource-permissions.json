@@ -5,9 +5,17 @@
             "directconnect:CreateDirectConnectGatewayAssociation",
             "directconnect:DescribeDirectConnectGatewayAssociations"
         ],
-        "delete": [],
+        "delete": [
+            "directconnect:DeleteDirectConnectGatewayAssociation",
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "directconnect:DescribeDirectConnectGatewayAssociations"
+        ],
+        "update": [
+            "directconnect:DescribeDirectConnectGatewayAssociations",
+            "directconnect:UpdateDirectConnectGatewayAssociation"
+        ]
     }
 }

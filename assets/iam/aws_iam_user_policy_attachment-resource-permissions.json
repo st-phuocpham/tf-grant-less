@@ -1,9 +1,16 @@
 {
     "aws_iam_user_policy_attachment": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "iam:AttachUserPolicy",
+            "iam:ListAttachedUserPolicies"
+        ],
+        "delete": [
+            "iam:DetachUserPolicy"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "iam:ListAttachedUserPolicies"
+        ],
         "update": []
     }
 }

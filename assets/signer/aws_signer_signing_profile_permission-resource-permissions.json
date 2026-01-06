@@ -4,9 +4,14 @@
             "signer:AddProfilePermission",
             "signer:ListProfilePermissions"
         ],
-        "delete": [],
+        "delete": [
+            "signer:ListProfilePermissions",
+            "signer:RemoveProfilePermission"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "signer:ListProfilePermissions"
+        ],
         "update": []
     }
 }

@@ -1,6 +1,11 @@
 {
     "aws_ebs_snapshot_copy": {
-        "create": [],
+        "create": [
+            "ec2:CopySnapshot",
+            "ec2:DescribeSnapshotTierStatus",
+            "ec2:DescribeSnapshots",
+            "ec2:ModifySnapshotTier"
+        ],
         "delete": [],
         "put": [],
         "read": [],

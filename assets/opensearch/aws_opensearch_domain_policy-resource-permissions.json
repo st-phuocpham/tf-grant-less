@@ -1,9 +1,14 @@
 {
     "aws_opensearch_domain_policy": {
         "create": [],
-        "delete": [],
+        "delete": [
+            "opensearch:DescribeDomain",
+            "opensearch:UpdateDomainConfig"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "opensearch:DescribeDomain"
+        ],
         "update": []
     }
 }
