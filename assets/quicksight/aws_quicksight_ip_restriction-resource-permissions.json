@@ -1,9 +1,17 @@
 {
     "aws_quicksight_ip_restriction": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "quicksight:UpdateIpRestriction"
+        ],
+        "delete": [
+            "quicksight:UpdateIpRestriction"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "quicksight:DescribeIpRestriction"
+        ],
+        "update": [
+            "quicksight:UpdateIpRestriction"
+        ]
     }
 }

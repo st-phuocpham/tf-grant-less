@@ -2,12 +2,15 @@
     "aws_appautoscaling_policy": {
         "create": [],
         "delete": [
-            "appautoscaling:DeleteScalingPolicy"
+            "applicationautoscaling:DeleteScalingPolicy"
         ],
         "put": [
-            "appautoscaling:PutScalingPolicy"
+            "applicationautoscaling:DescribeScalingPolicies",
+            "applicationautoscaling:PutScalingPolicy"
         ],
-        "read": [],
+        "read": [
+            "applicationautoscaling:DescribeScalingPolicies"
+        ],
         "update": []
     }
 }

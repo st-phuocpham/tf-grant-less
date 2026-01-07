@@ -1,19 +1,15 @@
 {
     "aws_cur_report_definition": {
         "create": [
-            "cur:DescribeReportDefinitions",
-            "cur:PutReportDefinition"
+            "costandusagereportservice:PutReportDefinition"
         ],
         "delete": [
-            "cur:DeleteReportDefinition"
+            "costandusagereportservice:DeleteReportDefinition"
         ],
         "put": [],
-        "read": [
-            "cur:DescribeReportDefinitions"
-        ],
+        "read": [],
         "update": [
-            "cur:DescribeReportDefinitions",
-            "cur:ModifyReportDefinition"
+            "costandusagereportservice:ModifyReportDefinition"
         ]
     }
 }

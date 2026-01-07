@@ -1,19 +1,19 @@
 {
     "aws_codedeploy_deployment_group": {
         "create": [
-            "deploy:CreateDeploymentGroup",
-            "deploy:GetDeploymentGroup"
+            "codedeploy:CreateDeploymentGroup",
+            "codedeploy:GetDeploymentGroup"
         ],
         "delete": [
-            "deploy:DeleteDeploymentGroup"
+            "codedeploy:DeleteDeploymentGroup"
         ],
         "put": [],
         "read": [
-            "deploy:GetDeploymentGroup"
+            "codedeploy:GetDeploymentGroup"
         ],
         "update": [
-            "deploy:GetDeploymentGroup",
-            "deploy:UpdateDeploymentGroup"
+            "codedeploy:GetDeploymentGroup",
+            "codedeploy:UpdateDeploymentGroup"
         ]
     }
 }

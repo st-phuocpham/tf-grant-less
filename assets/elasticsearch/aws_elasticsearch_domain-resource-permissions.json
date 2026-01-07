@@ -1,26 +1,26 @@
 {
     "aws_elasticsearch_domain": {
         "create": [
-            "elasticsearch:CreateElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomainConfig",
-            "elasticsearch:UpdateElasticsearchDomainConfig"
+            "elasticsearchservice:CreateElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomainConfig",
+            "elasticsearchservice:UpdateElasticsearchDomainConfig"
         ],
         "delete": [
-            "elasticsearch:DeleteElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomain"
+            "elasticsearchservice:DeleteElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomain"
         ],
         "put": [],
         "read": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomainConfig"
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomainConfig"
         ],
         "update": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomainConfig",
-            "elasticsearch:GetUpgradeStatus",
-            "elasticsearch:UpdateElasticsearchDomainConfig",
-            "elasticsearch:UpgradeElasticsearchDomain"
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomainConfig",
+            "elasticsearchservice:GetUpgradeStatus",
+            "elasticsearchservice:UpdateElasticsearchDomainConfig",
+            "elasticsearchservice:UpgradeElasticsearchDomain"
         ]
     }
 }

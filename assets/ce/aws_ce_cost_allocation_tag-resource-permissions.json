@@ -2,15 +2,15 @@
     "aws_ce_cost_allocation_tag": {
         "create": [],
         "delete": [
-            "ce:UpdateCostAllocationTagsStatus"
+            "costexplorer:UpdateCostAllocationTagsStatus"
         ],
         "put": [],
         "read": [
-            "ce:ListCostAllocationTags"
+            "costexplorer:ListCostAllocationTags"
         ],
         "update": [
-            "ce:ListCostAllocationTags",
-            "ce:UpdateCostAllocationTagsStatus"
+            "costexplorer:ListCostAllocationTags",
+            "costexplorer:UpdateCostAllocationTagsStatus"
         ]
     }
 }

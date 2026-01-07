@@ -1,20 +1,20 @@
 {
     "aws_elasticsearch_vpc_endpoint": {
         "create": [
-            "elasticsearch:CreateVpcEndpoint",
-            "elasticsearch:DescribeVpcEndpoints"
+            "elasticsearchservice:CreateVpcEndpoint",
+            "elasticsearchservice:DescribeVpcEndpoints"
         ],
         "delete": [
-            "elasticsearch:DeleteVpcEndpoint",
-            "elasticsearch:DescribeVpcEndpoints"
+            "elasticsearchservice:DeleteVpcEndpoint",
+            "elasticsearchservice:DescribeVpcEndpoints"
         ],
         "put": [],
         "read": [
-            "elasticsearch:DescribeVpcEndpoints"
+            "elasticsearchservice:DescribeVpcEndpoints"
         ],
         "update": [
-            "elasticsearch:DescribeVpcEndpoints",
-            "elasticsearch:UpdateVpcEndpoint"
+            "elasticsearchservice:DescribeVpcEndpoints",
+            "elasticsearchservice:UpdateVpcEndpoint"
         ]
     }
 }

@@ -1,20 +1,23 @@
 {
     "aws_lex_intent": {
         "create": [
-            "lexmodels:GetIntent",
-            "lexmodels:PutIntent"
+            "lexmodelbuildingservice:GetIntent",
+            "lexmodelbuildingservice:GetIntentVersions",
+            "lexmodelbuildingservice:PutIntent"
         ],
         "delete": [
-            "lexmodels:DeleteIntent",
-            "lexmodels:GetIntentVersions"
+            "lexmodelbuildingservice:DeleteIntent",
+            "lexmodelbuildingservice:GetIntentVersions"
         ],
         "put": [],
         "read": [
-            "lexmodels:GetIntent"
+            "lexmodelbuildingservice:GetIntent",
+            "lexmodelbuildingservice:GetIntentVersions"
         ],
         "update": [
-            "lexmodels:GetIntent",
-            "lexmodels:PutIntent"
+            "lexmodelbuildingservice:GetIntent",
+            "lexmodelbuildingservice:GetIntentVersions",
+            "lexmodelbuildingservice:PutIntent"
         ]
     }
 }

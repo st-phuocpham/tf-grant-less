@@ -4,9 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancerAttributes",
-            "elb:DescribeLoadBalancers",
-            "elb:DescribeTags"
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:DescribeTags"
         ],
         "update": []
     }

@@ -1,15 +1,15 @@
 {
     "aws_codedeploy_deployment_config": {
         "create": [
-            "deploy:CreateDeploymentConfig",
-            "deploy:GetDeploymentConfig"
+            "codedeploy:CreateDeploymentConfig",
+            "codedeploy:GetDeploymentConfig"
         ],
         "delete": [
-            "deploy:DeleteDeploymentConfig"
+            "codedeploy:DeleteDeploymentConfig"
         ],
         "put": [],
         "read": [
-            "deploy:GetDeploymentConfig"
+            "codedeploy:GetDeploymentConfig"
         ],
         "update": []
     }

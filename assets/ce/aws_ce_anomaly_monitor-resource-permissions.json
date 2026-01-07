@@ -1,19 +1,19 @@
 {
     "aws_ce_anomaly_monitor": {
         "create": [
-            "ce:CreateAnomalyMonitor",
-            "ce:GetAnomalyMonitors"
+            "costexplorer:CreateAnomalyMonitor",
+            "costexplorer:GetAnomalyMonitors"
         ],
         "delete": [
-            "ce:DeleteAnomalyMonitor"
+            "costexplorer:DeleteAnomalyMonitor"
         ],
         "put": [],
         "read": [
-            "ce:GetAnomalyMonitors"
+            "costexplorer:GetAnomalyMonitors"
         ],
         "update": [
-            "ce:GetAnomalyMonitors",
-            "ce:UpdateAnomalyMonitor"
+            "costexplorer:GetAnomalyMonitors",
+            "costexplorer:UpdateAnomalyMonitor"
         ]
     }
 }

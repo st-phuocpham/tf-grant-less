@@ -2,11 +2,11 @@
     "aws_load_balancer_listener_policy": {
         "create": [],
         "delete": [
-            "elb:SetLoadBalancerPoliciesOfListener"
+            "elasticloadbalancing:SetLoadBalancerPoliciesOfListener"
         ],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancers"
+            "elasticloadbalancing:DescribeLoadBalancers"
         ],
         "update": []
     }

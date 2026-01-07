@@ -1,13 +1,17 @@
 {
     "aws_directory_service_shared_directory": {
         "create": [
-            "ds:ShareDirectory"
+            "directoryservice:DescribeSharedDirectories",
+            "directoryservice:ShareDirectory"
         ],
         "delete": [
-            "ds:UnshareDirectory"
+            "directoryservice:DescribeSharedDirectories",
+            "directoryservice:UnshareDirectory"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:DescribeSharedDirectories"
+        ],
         "update": []
     }
 }

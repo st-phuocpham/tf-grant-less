@@ -1,13 +1,17 @@
 {
     "aws_directory_service_shared_directory_accepter": {
         "create": [
-            "ds:AcceptSharedDirectory"
+            "directoryservice:AcceptSharedDirectory",
+            "directoryservice:DescribeDirectories"
         ],
         "delete": [
-            "ds:DeleteDirectory"
+            "directoryservice:DeleteDirectory",
+            "directoryservice:DescribeDirectories"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:DescribeDirectories"
+        ],
         "update": []
     }
 }

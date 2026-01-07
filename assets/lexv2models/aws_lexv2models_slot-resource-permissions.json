@@ -1,17 +1,17 @@
 {
     "aws_lexv2models_slot": {
         "create": [
-            "lexv2models:CreateSlot"
+            "lexmodelsv2:CreateSlot"
         ],
         "delete": [
-            "lexv2models:DeleteSlot"
+            "lexmodelsv2:DeleteSlot"
         ],
         "put": [],
         "read": [
-            "lexv2models:DescribeSlot"
+            "lexmodelsv2:DescribeSlot"
         ],
         "update": [
-            "lexv2models:UpdateSlot"
+            "lexmodelsv2:UpdateSlot"
         ]
     }
 }

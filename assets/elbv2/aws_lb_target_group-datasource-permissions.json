@@ -4,8 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "elbv2:DescribeTags",
-            "elbv2:DescribeTargetGroupAttributes"
+            "elasticloadbalancingv2:DescribeTags",
+            "elasticloadbalancingv2:DescribeTargetGroupAttributes",
+            "elasticloadbalancingv2:DescribeTargetGroups"
         ],
         "update": []
     }

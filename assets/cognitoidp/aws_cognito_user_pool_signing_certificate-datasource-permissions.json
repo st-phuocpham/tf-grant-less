@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "cognitoidp:GetSigningCertificate"
+            "cognitoidentityprovider:GetSigningCertificate"
         ],
         "update": []
     }

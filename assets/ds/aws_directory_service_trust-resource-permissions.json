@@ -1,19 +1,23 @@
 {
     "aws_directory_service_trust": {
         "create": [
-            "ds:CreateTrust"
+            "directoryservice:CreateTrust",
+            "directoryservice:DescribeTrusts"
         ],
         "delete": [
-            "ds:DeleteTrust"
+            "directoryservice:DeleteTrust",
+            "directoryservice:DescribeTrusts"
         ],
         "put": [],
         "read": [
-            "ds:DescribeConditionalForwarders"
+            "directoryservice:DescribeConditionalForwarders",
+            "directoryservice:DescribeTrusts"
         ],
         "update": [
-            "ds:DescribeConditionalForwarders",
-            "ds:UpdateConditionalForwarder",
-            "ds:UpdateTrust"
+            "directoryservice:DescribeConditionalForwarders",
+            "directoryservice:DescribeTrusts",
+            "directoryservice:UpdateConditionalForwarder",
+            "directoryservice:UpdateTrust"
         ]
     }
 }

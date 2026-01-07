@@ -1,22 +1,22 @@
 {
     "aws_proxy_protocol_policy": {
         "create": [
-            "elb:CreateLoadBalancerPolicy",
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesForBackendServer"
+            "elasticloadbalancing:CreateLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer"
         ],
         "delete": [
-            "elb:DeleteLoadBalancerPolicy",
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesForBackendServer"
+            "elasticloadbalancing:DeleteLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer"
         ],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancers"
+            "elasticloadbalancing:DescribeLoadBalancers"
         ],
         "update": [
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesForBackendServer"
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer"
         ]
     }
 }

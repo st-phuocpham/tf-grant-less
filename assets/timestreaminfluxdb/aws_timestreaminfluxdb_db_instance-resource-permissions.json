@@ -1,0 +1,20 @@
+{
+    "aws_timestreaminfluxdb_db_instance": {
+        "create": [
+            "timestreaminfluxdb:CreateDbInstance",
+            "timestreaminfluxdb:GetDbInstance"
+        ],
+        "delete": [
+            "timestreaminfluxdb:DeleteDbInstance",
+            "timestreaminfluxdb:GetDbInstance"
+        ],
+        "put": [],
+        "read": [
+            "timestreaminfluxdb:GetDbInstance"
+        ],
+        "update": [
+            "timestreaminfluxdb:GetDbInstance",
+            "timestreaminfluxdb:UpdateDbInstance"
+        ]
+    }
+}

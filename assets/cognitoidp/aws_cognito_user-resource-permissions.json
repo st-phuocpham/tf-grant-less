@@ -1,25 +1,25 @@
 {
     "aws_cognito_user": {
         "create": [
-            "cognitoidp:AdminCreateUser",
-            "cognitoidp:AdminDisableUser",
-            "cognitoidp:AdminGetUser",
-            "cognitoidp:AdminSetUserPassword"
+            "cognitoidentityprovider:AdminCreateUser",
+            "cognitoidentityprovider:AdminDisableUser",
+            "cognitoidentityprovider:AdminGetUser",
+            "cognitoidentityprovider:AdminSetUserPassword"
         ],
         "delete": [
-            "cognitoidp:AdminDeleteUser"
+            "cognitoidentityprovider:AdminDeleteUser"
         ],
         "put": [],
         "read": [
-            "cognitoidp:AdminGetUser"
+            "cognitoidentityprovider:AdminGetUser"
         ],
         "update": [
-            "cognitoidp:AdminDeleteUserAttributes",
-            "cognitoidp:AdminDisableUser",
-            "cognitoidp:AdminEnableUser",
-            "cognitoidp:AdminGetUser",
-            "cognitoidp:AdminSetUserPassword",
-            "cognitoidp:AdminUpdateUserAttributes"
+            "cognitoidentityprovider:AdminDeleteUserAttributes",
+            "cognitoidentityprovider:AdminDisableUser",
+            "cognitoidentityprovider:AdminEnableUser",
+            "cognitoidentityprovider:AdminGetUser",
+            "cognitoidentityprovider:AdminSetUserPassword",
+            "cognitoidentityprovider:AdminUpdateUserAttributes"
         ]
     }
 }

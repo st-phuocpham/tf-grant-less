@@ -1,26 +1,19 @@
 {
     "aws_dms_replication_config": {
         "create": [
-            "dms:CreateReplicationConfig",
-            "dms:DescribeReplicationConfigs",
-            "dms:DescribeReplications",
-            "dms:StartReplication"
+            "databasemigrationservice:CreateReplicationConfig",
+            "databasemigrationservice:StartReplication"
         ],
         "delete": [
-            "dms:DeleteReplicationConfig",
-            "dms:DescribeReplications",
-            "dms:StopReplication"
+            "databasemigrationservice:DeleteReplicationConfig",
+            "databasemigrationservice:StopReplication"
         ],
         "put": [],
-        "read": [
-            "dms:DescribeReplicationConfigs"
-        ],
+        "read": [],
         "update": [
-            "dms:DescribeReplicationConfigs",
-            "dms:DescribeReplications",
-            "dms:ModifyReplicationConfig",
-            "dms:StartReplication",
-            "dms:StopReplication"
+            "databasemigrationservice:ModifyReplicationConfig",
+            "databasemigrationservice:StartReplication",
+            "databasemigrationservice:StopReplication"
         ]
     }
 }

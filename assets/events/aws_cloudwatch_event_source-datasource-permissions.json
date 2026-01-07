@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "events:ListEventSources"
+            "eventbridge:ListEventSources"
         ],
         "update": []
     }

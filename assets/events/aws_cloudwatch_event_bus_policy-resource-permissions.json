@@ -2,14 +2,14 @@
     "aws_cloudwatch_event_bus_policy": {
         "create": [],
         "delete": [
-            "events:RemovePermission"
+            "eventbridge:RemovePermission"
         ],
         "put": [
-            "events:DescribeEventBus",
-            "events:PutPermission"
+            "eventbridge:DescribeEventBus",
+            "eventbridge:PutPermission"
         ],
         "read": [
-            "events:DescribeEventBus"
+            "eventbridge:DescribeEventBus"
         ],
         "update": []
     }

@@ -1,19 +1,19 @@
 {
     "aws_ce_cost_category": {
         "create": [
-            "ce:CreateCostCategoryDefinition",
-            "ce:DescribeCostCategoryDefinition"
+            "costexplorer:CreateCostCategoryDefinition",
+            "costexplorer:DescribeCostCategoryDefinition"
         ],
         "delete": [
-            "ce:DeleteCostCategoryDefinition"
+            "costexplorer:DeleteCostCategoryDefinition"
         ],
         "put": [],
         "read": [
-            "ce:DescribeCostCategoryDefinition"
+            "costexplorer:DescribeCostCategoryDefinition"
         ],
         "update": [
-            "ce:DescribeCostCategoryDefinition",
-            "ce:UpdateCostCategoryDefinition"
+            "costexplorer:DescribeCostCategoryDefinition",
+            "costexplorer:UpdateCostCategoryDefinition"
         ]
     }
 }

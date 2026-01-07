@@ -2,15 +2,15 @@
     "aws_elasticsearch_domain_saml_options": {
         "create": [],
         "delete": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:UpdateElasticsearchDomainConfig"
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:UpdateElasticsearchDomainConfig"
         ],
         "put": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:UpdateElasticsearchDomainConfig"
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:UpdateElasticsearchDomainConfig"
         ],
         "read": [
-            "elasticsearch:DescribeElasticsearchDomain"
+            "elasticsearchservice:DescribeElasticsearchDomain"
         ],
         "update": []
     }

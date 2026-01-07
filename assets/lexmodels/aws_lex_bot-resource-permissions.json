@@ -1,20 +1,23 @@
 {
     "aws_lex_bot": {
         "create": [
-            "lexmodels:GetBot",
-            "lexmodels:PutBot"
+            "lexmodelbuildingservice:GetBot",
+            "lexmodelbuildingservice:GetBotVersions",
+            "lexmodelbuildingservice:PutBot"
         ],
         "delete": [
-            "lexmodels:DeleteBot",
-            "lexmodels:GetBot"
+            "lexmodelbuildingservice:DeleteBot",
+            "lexmodelbuildingservice:GetBot"
         ],
         "put": [],
         "read": [
-            "lexmodels:GetBot"
+            "lexmodelbuildingservice:GetBot",
+            "lexmodelbuildingservice:GetBotVersions"
         ],
         "update": [
-            "lexmodels:GetBot",
-            "lexmodels:PutBot"
+            "lexmodelbuildingservice:GetBot",
+            "lexmodelbuildingservice:GetBotVersions",
+            "lexmodelbuildingservice:PutBot"
         ]
     }
 }

@@ -1,26 +1,26 @@
 {
     "aws_load_balancer_policy": {
         "create": [
-            "elb:CreateLoadBalancerPolicy",
-            "elb:DescribeLoadBalancerPolicies"
+            "elasticloadbalancing:CreateLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancerPolicies"
         ],
         "delete": [
-            "elb:DeleteLoadBalancerPolicy",
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesForBackendServer",
-            "elb:SetLoadBalancerPoliciesOfListener"
+            "elasticloadbalancing:DeleteLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer",
+            "elasticloadbalancing:SetLoadBalancerPoliciesOfListener"
         ],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancerPolicies"
+            "elasticloadbalancing:DescribeLoadBalancerPolicies"
         ],
         "update": [
-            "elb:CreateLoadBalancerPolicy",
-            "elb:DeleteLoadBalancerPolicy",
-            "elb:DescribeLoadBalancerPolicies",
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesForBackendServer",
-            "elb:SetLoadBalancerPoliciesOfListener"
+            "elasticloadbalancing:CreateLoadBalancerPolicy",
+            "elasticloadbalancing:DeleteLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancerPolicies",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer",
+            "elasticloadbalancing:SetLoadBalancerPoliciesOfListener"
         ]
     }
 }

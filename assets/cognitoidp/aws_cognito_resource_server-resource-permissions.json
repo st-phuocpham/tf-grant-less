@@ -1,19 +1,19 @@
 {
     "aws_cognito_resource_server": {
         "create": [
-            "cognitoidp:CreateResourceServer",
-            "cognitoidp:DescribeResourceServer"
+            "cognitoidentityprovider:CreateResourceServer",
+            "cognitoidentityprovider:DescribeResourceServer"
         ],
         "delete": [
-            "cognitoidp:DeleteResourceServer"
+            "cognitoidentityprovider:DeleteResourceServer"
         ],
         "put": [],
         "read": [
-            "cognitoidp:DescribeResourceServer"
+            "cognitoidentityprovider:DescribeResourceServer"
         ],
         "update": [
-            "cognitoidp:DescribeResourceServer",
-            "cognitoidp:UpdateResourceServer"
+            "cognitoidentityprovider:DescribeResourceServer",
+            "cognitoidentityprovider:UpdateResourceServer"
         ]
     }
 }

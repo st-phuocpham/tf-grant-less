@@ -1,13 +1,16 @@
 {
     "aws_lb_trust_store_revocation": {
         "create": [
-            "elbv2:AddTrustStoreRevocations"
+            "elasticloadbalancingv2:AddTrustStoreRevocations",
+            "elasticloadbalancingv2:DescribeTrustStoreRevocations"
         ],
         "delete": [
-            "elbv2:RemoveTrustStoreRevocations"
+            "elasticloadbalancingv2:RemoveTrustStoreRevocations"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "elasticloadbalancingv2:DescribeTrustStoreRevocations"
+        ],
         "update": []
     }
 }

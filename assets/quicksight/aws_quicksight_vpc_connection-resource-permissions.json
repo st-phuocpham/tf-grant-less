@@ -1,9 +1,20 @@
 {
     "aws_quicksight_vpc_connection": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "quicksight:CreateVPCConnection",
+            "quicksight:DescribeVPCConnection"
+        ],
+        "delete": [
+            "quicksight:DeleteVPCConnection",
+            "quicksight:DescribeVPCConnection"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "quicksight:DescribeVPCConnection"
+        ],
+        "update": [
+            "quicksight:DescribeVPCConnection",
+            "quicksight:UpdateVPCConnection"
+        ]
     }
 }

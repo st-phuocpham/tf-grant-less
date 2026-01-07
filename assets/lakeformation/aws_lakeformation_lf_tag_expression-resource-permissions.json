@@ -1,9 +1,17 @@
 {
     "aws_lakeformation_lf_tag_expression": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "lakeformation:CreateLFTagExpression"
+        ],
+        "delete": [
+            "lakeformation:DeleteLFTagExpression"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "lakeformation:GetLFTagExpression"
+        ],
+        "update": [
+            "lakeformation:UpdateLFTagExpression"
+        ]
     }
 }

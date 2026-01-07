@@ -1,20 +1,20 @@
 {
     "aws_lexv2models_bot_locale": {
         "create": [
-            "lexv2models:CreateBotLocale",
-            "lexv2models:DescribeBotLocale"
+            "lexmodelsv2:CreateBotLocale",
+            "lexmodelsv2:DescribeBotLocale"
         ],
         "delete": [
-            "lexv2models:DeleteBotLocale",
-            "lexv2models:DescribeBotLocale"
+            "lexmodelsv2:DeleteBotLocale",
+            "lexmodelsv2:DescribeBotLocale"
         ],
         "put": [],
         "read": [
-            "lexv2models:DescribeBotLocale"
+            "lexmodelsv2:DescribeBotLocale"
         ],
         "update": [
-            "lexv2models:DescribeBotLocale",
-            "lexv2models:UpdateBotLocale"
+            "lexmodelsv2:DescribeBotLocale",
+            "lexmodelsv2:UpdateBotLocale"
         ]
     }
 }

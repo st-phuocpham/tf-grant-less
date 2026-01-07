@@ -1,13 +1,16 @@
 {
     "aws_cognito_user_in_group": {
         "create": [
-            "cognitoidp:AdminAddUserToGroup"
+            "cognitoidentityprovider:AdminAddUserToGroup",
+            "cognitoidentityprovider:AdminListGroupsForUser"
         ],
         "delete": [
-            "cognitoidp:AdminRemoveUserFromGroup"
+            "cognitoidentityprovider:AdminRemoveUserFromGroup"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "cognitoidentityprovider:AdminListGroupsForUser"
+        ],
         "update": []
     }
 }

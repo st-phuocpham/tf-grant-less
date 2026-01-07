@@ -1,15 +1,15 @@
 {
     "aws_lb_listener_certificate": {
         "create": [
-            "elbv2:AddListenerCertificates",
-            "elbv2:DescribeListenerCertificates"
+            "elasticloadbalancingv2:AddListenerCertificates",
+            "elasticloadbalancingv2:DescribeListenerCertificates"
         ],
         "delete": [
-            "elbv2:RemoveListenerCertificates"
+            "elasticloadbalancingv2:RemoveListenerCertificates"
         ],
         "put": [],
         "read": [
-            "elbv2:DescribeListenerCertificates"
+            "elasticloadbalancingv2:DescribeListenerCertificates"
         ],
         "update": []
     }

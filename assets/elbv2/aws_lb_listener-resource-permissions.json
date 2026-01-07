@@ -1,23 +1,26 @@
 {
     "aws_lb_listener": {
         "create": [
-            "elbv2:AddTags",
-            "elbv2:CreateListener",
-            "elbv2:DescribeListenerAttributes",
-            "elbv2:ModifyListenerAttributes",
-            "elbv2:RemoveTags"
+            "elasticloadbalancingv2:AddTags",
+            "elasticloadbalancingv2:CreateListener",
+            "elasticloadbalancingv2:DescribeListenerAttributes",
+            "elasticloadbalancingv2:DescribeListeners",
+            "elasticloadbalancingv2:ModifyListenerAttributes",
+            "elasticloadbalancingv2:RemoveTags"
         ],
         "delete": [
-            "elbv2:DeleteListener"
+            "elasticloadbalancingv2:DeleteListener"
         ],
         "put": [],
         "read": [
-            "elbv2:DescribeListenerAttributes"
+            "elasticloadbalancingv2:DescribeListenerAttributes",
+            "elasticloadbalancingv2:DescribeListeners"
         ],
         "update": [
-            "elbv2:DescribeListenerAttributes",
-            "elbv2:ModifyListener",
-            "elbv2:ModifyListenerAttributes"
+            "elasticloadbalancingv2:DescribeListenerAttributes",
+            "elasticloadbalancingv2:DescribeListeners",
+            "elasticloadbalancingv2:ModifyListener",
+            "elasticloadbalancingv2:ModifyListenerAttributes"
         ]
     }
 }

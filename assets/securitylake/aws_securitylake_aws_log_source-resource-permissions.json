@@ -1,9 +1,17 @@
 {
     "aws_securitylake_aws_log_source": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "securitylake:CreateAwsLogSource",
+            "securitylake:ListLogSources"
+        ],
+        "delete": [
+            "securitylake:DeleteAwsLogSource",
+            "securitylake:ListLogSources"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "securitylake:ListLogSources"
+        ],
         "update": []
     }
 }

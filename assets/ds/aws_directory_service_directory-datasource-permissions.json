@@ -3,7 +3,10 @@
         "create": [],
         "delete": [],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:DescribeDirectories",
+            "directoryservice:ListTagsForResource"
+        ],
         "update": []
     }
 }

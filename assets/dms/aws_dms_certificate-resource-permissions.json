@@ -1,18 +1,13 @@
 {
     "aws_dms_certificate": {
         "create": [
-            "dms:DescribeCertificates",
-            "dms:ImportCertificate"
+            "databasemigrationservice:ImportCertificate"
         ],
         "delete": [
-            "dms:DeleteCertificate"
+            "databasemigrationservice:DeleteCertificate"
         ],
         "put": [],
-        "read": [
-            "dms:DescribeCertificates"
-        ],
-        "update": [
-            "dms:DescribeCertificates"
-        ]
+        "read": [],
+        "update": []
     }
 }

@@ -1,16 +1,17 @@
 {
     "aws_cognito_managed_user_pool_client": {
         "create": [
-            "cognitoidp:DescribeUserPoolClient",
-            "cognitoidp:UpdateUserPoolClient"
+            "cognitoidentityprovider:DescribeUserPoolClient",
+            "cognitoidentityprovider:ListUserPoolClients",
+            "cognitoidentityprovider:UpdateUserPoolClient"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "cognitoidp:DescribeUserPoolClient"
+            "cognitoidentityprovider:DescribeUserPoolClient"
         ],
         "update": [
-            "cognitoidp:UpdateUserPoolClient"
+            "cognitoidentityprovider:UpdateUserPoolClient"
         ]
     }
 }

@@ -1,20 +1,30 @@
 {
     "aws_directory_service_region": {
         "create": [
-            "ds:AddRegion",
-            "ds:AddTagsToResource",
-            "ds:RemoveTagsFromResource",
-            "ds:UpdateNumberOfDomainControllers"
+            "directoryservice:AddRegion",
+            "directoryservice:AddTagsToResource",
+            "directoryservice:DescribeDomainControllers",
+            "directoryservice:DescribeRegions",
+            "directoryservice:ListTagsForResource",
+            "directoryservice:RemoveTagsFromResource",
+            "directoryservice:UpdateNumberOfDomainControllers"
         ],
         "delete": [
-            "ds:RemoveRegion"
+            "directoryservice:DescribeRegions",
+            "directoryservice:RemoveRegion"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:DescribeRegions",
+            "directoryservice:ListTagsForResource"
+        ],
         "update": [
-            "ds:AddTagsToResource",
-            "ds:RemoveTagsFromResource",
-            "ds:UpdateNumberOfDomainControllers"
+            "directoryservice:AddTagsToResource",
+            "directoryservice:DescribeDomainControllers",
+            "directoryservice:DescribeRegions",
+            "directoryservice:ListTagsForResource",
+            "directoryservice:RemoveTagsFromResource",
+            "directoryservice:UpdateNumberOfDomainControllers"
         ]
     }
 }

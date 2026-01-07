@@ -1,19 +1,19 @@
 {
     "aws_cognito_identity_provider": {
         "create": [
-            "cognitoidp:CreateIdentityProvider",
-            "cognitoidp:DescribeIdentityProvider"
+            "cognitoidentityprovider:CreateIdentityProvider",
+            "cognitoidentityprovider:DescribeIdentityProvider"
         ],
         "delete": [
-            "cognitoidp:DeleteIdentityProvider"
+            "cognitoidentityprovider:DeleteIdentityProvider"
         ],
         "put": [],
         "read": [
-            "cognitoidp:DescribeIdentityProvider"
+            "cognitoidentityprovider:DescribeIdentityProvider"
         ],
         "update": [
-            "cognitoidp:DescribeIdentityProvider",
-            "cognitoidp:UpdateIdentityProvider"
+            "cognitoidentityprovider:DescribeIdentityProvider",
+            "cognitoidentityprovider:UpdateIdentityProvider"
         ]
     }
 }

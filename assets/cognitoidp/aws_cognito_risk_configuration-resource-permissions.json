@@ -2,14 +2,14 @@
     "aws_cognito_risk_configuration": {
         "create": [],
         "delete": [
-            "cognitoidp:SetRiskConfiguration"
+            "cognitoidentityprovider:SetRiskConfiguration"
         ],
         "put": [
-            "cognitoidp:DescribeRiskConfiguration",
-            "cognitoidp:SetRiskConfiguration"
+            "cognitoidentityprovider:DescribeRiskConfiguration",
+            "cognitoidentityprovider:SetRiskConfiguration"
         ],
         "read": [
-            "cognitoidp:DescribeRiskConfiguration"
+            "cognitoidentityprovider:DescribeRiskConfiguration"
         ],
         "update": []
     }

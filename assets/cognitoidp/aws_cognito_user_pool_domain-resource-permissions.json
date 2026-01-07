@@ -1,20 +1,20 @@
 {
     "aws_cognito_user_pool_domain": {
         "create": [
-            "cognitoidp:CreateUserPoolDomain",
-            "cognitoidp:DescribeUserPoolDomain"
+            "cognitoidentityprovider:CreateUserPoolDomain",
+            "cognitoidentityprovider:DescribeUserPoolDomain"
         ],
         "delete": [
-            "cognitoidp:DeleteUserPoolDomain",
-            "cognitoidp:DescribeUserPoolDomain"
+            "cognitoidentityprovider:DeleteUserPoolDomain",
+            "cognitoidentityprovider:DescribeUserPoolDomain"
         ],
         "put": [],
         "read": [
-            "cognitoidp:DescribeUserPoolDomain"
+            "cognitoidentityprovider:DescribeUserPoolDomain"
         ],
         "update": [
-            "cognitoidp:DescribeUserPoolDomain",
-            "cognitoidp:UpdateUserPoolDomain"
+            "cognitoidentityprovider:DescribeUserPoolDomain",
+            "cognitoidentityprovider:UpdateUserPoolDomain"
         ]
     }
 }

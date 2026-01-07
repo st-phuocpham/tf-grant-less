@@ -1,20 +1,20 @@
 {
     "aws_lexv2models_bot": {
         "create": [
-            "lexv2models:CreateBot",
-            "lexv2models:DescribeBot"
+            "lexmodelsv2:CreateBot",
+            "lexmodelsv2:DescribeBot"
         ],
         "delete": [
-            "lexv2models:DeleteBot",
-            "lexv2models:DescribeBot"
+            "lexmodelsv2:DeleteBot",
+            "lexmodelsv2:DescribeBot"
         ],
         "put": [],
         "read": [
-            "lexv2models:DescribeBot"
+            "lexmodelsv2:DescribeBot"
         ],
         "update": [
-            "lexv2models:DescribeBot",
-            "lexv2models:UpdateBot"
+            "lexmodelsv2:DescribeBot",
+            "lexmodelsv2:UpdateBot"
         ]
     }
 }

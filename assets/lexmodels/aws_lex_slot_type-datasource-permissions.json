@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "lexmodels:GetSlotType"
+            "lexmodelbuildingservice:GetSlotType"
         ],
         "update": []
     }

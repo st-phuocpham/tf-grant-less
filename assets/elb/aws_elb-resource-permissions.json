@@ -1,43 +1,43 @@
 {
     "aws_elb": {
         "create": [
-            "elb:ApplySecurityGroupsToLoadBalancer",
-            "elb:AttachLoadBalancerToSubnets",
-            "elb:ConfigureHealthCheck",
-            "elb:CreateLoadBalancer",
-            "elb:CreateLoadBalancerListeners",
-            "elb:DeleteLoadBalancerListeners",
-            "elb:DeregisterInstancesFromLoadBalancer",
-            "elb:DescribeLoadBalancerAttributes",
-            "elb:DescribeLoadBalancers",
-            "elb:DetachLoadBalancerFromSubnets",
-            "elb:DisableAvailabilityZonesForLoadBalancer",
-            "elb:EnableAvailabilityZonesForLoadBalancer",
-            "elb:ModifyLoadBalancerAttributes",
-            "elb:RegisterInstancesWithLoadBalancer"
+            "elasticloadbalancing:ApplySecurityGroupsToLoadBalancer",
+            "elasticloadbalancing:AttachLoadBalancerToSubnets",
+            "elasticloadbalancing:ConfigureHealthCheck",
+            "elasticloadbalancing:CreateLoadBalancer",
+            "elasticloadbalancing:CreateLoadBalancerListeners",
+            "elasticloadbalancing:DeleteLoadBalancerListeners",
+            "elasticloadbalancing:DeregisterInstancesFromLoadBalancer",
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:DetachLoadBalancerFromSubnets",
+            "elasticloadbalancing:DisableAvailabilityZonesForLoadBalancer",
+            "elasticloadbalancing:EnableAvailabilityZonesForLoadBalancer",
+            "elasticloadbalancing:ModifyLoadBalancerAttributes",
+            "elasticloadbalancing:RegisterInstancesWithLoadBalancer"
         ],
         "delete": [
-            "elb:DeleteLoadBalancer"
+            "elasticloadbalancing:DeleteLoadBalancer"
         ],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancerAttributes",
-            "elb:DescribeLoadBalancers"
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers"
         ],
         "update": [
-            "elb:ApplySecurityGroupsToLoadBalancer",
-            "elb:AttachLoadBalancerToSubnets",
-            "elb:ConfigureHealthCheck",
-            "elb:CreateLoadBalancerListeners",
-            "elb:DeleteLoadBalancerListeners",
-            "elb:DeregisterInstancesFromLoadBalancer",
-            "elb:DescribeLoadBalancerAttributes",
-            "elb:DescribeLoadBalancers",
-            "elb:DetachLoadBalancerFromSubnets",
-            "elb:DisableAvailabilityZonesForLoadBalancer",
-            "elb:EnableAvailabilityZonesForLoadBalancer",
-            "elb:ModifyLoadBalancerAttributes",
-            "elb:RegisterInstancesWithLoadBalancer"
+            "elasticloadbalancing:ApplySecurityGroupsToLoadBalancer",
+            "elasticloadbalancing:AttachLoadBalancerToSubnets",
+            "elasticloadbalancing:ConfigureHealthCheck",
+            "elasticloadbalancing:CreateLoadBalancerListeners",
+            "elasticloadbalancing:DeleteLoadBalancerListeners",
+            "elasticloadbalancing:DeregisterInstancesFromLoadBalancer",
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:DetachLoadBalancerFromSubnets",
+            "elasticloadbalancing:DisableAvailabilityZonesForLoadBalancer",
+            "elasticloadbalancing:EnableAvailabilityZonesForLoadBalancer",
+            "elasticloadbalancing:ModifyLoadBalancerAttributes",
+            "elasticloadbalancing:RegisterInstancesWithLoadBalancer"
         ]
     }
 }

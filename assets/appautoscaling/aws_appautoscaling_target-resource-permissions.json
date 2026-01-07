@@ -1,15 +1,20 @@
 {
     "aws_appautoscaling_target": {
         "create": [
-            "appautoscaling:RegisterScalableTarget"
+            "applicationautoscaling:DescribeScalableTargets",
+            "applicationautoscaling:RegisterScalableTarget"
         ],
         "delete": [
-            "appautoscaling:DeregisterScalableTarget"
+            "applicationautoscaling:DeregisterScalableTarget",
+            "applicationautoscaling:DescribeScalableTargets"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "applicationautoscaling:DescribeScalableTargets"
+        ],
         "update": [
-            "appautoscaling:RegisterScalableTarget"
+            "applicationautoscaling:DescribeScalableTargets",
+            "applicationautoscaling:RegisterScalableTarget"
         ]
     }
 }

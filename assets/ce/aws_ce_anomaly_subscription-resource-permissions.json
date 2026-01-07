@@ -1,19 +1,19 @@
 {
     "aws_ce_anomaly_subscription": {
         "create": [
-            "ce:CreateAnomalySubscription",
-            "ce:GetAnomalySubscriptions"
+            "costexplorer:CreateAnomalySubscription",
+            "costexplorer:GetAnomalySubscriptions"
         ],
         "delete": [
-            "ce:DeleteAnomalySubscription"
+            "costexplorer:DeleteAnomalySubscription"
         ],
         "put": [],
         "read": [
-            "ce:GetAnomalySubscriptions"
+            "costexplorer:GetAnomalySubscriptions"
         ],
         "update": [
-            "ce:GetAnomalySubscriptions",
-            "ce:UpdateAnomalySubscription"
+            "costexplorer:GetAnomalySubscriptions",
+            "costexplorer:UpdateAnomalySubscription"
         ]
     }
 }

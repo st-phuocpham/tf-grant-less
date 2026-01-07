@@ -1,0 +1,20 @@
+{
+    "aws_timestreaminfluxdb_db_cluster": {
+        "create": [
+            "timestreaminfluxdb:CreateDbCluster",
+            "timestreaminfluxdb:GetDbCluster"
+        ],
+        "delete": [
+            "timestreaminfluxdb:DeleteDbCluster",
+            "timestreaminfluxdb:GetDbCluster"
+        ],
+        "put": [],
+        "read": [
+            "timestreaminfluxdb:GetDbCluster"
+        ],
+        "update": [
+            "timestreaminfluxdb:GetDbCluster",
+            "timestreaminfluxdb:UpdateDbCluster"
+        ]
+    }
+}

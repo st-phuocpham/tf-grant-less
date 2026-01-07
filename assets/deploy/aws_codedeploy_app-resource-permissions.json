@@ -1,15 +1,15 @@
 {
     "aws_codedeploy_app": {
         "create": [
-            "deploy:CreateApplication",
-            "deploy:GetApplication"
+            "codedeploy:CreateApplication",
+            "codedeploy:GetApplication"
         ],
         "delete": [
-            "deploy:DeleteApplication"
+            "codedeploy:DeleteApplication"
         ],
         "put": [],
         "read": [
-            "deploy:GetApplication"
+            "codedeploy:GetApplication"
         ],
         "update": []
     }

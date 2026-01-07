@@ -1,20 +1,20 @@
 {
     "aws_lexv2models_intent": {
         "create": [
-            "lexv2models:CreateIntent",
-            "lexv2models:DescribeIntent"
+            "lexmodelsv2:CreateIntent",
+            "lexmodelsv2:DescribeIntent"
         ],
         "delete": [
-            "lexv2models:DeleteIntent",
-            "lexv2models:DescribeIntent"
+            "lexmodelsv2:DeleteIntent",
+            "lexmodelsv2:DescribeIntent"
         ],
         "put": [],
         "read": [
-            "lexv2models:DescribeIntent"
+            "lexmodelsv2:DescribeIntent"
         ],
         "update": [
-            "lexv2models:DescribeIntent",
-            "lexv2models:UpdateIntent"
+            "lexmodelsv2:DescribeIntent",
+            "lexmodelsv2:UpdateIntent"
         ]
     }
 }

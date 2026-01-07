@@ -1,9 +1,20 @@
 {
     "aws_route53_cidr_location": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "route53:ChangeCidrCollection",
+            "route53:ListCidrCollections"
+        ],
+        "delete": [
+            "route53:ChangeCidrCollection",
+            "route53:ListCidrCollections"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "route53:ListCidrBlocks"
+        ],
+        "update": [
+            "route53:ChangeCidrCollection",
+            "route53:ListCidrCollections"
+        ]
     }
 }

@@ -2,6 +2,7 @@ package main
 
 import (
 	"bufio"
+	"encoding/json"
 	"flag"
 	"fmt"
 	"os"
@@ -10,15 +11,46 @@ import (
 	"strings"
 )
 
+// loadServiceToAPIMapping reads the service-to-api-call.json file and returns the mapping
+func loadServiceToAPIMapping(customPath string) (map[string]string, error) {
+	var mappingPath string
+	if customPath != "" {
+		mappingPath = customPath
+	} else {
+		// Look for service-to-api-call.json in current directory first
+		mappingPath = "service-to-api-call.json"
+		if _, err := os.Stat(mappingPath); os.IsNotExist(err) {
+			// Try in the analyze directory (parent of tools)
+			mappingPath = "../../service-to-api-call.json"
+			if _, err := os.Stat(mappingPath); os.IsNotExist(err) {
+				return nil, fmt.Errorf("service-to-api-call.json not found")
+			}
+		}
+	}
+
+	data, err := os.ReadFile(mappingPath)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read %s: %w", mappingPath, err)
+	}
+
+	var mapping map[string]string
+	if err := json.Unmarshal(data, &mapping); err != nil {
+		return nil, fmt.Errorf("failed to parse JSON: %w", err)
+	}
+
+	return mapping, nil
+}
+
 // Reads a DOT file and extracts each node label (the identifier before [label=...])
 // Writes them as newline-separated to <inputfile>.label.txt in the same directory.
 func main() {
 	in := flag.String("i", "", "input DOT file")
-	service := flag.String("service", "", "service prefix to filter labels (e.g. ec2)")
+	service := flag.String("service", "", "service name to filter labels (e.g. ec2)")
 	outDir := flag.String("o", "", "output directory (optional). Defaults to input file directory if empty")
+	mappingFile := flag.String("mapping", "", "path to service-to-api-call.json file (optional)")
 	flag.Parse()
 	if *in == "" {
-		fmt.Fprintln(os.Stderr, "usage: extract_labels -i file.dot [-o output_dir] [-service name]")
+		fmt.Fprintln(os.Stderr, "usage: extract_labels -i file.dot [-o output_dir] [-service name] [-mapping mapping.json]")
 		os.Exit(2)
 	}
 
@@ -33,6 +65,27 @@ func main() {
 	reNode := regexp.MustCompile(`^\s*"([^"\\]+)"\s*\[label=`)
 
 	labels := []string{}
+
+	// Load service-to-API mapping if service is provided
+	var serviceToAPI map[string]string
+	var apiCallName string
+	if *service != "" {
+		var err error
+		serviceToAPI, err = loadServiceToAPIMapping(*mappingFile)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "warning: %s, using service name directly\n", err)
+			// Continue with direct service name if mapping file not found
+			apiCallName = *service
+		} else {
+			if apiCall, exists := serviceToAPI[*service]; exists {
+				apiCallName = apiCall
+			} else {
+				fmt.Fprintf(os.Stderr, "warning: service '%s' not found in mapping, using service name directly\n", *service)
+				apiCallName = *service
+			}
+		}
+	}
+
 	for scanner.Scan() {
 		line := scanner.Text()
 		if m := reNode.FindStringSubmatch(line); m != nil {
@@ -40,7 +93,7 @@ func main() {
 			// determine service prefix if provided
 			pref := ""
 			if *service != "" {
-				pref = *service + "."
+				pref = apiCallName + "."
 			}
 			// replace conn. with service prefix when service provided
 			if strings.HasPrefix(lbl, "conn.") {

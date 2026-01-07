@@ -1,9 +1,17 @@
 {
     "aws_shield_drt_access_log_bucket_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "shield:AssociateDRTLogBucket",
+            "shield:DescribeDRTAccess"
+        ],
+        "delete": [
+            "shield:DescribeDRTAccess",
+            "shield:DisassociateDRTLogBucket"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "shield:DescribeDRTAccess"
+        ],
         "update": []
     }
 }

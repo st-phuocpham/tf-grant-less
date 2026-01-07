@@ -1,13 +1,16 @@
 {
     "aws_directory_service_log_subscription": {
         "create": [
-            "ds:CreateLogSubscription"
+            "directoryservice:CreateLogSubscription",
+            "directoryservice:ListLogSubscriptions"
         ],
         "delete": [
-            "ds:DeleteLogSubscription"
+            "directoryservice:DeleteLogSubscription"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:ListLogSubscriptions"
+        ],
         "update": []
     }
 }

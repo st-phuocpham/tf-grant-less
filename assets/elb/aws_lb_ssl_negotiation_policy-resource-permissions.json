@@ -1,19 +1,19 @@
 {
     "aws_lb_ssl_negotiation_policy": {
         "create": [
-            "elb:CreateLoadBalancerPolicy",
-            "elb:DescribeLoadBalancerPolicies",
-            "elb:DescribeLoadBalancers",
-            "elb:SetLoadBalancerPoliciesOfListener"
+            "elasticloadbalancing:CreateLoadBalancerPolicy",
+            "elasticloadbalancing:DescribeLoadBalancerPolicies",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:SetLoadBalancerPoliciesOfListener"
         ],
         "delete": [
-            "elb:DeleteLoadBalancerPolicy",
-            "elb:SetLoadBalancerPoliciesOfListener"
+            "elasticloadbalancing:DeleteLoadBalancerPolicy",
+            "elasticloadbalancing:SetLoadBalancerPoliciesOfListener"
         ],
         "put": [],
         "read": [
-            "elb:DescribeLoadBalancerPolicies",
-            "elb:DescribeLoadBalancers"
+            "elasticloadbalancing:DescribeLoadBalancerPolicies",
+            "elasticloadbalancing:DescribeLoadBalancers"
         ],
         "update": []
     }

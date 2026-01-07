@@ -18,7 +18,10 @@ go run ./tools/split/split_dot.go -i ./service/$SERVICE/callgraph.dot \
 
 # Extract only labels from each separated dot file
 for file in ./service/$SERVICE/dot_separated/*; do 
-    go run ./tools/extract_label/extract_labels.go -i $file -service $SERVICE -o ./service/$SERVICE/label_only/
+    go run ./tools/extract_label/extract_labels.go \
+        -i $file -service $SERVICE \
+        -o ./service/$SERVICE/label_only/ \
+        -mapping ./tools/extract_label/service-to-api-call.json
 done
 
 # Collect permissions based on the extracted labels

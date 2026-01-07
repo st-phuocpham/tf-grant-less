@@ -1,20 +1,15 @@
 {
     "aws_dms_event_subscription": {
         "create": [
-            "dms:CreateEventSubscription",
-            "dms:DescribeEventSubscriptions"
+            "databasemigrationservice:CreateEventSubscription"
         ],
         "delete": [
-            "dms:DeleteEventSubscription",
-            "dms:DescribeEventSubscriptions"
+            "databasemigrationservice:DeleteEventSubscription"
         ],
         "put": [],
-        "read": [
-            "dms:DescribeEventSubscriptions"
-        ],
+        "read": [],
         "update": [
-            "dms:DescribeEventSubscriptions",
-            "dms:ModifyEventSubscription"
+            "databasemigrationservice:ModifyEventSubscription"
         ]
     }
 }

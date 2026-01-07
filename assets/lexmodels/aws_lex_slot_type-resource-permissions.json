@@ -1,20 +1,23 @@
 {
     "aws_lex_slot_type": {
         "create": [
-            "lexmodels:GetSlotType",
-            "lexmodels:PutSlotType"
+            "lexmodelbuildingservice:GetSlotType",
+            "lexmodelbuildingservice:GetSlotTypeVersions",
+            "lexmodelbuildingservice:PutSlotType"
         ],
         "delete": [
-            "lexmodels:DeleteSlotType",
-            "lexmodels:GetSlotType"
+            "lexmodelbuildingservice:DeleteSlotType",
+            "lexmodelbuildingservice:GetSlotType"
         ],
         "put": [],
         "read": [
-            "lexmodels:GetSlotType"
+            "lexmodelbuildingservice:GetSlotType",
+            "lexmodelbuildingservice:GetSlotTypeVersions"
         ],
         "update": [
-            "lexmodels:GetSlotType",
-            "lexmodels:PutSlotType"
+            "lexmodelbuildingservice:GetSlotType",
+            "lexmodelbuildingservice:GetSlotTypeVersions",
+            "lexmodelbuildingservice:PutSlotType"
         ]
     }
 }

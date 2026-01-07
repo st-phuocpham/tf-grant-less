@@ -1,9 +1,20 @@
 {
     "aws_networkfirewall_tls_inspection_configuration": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "networkfirewall:CreateTLSInspectionConfiguration",
+            "networkfirewall:DescribeTLSInspectionConfiguration"
+        ],
+        "delete": [
+            "networkfirewall:DeleteTLSInspectionConfiguration",
+            "networkfirewall:DescribeTLSInspectionConfiguration"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "networkfirewall:DescribeTLSInspectionConfiguration"
+        ],
+        "update": [
+            "networkfirewall:DescribeTLSInspectionConfiguration",
+            "networkfirewall:UpdateTLSInspectionConfiguration"
+        ]
     }
 }

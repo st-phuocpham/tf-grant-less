@@ -1,9 +1,15 @@
 {
     "aws_workspacesweb_ip_access_settings_association": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "workspacesweb:AssociateIpAccessSettings"
+        ],
+        "delete": [
+            "workspacesweb:DisassociateIpAccessSettings"
+        ],
         "put": [],
-        "read": [],
+        "read": [
+            "workspacesweb:GetIpAccessSettings"
+        ],
         "update": []
     }
 }

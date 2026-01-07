@@ -1,19 +1,19 @@
 {
     "aws_cloudwatch_event_api_destination": {
         "create": [
-            "events:CreateApiDestination",
-            "events:DescribeApiDestination"
+            "eventbridge:CreateApiDestination",
+            "eventbridge:DescribeApiDestination"
         ],
         "delete": [
-            "events:DeleteApiDestination"
+            "eventbridge:DeleteApiDestination"
         ],
         "put": [],
         "read": [
-            "events:DescribeApiDestination"
+            "eventbridge:DescribeApiDestination"
         ],
         "update": [
-            "events:DescribeApiDestination",
-            "events:UpdateApiDestination"
+            "eventbridge:DescribeApiDestination",
+            "eventbridge:UpdateApiDestination"
         ]
     }
 }

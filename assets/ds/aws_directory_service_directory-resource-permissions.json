@@ -1,20 +1,27 @@
 {
     "aws_directory_service_directory": {
         "create": [
-            "ds:CreateAlias",
-            "ds:DeleteDirectory",
-            "ds:EnableSso",
-            "ds:UpdateNumberOfDomainControllers"
+            "directoryservice:CreateAlias",
+            "directoryservice:DeleteDirectory",
+            "directoryservice:DescribeDirectories",
+            "directoryservice:DescribeDomainControllers",
+            "directoryservice:EnableSso",
+            "directoryservice:UpdateNumberOfDomainControllers"
         ],
         "delete": [
-            "ds:DeleteDirectory"
+            "directoryservice:DeleteDirectory",
+            "directoryservice:DescribeDirectories"
         ],
         "put": [],
-        "read": [],
+        "read": [
+            "directoryservice:DescribeDirectories"
+        ],
         "update": [
-            "ds:DisableSso",
-            "ds:EnableSso",
-            "ds:UpdateNumberOfDomainControllers"
+            "directoryservice:DescribeDirectories",
+            "directoryservice:DescribeDomainControllers",
+            "directoryservice:DisableSso",
+            "directoryservice:EnableSso",
+            "directoryservice:UpdateNumberOfDomainControllers"
         ]
     }
 }

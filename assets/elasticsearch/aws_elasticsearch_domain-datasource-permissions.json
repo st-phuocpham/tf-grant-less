@@ -4,9 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "elasticsearch:DescribeElasticsearchDomain",
-            "elasticsearch:DescribeElasticsearchDomainConfig",
-            "elasticsearch:ListTags"
+            "elasticsearchservice:DescribeElasticsearchDomain",
+            "elasticsearchservice:DescribeElasticsearchDomainConfig",
+            "elasticsearchservice:ListTags"
         ],
         "update": []
     }

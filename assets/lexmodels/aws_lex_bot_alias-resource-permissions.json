@@ -1,20 +1,20 @@
 {
     "aws_lex_bot_alias": {
         "create": [
-            "lexmodels:GetBotAlias",
-            "lexmodels:PutBotAlias"
+            "lexmodelbuildingservice:GetBotAlias",
+            "lexmodelbuildingservice:PutBotAlias"
         ],
         "delete": [
-            "lexmodels:DeleteBotAlias",
-            "lexmodels:GetBotAlias"
+            "lexmodelbuildingservice:DeleteBotAlias",
+            "lexmodelbuildingservice:GetBotAlias"
         ],
         "put": [],
         "read": [
-            "lexmodels:GetBotAlias"
+            "lexmodelbuildingservice:GetBotAlias"
         ],
         "update": [
-            "lexmodels:GetBotAlias",
-            "lexmodels:PutBotAlias"
+            "lexmodelbuildingservice:GetBotAlias",
+            "lexmodelbuildingservice:PutBotAlias"
         ]
     }
 }

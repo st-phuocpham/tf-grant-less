@@ -1,9 +1,19 @@
 {
     "aws_quicksight_iam_policy_assignment": {
-        "create": [],
-        "delete": [],
+        "create": [
+            "quicksight:CreateIAMPolicyAssignment",
+            "quicksight:DescribeIAMPolicyAssignment"
+        ],
+        "delete": [
+            "quicksight:DeleteIAMPolicyAssignment",
+            "quicksight:DescribeIAMPolicyAssignment"
+        ],
         "put": [],
-        "read": [],
-        "update": []
+        "read": [
+            "quicksight:DescribeIAMPolicyAssignment"
+        ],
+        "update": [
+            "quicksight:UpdateIAMPolicyAssignment"
+        ]
     }
 }

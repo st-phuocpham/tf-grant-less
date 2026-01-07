@@ -1,20 +1,20 @@
 {
     "aws_cloudwatch_event_connection": {
         "create": [
-            "events:CreateConnection",
-            "events:DescribeConnection"
+            "eventbridge:CreateConnection",
+            "eventbridge:DescribeConnection"
         ],
         "delete": [
-            "events:DeleteConnection",
-            "events:DescribeConnection"
+            "eventbridge:DeleteConnection",
+            "eventbridge:DescribeConnection"
         ],
         "put": [],
         "read": [
-            "events:DescribeConnection"
+            "eventbridge:DescribeConnection"
         ],
         "update": [
-            "events:DescribeConnection",
-            "events:UpdateConnection"
+            "eventbridge:DescribeConnection",
+            "eventbridge:UpdateConnection"
         ]
     }
 }

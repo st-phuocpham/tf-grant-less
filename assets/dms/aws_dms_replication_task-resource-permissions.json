@@ -1,25 +1,20 @@
 {
     "aws_dms_replication_task": {
         "create": [
-            "dms:CreateReplicationTask",
-            "dms:DescribeReplicationTasks",
-            "dms:StartReplicationTask"
+            "databasemigrationservice:CreateReplicationTask",
+            "databasemigrationservice:StartReplicationTask"
         ],
         "delete": [
-            "dms:DeleteReplicationTask",
-            "dms:DescribeReplicationTasks",
-            "dms:StopReplicationTask"
+            "databasemigrationservice:DeleteReplicationTask",
+            "databasemigrationservice:StopReplicationTask"
         ],
         "put": [],
-        "read": [
-            "dms:DescribeReplicationTasks"
-        ],
+        "read": [],
         "update": [
-            "dms:DescribeReplicationTasks",
-            "dms:ModifyReplicationTask",
-            "dms:MoveReplicationTask",
-            "dms:StartReplicationTask",
-            "dms:StopReplicationTask"
+            "databasemigrationservice:ModifyReplicationTask",
+            "databasemigrationservice:MoveReplicationTask",
+            "databasemigrationservice:StartReplicationTask",
+            "databasemigrationservice:StopReplicationTask"
         ]
     }
 }

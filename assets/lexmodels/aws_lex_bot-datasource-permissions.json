@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "lexmodels:GetBot"
+            "lexmodelbuildingservice:GetBot"
         ],
         "update": []
     }

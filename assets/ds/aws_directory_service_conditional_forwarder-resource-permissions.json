@@ -1,19 +1,19 @@
 {
     "aws_directory_service_conditional_forwarder": {
         "create": [
-            "ds:CreateConditionalForwarder",
-            "ds:DescribeConditionalForwarders"
+            "directoryservice:CreateConditionalForwarder",
+            "directoryservice:DescribeConditionalForwarders"
         ],
         "delete": [
-            "ds:DeleteConditionalForwarder"
+            "directoryservice:DeleteConditionalForwarder"
         ],
         "put": [],
         "read": [
-            "ds:DescribeConditionalForwarders"
+            "directoryservice:DescribeConditionalForwarders"
         ],
         "update": [
-            "ds:DescribeConditionalForwarders",
-            "ds:UpdateConditionalForwarder"
+            "directoryservice:DescribeConditionalForwarders",
+            "directoryservice:UpdateConditionalForwarder"
         ]
     }
 }

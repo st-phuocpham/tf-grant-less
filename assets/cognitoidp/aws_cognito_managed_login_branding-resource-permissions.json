@@ -1,20 +1,21 @@
 {
     "aws_cognito_managed_login_branding": {
         "create": [
-            "cognitoidp:CreateManagedLoginBranding",
-            "cognitoidp:DescribeManagedLoginBranding"
+            "cognitoidentityprovider:CreateManagedLoginBranding",
+            "cognitoidentityprovider:DescribeManagedLoginBranding"
         ],
         "delete": [
-            "cognitoidp:DeleteManagedLoginBranding"
+            "cognitoidentityprovider:DeleteManagedLoginBranding"
         ],
         "put": [],
         "read": [
-            "cognitoidp:DescribeManagedLoginBranding",
-            "cognitoidp:DescribeManagedLoginBrandingByClient"
+            "cognitoidentityprovider:DescribeManagedLoginBranding",
+            "cognitoidentityprovider:DescribeManagedLoginBrandingByClient",
+            "cognitoidentityprovider:ListUserPoolClients"
         ],
         "update": [
-            "cognitoidp:DescribeManagedLoginBranding",
-            "cognitoidp:UpdateManagedLoginBranding"
+            "cognitoidentityprovider:DescribeManagedLoginBranding",
+            "cognitoidentityprovider:UpdateManagedLoginBranding"
         ]
     }
 }
