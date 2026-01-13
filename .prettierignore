@@ -1,0 +1,29 @@
+# Dependencies
+node_modules
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs
+dist
+build
+.next
+out
+
+# Cache
+.cache
+.vite
+.turbo
+
+# Coverage
+coverage
+.nyc_output
+
+# Misc
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Assets
+assets/**/*.json
+favicon_io
