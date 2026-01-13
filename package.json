@@ -1,13 +1,25 @@
 {
   "name": "aws-permissions-viewer",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "AWS Terraform Permissions Viewer - Find IAM permissions for Terraform resources",
+  "author": "st-phuocpham",
+  "license": "MIT",
+  "homepage": "https://github.com/st-phuocpham/tf-grant-less",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/st-phuocpham/tf-grant-less.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "preview": "vite preview",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "format": "prettier --write \"src/**/*.{js,jsx,json,css}\"",
+    "format:check": "prettier --check \"src/**/*.{js,jsx,json,css}\"",
+    "clean": "rm -rf dist node_modules/.vite",
+    "analyze:bundle": "npx vite-bundle-visualizer"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -17,10 +29,33 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.0",
+    "cssnano": "^7.1.2",
+    "daisyui": "^4.12.0",
     "eslint": "^9.15.0",
     "eslint-plugin-react": "^7.37.2",
     "eslint-plugin-react-hooks": "^5.0.0",
     "eslint-plugin-react-refresh": "^0.4.14",
+    "postcss": "^8.4.0",
+    "prettier": "^3.7.4",
+    "tailwindcss": "^3.4.0",
+    "terser": "^5.44.1",
     "vite": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }

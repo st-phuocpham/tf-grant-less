@@ -4,13 +4,56 @@ A comprehensive web application for discovering and analyzing AWS IAM permission
 
 ## 🌟 Features
 
-- **Comprehensive Permission Database**: Covers hundreds of AWS services and their Terraform resources
-- **Interactive Web Interface**: Built with React for smooth browsing experience
-- **Dark/Light Mode**: Toggle between themes for comfortable viewing
+- **Service-Centric Navigation**: Browse 260+ AWS services organized alphabetically with letter grouping (A-Z)
+- **Hierarchical Resource Display**: Select a service to view all its resources in the main content area
+- **Inline Permission Viewer**: Click any resource to expand and view required IAM permissions with accordion behavior
+- **Modern UI with DaisyUI**: Beautiful, accessible interface built with DaisyUI component library
+- **Interactive Web Interface**: Built with React 18+ and Vite for smooth browsing experience
+- **Dark/Light Theme Toggle**: Seamlessly switch between fantasy (light) and Dark themes with persistent preferences
+- **Responsive Design**: Mobile-first design with collapsible drawer navigation for all screen sizes
 - **Detailed Permission Breakdown**: View permissions by CRUD operations (Create, Read, Update, Delete)
-- **Resource and Data Source Support**: Both Terraform resources and data sources are covered
-- **Search and Filter**: Easily find specific AWS services and resources
+- **Resource and Data Source Support**: Visual badges distinguish between Terraform resources and data sources
+- **Real-time Search**: Filter resources within a service with instant search functionality
+- **Accessibility First**: WCAG 2.1 AA compliant with keyboard navigation, ARIA labels, and screen reader support
 - **Real-time Data**: Permissions are extracted directly from Terraform AWS Provider source code
+
+## 🎯 How to Use
+
+1. **Select a Service**: Browse the alphabetically organized sidebar (A-Z) and click any AWS service
+2. **View Resources**: The main content area displays all resources for the selected service
+3. **Search Resources**: Use the search box to filter resources by name or type
+4. **View Permissions**: Click any resource to expand and view its required IAM permissions
+5. **Toggle Theme**: Use the theme switcher in the top-right corner to switch between light and dark modes
+
+### Navigation Pattern
+
+```
+Sidebar (Left)          →  Content Area (Right)
+─────────────────          ──────────────────────
+A                          [Service Name] Resources
+├─ API Gateway            
+├─ App Config              🔍 Search: [____________]
+└─ AppSync                
+                           📋 45 of 100 resources
+B                          
+├─ Backup                  ▶ aws_s3_bucket [Resource]
+└─ Batch                   ▼ aws_s3_bucket_policy [Resource]
+                              📝 Required Permissions
+C                                 • Create: s3:PutBucketPolicy
+├─ CloudFormation                 • Read: s3:GetBucketPolicy
+├─ CloudFront                     • Update: s3:PutBucketPolicy
+└─ CloudWatch                     • Delete: s3:DeleteBucketPolicy
+```
+
+## 🎨 UI Design
+
+The application features a modern, clean interface powered by:
+- **DaisyUI v4.x**: Component library for consistent, beautiful UI elements
+- **TailwindCSS v3.x**: Utility-first CSS framework for responsive design
+- **fantasy Theme**: Primary light theme with purple/pink gradient accents
+- **Dark Theme**: Complementary dark theme for low-light environments
+- **Card-based Layout**: Organized content sections with proper spacing and hierarchy
+- **Interactive Badges**: Color-coded tags for permissions, resources, and datasources
 
 ## 🚀 Quick Start
 
@@ -49,19 +92,24 @@ pnpm preview
 
 ```
 tf-grant-less/
-├── index.html                    # Main HTML entry point
+├── index.html                    # Main HTML entry point with meta tags
 ├── package.json                  # Node.js dependencies and scripts
 ├── pnpm-lock.yaml               # Lock file for pnpm dependencies
 ├── vite.config.js               # Vite build configuration
+├── tailwind.config.js           # TailwindCSS and DaisyUI configuration
+├── postcss.config.js            # PostCSS configuration
 ├── 
 ├── src/                         # React application source code
-│   ├── App.jsx                  # Main application component
-│   ├── App.css                  # Application styles
+│   ├── App.jsx                  # Main app with drawer layout & state management
 │   ├── main.jsx                 # React application entry point
-│   └── components/              # React components
-│       ├── Navigation.jsx       # Service navigation sidebar
-│       ├── ResourceList.jsx     # Resource listing component
-│       └── ContentViewer.jsx    # Permission details viewer
+│   ├── index.css                # TailwindCSS directives
+│   ├── utils/                   # Utility functions
+│   │   ├── theme.js             # Theme management (localStorage, system detection)
+│   │   └── serviceFormatter.js  # Service name formatting and grouping utilities
+│   └── components/              # React components (DaisyUI-based)
+│       ├── Navigation.jsx       # Service navigation with alphabetical grouping
+│       ├── ContentViewer.jsx    # Resource list with search and inline permissions
+│       └── ErrorBoundary.jsx    # Error handling component
 │
 ├── assets/                      # Permission data (260+ AWS services)
 │   ├── master.json             # Index of all AWS services
@@ -83,6 +131,10 @@ tf-grant-less/
 │   │       └── permissions/    # Final permission JSON files
 │   └── tools/                  # Go-based analysis tools
 │
+├── plan/                        # Design and implementation documentation
+│   ├── design-ui-daisyui-redesign.md          # UI redesign specification
+│   └── design-ui-daisyui-implementation-1.md  # Implementation plan
+│
 └── favicon_io/                 # Favicon files for web app
     ├── favicon.ico
     ├── favicon-32x32.png
@@ -93,12 +145,23 @@ tf-grant-less/
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React 18 with Vite
-- **Build Tool**: Vite 6.x with custom plugins
-- **Package Manager**: pnpm
-- **Linting**: ESLint with React-specific rules
-- **Analysis Tools**: Go-based static analysis tools
-- **Data Format**: JSON for permission mappings
+### Frontend
+- **React 18.3.1**: Modern React with hooks for component logic
+- **Vite 6.0.1**: Lightning-fast build tool and dev server with HMR
+- **TailwindCSS 3.4.0**: Utility-first CSS framework for rapid UI development
+- **DaisyUI 4.12.0**: Component library with pre-built, accessible components
+- **PostCSS 8.4.0**: CSS transformation with Autoprefixer for browser compatibility
+
+### Development Tools
+- **ESLint**: Code quality and consistency enforcement
+- **pnpm**: Fast, disk space efficient package manager
+- **Go**: Static analysis tools for permission extraction
+
+### Design System
+- **fantasy Theme**: Primary light theme with purple/pink gradients
+- **Dark Theme**: High-contrast dark theme for reduced eye strain
+- **Responsive Breakpoints**: Mobile-first (640px, 768px, 1024px, 1280px, 1536px)
+- **Accessibility**: WCAG 2.1 AA compliant with semantic HTML and ARIA labels
 
 ## 📊 Data Structure
 
@@ -134,6 +197,26 @@ Each AWS resource has its permissions organized by operation type:
 - **Resource & Data Sources**: Both Terraform resources and data sources
 - **Master Index**: Hierarchical organization for efficient loading
 - **Real-time Updates**: Generated from latest Terraform AWS Provider code
+
+## ⌨️ Keyboard Shortcuts & Navigation
+
+The application is fully keyboard accessible:
+
+- **Tab/Shift+Tab**: Navigate through interactive elements
+- **Enter**: Select services, resources, or activate buttons
+- **Escape**: Close mobile drawer menu
+- **/** (Coming soon): Focus search input
+- **Skip to main content**: Press Tab on page load to access skip link
+
+## ♿ Accessibility Features
+
+- **Semantic HTML**: Proper use of `nav`, `main`, `aside`, `article` elements
+- **ARIA Labels**: Descriptive labels for all interactive elements
+- **Focus Indicators**: Visible focus states on all interactive elements
+- **Color Contrast**: WCAG 2.1 AA compliant contrast ratios
+- **Screen Reader Support**: Properly labeled regions and controls
+- **Keyboard Navigation**: Full keyboard access without mouse
+- **Responsive Text**: Scalable font sizes that respect user preferences
 
 ## 🔧 Development
 
