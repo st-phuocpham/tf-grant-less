@@ -26,16 +26,17 @@ func main() {
 	inputDir := flag.String("d", "", "directory containing .dot.label.txt files")
 	outDir := flag.String("o", ".", "output directory for JSON files")
 	service := flag.String("service", "", "service name for resource-master.json asset path")
+	exceptionMapping := flag.String("exception-mapping", "", "optional JSON file for permission exception mappings")
 	flag.Parse()
 
 	if *master == "" || *inputDir == "" {
-		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir]")
+		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir] [-exception-mapping mapping.json]")
 		os.Exit(2)
 	}
 
 	if *service == "" {
 		fmt.Fprintln(os.Stderr, "error: -service is required")
-		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir]")
+		fmt.Fprintln(os.Stderr, "usage: collect_permissions -master master.json -d labels_dir -service name [-o out_dir] [-exception-mapping mapping.json]")
 		os.Exit(2)
 	}
 
@@ -55,6 +56,16 @@ func main() {
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "failed to read master file %s: %s\n", *master, err)
 		os.Exit(1)
+	}
+
+	// Read exception mapping file if provided
+	var exceptionMap map[string]map[string][]string
+	if *exceptionMapping != "" {
+		exceptionMap, err = readExceptionMapping(*exceptionMapping)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "failed to read exception mapping file %s: %s\n", *exceptionMapping, err)
+			os.Exit(1)
+		}
 	}
 
 	// filename regex: ^(<prefix>)(Create|Read|Update|Delete)\.dot\.label\.txt$
@@ -122,6 +133,18 @@ func main() {
 						if idx := strings.Index(api, "."); idx != -1 {
 							api = api[:idx] + ":" + api[idx+1:]
 						}
+
+						// Apply exception mapping if available
+						if exceptionMap != nil {
+							if replacements := getExceptionMappingReplacements(api, exceptionMap); replacements != nil {
+								// Add all replacement permissions instead of the original
+								for _, replacement := range replacements {
+									set[replacement] = struct{}{}
+								}
+								continue
+							}
+						}
+
 						set[api] = struct{}{}
 					}
 				}
@@ -235,6 +258,45 @@ func readJSONMaster(path string) (map[string]string, error) {
 	}
 
 	return mapping, nil
+}
+
+func readExceptionMapping(path string) (map[string]map[string][]string, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return nil, err
+	}
+
+	var mapping map[string]map[string][]string
+	if err := json.Unmarshal(data, &mapping); err != nil {
+		return nil, fmt.Errorf("failed to parse exception mapping JSON from %s: %w", path, err)
+	}
+
+	return mapping, nil
+}
+
+// getExceptionMappingReplacements checks if a permission has exception mappings
+// Returns the replacement permissions if found, nil otherwise
+func getExceptionMappingReplacements(permission string, exceptionMap map[string]map[string][]string) []string {
+	// Extract service from permission (before the colon)
+	idx := strings.Index(permission, ":")
+	if idx == -1 {
+		return nil
+	}
+	service := permission[:idx]
+
+	// Check if service exists in exception mapping
+	serviceMap, exists := exceptionMap[service]
+	if !exists {
+		return nil
+	}
+
+	// Check if permission exists in service mapping
+	replacements, exists := serviceMap[permission]
+	if !exists {
+		return nil
+	}
+
+	return replacements
 }
 
 func readLines(path string) ([]string, error) {

@@ -28,4 +28,6 @@ done
 # Collect permissions based on the extracted labels
 go run ./tools/collect_permissions/main.go \
     -master ./service/$SERVICE/terraform_resource_mapping.json \
-    -d ./service/$SERVICE/label_only -o ../assets/$SERVICE -service $SERVICE
+    -d ./service/$SERVICE/label_only \
+    -exception-mapping ./tools/collect_permissions/exception-mapping.json \
+    -o ../assets/$SERVICE -service $SERVICE

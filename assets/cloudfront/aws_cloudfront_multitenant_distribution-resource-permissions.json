@@ -1,8 +1,9 @@
 {
     "aws_cloudfront_multitenant_distribution": {
         "create": [
-            "cloudfront:CreateDistributionWithTags",
-            "cloudfront:GetDistribution"
+            "cloudfront:CreateDistribution",
+            "cloudfront:GetDistribution",
+            "cloudfront:TagResource"
         ],
         "delete": [
             "cloudfront:DeleteDistribution",

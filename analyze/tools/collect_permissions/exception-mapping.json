@@ -1,0 +1,8 @@
+{
+  "cloudfront": {
+    "cloudfront:CreateDistributionWithTags": [
+      "cloudfront:CreateDistribution",
+      "cloudfront:TagResource"
+    ]
+  }
+}
