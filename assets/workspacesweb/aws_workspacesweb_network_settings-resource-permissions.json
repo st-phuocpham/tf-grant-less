@@ -1,18 +1,18 @@
 {
     "aws_workspacesweb_network_settings": {
         "create": [
-            "workspacesweb:CreateNetworkSettings",
-            "workspacesweb:GetNetworkSettings"
+            "workspaces-web:CreateNetworkSettings",
+            "workspaces-web:GetNetworkSettings"
         ],
         "delete": [
-            "workspacesweb:DeleteNetworkSettings"
+            "workspaces-web:DeleteNetworkSettings"
         ],
         "put": [],
         "read": [
-            "workspacesweb:GetNetworkSettings"
+            "workspaces-web:GetNetworkSettings"
         ],
         "update": [
-            "workspacesweb:UpdateNetworkSettings"
+            "workspaces-web:UpdateNetworkSettings"
         ]
     }
 }

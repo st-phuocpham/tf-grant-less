@@ -1,22 +1,22 @@
 {
     "aws_route53recoveryreadiness_resource_set": {
         "create": [
-            "route53recoveryreadiness:CreateResourceSet",
-            "route53recoveryreadiness:GetResourceSet",
-            "route53recoveryreadiness:TagResource",
-            "route53recoveryreadiness:UntagResource"
+            "route53-recovery-readiness:CreateResourceSet",
+            "route53-recovery-readiness:GetResourceSet",
+            "route53-recovery-readiness:TagResource",
+            "route53-recovery-readiness:UntagResource"
         ],
         "delete": [
-            "route53recoveryreadiness:DeleteResourceSet",
-            "route53recoveryreadiness:GetResourceSet"
+            "route53-recovery-readiness:DeleteResourceSet",
+            "route53-recovery-readiness:GetResourceSet"
         ],
         "put": [],
         "read": [
-            "route53recoveryreadiness:GetResourceSet"
+            "route53-recovery-readiness:GetResourceSet"
         ],
         "update": [
-            "route53recoveryreadiness:GetResourceSet",
-            "route53recoveryreadiness:UpdateResourceSet"
+            "route53-recovery-readiness:GetResourceSet",
+            "route53-recovery-readiness:UpdateResourceSet"
         ]
     }
 }

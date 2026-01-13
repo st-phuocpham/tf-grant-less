@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "vpclattice:GetListener"
+            "vpc-lattice:GetListener"
         ],
         "update": []
     }

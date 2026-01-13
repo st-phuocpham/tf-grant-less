@@ -1,21 +1,21 @@
 {
     "aws_resourceexplorer2_index": {
         "create": [
-            "resourceexplorer2:CreateIndex",
-            "resourceexplorer2:GetIndex",
-            "resourceexplorer2:UpdateIndexType"
+            "resource-explorer-2:CreateIndex",
+            "resource-explorer-2:GetIndex",
+            "resource-explorer-2:UpdateIndexType"
         ],
         "delete": [
-            "resourceexplorer2:DeleteIndex",
-            "resourceexplorer2:GetIndex"
+            "resource-explorer-2:DeleteIndex",
+            "resource-explorer-2:GetIndex"
         ],
         "put": [],
         "read": [
-            "resourceexplorer2:GetIndex"
+            "resource-explorer-2:GetIndex"
         ],
         "update": [
-            "resourceexplorer2:GetIndex",
-            "resourceexplorer2:UpdateIndexType"
+            "resource-explorer-2:GetIndex",
+            "resource-explorer-2:UpdateIndexType"
         ]
     }
 }

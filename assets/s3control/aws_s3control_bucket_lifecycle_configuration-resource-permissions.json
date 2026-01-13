@@ -1,19 +1,19 @@
 {
     "aws_s3control_bucket_lifecycle_configuration": {
         "create": [
-            "s3control:GetBucketLifecycleConfiguration",
-            "s3control:PutBucketLifecycleConfiguration"
+            "s3-control:GetBucketLifecycleConfiguration",
+            "s3-control:PutBucketLifecycleConfiguration"
         ],
         "delete": [
-            "s3control:DeleteBucketLifecycleConfiguration"
+            "s3-control:DeleteBucketLifecycleConfiguration"
         ],
         "put": [],
         "read": [
-            "s3control:GetBucketLifecycleConfiguration"
+            "s3-control:GetBucketLifecycleConfiguration"
         ],
         "update": [
-            "s3control:GetBucketLifecycleConfiguration",
-            "s3control:PutBucketLifecycleConfiguration"
+            "s3-control:GetBucketLifecycleConfiguration",
+            "s3-control:PutBucketLifecycleConfiguration"
         ]
     }
 }

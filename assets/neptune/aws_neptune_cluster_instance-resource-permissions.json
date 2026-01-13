@@ -1,23 +1,23 @@
 {
     "aws_neptune_cluster_instance": {
         "create": [
-            "neptune:CreateDBInstance",
-            "neptune:DescribeDBClusters",
-            "neptune:DescribeDBInstances"
+            "neptune-db:CreateDBInstance",
+            "neptune-db:DescribeDBClusters",
+            "neptune-db:DescribeDBInstances"
         ],
         "delete": [
-            "neptune:DeleteDBInstance",
-            "neptune:DescribeDBInstances"
+            "neptune-db:DeleteDBInstance",
+            "neptune-db:DescribeDBInstances"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeDBClusters",
-            "neptune:DescribeDBInstances"
+            "neptune-db:DescribeDBClusters",
+            "neptune-db:DescribeDBInstances"
         ],
         "update": [
-            "neptune:DescribeDBClusters",
-            "neptune:DescribeDBInstances",
-            "neptune:ModifyDBInstance"
+            "neptune-db:DescribeDBClusters",
+            "neptune-db:DescribeDBInstances",
+            "neptune-db:ModifyDBInstance"
         ]
     }
 }

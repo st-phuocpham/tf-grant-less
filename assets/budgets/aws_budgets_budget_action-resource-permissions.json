@@ -1,0 +1,19 @@
+{
+    "aws_budgets_budget_action": {
+        "create": [
+            "budgets:CreateBudgetAction",
+            "budgets:DescribeBudgetAction"
+        ],
+        "delete": [
+            "budgets:DeleteBudgetAction"
+        ],
+        "put": [],
+        "read": [
+            "budgets:DescribeBudgetAction"
+        ],
+        "update": [
+            "budgets:DescribeBudgetAction",
+            "budgets:UpdateBudgetAction"
+        ]
+    }
+}

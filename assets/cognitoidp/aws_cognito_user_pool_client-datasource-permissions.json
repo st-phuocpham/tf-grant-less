@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "cognitoidentityprovider:DescribeUserPoolClient"
+            "cognito-identity:DescribeUserPoolClient"
         ],
         "update": []
     }

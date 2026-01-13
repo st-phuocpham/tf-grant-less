@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "cognitoidentity:DescribeIdentityPool",
-            "cognitoidentity:ListIdentityPools"
+            "cognito-identity:DescribeIdentityPool",
+            "cognito-identity:ListIdentityPools"
         ],
         "update": []
     }

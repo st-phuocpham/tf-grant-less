@@ -1,18 +1,18 @@
 {
     "aws_api_gateway_method_response": {
         "create": [
-            "apigateway:PutMethodResponse"
+            "execute-api:PutMethodResponse"
         ],
         "delete": [
-            "apigateway:DeleteMethodResponse"
+            "execute-api:DeleteMethodResponse"
         ],
         "put": [],
         "read": [
-            "apigateway:GetMethodResponse"
+            "execute-api:GetMethodResponse"
         ],
         "update": [
-            "apigateway:GetMethodResponse",
-            "apigateway:UpdateMethodResponse"
+            "execute-api:GetMethodResponse",
+            "execute-api:UpdateMethodResponse"
         ]
     }
 }

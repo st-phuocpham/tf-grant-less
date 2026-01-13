@@ -1,23 +1,23 @@
 {
     "aws_efs_mount_target": {
         "create": [
-            "efs:CreateMountTarget",
-            "efs:DescribeMountTargetSecurityGroups",
-            "efs:DescribeMountTargets"
+            "elasticfilesystem:CreateMountTarget",
+            "elasticfilesystem:DescribeMountTargetSecurityGroups",
+            "elasticfilesystem:DescribeMountTargets"
         ],
         "delete": [
-            "efs:DeleteMountTarget",
-            "efs:DescribeMountTargets"
+            "elasticfilesystem:DeleteMountTarget",
+            "elasticfilesystem:DescribeMountTargets"
         ],
         "put": [],
         "read": [
-            "efs:DescribeMountTargetSecurityGroups",
-            "efs:DescribeMountTargets"
+            "elasticfilesystem:DescribeMountTargetSecurityGroups",
+            "elasticfilesystem:DescribeMountTargets"
         ],
         "update": [
-            "efs:DescribeMountTargetSecurityGroups",
-            "efs:DescribeMountTargets",
-            "efs:ModifyMountTargetSecurityGroups"
+            "elasticfilesystem:DescribeMountTargetSecurityGroups",
+            "elasticfilesystem:DescribeMountTargets",
+            "elasticfilesystem:ModifyMountTargetSecurityGroups"
         ]
     }
 }

@@ -1,31 +1,31 @@
 {
     "aws_kinesis_stream": {
         "create": [
-            "kinesis:CreateStream",
-            "kinesis:DescribeStreamSummary",
-            "kinesis:EnableEnhancedMonitoring",
-            "kinesis:IncreaseStreamRetentionPeriod",
-            "kinesis:StartStreamEncryption"
+            "firehose:CreateStream",
+            "firehose:DescribeStreamSummary",
+            "firehose:EnableEnhancedMonitoring",
+            "firehose:IncreaseStreamRetentionPeriod",
+            "firehose:StartStreamEncryption"
         ],
         "delete": [
-            "kinesis:DeleteStream",
-            "kinesis:DescribeStreamSummary"
+            "firehose:DeleteStream",
+            "firehose:DescribeStreamSummary"
         ],
         "put": [],
         "read": [
-            "kinesis:DescribeStreamSummary"
+            "firehose:DescribeStreamSummary"
         ],
         "update": [
-            "kinesis:DecreaseStreamRetentionPeriod",
-            "kinesis:DescribeStreamSummary",
-            "kinesis:DisableEnhancedMonitoring",
-            "kinesis:EnableEnhancedMonitoring",
-            "kinesis:IncreaseStreamRetentionPeriod",
-            "kinesis:StartStreamEncryption",
-            "kinesis:StopStreamEncryption",
-            "kinesis:UpdateMaxRecordSize",
-            "kinesis:UpdateShardCount",
-            "kinesis:UpdateStreamMode"
+            "firehose:DecreaseStreamRetentionPeriod",
+            "firehose:DescribeStreamSummary",
+            "firehose:DisableEnhancedMonitoring",
+            "firehose:EnableEnhancedMonitoring",
+            "firehose:IncreaseStreamRetentionPeriod",
+            "firehose:StartStreamEncryption",
+            "firehose:StopStreamEncryption",
+            "firehose:UpdateMaxRecordSize",
+            "firehose:UpdateShardCount",
+            "firehose:UpdateStreamMode"
         ]
     }
 }

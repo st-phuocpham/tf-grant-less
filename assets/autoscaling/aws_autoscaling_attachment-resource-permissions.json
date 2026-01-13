@@ -1,17 +1,17 @@
 {
     "aws_autoscaling_attachment": {
         "create": [
-            "autoscaling:AttachLoadBalancerTargetGroups",
-            "autoscaling:AttachLoadBalancers",
-            "autoscaling:DescribeAutoScalingGroups"
+            "application-autoscaling:AttachLoadBalancerTargetGroups",
+            "application-autoscaling:AttachLoadBalancers",
+            "application-autoscaling:DescribeAutoScalingGroups"
         ],
         "delete": [
-            "autoscaling:DetachLoadBalancerTargetGroups",
-            "autoscaling:DetachLoadBalancers"
+            "application-autoscaling:DetachLoadBalancerTargetGroups",
+            "application-autoscaling:DetachLoadBalancers"
         ],
         "put": [],
         "read": [
-            "autoscaling:DescribeAutoScalingGroups"
+            "application-autoscaling:DescribeAutoScalingGroups"
         ],
         "update": []
     }

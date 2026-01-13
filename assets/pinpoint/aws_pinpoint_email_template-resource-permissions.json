@@ -1,18 +1,18 @@
 {
     "aws_pinpoint_email_template": {
         "create": [
-            "pinpoint:CreateEmailTemplate"
+            "mobiletargeting:CreateEmailTemplate"
         ],
         "delete": [
-            "pinpoint:DeleteEmailTemplate"
+            "mobiletargeting:DeleteEmailTemplate"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetEmailTemplate"
+            "mobiletargeting:GetEmailTemplate"
         ],
         "update": [
-            "pinpoint:GetEmailTemplate",
-            "pinpoint:UpdateEmailTemplate"
+            "mobiletargeting:GetEmailTemplate",
+            "mobiletargeting:UpdateEmailTemplate"
         ]
     }
 }

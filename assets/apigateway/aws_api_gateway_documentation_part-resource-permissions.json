@@ -1,19 +1,19 @@
 {
     "aws_api_gateway_documentation_part": {
         "create": [
-            "apigateway:CreateDocumentationPart",
-            "apigateway:GetDocumentationPart"
+            "execute-api:CreateDocumentationPart",
+            "execute-api:GetDocumentationPart"
         ],
         "delete": [
-            "apigateway:DeleteDocumentationPart"
+            "execute-api:DeleteDocumentationPart"
         ],
         "put": [],
         "read": [
-            "apigateway:GetDocumentationPart"
+            "execute-api:GetDocumentationPart"
         ],
         "update": [
-            "apigateway:GetDocumentationPart",
-            "apigateway:UpdateDocumentationPart"
+            "execute-api:GetDocumentationPart",
+            "execute-api:UpdateDocumentationPart"
         ]
     }
 }

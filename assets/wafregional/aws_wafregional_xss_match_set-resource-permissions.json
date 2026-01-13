@@ -1,21 +1,21 @@
 {
     "aws_wafregional_xss_match_set": {
         "create": [
-            "wafregional:CreateXssMatchSet",
-            "wafregional:GetXssMatchSet",
-            "wafregional:UpdateXssMatchSet"
+            "waf-regional:CreateXssMatchSet",
+            "waf-regional:GetXssMatchSet",
+            "waf-regional:UpdateXssMatchSet"
         ],
         "delete": [
-            "wafregional:DeleteXssMatchSet",
-            "wafregional:UpdateXssMatchSet"
+            "waf-regional:DeleteXssMatchSet",
+            "waf-regional:UpdateXssMatchSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetXssMatchSet"
+            "waf-regional:GetXssMatchSet"
         ],
         "update": [
-            "wafregional:GetXssMatchSet",
-            "wafregional:UpdateXssMatchSet"
+            "waf-regional:GetXssMatchSet",
+            "waf-regional:UpdateXssMatchSet"
         ]
     }
 }

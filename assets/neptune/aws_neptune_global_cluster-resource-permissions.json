@@ -1,23 +1,23 @@
 {
     "aws_neptune_global_cluster": {
         "create": [
-            "neptune:CreateGlobalCluster",
-            "neptune:DescribeGlobalClusters"
+            "neptune-db:CreateGlobalCluster",
+            "neptune-db:DescribeGlobalClusters"
         ],
         "delete": [
-            "neptune:DeleteGlobalCluster",
-            "neptune:DescribeGlobalClusters",
-            "neptune:RemoveFromGlobalCluster"
+            "neptune-db:DeleteGlobalCluster",
+            "neptune-db:DescribeGlobalClusters",
+            "neptune-db:RemoveFromGlobalCluster"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeGlobalClusters"
+            "neptune-db:DescribeGlobalClusters"
         ],
         "update": [
-            "neptune:DescribeDBClusters",
-            "neptune:DescribeGlobalClusters",
-            "neptune:ModifyDBCluster",
-            "neptune:ModifyGlobalCluster"
+            "neptune-db:DescribeDBClusters",
+            "neptune-db:DescribeGlobalClusters",
+            "neptune-db:ModifyDBCluster",
+            "neptune-db:ModifyGlobalCluster"
         ]
     }
 }

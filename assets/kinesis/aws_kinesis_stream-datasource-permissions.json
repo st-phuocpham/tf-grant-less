@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "kinesis:DescribeStreamSummary",
-            "kinesis:ListShards"
+            "firehose:DescribeStreamSummary",
+            "firehose:ListShards"
         ],
         "update": []
     }

@@ -2,14 +2,14 @@
     "aws_api_gateway_gateway_response": {
         "create": [],
         "delete": [
-            "apigateway:DeleteGatewayResponse"
+            "execute-api:DeleteGatewayResponse"
         ],
         "put": [
-            "apigateway:GetGatewayResponse",
-            "apigateway:PutGatewayResponse"
+            "execute-api:GetGatewayResponse",
+            "execute-api:PutGatewayResponse"
         ],
         "read": [
-            "apigateway:GetGatewayResponse"
+            "execute-api:GetGatewayResponse"
         ],
         "update": []
     }

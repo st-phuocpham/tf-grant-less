@@ -1,17 +1,17 @@
 {
     "aws_paymentcryptography_key_alias": {
         "create": [
-            "paymentcryptography:CreateAlias"
+            "payment-cryptography:CreateAlias"
         ],
         "delete": [
-            "paymentcryptography:DeleteAlias"
+            "payment-cryptography:DeleteAlias"
         ],
         "put": [],
         "read": [
-            "paymentcryptography:GetAlias"
+            "payment-cryptography:GetAlias"
         ],
         "update": [
-            "paymentcryptography:UpdateAlias"
+            "payment-cryptography:UpdateAlias"
         ]
     }
 }

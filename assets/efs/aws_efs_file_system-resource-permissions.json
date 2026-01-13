@@ -1,27 +1,27 @@
 {
     "aws_efs_file_system": {
         "create": [
-            "efs:CreateFileSystem",
-            "efs:DescribeFileSystems",
-            "efs:DescribeLifecycleConfiguration",
-            "efs:PutLifecycleConfiguration",
-            "efs:UpdateFileSystemProtection"
+            "elasticfilesystem:CreateFileSystem",
+            "elasticfilesystem:DescribeFileSystems",
+            "elasticfilesystem:DescribeLifecycleConfiguration",
+            "elasticfilesystem:PutLifecycleConfiguration",
+            "elasticfilesystem:UpdateFileSystemProtection"
         ],
         "delete": [
-            "efs:DeleteFileSystem",
-            "efs:DescribeFileSystems"
+            "elasticfilesystem:DeleteFileSystem",
+            "elasticfilesystem:DescribeFileSystems"
         ],
         "put": [],
         "read": [
-            "efs:DescribeFileSystems",
-            "efs:DescribeLifecycleConfiguration"
+            "elasticfilesystem:DescribeFileSystems",
+            "elasticfilesystem:DescribeLifecycleConfiguration"
         ],
         "update": [
-            "efs:DescribeFileSystems",
-            "efs:DescribeLifecycleConfiguration",
-            "efs:PutLifecycleConfiguration",
-            "efs:UpdateFileSystem",
-            "efs:UpdateFileSystemProtection"
+            "elasticfilesystem:DescribeFileSystems",
+            "elasticfilesystem:DescribeLifecycleConfiguration",
+            "elasticfilesystem:PutLifecycleConfiguration",
+            "elasticfilesystem:UpdateFileSystem",
+            "elasticfilesystem:UpdateFileSystemProtection"
         ]
     }
 }

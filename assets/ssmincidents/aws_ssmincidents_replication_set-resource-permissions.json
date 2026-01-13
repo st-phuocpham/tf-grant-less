@@ -1,20 +1,20 @@
 {
     "aws_ssmincidents_replication_set": {
         "create": [
-            "ssmincidents:CreateReplicationSet",
-            "ssmincidents:GetReplicationSet"
+            "ssm-incidents:CreateReplicationSet",
+            "ssm-incidents:GetReplicationSet"
         ],
         "delete": [
-            "ssmincidents:DeleteReplicationSet",
-            "ssmincidents:GetReplicationSet"
+            "ssm-incidents:DeleteReplicationSet",
+            "ssm-incidents:GetReplicationSet"
         ],
         "put": [],
         "read": [
-            "ssmincidents:GetReplicationSet"
+            "ssm-incidents:GetReplicationSet"
         ],
         "update": [
-            "ssmincidents:GetReplicationSet",
-            "ssmincidents:UpdateReplicationSet"
+            "ssm-incidents:GetReplicationSet",
+            "ssm-incidents:UpdateReplicationSet"
         ]
     }
 }

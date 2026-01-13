@@ -1,19 +1,19 @@
 {
     "aws_licensemanager_grant": {
         "create": [
-            "licensemanager:CreateGrant",
-            "licensemanager:GetGrant"
+            "license-manager:CreateGrant",
+            "license-manager:GetGrant"
         ],
         "delete": [
-            "licensemanager:DeleteGrant"
+            "license-manager:DeleteGrant"
         ],
         "put": [],
         "read": [
-            "licensemanager:GetGrant"
+            "license-manager:GetGrant"
         ],
         "update": [
-            "licensemanager:CreateGrantVersion",
-            "licensemanager:GetGrant"
+            "license-manager:CreateGrantVersion",
+            "license-manager:GetGrant"
         ]
     }
 }

@@ -1,20 +1,20 @@
 {
     "aws_api_gateway_authorizer": {
         "create": [
-            "apigateway:CreateAuthorizer",
-            "apigateway:GetAuthorizer",
-            "apigateway:UpdateAuthorizer"
+            "execute-api:CreateAuthorizer",
+            "execute-api:GetAuthorizer",
+            "execute-api:UpdateAuthorizer"
         ],
         "delete": [
-            "apigateway:DeleteAuthorizer"
+            "execute-api:DeleteAuthorizer"
         ],
         "put": [],
         "read": [
-            "apigateway:GetAuthorizer"
+            "execute-api:GetAuthorizer"
         ],
         "update": [
-            "apigateway:GetAuthorizer",
-            "apigateway:UpdateAuthorizer"
+            "execute-api:GetAuthorizer",
+            "execute-api:UpdateAuthorizer"
         ]
     }
 }

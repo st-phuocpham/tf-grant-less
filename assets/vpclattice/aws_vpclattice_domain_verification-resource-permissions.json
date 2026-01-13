@@ -1,15 +1,15 @@
 {
     "aws_vpclattice_domain_verification": {
         "create": [
-            "vpclattice:GetDomainVerification",
-            "vpclattice:StartDomainVerification"
+            "vpc-lattice:GetDomainVerification",
+            "vpc-lattice:StartDomainVerification"
         ],
         "delete": [
-            "vpclattice:DeleteDomainVerification"
+            "vpc-lattice:DeleteDomainVerification"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetDomainVerification"
+            "vpc-lattice:GetDomainVerification"
         ],
         "update": []
     }

@@ -2,15 +2,15 @@
     "aws_api_gateway_method_settings": {
         "create": [],
         "delete": [
-            "apigateway:UpdateStage"
+            "execute-api:UpdateStage"
         ],
         "put": [],
         "read": [
-            "apigateway:GetStage"
+            "execute-api:GetStage"
         ],
         "update": [
-            "apigateway:GetStage",
-            "apigateway:UpdateStage"
+            "execute-api:GetStage",
+            "execute-api:UpdateStage"
         ]
     }
 }

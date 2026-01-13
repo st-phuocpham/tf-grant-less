@@ -1,25 +1,25 @@
 {
     "aws_workspacesweb_trust_store": {
         "create": [
-            "workspacesweb:CreateTrustStore",
-            "workspacesweb:GetTrustStore",
-            "workspacesweb:GetTrustStoreCertificate",
-            "workspacesweb:ListTrustStoreCertificates"
+            "workspaces-web:CreateTrustStore",
+            "workspaces-web:GetTrustStore",
+            "workspaces-web:GetTrustStoreCertificate",
+            "workspaces-web:ListTrustStoreCertificates"
         ],
         "delete": [
-            "workspacesweb:DeleteTrustStore"
+            "workspaces-web:DeleteTrustStore"
         ],
         "put": [],
         "read": [
-            "workspacesweb:GetTrustStore",
-            "workspacesweb:GetTrustStoreCertificate",
-            "workspacesweb:ListTrustStoreCertificates"
+            "workspaces-web:GetTrustStore",
+            "workspaces-web:GetTrustStoreCertificate",
+            "workspaces-web:ListTrustStoreCertificates"
         ],
         "update": [
-            "workspacesweb:GetTrustStore",
-            "workspacesweb:GetTrustStoreCertificate",
-            "workspacesweb:ListTrustStoreCertificates",
-            "workspacesweb:UpdateTrustStore"
+            "workspaces-web:GetTrustStore",
+            "workspaces-web:GetTrustStoreCertificate",
+            "workspaces-web:ListTrustStoreCertificates",
+            "workspaces-web:UpdateTrustStore"
         ]
     }
 }

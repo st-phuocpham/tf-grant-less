@@ -1,24 +1,24 @@
 {
     "aws_bedrockagent_agent_collaborator": {
         "create": [
-            "bedrockagent:AssociateAgentCollaborator",
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent"
+            "bedrock-agent:AssociateAgentCollaborator",
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent"
         ],
         "delete": [
-            "bedrockagent:DisassociateAgentCollaborator",
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent",
-            "bedrockagent:UpdateAgent"
+            "bedrock-agent:DisassociateAgentCollaborator",
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent",
+            "bedrock-agent:UpdateAgent"
         ],
         "put": [],
         "read": [
-            "bedrockagent:GetAgentCollaborator"
+            "bedrock-agent:GetAgentCollaborator"
         ],
         "update": [
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent",
-            "bedrockagent:UpdateAgentCollaborator"
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent",
+            "bedrock-agent:UpdateAgentCollaborator"
         ]
     }
 }

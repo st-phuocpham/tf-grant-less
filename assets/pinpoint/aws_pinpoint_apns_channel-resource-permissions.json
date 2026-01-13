@@ -2,11 +2,11 @@
     "aws_pinpoint_apns_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteApnsChannel"
+            "mobiletargeting:DeleteApnsChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetApnsChannel"
+            "mobiletargeting:GetApnsChannel"
         ],
         "update": []
     }

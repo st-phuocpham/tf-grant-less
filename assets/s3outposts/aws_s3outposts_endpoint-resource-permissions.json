@@ -1,15 +1,15 @@
 {
     "aws_s3outposts_endpoint": {
         "create": [
-            "s3outposts:CreateEndpoint",
-            "s3outposts:ListEndpoints"
+            "s3-outposts:CreateEndpoint",
+            "s3-outposts:ListEndpoints"
         ],
         "delete": [
-            "s3outposts:DeleteEndpoint"
+            "s3-outposts:DeleteEndpoint"
         ],
         "put": [],
         "read": [
-            "s3outposts:ListEndpoints"
+            "s3-outposts:ListEndpoints"
         ],
         "update": []
     }

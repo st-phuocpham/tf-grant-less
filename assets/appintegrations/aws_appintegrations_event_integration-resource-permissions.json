@@ -1,19 +1,19 @@
 {
     "aws_appintegrations_event_integration": {
         "create": [
-            "appintegrations:CreateEventIntegration",
-            "appintegrations:GetEventIntegration"
+            "app-integrations:CreateEventIntegration",
+            "app-integrations:GetEventIntegration"
         ],
         "delete": [
-            "appintegrations:DeleteEventIntegration"
+            "app-integrations:DeleteEventIntegration"
         ],
         "put": [],
         "read": [
-            "appintegrations:GetEventIntegration"
+            "app-integrations:GetEventIntegration"
         ],
         "update": [
-            "appintegrations:GetEventIntegration",
-            "appintegrations:UpdateEventIntegration"
+            "app-integrations:GetEventIntegration",
+            "app-integrations:UpdateEventIntegration"
         ]
     }
 }

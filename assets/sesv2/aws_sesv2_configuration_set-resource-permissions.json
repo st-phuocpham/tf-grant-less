@@ -1,24 +1,24 @@
 {
     "aws_sesv2_configuration_set": {
         "create": [
-            "sesv2:CreateConfigurationSet",
-            "sesv2:GetConfigurationSet"
+            "ses:CreateConfigurationSet",
+            "ses:GetConfigurationSet"
         ],
         "delete": [
-            "sesv2:DeleteConfigurationSet"
+            "ses:DeleteConfigurationSet"
         ],
         "put": [],
         "read": [
-            "sesv2:GetConfigurationSet"
+            "ses:GetConfigurationSet"
         ],
         "update": [
-            "sesv2:GetConfigurationSet",
-            "sesv2:PutConfigurationSetDeliveryOptions",
-            "sesv2:PutConfigurationSetReputationOptions",
-            "sesv2:PutConfigurationSetSendingOptions",
-            "sesv2:PutConfigurationSetSuppressionOptions",
-            "sesv2:PutConfigurationSetTrackingOptions",
-            "sesv2:PutConfigurationSetVdmOptions"
+            "ses:GetConfigurationSet",
+            "ses:PutConfigurationSetDeliveryOptions",
+            "ses:PutConfigurationSetReputationOptions",
+            "ses:PutConfigurationSetSendingOptions",
+            "ses:PutConfigurationSetSuppressionOptions",
+            "ses:PutConfigurationSetTrackingOptions",
+            "ses:PutConfigurationSetVdmOptions"
         ]
     }
 }

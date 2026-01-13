@@ -1,13 +1,13 @@
 {
     "aws_acmpca_certificate": {
         "create": [
-            "acmpca:GetCertificate",
-            "acmpca:IssueCertificate"
+            "acm-pca:GetCertificate",
+            "acm-pca:IssueCertificate"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "acmpca:GetCertificate"
+            "acm-pca:GetCertificate"
         ],
         "update": []
     }

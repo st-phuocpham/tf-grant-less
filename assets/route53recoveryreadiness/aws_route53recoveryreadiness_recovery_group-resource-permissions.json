@@ -1,22 +1,22 @@
 {
     "aws_route53recoveryreadiness_recovery_group": {
         "create": [
-            "route53recoveryreadiness:CreateRecoveryGroup",
-            "route53recoveryreadiness:GetRecoveryGroup",
-            "route53recoveryreadiness:TagResource",
-            "route53recoveryreadiness:UntagResource"
+            "route53-recovery-readiness:CreateRecoveryGroup",
+            "route53-recovery-readiness:GetRecoveryGroup",
+            "route53-recovery-readiness:TagResource",
+            "route53-recovery-readiness:UntagResource"
         ],
         "delete": [
-            "route53recoveryreadiness:DeleteRecoveryGroup",
-            "route53recoveryreadiness:GetRecoveryGroup"
+            "route53-recovery-readiness:DeleteRecoveryGroup",
+            "route53-recovery-readiness:GetRecoveryGroup"
         ],
         "put": [],
         "read": [
-            "route53recoveryreadiness:GetRecoveryGroup"
+            "route53-recovery-readiness:GetRecoveryGroup"
         ],
         "update": [
-            "route53recoveryreadiness:GetRecoveryGroup",
-            "route53recoveryreadiness:UpdateRecoveryGroup"
+            "route53-recovery-readiness:GetRecoveryGroup",
+            "route53-recovery-readiness:UpdateRecoveryGroup"
         ]
     }
 }

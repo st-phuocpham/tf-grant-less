@@ -1,15 +1,15 @@
 {
     "aws_emrcontainers_job_template": {
         "create": [
-            "emrcontainers:CreateJobTemplate",
-            "emrcontainers:DescribeJobTemplate"
+            "emr-containers:CreateJobTemplate",
+            "emr-containers:DescribeJobTemplate"
         ],
         "delete": [
-            "emrcontainers:DeleteJobTemplate"
+            "emr-containers:DeleteJobTemplate"
         ],
         "put": [],
         "read": [
-            "emrcontainers:DescribeJobTemplate"
+            "emr-containers:DescribeJobTemplate"
         ],
         "update": []
     }

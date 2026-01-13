@@ -1,19 +1,19 @@
 {
     "aws_vpclattice_listener_rule": {
         "create": [
-            "vpclattice:CreateRule",
-            "vpclattice:GetRule"
+            "vpc-lattice:CreateRule",
+            "vpc-lattice:GetRule"
         ],
         "delete": [
-            "vpclattice:DeleteRule"
+            "vpc-lattice:DeleteRule"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetRule"
+            "vpc-lattice:GetRule"
         ],
         "update": [
-            "vpclattice:GetRule",
-            "vpclattice:UpdateRule"
+            "vpc-lattice:GetRule",
+            "vpc-lattice:UpdateRule"
         ]
     }
 }

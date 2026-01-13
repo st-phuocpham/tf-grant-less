@@ -1,14 +1,14 @@
 {
     "aws_sesv2_tenant": {
         "create": [
-            "sesv2:CreateTenant"
+            "ses:CreateTenant"
         ],
         "delete": [
-            "sesv2:DeleteTenant"
+            "ses:DeleteTenant"
         ],
         "put": [],
         "read": [
-            "sesv2:GetTenant"
+            "ses:GetTenant"
         ],
         "update": []
     }

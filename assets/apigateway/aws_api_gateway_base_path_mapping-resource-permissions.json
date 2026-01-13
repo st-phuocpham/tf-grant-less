@@ -1,19 +1,19 @@
 {
     "aws_api_gateway_base_path_mapping": {
         "create": [
-            "apigateway:CreateBasePathMapping",
-            "apigateway:GetBasePathMapping"
+            "execute-api:CreateBasePathMapping",
+            "execute-api:GetBasePathMapping"
         ],
         "delete": [
-            "apigateway:DeleteBasePathMapping"
+            "execute-api:DeleteBasePathMapping"
         ],
         "put": [],
         "read": [
-            "apigateway:GetBasePathMapping"
+            "execute-api:GetBasePathMapping"
         ],
         "update": [
-            "apigateway:GetBasePathMapping",
-            "apigateway:UpdateBasePathMapping"
+            "execute-api:GetBasePathMapping",
+            "execute-api:UpdateBasePathMapping"
         ]
     }
 }

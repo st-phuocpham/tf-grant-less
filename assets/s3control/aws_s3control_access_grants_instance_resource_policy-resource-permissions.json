@@ -1,17 +1,17 @@
 {
     "aws_s3control_access_grants_instance_resource_policy": {
         "create": [
-            "s3control:PutAccessGrantsInstanceResourcePolicy"
+            "s3-control:PutAccessGrantsInstanceResourcePolicy"
         ],
         "delete": [
-            "s3control:DeleteAccessGrantsInstanceResourcePolicy"
+            "s3-control:DeleteAccessGrantsInstanceResourcePolicy"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessGrantsInstanceResourcePolicy"
+            "s3-control:GetAccessGrantsInstanceResourcePolicy"
         ],
         "update": [
-            "s3control:PutAccessGrantsInstanceResourcePolicy"
+            "s3-control:PutAccessGrantsInstanceResourcePolicy"
         ]
     }
 }

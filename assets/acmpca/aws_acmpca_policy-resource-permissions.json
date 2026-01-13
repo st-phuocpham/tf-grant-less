@@ -2,14 +2,14 @@
     "aws_acmpca_policy": {
         "create": [],
         "delete": [
-            "acmpca:DeletePolicy"
+            "acm-pca:DeletePolicy"
         ],
         "put": [
-            "acmpca:GetPolicy",
-            "acmpca:PutPolicy"
+            "acm-pca:GetPolicy",
+            "acm-pca:PutPolicy"
         ],
         "read": [
-            "acmpca:GetPolicy"
+            "acm-pca:GetPolicy"
         ],
         "update": []
     }

@@ -1,16 +1,16 @@
 {
     "aws_dms_s3_endpoint": {
         "create": [
-            "databasemigrationservice:CreateEndpoint",
-            "databasemigrationservice:ModifyEndpoint"
+            "dms:CreateEndpoint",
+            "dms:ModifyEndpoint"
         ],
         "delete": [
-            "databasemigrationservice:DeleteEndpoint"
+            "dms:DeleteEndpoint"
         ],
         "put": [],
         "read": [],
         "update": [
-            "databasemigrationservice:ModifyEndpoint"
+            "dms:ModifyEndpoint"
         ]
     }
 }

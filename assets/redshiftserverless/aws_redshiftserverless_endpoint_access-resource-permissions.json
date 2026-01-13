@@ -1,20 +1,20 @@
 {
     "aws_redshiftserverless_endpoint_access": {
         "create": [
-            "redshiftserverless:CreateEndpointAccess",
-            "redshiftserverless:GetEndpointAccess"
+            "redshift-serverless:CreateEndpointAccess",
+            "redshift-serverless:GetEndpointAccess"
         ],
         "delete": [
-            "redshiftserverless:DeleteEndpointAccess",
-            "redshiftserverless:GetEndpointAccess"
+            "redshift-serverless:DeleteEndpointAccess",
+            "redshift-serverless:GetEndpointAccess"
         ],
         "put": [],
         "read": [
-            "redshiftserverless:GetEndpointAccess"
+            "redshift-serverless:GetEndpointAccess"
         ],
         "update": [
-            "redshiftserverless:GetEndpointAccess",
-            "redshiftserverless:UpdateEndpointAccess"
+            "redshift-serverless:GetEndpointAccess",
+            "redshift-serverless:UpdateEndpointAccess"
         ]
     }
 }

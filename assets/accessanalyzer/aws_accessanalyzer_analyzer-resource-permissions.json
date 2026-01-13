@@ -1,18 +1,18 @@
 {
     "aws_accessanalyzer_analyzer": {
         "create": [
-            "accessanalyzer:CreateAnalyzer",
-            "accessanalyzer:GetAnalyzer"
+            "access-analyzer:CreateAnalyzer",
+            "access-analyzer:GetAnalyzer"
         ],
         "delete": [
-            "accessanalyzer:DeleteAnalyzer"
+            "access-analyzer:DeleteAnalyzer"
         ],
         "put": [],
         "read": [
-            "accessanalyzer:GetAnalyzer"
+            "access-analyzer:GetAnalyzer"
         ],
         "update": [
-            "accessanalyzer:GetAnalyzer"
+            "access-analyzer:GetAnalyzer"
         ]
     }
 }

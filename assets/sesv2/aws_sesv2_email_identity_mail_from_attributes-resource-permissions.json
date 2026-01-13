@@ -1,19 +1,19 @@
 {
     "aws_sesv2_email_identity_mail_from_attributes": {
         "create": [
-            "sesv2:GetEmailIdentity",
-            "sesv2:PutEmailIdentityMailFromAttributes"
+            "ses:GetEmailIdentity",
+            "ses:PutEmailIdentityMailFromAttributes"
         ],
         "delete": [
-            "sesv2:PutEmailIdentityMailFromAttributes"
+            "ses:PutEmailIdentityMailFromAttributes"
         ],
         "put": [],
         "read": [
-            "sesv2:GetEmailIdentity"
+            "ses:GetEmailIdentity"
         ],
         "update": [
-            "sesv2:GetEmailIdentity",
-            "sesv2:PutEmailIdentityMailFromAttributes"
+            "ses:GetEmailIdentity",
+            "ses:PutEmailIdentityMailFromAttributes"
         ]
     }
 }

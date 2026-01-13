@@ -1,25 +1,25 @@
 {
     "aws_api_gateway_rest_api": {
         "create": [
-            "apigateway:CreateRestApi",
-            "apigateway:GetResources",
-            "apigateway:GetRestApi",
-            "apigateway:PutRestApi",
-            "apigateway:UpdateRestApi"
+            "execute-api:CreateRestApi",
+            "execute-api:GetResources",
+            "execute-api:GetRestApi",
+            "execute-api:PutRestApi",
+            "execute-api:UpdateRestApi"
         ],
         "delete": [
-            "apigateway:DeleteRestApi"
+            "execute-api:DeleteRestApi"
         ],
         "put": [],
         "read": [
-            "apigateway:GetResources",
-            "apigateway:GetRestApi"
+            "execute-api:GetResources",
+            "execute-api:GetRestApi"
         ],
         "update": [
-            "apigateway:GetResources",
-            "apigateway:GetRestApi",
-            "apigateway:PutRestApi",
-            "apigateway:UpdateRestApi"
+            "execute-api:GetResources",
+            "execute-api:GetRestApi",
+            "execute-api:PutRestApi",
+            "execute-api:UpdateRestApi"
         ]
     }
 }

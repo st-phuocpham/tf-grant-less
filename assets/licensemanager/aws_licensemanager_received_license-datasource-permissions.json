@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "licensemanager:ListReceivedLicenses"
+            "license-manager:ListReceivedLicenses"
         ],
         "update": []
     }

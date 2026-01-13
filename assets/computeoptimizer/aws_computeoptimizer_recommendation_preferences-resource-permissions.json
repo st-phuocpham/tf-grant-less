@@ -1,19 +1,19 @@
 {
     "aws_computeoptimizer_recommendation_preferences": {
         "create": [
-            "computeoptimizer:GetRecommendationPreferences",
-            "computeoptimizer:PutRecommendationPreferences"
+            "compute-optimizer:GetRecommendationPreferences",
+            "compute-optimizer:PutRecommendationPreferences"
         ],
         "delete": [
-            "computeoptimizer:DeleteRecommendationPreferences"
+            "compute-optimizer:DeleteRecommendationPreferences"
         ],
         "put": [],
         "read": [
-            "computeoptimizer:GetRecommendationPreferences"
+            "compute-optimizer:GetRecommendationPreferences"
         ],
         "update": [
-            "computeoptimizer:GetRecommendationPreferences",
-            "computeoptimizer:PutRecommendationPreferences"
+            "compute-optimizer:GetRecommendationPreferences",
+            "compute-optimizer:PutRecommendationPreferences"
         ]
     }
 }

@@ -1,21 +1,21 @@
 {
     "aws_wafregional_regex_pattern_set": {
         "create": [
-            "wafregional:CreateRegexPatternSet",
-            "wafregional:GetRegexPatternSet",
-            "wafregional:UpdateRegexPatternSet"
+            "waf-regional:CreateRegexPatternSet",
+            "waf-regional:GetRegexPatternSet",
+            "waf-regional:UpdateRegexPatternSet"
         ],
         "delete": [
-            "wafregional:DeleteRegexPatternSet",
-            "wafregional:UpdateRegexPatternSet"
+            "waf-regional:DeleteRegexPatternSet",
+            "waf-regional:UpdateRegexPatternSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetRegexPatternSet"
+            "waf-regional:GetRegexPatternSet"
         ],
         "update": [
-            "wafregional:GetRegexPatternSet",
-            "wafregional:UpdateRegexPatternSet"
+            "waf-regional:GetRegexPatternSet",
+            "waf-regional:UpdateRegexPatternSet"
         ]
     }
 }

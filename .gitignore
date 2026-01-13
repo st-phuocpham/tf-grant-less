@@ -261,3 +261,7 @@ Thumbs.db
 
 # Ignore build output directories
 *.zip
+
+# Ignore terraform provider source code
+/analyze/terraform-provider-aws/
+/analyze/service/

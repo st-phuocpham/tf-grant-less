@@ -1,22 +1,22 @@
 {
     "aws_lb_listener_rule": {
         "create": [
-            "elasticloadbalancingv2:AddTags",
-            "elasticloadbalancingv2:CreateRule",
-            "elasticloadbalancingv2:DescribeRules",
-            "elasticloadbalancingv2:RemoveTags"
+            "elasticloadbalancing:AddTags",
+            "elasticloadbalancing:CreateRule",
+            "elasticloadbalancing:DescribeRules",
+            "elasticloadbalancing:RemoveTags"
         ],
         "delete": [
-            "elasticloadbalancingv2:DeleteRule"
+            "elasticloadbalancing:DeleteRule"
         ],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeRules"
+            "elasticloadbalancing:DescribeRules"
         ],
         "update": [
-            "elasticloadbalancingv2:DescribeRules",
-            "elasticloadbalancingv2:ModifyRule",
-            "elasticloadbalancingv2:SetRulePriorities"
+            "elasticloadbalancing:DescribeRules",
+            "elasticloadbalancing:ModifyRule",
+            "elasticloadbalancing:SetRulePriorities"
         ]
     }
 }

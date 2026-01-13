@@ -1,21 +1,21 @@
 {
     "aws_wafregional_rate_based_rule": {
         "create": [
-            "wafregional:CreateRateBasedRule",
-            "wafregional:GetRateBasedRule",
-            "wafregional:UpdateRateBasedRule"
+            "waf-regional:CreateRateBasedRule",
+            "waf-regional:GetRateBasedRule",
+            "waf-regional:UpdateRateBasedRule"
         ],
         "delete": [
-            "wafregional:DeleteRateBasedRule",
-            "wafregional:UpdateRateBasedRule"
+            "waf-regional:DeleteRateBasedRule",
+            "waf-regional:UpdateRateBasedRule"
         ],
         "put": [],
         "read": [
-            "wafregional:GetRateBasedRule"
+            "waf-regional:GetRateBasedRule"
         ],
         "update": [
-            "wafregional:GetRateBasedRule",
-            "wafregional:UpdateRateBasedRule"
+            "waf-regional:GetRateBasedRule",
+            "waf-regional:UpdateRateBasedRule"
         ]
     }
 }

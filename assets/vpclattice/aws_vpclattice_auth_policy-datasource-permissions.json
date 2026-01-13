@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "vpclattice:GetAuthPolicy"
+            "vpc-lattice:GetAuthPolicy"
         ],
         "update": []
     }

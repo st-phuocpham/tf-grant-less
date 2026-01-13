@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "s3control:GetPublicAccessBlock"
+            "s3-control:GetPublicAccessBlock"
         ],
         "update": []
     }

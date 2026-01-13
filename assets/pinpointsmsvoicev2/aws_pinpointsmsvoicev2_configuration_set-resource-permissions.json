@@ -1,20 +1,20 @@
 {
     "aws_pinpointsmsvoicev2_configuration_set": {
         "create": [
-            "pinpointsmsvoicev2:CreateConfigurationSet"
+            "sms-voice:CreateConfigurationSet"
         ],
         "delete": [
-            "pinpointsmsvoicev2:DeleteConfigurationSet"
+            "sms-voice:DeleteConfigurationSet"
         ],
         "put": [],
         "read": [
-            "pinpointsmsvoicev2:DescribeConfigurationSets"
+            "sms-voice:DescribeConfigurationSets"
         ],
         "update": [
-            "pinpointsmsvoicev2:DeleteDefaultMessageType",
-            "pinpointsmsvoicev2:DeleteDefaultSenderId",
-            "pinpointsmsvoicev2:SetDefaultMessageType",
-            "pinpointsmsvoicev2:SetDefaultSenderId"
+            "sms-voice:DeleteDefaultMessageType",
+            "sms-voice:DeleteDefaultSenderId",
+            "sms-voice:SetDefaultMessageType",
+            "sms-voice:SetDefaultSenderId"
         ]
     }
 }

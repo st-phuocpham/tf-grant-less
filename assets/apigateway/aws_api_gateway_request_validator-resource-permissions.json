@@ -1,18 +1,18 @@
 {
     "aws_api_gateway_request_validator": {
         "create": [
-            "apigateway:CreateRequestValidator"
+            "execute-api:CreateRequestValidator"
         ],
         "delete": [
-            "apigateway:DeleteRequestValidator"
+            "execute-api:DeleteRequestValidator"
         ],
         "put": [],
         "read": [
-            "apigateway:GetRequestValidator"
+            "execute-api:GetRequestValidator"
         ],
         "update": [
-            "apigateway:GetRequestValidator",
-            "apigateway:UpdateRequestValidator"
+            "execute-api:GetRequestValidator",
+            "execute-api:UpdateRequestValidator"
         ]
     }
 }

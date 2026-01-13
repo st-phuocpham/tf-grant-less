@@ -1,19 +1,19 @@
 {
     "aws_api_gateway_deployment": {
         "create": [
-            "apigateway:CreateDeployment",
-            "apigateway:GetDeployment"
+            "execute-api:CreateDeployment",
+            "execute-api:GetDeployment"
         ],
         "delete": [
-            "apigateway:DeleteDeployment"
+            "execute-api:DeleteDeployment"
         ],
         "put": [],
         "read": [
-            "apigateway:GetDeployment"
+            "execute-api:GetDeployment"
         ],
         "update": [
-            "apigateway:GetDeployment",
-            "apigateway:UpdateDeployment"
+            "execute-api:GetDeployment",
+            "execute-api:UpdateDeployment"
         ]
     }
 }

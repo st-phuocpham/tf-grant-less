@@ -4,9 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr"
+            "acm-pca:DescribeCertificateAuthority",
+            "acm-pca:GetCertificateAuthorityCertificate",
+            "acm-pca:GetCertificateAuthorityCsr"
         ],
         "update": []
     }

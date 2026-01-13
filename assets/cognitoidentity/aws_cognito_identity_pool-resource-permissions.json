@@ -1,19 +1,19 @@
 {
     "aws_cognito_identity_pool": {
         "create": [
-            "cognitoidentity:CreateIdentityPool",
-            "cognitoidentity:DescribeIdentityPool"
+            "cognito-identity:CreateIdentityPool",
+            "cognito-identity:DescribeIdentityPool"
         ],
         "delete": [
-            "cognitoidentity:DeleteIdentityPool"
+            "cognito-identity:DeleteIdentityPool"
         ],
         "put": [],
         "read": [
-            "cognitoidentity:DescribeIdentityPool"
+            "cognito-identity:DescribeIdentityPool"
         ],
         "update": [
-            "cognitoidentity:DescribeIdentityPool",
-            "cognitoidentity:UpdateIdentityPool"
+            "cognito-identity:DescribeIdentityPool",
+            "cognito-identity:UpdateIdentityPool"
         ]
     }
 }

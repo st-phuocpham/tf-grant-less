@@ -1,18 +1,18 @@
 {
     "aws_sesv2_dedicated_ip_pool": {
         "create": [
-            "sesv2:CreateDedicatedIpPool",
-            "sesv2:GetDedicatedIpPool"
+            "ses:CreateDedicatedIpPool",
+            "ses:GetDedicatedIpPool"
         ],
         "delete": [
-            "sesv2:DeleteDedicatedIpPool"
+            "ses:DeleteDedicatedIpPool"
         ],
         "put": [],
         "read": [
-            "sesv2:GetDedicatedIpPool"
+            "ses:GetDedicatedIpPool"
         ],
         "update": [
-            "sesv2:GetDedicatedIpPool"
+            "ses:GetDedicatedIpPool"
         ]
     }
 }

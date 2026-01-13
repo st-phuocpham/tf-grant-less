@@ -1,20 +1,20 @@
 {
     "aws_cloudwatch_event_endpoint": {
         "create": [
-            "eventbridge:CreateEndpoint",
-            "eventbridge:DescribeEndpoint"
+            "events:CreateEndpoint",
+            "events:DescribeEndpoint"
         ],
         "delete": [
-            "eventbridge:DeleteEndpoint",
-            "eventbridge:DescribeEndpoint"
+            "events:DeleteEndpoint",
+            "events:DescribeEndpoint"
         ],
         "put": [],
         "read": [
-            "eventbridge:DescribeEndpoint"
+            "events:DescribeEndpoint"
         ],
         "update": [
-            "eventbridge:DescribeEndpoint",
-            "eventbridge:UpdateEndpoint"
+            "events:DescribeEndpoint",
+            "events:UpdateEndpoint"
         ]
     }
 }

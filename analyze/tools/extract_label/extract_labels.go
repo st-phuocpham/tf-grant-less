@@ -41,6 +41,36 @@ func loadServiceToAPIMapping(customPath string) (map[string]string, error) {
 	return mapping, nil
 }
 
+// loadServiceToIAMActionServiceName reads the service-to-iam-action-service-name.json file and returns the mapping
+func loadServiceToIAMActionServiceName(customPath string) (map[string]string, error) {
+	var mappingPath string
+	if customPath != "" {
+		mappingPath = customPath
+	} else {
+		// Look for service-to-iam-action-service-name.json in current directory first
+		mappingPath = "service-to-iam-action-service-name.json"
+		if _, err := os.Stat(mappingPath); os.IsNotExist(err) {
+			// Try in the analyze directory (parent of tools)
+			mappingPath = "../../service-to-iam-action-service-name.json"
+			if _, err := os.Stat(mappingPath); os.IsNotExist(err) {
+				return nil, fmt.Errorf("service-to-iam-action-service-name.json not found")
+			}
+		}
+	}
+
+	data, err := os.ReadFile(mappingPath)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read %s: %w", mappingPath, err)
+	}
+
+	var mapping map[string]string
+	if err := json.Unmarshal(data, &mapping); err != nil {
+		return nil, fmt.Errorf("failed to parse JSON: %w", err)
+	}
+
+	return mapping, nil
+}
+
 // Reads a DOT file and extracts each node label (the identifier before [label=...])
 // Writes them as newline-separated to <inputfile>.label.txt in the same directory.
 func main() {
@@ -48,9 +78,10 @@ func main() {
 	service := flag.String("service", "", "service name to filter labels (e.g. ec2)")
 	outDir := flag.String("o", "", "output directory (optional). Defaults to input file directory if empty")
 	mappingFile := flag.String("mapping", "", "path to service-to-api-call.json file (optional)")
+	iamMappingFile := flag.String("iam-mapping", "", "path to service-to-iam-action-service-name.json file (optional)")
 	flag.Parse()
 	if *in == "" {
-		fmt.Fprintln(os.Stderr, "usage: extract_labels -i file.dot [-o output_dir] [-service name] [-mapping mapping.json]")
+		fmt.Fprintln(os.Stderr, "usage: extract_labels -i file.dot [-o output_dir] [-service name] [-mapping mapping.json] [-iam-mapping iam_mapping.json]")
 		os.Exit(2)
 	}
 
@@ -68,20 +99,30 @@ func main() {
 
 	// Load service-to-API mapping if service is provided
 	var serviceToAPI map[string]string
+	// Load IAM action service name mapping if needed
+	var serviceToIAM map[string]string
 	var apiCallName string
+	var iamServiceName string
 	if *service != "" {
 		var err error
 		serviceToAPI, err = loadServiceToAPIMapping(*mappingFile)
+		serviceToIAM, err = loadServiceToIAMActionServiceName(*iamMappingFile)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "warning: %s, using service name directly\n", err)
 			// Continue with direct service name if mapping file not found
 			apiCallName = *service
+			iamServiceName = *service
 		} else {
 			if apiCall, exists := serviceToAPI[*service]; exists {
 				apiCallName = apiCall
-			} else {
+			}
+			if iamName, exists := serviceToIAM[*service]; exists {
+				iamServiceName = iamName
+			}
+			if apiCallName == "" || iamServiceName == "" {
 				fmt.Fprintf(os.Stderr, "warning: service '%s' not found in mapping, using service name directly\n", *service)
 				apiCallName = *service
+				iamServiceName = *service
 			}
 		}
 	}
@@ -92,13 +133,15 @@ func main() {
 			lbl := m[1]
 			// determine service prefix if provided
 			pref := ""
+			iamPref := ""
 			if *service != "" {
 				pref = apiCallName + "."
+				iamPref = iamServiceName + "."
 			}
 			// replace conn. with service prefix when service provided
 			if strings.HasPrefix(lbl, "conn.") {
 				if pref != "" {
-					labels = append(labels, pref+lbl[len("conn."):])
+					labels = append(labels, iamPref+lbl[len("conn."):])
 				} else {
 					labels = append(labels, lbl)
 				}
@@ -111,7 +154,7 @@ func main() {
 					trimmed = strings.TrimPrefix(trimmed, "New")
 					trimmed = strings.TrimSuffix(trimmed, "Paginator")
 					trimmed = strings.TrimPrefix(trimmed, ".")
-					labels = append(labels, pref+trimmed)
+					labels = append(labels, iamPref+trimmed)
 				}
 				continue
 			}

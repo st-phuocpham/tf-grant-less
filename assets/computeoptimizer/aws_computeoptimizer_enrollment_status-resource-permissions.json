@@ -1,17 +1,17 @@
 {
     "aws_computeoptimizer_enrollment_status": {
         "create": [
-            "computeoptimizer:GetEnrollmentStatus",
-            "computeoptimizer:UpdateEnrollmentStatus"
+            "compute-optimizer:GetEnrollmentStatus",
+            "compute-optimizer:UpdateEnrollmentStatus"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "computeoptimizer:GetEnrollmentStatus"
+            "compute-optimizer:GetEnrollmentStatus"
         ],
         "update": [
-            "computeoptimizer:GetEnrollmentStatus",
-            "computeoptimizer:UpdateEnrollmentStatus"
+            "compute-optimizer:GetEnrollmentStatus",
+            "compute-optimizer:UpdateEnrollmentStatus"
         ]
     }
 }

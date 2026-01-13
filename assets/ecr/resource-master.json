@@ -5,6 +5,7 @@
     "aws_ecr_lifecycle_policy-resource-permissions": "/assets/ecr/aws_ecr_lifecycle_policy-resource-permissions.json",
     "aws_ecr_pull_through_cache_rule-datasource-permissions": "/assets/ecr/aws_ecr_pull_through_cache_rule-datasource-permissions.json",
     "aws_ecr_pull_through_cache_rule-resource-permissions": "/assets/ecr/aws_ecr_pull_through_cache_rule-resource-permissions.json",
+    "aws_ecr_pull_time_update_exclusion-resource-permissions": "/assets/ecr/aws_ecr_pull_time_update_exclusion-resource-permissions.json",
     "aws_ecr_registry_policy-resource-permissions": "/assets/ecr/aws_ecr_registry_policy-resource-permissions.json",
     "aws_ecr_registry_scanning_configuration-resource-permissions": "/assets/ecr/aws_ecr_registry_scanning_configuration-resource-permissions.json",
     "aws_ecr_replication_configuration-resource-permissions": "/assets/ecr/aws_ecr_replication_configuration-resource-permissions.json",

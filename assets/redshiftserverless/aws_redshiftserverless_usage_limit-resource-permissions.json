@@ -1,19 +1,19 @@
 {
     "aws_redshiftserverless_usage_limit": {
         "create": [
-            "redshiftserverless:CreateUsageLimit",
-            "redshiftserverless:GetUsageLimit"
+            "redshift-serverless:CreateUsageLimit",
+            "redshift-serverless:GetUsageLimit"
         ],
         "delete": [
-            "redshiftserverless:DeleteUsageLimit"
+            "redshift-serverless:DeleteUsageLimit"
         ],
         "put": [],
         "read": [
-            "redshiftserverless:GetUsageLimit"
+            "redshift-serverless:GetUsageLimit"
         ],
         "update": [
-            "redshiftserverless:GetUsageLimit",
-            "redshiftserverless:UpdateUsageLimit"
+            "redshift-serverless:GetUsageLimit",
+            "redshift-serverless:UpdateUsageLimit"
         ]
     }
 }

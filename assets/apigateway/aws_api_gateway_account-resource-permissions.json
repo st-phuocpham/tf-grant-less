@@ -1,17 +1,17 @@
 {
     "aws_api_gateway_account": {
         "create": [
-            "apigateway:UpdateAccount"
+            "execute-api:UpdateAccount"
         ],
         "delete": [
-            "apigateway:UpdateAccount"
+            "execute-api:UpdateAccount"
         ],
         "put": [],
         "read": [
-            "apigateway:GetAccount"
+            "execute-api:GetAccount"
         ],
         "update": [
-            "apigateway:UpdateAccount"
+            "execute-api:UpdateAccount"
         ]
     }
 }

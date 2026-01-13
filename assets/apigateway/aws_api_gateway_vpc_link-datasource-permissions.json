@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "apigateway:GetVpcLinks"
+            "execute-api:GetVpcLinks"
         ],
         "update": []
     }

@@ -1,0 +1,11 @@
+{
+    "aws_oam_link": {
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [
+            "oam:GetLink"
+        ],
+        "update": []
+    }
+}

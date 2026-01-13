@@ -1,22 +1,22 @@
 {
     "aws_lb_trust_store": {
         "create": [
-            "elasticloadbalancingv2:AddTags",
-            "elasticloadbalancingv2:CreateTrustStore",
-            "elasticloadbalancingv2:DescribeTrustStores",
-            "elasticloadbalancingv2:RemoveTags"
+            "elasticloadbalancing:AddTags",
+            "elasticloadbalancing:CreateTrustStore",
+            "elasticloadbalancing:DescribeTrustStores",
+            "elasticloadbalancing:RemoveTags"
         ],
         "delete": [
-            "elasticloadbalancingv2:DeleteTrustStore",
-            "elasticloadbalancingv2:DescribeTrustStoreAssociations"
+            "elasticloadbalancing:DeleteTrustStore",
+            "elasticloadbalancing:DescribeTrustStoreAssociations"
         ],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeTrustStores"
+            "elasticloadbalancing:DescribeTrustStores"
         ],
         "update": [
-            "elasticloadbalancingv2:DescribeTrustStores",
-            "elasticloadbalancingv2:ModifyTrustStore"
+            "elasticloadbalancing:DescribeTrustStores",
+            "elasticloadbalancing:ModifyTrustStore"
         ]
     }
 }

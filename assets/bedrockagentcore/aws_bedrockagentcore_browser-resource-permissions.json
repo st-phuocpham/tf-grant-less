@@ -1,16 +1,16 @@
 {
     "aws_bedrockagentcore_browser": {
         "create": [
-            "bedrockagentcore:CreateBrowser",
-            "bedrockagentcore:GetBrowser"
+            "bedrock-agentcore:CreateBrowser",
+            "bedrock-agentcore:GetBrowser"
         ],
         "delete": [
-            "bedrockagentcore:DeleteBrowser",
-            "bedrockagentcore:GetBrowser"
+            "bedrock-agentcore:DeleteBrowser",
+            "bedrock-agentcore:GetBrowser"
         ],
         "put": [],
         "read": [
-            "bedrockagentcore:GetBrowser"
+            "bedrock-agentcore:GetBrowser"
         ],
         "update": []
     }

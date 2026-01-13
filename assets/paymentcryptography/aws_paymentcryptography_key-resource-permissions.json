@@ -1,21 +1,21 @@
 {
     "aws_paymentcryptography_key": {
         "create": [
-            "paymentcryptography:CreateKey",
-            "paymentcryptography:GetKey"
+            "payment-cryptography:CreateKey",
+            "payment-cryptography:GetKey"
         ],
         "delete": [
-            "paymentcryptography:DeleteKey",
-            "paymentcryptography:GetKey"
+            "payment-cryptography:DeleteKey",
+            "payment-cryptography:GetKey"
         ],
         "put": [],
         "read": [
-            "paymentcryptography:GetKey"
+            "payment-cryptography:GetKey"
         ],
         "update": [
-            "paymentcryptography:GetKey",
-            "paymentcryptography:StartKeyUsage",
-            "paymentcryptography:StopKeyUsage"
+            "payment-cryptography:GetKey",
+            "payment-cryptography:StartKeyUsage",
+            "payment-cryptography:StopKeyUsage"
         ]
     }
 }

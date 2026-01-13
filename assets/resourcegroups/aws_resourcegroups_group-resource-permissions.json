@@ -1,27 +1,27 @@
 {
     "aws_resourcegroups_group": {
         "create": [
-            "resourcegroups:CreateGroup",
-            "resourcegroups:GetGroup",
-            "resourcegroups:GetGroupConfiguration",
-            "resourcegroups:GetGroupQuery"
+            "resource-groups:CreateGroup",
+            "resource-groups:GetGroup",
+            "resource-groups:GetGroupConfiguration",
+            "resource-groups:GetGroupQuery"
         ],
         "delete": [
-            "resourcegroups:DeleteGroup"
+            "resource-groups:DeleteGroup"
         ],
         "put": [],
         "read": [
-            "resourcegroups:GetGroup",
-            "resourcegroups:GetGroupConfiguration",
-            "resourcegroups:GetGroupQuery"
+            "resource-groups:GetGroup",
+            "resource-groups:GetGroupConfiguration",
+            "resource-groups:GetGroupQuery"
         ],
         "update": [
-            "resourcegroups:GetGroup",
-            "resourcegroups:GetGroupConfiguration",
-            "resourcegroups:GetGroupQuery",
-            "resourcegroups:PutGroupConfiguration",
-            "resourcegroups:UpdateGroup",
-            "resourcegroups:UpdateGroupQuery"
+            "resource-groups:GetGroup",
+            "resource-groups:GetGroupConfiguration",
+            "resource-groups:GetGroupQuery",
+            "resource-groups:PutGroupConfiguration",
+            "resource-groups:UpdateGroup",
+            "resource-groups:UpdateGroupQuery"
         ]
     }
 }

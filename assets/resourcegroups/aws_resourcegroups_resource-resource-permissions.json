@@ -1,16 +1,16 @@
 {
     "aws_resourcegroups_resource": {
         "create": [
-            "resourcegroups:GroupResources",
-            "resourcegroups:ListGroupResources"
+            "resource-groups:GroupResources",
+            "resource-groups:ListGroupResources"
         ],
         "delete": [
-            "resourcegroups:ListGroupResources",
-            "resourcegroups:UngroupResources"
+            "resource-groups:ListGroupResources",
+            "resource-groups:UngroupResources"
         ],
         "put": [],
         "read": [
-            "resourcegroups:ListGroupResources"
+            "resource-groups:ListGroupResources"
         ],
         "update": []
     }

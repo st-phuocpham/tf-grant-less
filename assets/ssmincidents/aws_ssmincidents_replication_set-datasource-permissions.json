@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "ssmincidents:GetReplicationSet",
-            "ssmincidents:ListReplicationSets"
+            "ssm-incidents:GetReplicationSet",
+            "ssm-incidents:ListReplicationSets"
         ],
         "update": []
     }

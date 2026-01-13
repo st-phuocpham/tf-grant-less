@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "cloudfrontkeyvaluestore:DescribeKeyValueStore",
-            "cloudfrontkeyvaluestore:ListKeys"
+            "cloudfront-keyvaluestore:DescribeKeyValueStore",
+            "cloudfront-keyvaluestore:ListKeys"
         ],
         "update": []
     }

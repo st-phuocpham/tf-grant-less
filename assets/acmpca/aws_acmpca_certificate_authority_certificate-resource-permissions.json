@@ -1,13 +1,13 @@
 {
     "aws_acmpca_certificate_authority_certificate": {
         "create": [
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:ImportCertificateAuthorityCertificate"
+            "acm-pca:GetCertificateAuthorityCertificate",
+            "acm-pca:ImportCertificateAuthorityCertificate"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "acmpca:GetCertificateAuthorityCertificate"
+            "acm-pca:GetCertificateAuthorityCertificate"
         ],
         "update": []
     }

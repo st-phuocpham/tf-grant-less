@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "apigateway:GetResources",
-            "apigateway:GetRestApis"
+            "execute-api:GetResources",
+            "execute-api:GetRestApis"
         ],
         "update": []
     }

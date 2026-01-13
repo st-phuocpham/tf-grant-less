@@ -1,24 +1,24 @@
 {
     "aws_apigatewayv2_api": {
         "create": [
-            "apigatewayv2:CreateApi",
-            "apigatewayv2:DeleteCorsConfiguration",
-            "apigatewayv2:GetApi",
-            "apigatewayv2:ReimportApi",
-            "apigatewayv2:UpdateApi"
+            "apigateway:CreateApi",
+            "apigateway:DeleteCorsConfiguration",
+            "apigateway:GetApi",
+            "apigateway:ReimportApi",
+            "apigateway:UpdateApi"
         ],
         "delete": [
-            "apigatewayv2:DeleteApi"
+            "apigateway:DeleteApi"
         ],
         "put": [],
         "read": [
-            "apigatewayv2:GetApi"
+            "apigateway:GetApi"
         ],
         "update": [
-            "apigatewayv2:DeleteCorsConfiguration",
-            "apigatewayv2:GetApi",
-            "apigatewayv2:ReimportApi",
-            "apigatewayv2:UpdateApi"
+            "apigateway:DeleteCorsConfiguration",
+            "apigateway:GetApi",
+            "apigateway:ReimportApi",
+            "apigateway:UpdateApi"
         ]
     }
 }

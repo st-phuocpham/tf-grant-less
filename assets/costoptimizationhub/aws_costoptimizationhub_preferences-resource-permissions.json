@@ -1,17 +1,17 @@
 {
     "aws_costoptimizationhub_preferences": {
         "create": [
-            "costoptimizationhub:UpdatePreferences"
+            "cost-optimization-hub:UpdatePreferences"
         ],
         "delete": [
-            "costoptimizationhub:UpdatePreferences"
+            "cost-optimization-hub:UpdatePreferences"
         ],
         "put": [],
         "read": [
-            "costoptimizationhub:GetPreferences"
+            "cost-optimization-hub:GetPreferences"
         ],
         "update": [
-            "costoptimizationhub:UpdatePreferences"
+            "cost-optimization-hub:UpdatePreferences"
         ]
     }
 }

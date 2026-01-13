@@ -1,19 +1,19 @@
 {
     "aws_accessanalyzer_archive_rule": {
         "create": [
-            "accessanalyzer:CreateArchiveRule",
-            "accessanalyzer:GetArchiveRule"
+            "access-analyzer:CreateArchiveRule",
+            "access-analyzer:GetArchiveRule"
         ],
         "delete": [
-            "accessanalyzer:DeleteArchiveRule"
+            "access-analyzer:DeleteArchiveRule"
         ],
         "put": [],
         "read": [
-            "accessanalyzer:GetArchiveRule"
+            "access-analyzer:GetArchiveRule"
         ],
         "update": [
-            "accessanalyzer:GetArchiveRule",
-            "accessanalyzer:UpdateArchiveRule"
+            "access-analyzer:GetArchiveRule",
+            "access-analyzer:UpdateArchiveRule"
         ]
     }
 }

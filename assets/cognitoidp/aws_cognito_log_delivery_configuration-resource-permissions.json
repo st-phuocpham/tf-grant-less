@@ -1,17 +1,17 @@
 {
     "aws_cognito_log_delivery_configuration": {
         "create": [
-            "cognitoidentityprovider:SetLogDeliveryConfiguration"
+            "cognito-identity:SetLogDeliveryConfiguration"
         ],
         "delete": [
-            "cognitoidentityprovider:SetLogDeliveryConfiguration"
+            "cognito-identity:SetLogDeliveryConfiguration"
         ],
         "put": [],
         "read": [
-            "cognitoidentityprovider:GetLogDeliveryConfiguration"
+            "cognito-identity:GetLogDeliveryConfiguration"
         ],
         "update": [
-            "cognitoidentityprovider:SetLogDeliveryConfiguration"
+            "cognito-identity:SetLogDeliveryConfiguration"
         ]
     }
 }

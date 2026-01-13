@@ -1,19 +1,19 @@
 {
     "aws_vpclattice_listener": {
         "create": [
-            "vpclattice:CreateListener",
-            "vpclattice:GetListener"
+            "vpc-lattice:CreateListener",
+            "vpc-lattice:GetListener"
         ],
         "delete": [
-            "vpclattice:DeleteListener"
+            "vpc-lattice:DeleteListener"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetListener"
+            "vpc-lattice:GetListener"
         ],
         "update": [
-            "vpclattice:GetListener",
-            "vpclattice:UpdateListener"
+            "vpc-lattice:GetListener",
+            "vpc-lattice:UpdateListener"
         ]
     }
 }

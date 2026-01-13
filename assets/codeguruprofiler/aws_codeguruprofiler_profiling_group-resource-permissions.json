@@ -1,17 +1,17 @@
 {
     "aws_codeguruprofiler_profiling_group": {
         "create": [
-            "codeguruprofiler:CreateProfilingGroup"
+            "codeguru-profiler:CreateProfilingGroup"
         ],
         "delete": [
-            "codeguruprofiler:DeleteProfilingGroup"
+            "codeguru-profiler:DeleteProfilingGroup"
         ],
         "put": [],
         "read": [
-            "codeguruprofiler:DescribeProfilingGroup"
+            "codeguru-profiler:DescribeProfilingGroup"
         ],
         "update": [
-            "codeguruprofiler:UpdateProfilingGroup"
+            "codeguru-profiler:UpdateProfilingGroup"
         ]
     }
 }

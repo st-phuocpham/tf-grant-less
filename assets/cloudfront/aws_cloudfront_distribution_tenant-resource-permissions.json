@@ -1,0 +1,24 @@
+{
+    "aws_cloudfront_distribution_tenant": {
+        "create": [
+            "cloudfront:CreateDistributionTenant",
+            "cloudfront:GetDistributionTenant",
+            "cloudfront:GetManagedCertificateDetails",
+            "cloudfront:UpdateDistributionTenant"
+        ],
+        "delete": [
+            "cloudfront:DeleteDistributionTenant",
+            "cloudfront:GetDistributionTenant",
+            "cloudfront:UpdateDistributionTenant"
+        ],
+        "put": [],
+        "read": [
+            "cloudfront:GetDistributionTenant"
+        ],
+        "update": [
+            "cloudfront:GetDistributionTenant",
+            "cloudfront:GetManagedCertificateDetails",
+            "cloudfront:UpdateDistributionTenant"
+        ]
+    }
+}

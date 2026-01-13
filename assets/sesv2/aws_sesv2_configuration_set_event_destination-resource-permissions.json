@@ -1,19 +1,19 @@
 {
     "aws_sesv2_configuration_set_event_destination": {
         "create": [
-            "sesv2:CreateConfigurationSetEventDestination",
-            "sesv2:GetConfigurationSetEventDestinations"
+            "ses:CreateConfigurationSetEventDestination",
+            "ses:GetConfigurationSetEventDestinations"
         ],
         "delete": [
-            "sesv2:DeleteConfigurationSetEventDestination"
+            "ses:DeleteConfigurationSetEventDestination"
         ],
         "put": [],
         "read": [
-            "sesv2:GetConfigurationSetEventDestinations"
+            "ses:GetConfigurationSetEventDestinations"
         ],
         "update": [
-            "sesv2:GetConfigurationSetEventDestinations",
-            "sesv2:UpdateConfigurationSetEventDestination"
+            "ses:GetConfigurationSetEventDestinations",
+            "ses:UpdateConfigurationSetEventDestination"
         ]
     }
 }

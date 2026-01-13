@@ -1,20 +1,20 @@
 {
     "aws_neptunegraph_graph": {
         "create": [
-            "neptunegraph:CreateGraph",
-            "neptunegraph:GetGraph"
+            "neptune-graph:CreateGraph",
+            "neptune-graph:GetGraph"
         ],
         "delete": [
-            "neptunegraph:DeleteGraph",
-            "neptunegraph:GetGraph"
+            "neptune-graph:DeleteGraph",
+            "neptune-graph:GetGraph"
         ],
         "put": [],
         "read": [
-            "neptunegraph:GetGraph"
+            "neptune-graph:GetGraph"
         ],
         "update": [
-            "neptunegraph:GetGraph",
-            "neptunegraph:UpdateGraph"
+            "neptune-graph:GetGraph",
+            "neptune-graph:UpdateGraph"
         ]
     }
 }

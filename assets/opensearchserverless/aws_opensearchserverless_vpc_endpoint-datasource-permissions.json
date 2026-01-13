@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "opensearchserverless:BatchGetVpcEndpoint"
+            "aoss:BatchGetVpcEndpoint"
         ],
         "update": []
     }

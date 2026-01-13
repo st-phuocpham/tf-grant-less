@@ -1,20 +1,20 @@
 {
     "aws_autoscaling_notification": {
         "create": [
-            "autoscaling:DescribeNotificationConfigurations",
-            "autoscaling:PutNotificationConfiguration"
+            "application-autoscaling:DescribeNotificationConfigurations",
+            "application-autoscaling:PutNotificationConfiguration"
         ],
         "delete": [
-            "autoscaling:DeleteNotificationConfiguration"
+            "application-autoscaling:DeleteNotificationConfiguration"
         ],
         "put": [],
         "read": [
-            "autoscaling:DescribeNotificationConfigurations"
+            "application-autoscaling:DescribeNotificationConfigurations"
         ],
         "update": [
-            "autoscaling:DeleteNotificationConfiguration",
-            "autoscaling:DescribeNotificationConfigurations",
-            "autoscaling:PutNotificationConfiguration"
+            "application-autoscaling:DeleteNotificationConfiguration",
+            "application-autoscaling:DescribeNotificationConfigurations",
+            "application-autoscaling:PutNotificationConfiguration"
         ]
     }
 }

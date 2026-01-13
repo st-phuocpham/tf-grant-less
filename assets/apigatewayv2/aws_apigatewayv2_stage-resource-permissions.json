@@ -1,23 +1,23 @@
 {
     "aws_apigatewayv2_stage": {
         "create": [
-            "apigatewayv2:CreateStage",
-            "apigatewayv2:GetApi",
-            "apigatewayv2:GetStage"
+            "apigateway:CreateStage",
+            "apigateway:GetApi",
+            "apigateway:GetStage"
         ],
         "delete": [
-            "apigatewayv2:DeleteStage"
+            "apigateway:DeleteStage"
         ],
         "put": [],
         "read": [
-            "apigatewayv2:GetApi",
-            "apigatewayv2:GetStage"
+            "apigateway:GetApi",
+            "apigateway:GetStage"
         ],
         "update": [
-            "apigatewayv2:DeleteRouteSettings",
-            "apigatewayv2:GetApi",
-            "apigatewayv2:GetStage",
-            "apigatewayv2:UpdateStage"
+            "apigateway:DeleteRouteSettings",
+            "apigateway:GetApi",
+            "apigateway:GetStage",
+            "apigateway:UpdateStage"
         ]
     }
 }

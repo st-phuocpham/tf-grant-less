@@ -1,23 +1,23 @@
 {
     "aws_bedrockagent_agent_knowledge_base_association": {
         "create": [
-            "bedrockagent:AssociateAgentKnowledgeBase",
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent"
+            "bedrock-agent:AssociateAgentKnowledgeBase",
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent"
         ],
         "delete": [
-            "bedrockagent:DisassociateAgentKnowledgeBase",
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent"
+            "bedrock-agent:DisassociateAgentKnowledgeBase",
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent"
         ],
         "put": [],
         "read": [
-            "bedrockagent:GetAgentKnowledgeBase"
+            "bedrock-agent:GetAgentKnowledgeBase"
         ],
         "update": [
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent",
-            "bedrockagent:UpdateAgentKnowledgeBase"
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent",
+            "bedrock-agent:UpdateAgentKnowledgeBase"
         ]
     }
 }

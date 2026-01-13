@@ -1,26 +1,26 @@
 {
     "aws_acmpca_certificate_authority": {
         "create": [
-            "acmpca:CreateCertificateAuthority",
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr"
+            "acm-pca:CreateCertificateAuthority",
+            "acm-pca:DescribeCertificateAuthority",
+            "acm-pca:GetCertificateAuthorityCertificate",
+            "acm-pca:GetCertificateAuthorityCsr"
         ],
         "delete": [
-            "acmpca:DeleteCertificateAuthority",
-            "acmpca:UpdateCertificateAuthority"
+            "acm-pca:DeleteCertificateAuthority",
+            "acm-pca:UpdateCertificateAuthority"
         ],
         "put": [],
         "read": [
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr"
+            "acm-pca:DescribeCertificateAuthority",
+            "acm-pca:GetCertificateAuthorityCertificate",
+            "acm-pca:GetCertificateAuthorityCsr"
         ],
         "update": [
-            "acmpca:DescribeCertificateAuthority",
-            "acmpca:GetCertificateAuthorityCertificate",
-            "acmpca:GetCertificateAuthorityCsr",
-            "acmpca:UpdateCertificateAuthority"
+            "acm-pca:DescribeCertificateAuthority",
+            "acm-pca:GetCertificateAuthorityCertificate",
+            "acm-pca:GetCertificateAuthorityCsr",
+            "acm-pca:UpdateCertificateAuthority"
         ]
     }
 }

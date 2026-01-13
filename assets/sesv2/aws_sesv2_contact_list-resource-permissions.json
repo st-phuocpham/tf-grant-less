@@ -1,19 +1,19 @@
 {
     "aws_sesv2_contact_list": {
         "create": [
-            "sesv2:CreateContactList",
-            "sesv2:GetContactList"
+            "ses:CreateContactList",
+            "ses:GetContactList"
         ],
         "delete": [
-            "sesv2:DeleteContactList"
+            "ses:DeleteContactList"
         ],
         "put": [],
         "read": [
-            "sesv2:GetContactList"
+            "ses:GetContactList"
         ],
         "update": [
-            "sesv2:GetContactList",
-            "sesv2:UpdateContactList"
+            "ses:GetContactList",
+            "ses:UpdateContactList"
         ]
     }
 }

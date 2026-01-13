@@ -1,20 +1,20 @@
 {
     "aws_vpclattice_service": {
         "create": [
-            "vpclattice:CreateService",
-            "vpclattice:GetService"
+            "vpc-lattice:CreateService",
+            "vpc-lattice:GetService"
         ],
         "delete": [
-            "vpclattice:DeleteService",
-            "vpclattice:GetService"
+            "vpc-lattice:DeleteService",
+            "vpc-lattice:GetService"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetService"
+            "vpc-lattice:GetService"
         ],
         "update": [
-            "vpclattice:GetService",
-            "vpclattice:UpdateService"
+            "vpc-lattice:GetService",
+            "vpc-lattice:UpdateService"
         ]
     }
 }

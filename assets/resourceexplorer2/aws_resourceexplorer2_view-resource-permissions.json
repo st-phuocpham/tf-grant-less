@@ -1,21 +1,21 @@
 {
     "aws_resourceexplorer2_view": {
         "create": [
-            "resourceexplorer2:AssociateDefaultView",
-            "resourceexplorer2:CreateView"
+            "resource-explorer-2:AssociateDefaultView",
+            "resource-explorer-2:CreateView"
         ],
         "delete": [
-            "resourceexplorer2:DeleteView"
+            "resource-explorer-2:DeleteView"
         ],
         "put": [],
         "read": [
-            "resourceexplorer2:GetDefaultView",
-            "resourceexplorer2:GetView"
+            "resource-explorer-2:GetDefaultView",
+            "resource-explorer-2:GetView"
         ],
         "update": [
-            "resourceexplorer2:AssociateDefaultView",
-            "resourceexplorer2:DisassociateDefaultView",
-            "resourceexplorer2:UpdateView"
+            "resource-explorer-2:AssociateDefaultView",
+            "resource-explorer-2:DisassociateDefaultView",
+            "resource-explorer-2:UpdateView"
         ]
     }
 }

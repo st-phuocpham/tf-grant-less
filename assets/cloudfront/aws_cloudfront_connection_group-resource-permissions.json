@@ -1,0 +1,21 @@
+{
+    "aws_cloudfront_connection_group": {
+        "create": [
+            "cloudfront:CreateConnectionGroup",
+            "cloudfront:GetConnectionGroup"
+        ],
+        "delete": [
+            "cloudfront:DeleteConnectionGroup",
+            "cloudfront:GetConnectionGroup",
+            "cloudfront:UpdateConnectionGroup"
+        ],
+        "put": [],
+        "read": [
+            "cloudfront:GetConnectionGroup"
+        ],
+        "update": [
+            "cloudfront:GetConnectionGroup",
+            "cloudfront:UpdateConnectionGroup"
+        ]
+    }
+}

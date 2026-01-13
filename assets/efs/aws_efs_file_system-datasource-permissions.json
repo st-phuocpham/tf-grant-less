@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "efs:DescribeFileSystems",
-            "efs:DescribeLifecycleConfiguration"
+            "elasticfilesystem:DescribeFileSystems",
+            "elasticfilesystem:DescribeLifecycleConfiguration"
         ],
         "update": []
     }

@@ -1,14 +1,14 @@
 {
     "aws_lb_target_group_attachment": {
         "create": [
-            "elasticloadbalancingv2:RegisterTargets"
+            "elasticloadbalancing:RegisterTargets"
         ],
         "delete": [
-            "elasticloadbalancingv2:DeregisterTargets"
+            "elasticloadbalancing:DeregisterTargets"
         ],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeTargetHealth"
+            "elasticloadbalancing:DescribeTargetHealth"
         ],
         "update": []
     }

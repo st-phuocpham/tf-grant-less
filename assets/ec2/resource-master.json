@@ -225,6 +225,7 @@
     "aws_vpc_route_server_vpc_association-resource-permissions": "/assets/ec2/aws_vpc_route_server_vpc_association-resource-permissions.json",
     "aws_vpc_security_group_egress_rule-resource-permissions": "/assets/ec2/aws_vpc_security_group_egress_rule-resource-permissions.json",
     "aws_vpc_security_group_ingress_rule-resource-permissions": "/assets/ec2/aws_vpc_security_group_ingress_rule-resource-permissions.json",
+    "aws_vpc_security_group_rules_exclusive-resource-permissions": "/assets/ec2/aws_vpc_security_group_rules_exclusive-resource-permissions.json",
     "aws_vpc_security_group_vpc_association-resource-permissions": "/assets/ec2/aws_vpc_security_group_vpc_association-resource-permissions.json",
     "aws_vpcs-datasource-permissions": "/assets/ec2/aws_vpcs-datasource-permissions.json",
     "aws_vpn_concentrator-resource-permissions": "/assets/ec2/aws_vpn_concentrator-resource-permissions.json",

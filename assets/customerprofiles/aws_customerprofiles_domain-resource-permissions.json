@@ -1,19 +1,19 @@
 {
     "aws_customerprofiles_domain": {
         "create": [
-            "customerprofiles:CreateDomain",
-            "customerprofiles:GetDomain"
+            "profile:CreateDomain",
+            "profile:GetDomain"
         ],
         "delete": [
-            "customerprofiles:DeleteDomain"
+            "profile:DeleteDomain"
         ],
         "put": [],
         "read": [
-            "customerprofiles:GetDomain"
+            "profile:GetDomain"
         ],
         "update": [
-            "customerprofiles:GetDomain",
-            "customerprofiles:UpdateDomain"
+            "profile:GetDomain",
+            "profile:UpdateDomain"
         ]
     }
 }

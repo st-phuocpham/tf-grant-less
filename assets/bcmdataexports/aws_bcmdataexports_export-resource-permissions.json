@@ -1,19 +1,19 @@
 {
     "aws_bcmdataexports_export": {
         "create": [
-            "bcmdataexports:CreateExport",
-            "bcmdataexports:GetExport"
+            "bcm-data-exports:CreateExport",
+            "bcm-data-exports:GetExport"
         ],
         "delete": [
-            "bcmdataexports:DeleteExport"
+            "bcm-data-exports:DeleteExport"
         ],
         "put": [],
         "read": [
-            "bcmdataexports:GetExport"
+            "bcm-data-exports:GetExport"
         ],
         "update": [
-            "bcmdataexports:GetExport",
-            "bcmdataexports:UpdateExport"
+            "bcm-data-exports:GetExport",
+            "bcm-data-exports:UpdateExport"
         ]
     }
 }

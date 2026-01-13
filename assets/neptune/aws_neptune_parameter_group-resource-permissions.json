@@ -1,24 +1,24 @@
 {
     "aws_neptune_parameter_group": {
         "create": [
-            "neptune:CreateDBParameterGroup",
-            "neptune:DescribeDBParameterGroups",
-            "neptune:DescribeDBParameters",
-            "neptune:ModifyDBParameterGroup"
+            "neptune-db:CreateDBParameterGroup",
+            "neptune-db:DescribeDBParameterGroups",
+            "neptune-db:DescribeDBParameters",
+            "neptune-db:ModifyDBParameterGroup"
         ],
         "delete": [
-            "neptune:DeleteDBParameterGroup"
+            "neptune-db:DeleteDBParameterGroup"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeDBParameterGroups",
-            "neptune:DescribeDBParameters"
+            "neptune-db:DescribeDBParameterGroups",
+            "neptune-db:DescribeDBParameters"
         ],
         "update": [
-            "neptune:DescribeDBParameterGroups",
-            "neptune:DescribeDBParameters",
-            "neptune:ModifyDBParameterGroup",
-            "neptune:ResetDBParameterGroup"
+            "neptune-db:DescribeDBParameterGroups",
+            "neptune-db:DescribeDBParameters",
+            "neptune-db:ModifyDBParameterGroup",
+            "neptune-db:ResetDBParameterGroup"
         ]
     }
 }

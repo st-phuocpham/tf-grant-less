@@ -1,0 +1,12 @@
+{
+    "aws_vpc_security_group_rules_exclusive": {
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [
+            "ec2:DescribeSecurityGroupRules",
+            "ec2:DescribeSecurityGroups"
+        ],
+        "update": []
+    }
+}

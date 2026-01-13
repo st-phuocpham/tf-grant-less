@@ -1,23 +1,23 @@
 {
     "aws_pinpoint_app": {
         "create": [
-            "pinpoint:CreateApp",
-            "pinpoint:GetApp",
-            "pinpoint:GetApplicationSettings",
-            "pinpoint:UpdateApplicationSettings"
+            "mobiletargeting:CreateApp",
+            "mobiletargeting:GetApp",
+            "mobiletargeting:GetApplicationSettings",
+            "mobiletargeting:UpdateApplicationSettings"
         ],
         "delete": [
-            "pinpoint:DeleteApp"
+            "mobiletargeting:DeleteApp"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetApp",
-            "pinpoint:GetApplicationSettings"
+            "mobiletargeting:GetApp",
+            "mobiletargeting:GetApplicationSettings"
         ],
         "update": [
-            "pinpoint:GetApp",
-            "pinpoint:GetApplicationSettings",
-            "pinpoint:UpdateApplicationSettings"
+            "mobiletargeting:GetApp",
+            "mobiletargeting:GetApplicationSettings",
+            "mobiletargeting:UpdateApplicationSettings"
         ]
     }
 }

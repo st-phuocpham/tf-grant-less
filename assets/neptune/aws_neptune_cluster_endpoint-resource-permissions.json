@@ -1,20 +1,20 @@
 {
     "aws_neptune_cluster_endpoint": {
         "create": [
-            "neptune:CreateDBClusterEndpoint",
-            "neptune:DescribeDBClusterEndpoints"
+            "neptune-db:CreateDBClusterEndpoint",
+            "neptune-db:DescribeDBClusterEndpoints"
         ],
         "delete": [
-            "neptune:DeleteDBClusterEndpoint",
-            "neptune:DescribeDBClusterEndpoints"
+            "neptune-db:DeleteDBClusterEndpoint",
+            "neptune-db:DescribeDBClusterEndpoints"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeDBClusterEndpoints"
+            "neptune-db:DescribeDBClusterEndpoints"
         ],
         "update": [
-            "neptune:DescribeDBClusterEndpoints",
-            "neptune:ModifyDBClusterEndpoint"
+            "neptune-db:DescribeDBClusterEndpoints",
+            "neptune-db:ModifyDBClusterEndpoint"
         ]
     }
 }

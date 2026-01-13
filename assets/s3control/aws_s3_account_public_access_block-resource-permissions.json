@@ -1,20 +1,20 @@
 {
     "aws_s3_account_public_access_block": {
         "create": [
-            "s3control:GetPublicAccessBlock",
-            "s3control:PutPublicAccessBlock"
+            "s3-control:GetPublicAccessBlock",
+            "s3-control:PutPublicAccessBlock"
         ],
         "delete": [
-            "s3control:DeletePublicAccessBlock",
-            "s3control:GetPublicAccessBlock"
+            "s3-control:DeletePublicAccessBlock",
+            "s3-control:GetPublicAccessBlock"
         ],
         "put": [],
         "read": [
-            "s3control:GetPublicAccessBlock"
+            "s3-control:GetPublicAccessBlock"
         ],
         "update": [
-            "s3control:GetPublicAccessBlock",
-            "s3control:PutPublicAccessBlock"
+            "s3-control:GetPublicAccessBlock",
+            "s3-control:PutPublicAccessBlock"
         ]
     }
 }

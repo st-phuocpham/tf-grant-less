@@ -1,23 +1,23 @@
 {
     "aws_neptune_cluster_parameter_group": {
         "create": [
-            "neptune:CreateDBClusterParameterGroup",
-            "neptune:DescribeDBClusterParameterGroups",
-            "neptune:DescribeDBClusterParameters",
-            "neptune:ModifyDBClusterParameterGroup"
+            "neptune-db:CreateDBClusterParameterGroup",
+            "neptune-db:DescribeDBClusterParameterGroups",
+            "neptune-db:DescribeDBClusterParameters",
+            "neptune-db:ModifyDBClusterParameterGroup"
         ],
         "delete": [
-            "neptune:DeleteDBClusterParameterGroup"
+            "neptune-db:DeleteDBClusterParameterGroup"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeDBClusterParameterGroups",
-            "neptune:DescribeDBClusterParameters"
+            "neptune-db:DescribeDBClusterParameterGroups",
+            "neptune-db:DescribeDBClusterParameters"
         ],
         "update": [
-            "neptune:DescribeDBClusterParameterGroups",
-            "neptune:DescribeDBClusterParameters",
-            "neptune:ModifyDBClusterParameterGroup"
+            "neptune-db:DescribeDBClusterParameterGroups",
+            "neptune-db:DescribeDBClusterParameters",
+            "neptune-db:ModifyDBClusterParameterGroup"
         ]
     }
 }

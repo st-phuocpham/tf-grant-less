@@ -2,11 +2,11 @@
     "aws_pinpoint_adm_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteAdmChannel"
+            "mobiletargeting:DeleteAdmChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetAdmChannel"
+            "mobiletargeting:GetAdmChannel"
         ],
         "update": []
     }

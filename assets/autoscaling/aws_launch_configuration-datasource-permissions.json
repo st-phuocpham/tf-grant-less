@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "autoscaling:DescribeLaunchConfigurations"
+            "application-autoscaling:DescribeLaunchConfigurations"
         ],
         "update": []
     }

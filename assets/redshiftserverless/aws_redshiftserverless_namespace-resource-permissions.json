@@ -1,20 +1,20 @@
 {
     "aws_redshiftserverless_namespace": {
         "create": [
-            "redshiftserverless:CreateNamespace",
-            "redshiftserverless:GetNamespace"
+            "redshift-serverless:CreateNamespace",
+            "redshift-serverless:GetNamespace"
         ],
         "delete": [
-            "redshiftserverless:DeleteNamespace",
-            "redshiftserverless:GetNamespace"
+            "redshift-serverless:DeleteNamespace",
+            "redshift-serverless:GetNamespace"
         ],
         "put": [],
         "read": [
-            "redshiftserverless:GetNamespace"
+            "redshift-serverless:GetNamespace"
         ],
         "update": [
-            "redshiftserverless:GetNamespace",
-            "redshiftserverless:UpdateNamespace"
+            "redshift-serverless:GetNamespace",
+            "redshift-serverless:UpdateNamespace"
         ]
     }
 }

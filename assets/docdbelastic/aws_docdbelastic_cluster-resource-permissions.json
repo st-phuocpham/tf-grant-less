@@ -1,20 +1,20 @@
 {
     "aws_docdbelastic_cluster": {
         "create": [
-            "docdbelastic:CreateCluster",
-            "docdbelastic:GetCluster"
+            "docdb-elastic:CreateCluster",
+            "docdb-elastic:GetCluster"
         ],
         "delete": [
-            "docdbelastic:DeleteCluster",
-            "docdbelastic:GetCluster"
+            "docdb-elastic:DeleteCluster",
+            "docdb-elastic:GetCluster"
         ],
         "put": [],
         "read": [
-            "docdbelastic:GetCluster"
+            "docdb-elastic:GetCluster"
         ],
         "update": [
-            "docdbelastic:GetCluster",
-            "docdbelastic:UpdateCluster"
+            "docdb-elastic:GetCluster",
+            "docdb-elastic:UpdateCluster"
         ]
     }
 }

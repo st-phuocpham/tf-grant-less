@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "appintegrations:GetEventIntegration"
+            "app-integrations:GetEventIntegration"
         ],
         "update": []
     }

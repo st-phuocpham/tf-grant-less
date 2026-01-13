@@ -1,15 +1,15 @@
 {
     "aws_neptune_cluster_snapshot": {
         "create": [
-            "neptune:CreateDBClusterSnapshot",
-            "neptune:DescribeDBClusterSnapshots"
+            "neptune-db:CreateDBClusterSnapshot",
+            "neptune-db:DescribeDBClusterSnapshots"
         ],
         "delete": [
-            "neptune:DeleteDBClusterSnapshot"
+            "neptune-db:DeleteDBClusterSnapshot"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeDBClusterSnapshots"
+            "neptune-db:DescribeDBClusterSnapshots"
         ],
         "update": []
     }

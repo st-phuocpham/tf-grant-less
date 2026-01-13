@@ -1,19 +1,19 @@
 {
     "aws_apigatewayv2_domain_name": {
         "create": [
-            "apigatewayv2:CreateDomainName",
-            "apigatewayv2:GetDomainName"
+            "apigateway:CreateDomainName",
+            "apigateway:GetDomainName"
         ],
         "delete": [
-            "apigatewayv2:DeleteDomainName"
+            "apigateway:DeleteDomainName"
         ],
         "put": [],
         "read": [
-            "apigatewayv2:GetDomainName"
+            "apigateway:GetDomainName"
         ],
         "update": [
-            "apigatewayv2:GetDomainName",
-            "apigatewayv2:UpdateDomainName"
+            "apigateway:GetDomainName",
+            "apigateway:UpdateDomainName"
         ]
     }
 }

@@ -1,21 +1,21 @@
 {
     "aws_api_gateway_usage_plan": {
         "create": [
-            "apigateway:CreateUsagePlan",
-            "apigateway:GetUsagePlan",
-            "apigateway:UpdateUsagePlan"
+            "execute-api:CreateUsagePlan",
+            "execute-api:GetUsagePlan",
+            "execute-api:UpdateUsagePlan"
         ],
         "delete": [
-            "apigateway:DeleteUsagePlan",
-            "apigateway:UpdateUsagePlan"
+            "execute-api:DeleteUsagePlan",
+            "execute-api:UpdateUsagePlan"
         ],
         "put": [],
         "read": [
-            "apigateway:GetUsagePlan"
+            "execute-api:GetUsagePlan"
         ],
         "update": [
-            "apigateway:GetUsagePlan",
-            "apigateway:UpdateUsagePlan"
+            "execute-api:GetUsagePlan",
+            "execute-api:UpdateUsagePlan"
         ]
     }
 }

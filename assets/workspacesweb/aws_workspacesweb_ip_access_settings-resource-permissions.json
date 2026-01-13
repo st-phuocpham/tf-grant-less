@@ -1,18 +1,18 @@
 {
     "aws_workspacesweb_ip_access_settings": {
         "create": [
-            "workspacesweb:CreateIpAccessSettings",
-            "workspacesweb:GetIpAccessSettings"
+            "workspaces-web:CreateIpAccessSettings",
+            "workspaces-web:GetIpAccessSettings"
         ],
         "delete": [
-            "workspacesweb:DeleteIpAccessSettings"
+            "workspaces-web:DeleteIpAccessSettings"
         ],
         "put": [],
         "read": [
-            "workspacesweb:GetIpAccessSettings"
+            "workspaces-web:GetIpAccessSettings"
         ],
         "update": [
-            "workspacesweb:UpdateIpAccessSettings"
+            "workspaces-web:UpdateIpAccessSettings"
         ]
     }
 }

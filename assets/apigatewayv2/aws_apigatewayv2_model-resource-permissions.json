@@ -1,19 +1,19 @@
 {
     "aws_apigatewayv2_model": {
         "create": [
-            "apigatewayv2:CreateModel",
-            "apigatewayv2:GetModel"
+            "apigateway:CreateModel",
+            "apigateway:GetModel"
         ],
         "delete": [
-            "apigatewayv2:DeleteModel"
+            "apigateway:DeleteModel"
         ],
         "put": [],
         "read": [
-            "apigatewayv2:GetModel"
+            "apigateway:GetModel"
         ],
         "update": [
-            "apigatewayv2:GetModel",
-            "apigatewayv2:UpdateModel"
+            "apigateway:GetModel",
+            "apigateway:UpdateModel"
         ]
     }
 }

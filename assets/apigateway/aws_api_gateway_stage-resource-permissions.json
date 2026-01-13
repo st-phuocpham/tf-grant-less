@@ -1,20 +1,20 @@
 {
     "aws_api_gateway_stage": {
         "create": [
-            "apigateway:CreateStage",
-            "apigateway:GetStage",
-            "apigateway:UpdateStage"
+            "execute-api:CreateStage",
+            "execute-api:GetStage",
+            "execute-api:UpdateStage"
         ],
         "delete": [
-            "apigateway:DeleteStage"
+            "execute-api:DeleteStage"
         ],
         "put": [],
         "read": [
-            "apigateway:GetStage"
+            "execute-api:GetStage"
         ],
         "update": [
-            "apigateway:GetStage",
-            "apigateway:UpdateStage"
+            "execute-api:GetStage",
+            "execute-api:UpdateStage"
         ]
     }
 }

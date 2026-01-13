@@ -1,19 +1,19 @@
 {
     "aws_s3control_access_grants_instance": {
         "create": [
-            "s3control:CreateAccessGrantsInstance"
+            "s3-control:CreateAccessGrantsInstance"
         ],
         "delete": [
-            "s3control:DeleteAccessGrantsInstance",
-            "s3control:DissociateAccessGrantsIdentityCenter"
+            "s3-control:DeleteAccessGrantsInstance",
+            "s3-control:DissociateAccessGrantsIdentityCenter"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessGrantsInstance"
+            "s3-control:GetAccessGrantsInstance"
         ],
         "update": [
-            "s3control:AssociateAccessGrantsIdentityCenter",
-            "s3control:DissociateAccessGrantsIdentityCenter"
+            "s3-control:AssociateAccessGrantsIdentityCenter",
+            "s3-control:DissociateAccessGrantsIdentityCenter"
         ]
     }
 }

@@ -1,21 +1,21 @@
 {
     "aws_cloudwatch_event_bus": {
         "create": [
-            "eventbridge:CreateEventBus",
-            "eventbridge:DescribeEventBus",
-            "eventbridge:TagResource",
-            "eventbridge:UntagResource"
+            "events:CreateEventBus",
+            "events:DescribeEventBus",
+            "events:TagResource",
+            "events:UntagResource"
         ],
         "delete": [
-            "eventbridge:DeleteEventBus"
+            "events:DeleteEventBus"
         ],
         "put": [],
         "read": [
-            "eventbridge:DescribeEventBus"
+            "events:DescribeEventBus"
         ],
         "update": [
-            "eventbridge:DescribeEventBus",
-            "eventbridge:UpdateEventBus"
+            "events:DescribeEventBus",
+            "events:UpdateEventBus"
         ]
     }
 }

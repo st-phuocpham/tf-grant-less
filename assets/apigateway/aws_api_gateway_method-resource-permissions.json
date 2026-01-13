@@ -1,20 +1,20 @@
 {
     "aws_api_gateway_method": {
         "create": [
-            "apigateway:PutMethod"
+            "execute-api:PutMethod"
         ],
         "delete": [
-            "apigateway:DeleteMethod"
+            "execute-api:DeleteMethod"
         ],
         "put": [],
         "read": [
-            "apigateway:GetMethod"
+            "execute-api:GetMethod"
         ],
         "update": [
-            "apigateway:GetIntegration",
-            "apigateway:GetMethod",
-            "apigateway:UpdateIntegration",
-            "apigateway:UpdateMethod"
+            "execute-api:GetIntegration",
+            "execute-api:GetMethod",
+            "execute-api:UpdateIntegration",
+            "execute-api:UpdateMethod"
         ]
     }
 }

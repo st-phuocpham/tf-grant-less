@@ -1,25 +1,25 @@
 {
     "aws_s3control_bucket": {
         "create": [
-            "s3control:CreateBucket",
-            "s3control:DeleteBucketTagging",
-            "s3control:GetBucket",
-            "s3control:GetBucketTagging",
-            "s3control:PutBucketTagging"
+            "s3-control:CreateBucket",
+            "s3-control:DeleteBucketTagging",
+            "s3-control:GetBucket",
+            "s3-control:GetBucketTagging",
+            "s3-control:PutBucketTagging"
         ],
         "delete": [
-            "s3control:DeleteBucket"
+            "s3-control:DeleteBucket"
         ],
         "put": [],
         "read": [
-            "s3control:GetBucket",
-            "s3control:GetBucketTagging"
+            "s3-control:GetBucket",
+            "s3-control:GetBucketTagging"
         ],
         "update": [
-            "s3control:DeleteBucketTagging",
-            "s3control:GetBucket",
-            "s3control:GetBucketTagging",
-            "s3control:PutBucketTagging"
+            "s3-control:DeleteBucketTagging",
+            "s3-control:GetBucket",
+            "s3-control:GetBucketTagging",
+            "s3-control:PutBucketTagging"
         ]
     }
 }

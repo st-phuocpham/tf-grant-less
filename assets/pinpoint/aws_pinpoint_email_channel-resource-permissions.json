@@ -2,11 +2,11 @@
     "aws_pinpoint_email_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteEmailChannel"
+            "mobiletargeting:DeleteEmailChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetEmailChannel"
+            "mobiletargeting:GetEmailChannel"
         ],
         "update": []
     }

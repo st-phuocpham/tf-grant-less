@@ -1,22 +1,22 @@
 {
     "aws_bedrockagent_agent": {
         "create": [
-            "bedrockagent:CreateAgent",
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent"
+            "bedrock-agent:CreateAgent",
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent"
         ],
         "delete": [
-            "bedrockagent:DeleteAgent",
-            "bedrockagent:GetAgent"
+            "bedrock-agent:DeleteAgent",
+            "bedrock-agent:GetAgent"
         ],
         "put": [],
         "read": [
-            "bedrockagent:GetAgent"
+            "bedrock-agent:GetAgent"
         ],
         "update": [
-            "bedrockagent:GetAgent",
-            "bedrockagent:PrepareAgent",
-            "bedrockagent:UpdateAgent"
+            "bedrock-agent:GetAgent",
+            "bedrock-agent:PrepareAgent",
+            "bedrock-agent:UpdateAgent"
         ]
     }
 }

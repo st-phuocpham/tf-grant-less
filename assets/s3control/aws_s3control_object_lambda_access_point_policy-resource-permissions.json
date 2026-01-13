@@ -1,22 +1,22 @@
 {
     "aws_s3control_object_lambda_access_point_policy": {
         "create": [
-            "s3control:GetAccessPointPolicyForObjectLambda",
-            "s3control:GetAccessPointPolicyStatusForObjectLambda",
-            "s3control:PutAccessPointPolicyForObjectLambda"
+            "s3-control:GetAccessPointPolicyForObjectLambda",
+            "s3-control:GetAccessPointPolicyStatusForObjectLambda",
+            "s3-control:PutAccessPointPolicyForObjectLambda"
         ],
         "delete": [
-            "s3control:DeleteAccessPointPolicyForObjectLambda"
+            "s3-control:DeleteAccessPointPolicyForObjectLambda"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessPointPolicyForObjectLambda",
-            "s3control:GetAccessPointPolicyStatusForObjectLambda"
+            "s3-control:GetAccessPointPolicyForObjectLambda",
+            "s3-control:GetAccessPointPolicyStatusForObjectLambda"
         ],
         "update": [
-            "s3control:GetAccessPointPolicyForObjectLambda",
-            "s3control:GetAccessPointPolicyStatusForObjectLambda",
-            "s3control:PutAccessPointPolicyForObjectLambda"
+            "s3-control:GetAccessPointPolicyForObjectLambda",
+            "s3-control:GetAccessPointPolicyStatusForObjectLambda",
+            "s3-control:PutAccessPointPolicyForObjectLambda"
         ]
     }
 }

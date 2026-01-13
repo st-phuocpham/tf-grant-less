@@ -1,21 +1,21 @@
 {
     "aws_wafregional_geo_match_set": {
         "create": [
-            "wafregional:CreateGeoMatchSet",
-            "wafregional:GetGeoMatchSet",
-            "wafregional:UpdateGeoMatchSet"
+            "waf-regional:CreateGeoMatchSet",
+            "waf-regional:GetGeoMatchSet",
+            "waf-regional:UpdateGeoMatchSet"
         ],
         "delete": [
-            "wafregional:DeleteGeoMatchSet",
-            "wafregional:UpdateGeoMatchSet"
+            "waf-regional:DeleteGeoMatchSet",
+            "waf-regional:UpdateGeoMatchSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetGeoMatchSet"
+            "waf-regional:GetGeoMatchSet"
         ],
         "update": [
-            "wafregional:GetGeoMatchSet",
-            "wafregional:UpdateGeoMatchSet"
+            "waf-regional:GetGeoMatchSet",
+            "waf-regional:UpdateGeoMatchSet"
         ]
     }
 }

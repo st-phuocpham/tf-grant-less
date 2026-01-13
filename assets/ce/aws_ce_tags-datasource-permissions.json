@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "costexplorer:GetTags"
+            "ce:GetTags"
         ],
         "update": []
     }

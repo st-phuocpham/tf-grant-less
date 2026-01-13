@@ -2,11 +2,11 @@
     "aws_pinpoint_apns_sandbox_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteApnsSandboxChannel"
+            "mobiletargeting:DeleteApnsSandboxChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetApnsSandboxChannel"
+            "mobiletargeting:GetApnsSandboxChannel"
         ],
         "update": []
     }

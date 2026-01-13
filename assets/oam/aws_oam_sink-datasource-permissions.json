@@ -1,0 +1,11 @@
+{
+    "aws_oam_sink": {
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [
+            "oam:GetSink"
+        ],
+        "update": []
+    }
+}

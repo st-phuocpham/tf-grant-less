@@ -1,21 +1,21 @@
 {
     "aws_ssmquicksetup_configuration_manager": {
         "create": [
-            "ssmquicksetup:CreateConfigurationManager",
-            "ssmquicksetup:GetConfigurationManager"
+            "ssm-quicksetup:CreateConfigurationManager",
+            "ssm-quicksetup:GetConfigurationManager"
         ],
         "delete": [
-            "ssmquicksetup:DeleteConfigurationManager",
-            "ssmquicksetup:GetConfigurationManager"
+            "ssm-quicksetup:DeleteConfigurationManager",
+            "ssm-quicksetup:GetConfigurationManager"
         ],
         "put": [],
         "read": [
-            "ssmquicksetup:GetConfigurationManager"
+            "ssm-quicksetup:GetConfigurationManager"
         ],
         "update": [
-            "ssmquicksetup:GetConfigurationManager",
-            "ssmquicksetup:UpdateConfigurationDefinition",
-            "ssmquicksetup:UpdateConfigurationManager"
+            "ssm-quicksetup:GetConfigurationManager",
+            "ssm-quicksetup:UpdateConfigurationDefinition",
+            "ssm-quicksetup:UpdateConfigurationManager"
         ]
     }
 }

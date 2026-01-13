@@ -2,11 +2,11 @@
     "aws_pinpoint_event_stream": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteEventStream"
+            "mobiletargeting:DeleteEventStream"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetEventStream"
+            "mobiletargeting:GetEventStream"
         ],
         "update": []
     }

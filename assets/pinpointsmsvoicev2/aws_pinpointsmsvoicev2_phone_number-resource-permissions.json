@@ -1,21 +1,21 @@
 {
     "aws_pinpointsmsvoicev2_phone_number": {
         "create": [
-            "pinpointsmsvoicev2:DescribePhoneNumbers",
-            "pinpointsmsvoicev2:RequestPhoneNumber",
-            "pinpointsmsvoicev2:UpdatePhoneNumber"
+            "sms-voice:DescribePhoneNumbers",
+            "sms-voice:RequestPhoneNumber",
+            "sms-voice:UpdatePhoneNumber"
         ],
         "delete": [
-            "pinpointsmsvoicev2:DescribePhoneNumbers",
-            "pinpointsmsvoicev2:ReleasePhoneNumber"
+            "sms-voice:DescribePhoneNumbers",
+            "sms-voice:ReleasePhoneNumber"
         ],
         "put": [],
         "read": [
-            "pinpointsmsvoicev2:DescribePhoneNumbers"
+            "sms-voice:DescribePhoneNumbers"
         ],
         "update": [
-            "pinpointsmsvoicev2:DescribePhoneNumbers",
-            "pinpointsmsvoicev2:UpdatePhoneNumber"
+            "sms-voice:DescribePhoneNumbers",
+            "sms-voice:UpdatePhoneNumber"
         ]
     }
 }

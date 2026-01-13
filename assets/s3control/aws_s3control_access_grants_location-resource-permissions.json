@@ -1,17 +1,17 @@
 {
     "aws_s3control_access_grants_location": {
         "create": [
-            "s3control:CreateAccessGrantsLocation"
+            "s3-control:CreateAccessGrantsLocation"
         ],
         "delete": [
-            "s3control:DeleteAccessGrantsLocation"
+            "s3-control:DeleteAccessGrantsLocation"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessGrantsLocation"
+            "s3-control:GetAccessGrantsLocation"
         ],
         "update": [
-            "s3control:UpdateAccessGrantsLocation"
+            "s3-control:UpdateAccessGrantsLocation"
         ]
     }
 }

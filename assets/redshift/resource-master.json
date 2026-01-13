@@ -12,6 +12,7 @@
     "aws_redshift_event_subscription-resource-permissions": "/assets/redshift/aws_redshift_event_subscription-resource-permissions.json",
     "aws_redshift_hsm_client_certificate-resource-permissions": "/assets/redshift/aws_redshift_hsm_client_certificate-resource-permissions.json",
     "aws_redshift_hsm_configuration-resource-permissions": "/assets/redshift/aws_redshift_hsm_configuration-resource-permissions.json",
+    "aws_redshift_idc_application-resource-permissions": "/assets/redshift/aws_redshift_idc_application-resource-permissions.json",
     "aws_redshift_integration-resource-permissions": "/assets/redshift/aws_redshift_integration-resource-permissions.json",
     "aws_redshift_logging-resource-permissions": "/assets/redshift/aws_redshift_logging-resource-permissions.json",
     "aws_redshift_orderable_cluster-datasource-permissions": "/assets/redshift/aws_redshift_orderable_cluster-datasource-permissions.json",

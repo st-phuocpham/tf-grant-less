@@ -1,14 +1,14 @@
 {
     "aws_s3control_access_grant": {
         "create": [
-            "s3control:CreateAccessGrant"
+            "s3-control:CreateAccessGrant"
         ],
         "delete": [
-            "s3control:DeleteAccessGrant"
+            "s3-control:DeleteAccessGrant"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessGrant"
+            "s3-control:GetAccessGrant"
         ],
         "update": []
     }

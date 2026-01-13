@@ -1,0 +1,11 @@
+{
+    "aws_budgets_budget": {
+        "create": [],
+        "delete": [],
+        "put": [],
+        "read": [
+            "budgets:DescribeBudget"
+        ],
+        "update": []
+    }
+}

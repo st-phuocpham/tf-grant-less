@@ -1,14 +1,14 @@
 {
     "aws_launch_configuration": {
         "create": [
-            "autoscaling:DescribeLaunchConfigurations"
+            "application-autoscaling:DescribeLaunchConfigurations"
         ],
         "delete": [
-            "autoscaling:DeleteLaunchConfiguration"
+            "application-autoscaling:DeleteLaunchConfiguration"
         ],
         "put": [],
         "read": [
-            "autoscaling:DescribeLaunchConfigurations"
+            "application-autoscaling:DescribeLaunchConfigurations"
         ],
         "update": []
     }

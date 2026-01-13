@@ -2,14 +2,14 @@
     "aws_redshiftserverless_resource_policy": {
         "create": [],
         "delete": [
-            "redshiftserverless:DeleteResourcePolicy"
+            "redshift-serverless:DeleteResourcePolicy"
         ],
         "put": [
-            "redshiftserverless:GetResourcePolicy",
-            "redshiftserverless:PutResourcePolicy"
+            "redshift-serverless:GetResourcePolicy",
+            "redshift-serverless:PutResourcePolicy"
         ],
         "read": [
-            "redshiftserverless:GetResourcePolicy"
+            "redshift-serverless:GetResourcePolicy"
         ],
         "update": []
     }

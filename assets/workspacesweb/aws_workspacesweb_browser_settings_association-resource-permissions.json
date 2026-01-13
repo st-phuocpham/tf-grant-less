@@ -1,14 +1,14 @@
 {
     "aws_workspacesweb_browser_settings_association": {
         "create": [
-            "workspacesweb:AssociateBrowserSettings"
+            "workspaces-web:AssociateBrowserSettings"
         ],
         "delete": [
-            "workspacesweb:DisassociateBrowserSettings"
+            "workspaces-web:DisassociateBrowserSettings"
         ],
         "put": [],
         "read": [
-            "workspacesweb:GetBrowserSettings"
+            "workspaces-web:GetBrowserSettings"
         ],
         "update": []
     }

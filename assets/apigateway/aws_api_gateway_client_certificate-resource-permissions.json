@@ -1,19 +1,19 @@
 {
     "aws_api_gateway_client_certificate": {
         "create": [
-            "apigateway:GenerateClientCertificate",
-            "apigateway:GetClientCertificate"
+            "execute-api:GenerateClientCertificate",
+            "execute-api:GetClientCertificate"
         ],
         "delete": [
-            "apigateway:DeleteClientCertificate"
+            "execute-api:DeleteClientCertificate"
         ],
         "put": [],
         "read": [
-            "apigateway:GetClientCertificate"
+            "execute-api:GetClientCertificate"
         ],
         "update": [
-            "apigateway:GetClientCertificate",
-            "apigateway:UpdateClientCertificate"
+            "execute-api:GetClientCertificate",
+            "execute-api:UpdateClientCertificate"
         ]
     }
 }

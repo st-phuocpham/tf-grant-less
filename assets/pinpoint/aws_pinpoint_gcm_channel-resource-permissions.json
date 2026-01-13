@@ -2,11 +2,11 @@
     "aws_pinpoint_gcm_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteGcmChannel"
+            "mobiletargeting:DeleteGcmChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetGcmChannel"
+            "mobiletargeting:GetGcmChannel"
         ],
         "update": []
     }

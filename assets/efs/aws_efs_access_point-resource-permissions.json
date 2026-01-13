@@ -1,19 +1,19 @@
 {
     "aws_efs_access_point": {
         "create": [
-            "efs:CreateAccessPoint",
-            "efs:DescribeAccessPoints"
+            "elasticfilesystem:CreateAccessPoint",
+            "elasticfilesystem:DescribeAccessPoints"
         ],
         "delete": [
-            "efs:DeleteAccessPoint",
-            "efs:DescribeAccessPoints"
+            "elasticfilesystem:DeleteAccessPoint",
+            "elasticfilesystem:DescribeAccessPoints"
         ],
         "put": [],
         "read": [
-            "efs:DescribeAccessPoints"
+            "elasticfilesystem:DescribeAccessPoints"
         ],
         "update": [
-            "efs:DescribeAccessPoints"
+            "elasticfilesystem:DescribeAccessPoints"
         ]
     }
 }

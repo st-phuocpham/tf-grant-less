@@ -2,14 +2,14 @@
     "aws_vpclattice_resource_policy": {
         "create": [],
         "delete": [
-            "vpclattice:DeleteResourcePolicy"
+            "vpc-lattice:DeleteResourcePolicy"
         ],
         "put": [
-            "vpclattice:GetResourcePolicy",
-            "vpclattice:PutResourcePolicy"
+            "vpc-lattice:GetResourcePolicy",
+            "vpc-lattice:PutResourcePolicy"
         ],
         "read": [
-            "vpclattice:GetResourcePolicy"
+            "vpc-lattice:GetResourcePolicy"
         ],
         "update": []
     }

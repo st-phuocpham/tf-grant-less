@@ -1,17 +1,17 @@
 {
     "aws_ssmcontacts_rotation": {
         "create": [
-            "ssmcontacts:CreateRotation"
+            "ssm-contacts:CreateRotation"
         ],
         "delete": [
-            "ssmcontacts:DeleteRotation"
+            "ssm-contacts:DeleteRotation"
         ],
         "put": [],
         "read": [
-            "ssmcontacts:GetRotation"
+            "ssm-contacts:GetRotation"
         ],
         "update": [
-            "ssmcontacts:UpdateRotation"
+            "ssm-contacts:UpdateRotation"
         ]
     }
 }

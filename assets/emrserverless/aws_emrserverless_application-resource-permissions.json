@@ -1,20 +1,20 @@
 {
     "aws_emrserverless_application": {
         "create": [
-            "emrserverless:CreateApplication",
-            "emrserverless:GetApplication"
+            "emr-serverless:CreateApplication",
+            "emr-serverless:GetApplication"
         ],
         "delete": [
-            "emrserverless:DeleteApplication",
-            "emrserverless:GetApplication"
+            "emr-serverless:DeleteApplication",
+            "emr-serverless:GetApplication"
         ],
         "put": [],
         "read": [
-            "emrserverless:GetApplication"
+            "emr-serverless:GetApplication"
         ],
         "update": [
-            "emrserverless:GetApplication",
-            "emrserverless:UpdateApplication"
+            "emr-serverless:GetApplication",
+            "emr-serverless:UpdateApplication"
         ]
     }
 }

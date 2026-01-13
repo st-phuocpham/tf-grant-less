@@ -1,22 +1,22 @@
 {
     "aws_route53recoveryreadiness_readiness_check": {
         "create": [
-            "route53recoveryreadiness:CreateReadinessCheck",
-            "route53recoveryreadiness:GetReadinessCheck",
-            "route53recoveryreadiness:TagResource",
-            "route53recoveryreadiness:UntagResource"
+            "route53-recovery-readiness:CreateReadinessCheck",
+            "route53-recovery-readiness:GetReadinessCheck",
+            "route53-recovery-readiness:TagResource",
+            "route53-recovery-readiness:UntagResource"
         ],
         "delete": [
-            "route53recoveryreadiness:DeleteReadinessCheck",
-            "route53recoveryreadiness:GetReadinessCheck"
+            "route53-recovery-readiness:DeleteReadinessCheck",
+            "route53-recovery-readiness:GetReadinessCheck"
         ],
         "put": [],
         "read": [
-            "route53recoveryreadiness:GetReadinessCheck"
+            "route53-recovery-readiness:GetReadinessCheck"
         ],
         "update": [
-            "route53recoveryreadiness:GetReadinessCheck",
-            "route53recoveryreadiness:UpdateReadinessCheck"
+            "route53-recovery-readiness:GetReadinessCheck",
+            "route53-recovery-readiness:UpdateReadinessCheck"
         ]
     }
 }

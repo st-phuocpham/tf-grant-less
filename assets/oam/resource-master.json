@@ -1,0 +1,9 @@
+{
+    "aws_oam_link-datasource-permissions": "/assets/oam/aws_oam_link-datasource-permissions.json",
+    "aws_oam_link-resource-permissions": "/assets/oam/aws_oam_link-resource-permissions.json",
+    "aws_oam_links-datasource-permissions": "/assets/oam/aws_oam_links-datasource-permissions.json",
+    "aws_oam_sink-datasource-permissions": "/assets/oam/aws_oam_sink-datasource-permissions.json",
+    "aws_oam_sink-resource-permissions": "/assets/oam/aws_oam_sink-resource-permissions.json",
+    "aws_oam_sink_policy-resource-permissions": "/assets/oam/aws_oam_sink_policy-resource-permissions.json",
+    "aws_oam_sinks-datasource-permissions": "/assets/oam/aws_oam_sinks-datasource-permissions.json"
+}

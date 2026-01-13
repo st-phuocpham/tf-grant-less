@@ -1,25 +1,25 @@
 {
     "aws_cognito_user_pool": {
         "create": [
-            "cognitoidentityprovider:CreateUserPool",
-            "cognitoidentityprovider:DescribeUserPool",
-            "cognitoidentityprovider:GetUserPoolMfaConfig",
-            "cognitoidentityprovider:SetUserPoolMfaConfig"
+            "cognito-identity:CreateUserPool",
+            "cognito-identity:DescribeUserPool",
+            "cognito-identity:GetUserPoolMfaConfig",
+            "cognito-identity:SetUserPoolMfaConfig"
         ],
         "delete": [
-            "cognitoidentityprovider:DeleteUserPool"
+            "cognito-identity:DeleteUserPool"
         ],
         "put": [],
         "read": [
-            "cognitoidentityprovider:DescribeUserPool",
-            "cognitoidentityprovider:GetUserPoolMfaConfig"
+            "cognito-identity:DescribeUserPool",
+            "cognito-identity:GetUserPoolMfaConfig"
         ],
         "update": [
-            "cognitoidentityprovider:AddCustomAttributes",
-            "cognitoidentityprovider:DescribeUserPool",
-            "cognitoidentityprovider:GetUserPoolMfaConfig",
-            "cognitoidentityprovider:SetUserPoolMfaConfig",
-            "cognitoidentityprovider:UpdateUserPool"
+            "cognito-identity:AddCustomAttributes",
+            "cognito-identity:DescribeUserPool",
+            "cognito-identity:GetUserPoolMfaConfig",
+            "cognito-identity:SetUserPoolMfaConfig",
+            "cognito-identity:UpdateUserPool"
         ]
     }
 }

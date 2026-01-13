@@ -1,19 +1,19 @@
 {
     "aws_cloudwatch_event_target": {
         "create": [
-            "eventbridge:ListTargetsByRule",
-            "eventbridge:PutTargets"
+            "events:ListTargetsByRule",
+            "events:PutTargets"
         ],
         "delete": [
-            "eventbridge:RemoveTargets"
+            "events:RemoveTargets"
         ],
         "put": [],
         "read": [
-            "eventbridge:ListTargetsByRule"
+            "events:ListTargetsByRule"
         ],
         "update": [
-            "eventbridge:ListTargetsByRule",
-            "eventbridge:PutTargets"
+            "events:ListTargetsByRule",
+            "events:PutTargets"
         ]
     }
 }

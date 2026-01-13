@@ -1,18 +1,18 @@
 {
     "aws_workspacesweb_user_settings": {
         "create": [
-            "workspacesweb:CreateUserSettings",
-            "workspacesweb:GetUserSettings"
+            "workspaces-web:CreateUserSettings",
+            "workspaces-web:GetUserSettings"
         ],
         "delete": [
-            "workspacesweb:DeleteUserSettings"
+            "workspaces-web:DeleteUserSettings"
         ],
         "put": [],
         "read": [
-            "workspacesweb:GetUserSettings"
+            "workspaces-web:GetUserSettings"
         ],
         "update": [
-            "workspacesweb:UpdateUserSettings"
+            "workspaces-web:UpdateUserSettings"
         ]
     }
 }

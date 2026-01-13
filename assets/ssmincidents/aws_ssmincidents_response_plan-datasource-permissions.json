@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "ssmincidents:ListTagsForResource"
+            "ssm-incidents:ListTagsForResource"
         ],
         "update": []
     }

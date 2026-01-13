@@ -1,20 +1,20 @@
 {
     "aws_apigatewayv2_route": {
         "create": [
-            "apigatewayv2:CreateRoute",
-            "apigatewayv2:GetRoute"
+            "apigateway:CreateRoute",
+            "apigateway:GetRoute"
         ],
         "delete": [
-            "apigatewayv2:DeleteRoute"
+            "apigateway:DeleteRoute"
         ],
         "put": [],
         "read": [
-            "apigatewayv2:GetRoute"
+            "apigateway:GetRoute"
         ],
         "update": [
-            "apigatewayv2:DeleteRouteRequestParameter",
-            "apigatewayv2:GetRoute",
-            "apigatewayv2:UpdateRoute"
+            "apigateway:DeleteRouteRequestParameter",
+            "apigateway:GetRoute",
+            "apigateway:UpdateRoute"
         ]
     }
 }

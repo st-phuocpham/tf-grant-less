@@ -1,20 +1,20 @@
 {
     "aws_cloudfrontkeyvaluestore_key": {
         "create": [
-            "cloudfrontkeyvaluestore:DescribeKeyValueStore",
-            "cloudfrontkeyvaluestore:PutKey"
+            "cloudfront-keyvaluestore:DescribeKeyValueStore",
+            "cloudfront-keyvaluestore:PutKey"
         ],
         "delete": [
-            "cloudfrontkeyvaluestore:DeleteKey",
-            "cloudfrontkeyvaluestore:DescribeKeyValueStore"
+            "cloudfront-keyvaluestore:DeleteKey",
+            "cloudfront-keyvaluestore:DescribeKeyValueStore"
         ],
         "put": [],
         "read": [
-            "cloudfrontkeyvaluestore:GetKey"
+            "cloudfront-keyvaluestore:GetKey"
         ],
         "update": [
-            "cloudfrontkeyvaluestore:DescribeKeyValueStore",
-            "cloudfrontkeyvaluestore:PutKey"
+            "cloudfront-keyvaluestore:DescribeKeyValueStore",
+            "cloudfront-keyvaluestore:PutKey"
         ]
     }
 }

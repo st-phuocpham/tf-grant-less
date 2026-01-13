@@ -1,22 +1,22 @@
 {
     "aws_neptune_event_subscription": {
         "create": [
-            "neptune:CreateEventSubscription",
-            "neptune:DescribeEventSubscriptions"
+            "neptune-db:CreateEventSubscription",
+            "neptune-db:DescribeEventSubscriptions"
         ],
         "delete": [
-            "neptune:DeleteEventSubscription",
-            "neptune:DescribeEventSubscriptions"
+            "neptune-db:DeleteEventSubscription",
+            "neptune-db:DescribeEventSubscriptions"
         ],
         "put": [],
         "read": [
-            "neptune:DescribeEventSubscriptions"
+            "neptune-db:DescribeEventSubscriptions"
         ],
         "update": [
-            "neptune:AddSourceIdentifierToSubscription",
-            "neptune:DescribeEventSubscriptions",
-            "neptune:ModifyEventSubscription",
-            "neptune:RemoveSourceIdentifierFromSubscription"
+            "neptune-db:AddSourceIdentifierToSubscription",
+            "neptune-db:DescribeEventSubscriptions",
+            "neptune-db:ModifyEventSubscription",
+            "neptune-db:RemoveSourceIdentifierFromSubscription"
         ]
     }
 }

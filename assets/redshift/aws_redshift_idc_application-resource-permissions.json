@@ -1,0 +1,17 @@
+{
+    "aws_redshift_idc_application": {
+        "create": [
+            "redshift:CreateRedshiftIdcApplication"
+        ],
+        "delete": [
+            "redshift:DeleteRedshiftIdcApplication"
+        ],
+        "put": [],
+        "read": [
+            "redshift:DescribeRedshiftIdcApplications"
+        ],
+        "update": [
+            "redshift:ModifyRedshiftIdcApplication"
+        ]
+    }
+}

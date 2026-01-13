@@ -2,11 +2,11 @@
     "aws_pinpoint_sms_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteSmsChannel"
+            "mobiletargeting:DeleteSmsChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetSmsChannel"
+            "mobiletargeting:GetSmsChannel"
         ],
         "update": []
     }

@@ -1,18 +1,18 @@
 {
     "aws_dms_endpoint": {
         "create": [
-            "databasemigrationservice:CreateEndpoint"
+            "dms:CreateEndpoint"
         ],
         "delete": [
-            "databasemigrationservice:DeleteEndpoint"
+            "dms:DeleteEndpoint"
         ],
         "put": [],
         "read": [],
         "update": [
-            "databasemigrationservice:ModifyEndpoint",
-            "databasemigrationservice:StartReplicationTask",
-            "databasemigrationservice:StopReplicationTask",
-            "databasemigrationservice:TestConnection"
+            "dms:ModifyEndpoint",
+            "dms:StartReplicationTask",
+            "dms:StopReplicationTask",
+            "dms:TestConnection"
         ]
     }
 }

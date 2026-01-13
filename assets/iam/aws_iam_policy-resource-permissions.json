@@ -22,7 +22,8 @@
             "iam:DeletePolicyVersion",
             "iam:GetPolicy",
             "iam:GetPolicyVersion",
-            "iam:ListPolicyVersions"
+            "iam:ListPolicyVersions",
+            "iam:SetDefaultPolicyVersion"
         ]
     }
 }

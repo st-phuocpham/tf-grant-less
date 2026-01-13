@@ -1,19 +1,19 @@
 {
     "aws_api_gateway_domain_name": {
         "create": [
-            "apigateway:CreateDomainName",
-            "apigateway:GetDomainName"
+            "execute-api:CreateDomainName",
+            "execute-api:GetDomainName"
         ],
         "delete": [
-            "apigateway:DeleteDomainName"
+            "execute-api:DeleteDomainName"
         ],
         "put": [],
         "read": [
-            "apigateway:GetDomainName"
+            "execute-api:GetDomainName"
         ],
         "update": [
-            "apigateway:GetDomainName",
-            "apigateway:UpdateDomainName"
+            "execute-api:GetDomainName",
+            "execute-api:UpdateDomainName"
         ]
     }
 }

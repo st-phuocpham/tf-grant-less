@@ -1,15 +1,15 @@
 {
     "aws_dms_replication_subnet_group": {
         "create": [
-            "databasemigrationservice:CreateReplicationSubnetGroup"
+            "dms:CreateReplicationSubnetGroup"
         ],
         "delete": [
-            "databasemigrationservice:DeleteReplicationSubnetGroup"
+            "dms:DeleteReplicationSubnetGroup"
         ],
         "put": [],
         "read": [],
         "update": [
-            "databasemigrationservice:ModifyReplicationSubnetGroup"
+            "dms:ModifyReplicationSubnetGroup"
         ]
     }
 }

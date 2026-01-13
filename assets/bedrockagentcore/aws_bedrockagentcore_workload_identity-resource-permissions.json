@@ -1,17 +1,17 @@
 {
     "aws_bedrockagentcore_workload_identity": {
         "create": [
-            "bedrockagentcore:CreateWorkloadIdentity"
+            "bedrock-agentcore:CreateWorkloadIdentity"
         ],
         "delete": [
-            "bedrockagentcore:DeleteWorkloadIdentity"
+            "bedrock-agentcore:DeleteWorkloadIdentity"
         ],
         "put": [],
         "read": [
-            "bedrockagentcore:GetWorkloadIdentity"
+            "bedrock-agentcore:GetWorkloadIdentity"
         ],
         "update": [
-            "bedrockagentcore:UpdateWorkloadIdentity"
+            "bedrock-agentcore:UpdateWorkloadIdentity"
         ]
     }
 }

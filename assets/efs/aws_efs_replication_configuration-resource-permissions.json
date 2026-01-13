@@ -1,16 +1,16 @@
 {
     "aws_efs_replication_configuration": {
         "create": [
-            "efs:CreateReplicationConfiguration",
-            "efs:DescribeReplicationConfigurations"
+            "elasticfilesystem:CreateReplicationConfiguration",
+            "elasticfilesystem:DescribeReplicationConfigurations"
         ],
         "delete": [
-            "efs:DeleteReplicationConfiguration",
-            "efs:DescribeReplicationConfigurations"
+            "elasticfilesystem:DeleteReplicationConfiguration",
+            "elasticfilesystem:DescribeReplicationConfigurations"
         ],
         "put": [],
         "read": [
-            "efs:DescribeReplicationConfigurations"
+            "elasticfilesystem:DescribeReplicationConfigurations"
         ],
         "update": []
     }

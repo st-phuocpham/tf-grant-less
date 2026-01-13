@@ -1,20 +1,20 @@
 {
     "aws_redshiftserverless_snapshot": {
         "create": [
-            "redshiftserverless:CreateSnapshot",
-            "redshiftserverless:GetSnapshot"
+            "redshift-serverless:CreateSnapshot",
+            "redshift-serverless:GetSnapshot"
         ],
         "delete": [
-            "redshiftserverless:DeleteSnapshot",
-            "redshiftserverless:GetSnapshot"
+            "redshift-serverless:DeleteSnapshot",
+            "redshift-serverless:GetSnapshot"
         ],
         "put": [],
         "read": [
-            "redshiftserverless:GetSnapshot"
+            "redshift-serverless:GetSnapshot"
         ],
         "update": [
-            "redshiftserverless:GetSnapshot",
-            "redshiftserverless:UpdateSnapshot"
+            "redshift-serverless:GetSnapshot",
+            "redshift-serverless:UpdateSnapshot"
         ]
     }
 }

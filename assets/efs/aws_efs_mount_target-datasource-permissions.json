@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "efs:DescribeMountTargetSecurityGroups",
-            "efs:DescribeMountTargets"
+            "elasticfilesystem:DescribeMountTargetSecurityGroups",
+            "elasticfilesystem:DescribeMountTargets"
         ],
         "update": []
     }

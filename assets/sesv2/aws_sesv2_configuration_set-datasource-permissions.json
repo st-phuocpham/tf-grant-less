@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "sesv2:GetConfigurationSet"
+            "ses:GetConfigurationSet"
         ],
         "update": []
     }

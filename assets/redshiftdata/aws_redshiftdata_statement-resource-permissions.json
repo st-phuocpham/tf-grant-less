@@ -1,13 +1,13 @@
 {
     "aws_redshiftdata_statement": {
         "create": [
-            "redshiftdata:DescribeStatement",
-            "redshiftdata:ExecuteStatement"
+            "redshift-data:DescribeStatement",
+            "redshift-data:ExecuteStatement"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "redshiftdata:DescribeStatement"
+            "redshift-data:DescribeStatement"
         ],
         "update": []
     }

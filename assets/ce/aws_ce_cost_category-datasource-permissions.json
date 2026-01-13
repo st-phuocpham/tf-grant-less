@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "costexplorer:DescribeCostCategoryDefinition",
-            "costexplorer:ListTagsForResource"
+            "ce:DescribeCostCategoryDefinition",
+            "ce:ListTagsForResource"
         ],
         "update": []
     }

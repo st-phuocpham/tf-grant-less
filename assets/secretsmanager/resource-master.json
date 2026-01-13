@@ -7,5 +7,6 @@
     "aws_secretsmanager_secret_rotation-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_rotation-resource-permissions.json",
     "aws_secretsmanager_secret_version-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_version-datasource-permissions.json",
     "aws_secretsmanager_secret_version-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_secret_version-resource-permissions.json",
-    "aws_secretsmanager_secrets-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secrets-datasource-permissions.json"
+    "aws_secretsmanager_secrets-datasource-permissions": "/assets/secretsmanager/aws_secretsmanager_secrets-datasource-permissions.json",
+    "aws_secretsmanager_tag-resource-permissions": "/assets/secretsmanager/aws_secretsmanager_tag-resource-permissions.json"
 }

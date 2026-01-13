@@ -1,13 +1,13 @@
 {
     "aws_api_gateway_rest_api_put": {
         "create": [
-            "apigateway:GetRestApi",
-            "apigateway:PutRestApi"
+            "execute-api:GetRestApi",
+            "execute-api:PutRestApi"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "apigateway:GetRestApi"
+            "execute-api:GetRestApi"
         ],
         "update": []
     }

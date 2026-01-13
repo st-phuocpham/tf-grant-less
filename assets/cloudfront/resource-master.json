@@ -1,9 +1,11 @@
 {
     "aws_cloudfront_cache_policy-datasource-permissions": "/assets/cloudfront/aws_cloudfront_cache_policy-datasource-permissions.json",
     "aws_cloudfront_cache_policy-resource-permissions": "/assets/cloudfront/aws_cloudfront_cache_policy-resource-permissions.json",
+    "aws_cloudfront_connection_group-resource-permissions": "/assets/cloudfront/aws_cloudfront_connection_group-resource-permissions.json",
     "aws_cloudfront_continuous_deployment_policy-resource-permissions": "/assets/cloudfront/aws_cloudfront_continuous_deployment_policy-resource-permissions.json",
     "aws_cloudfront_distribution-datasource-permissions": "/assets/cloudfront/aws_cloudfront_distribution-datasource-permissions.json",
     "aws_cloudfront_distribution-resource-permissions": "/assets/cloudfront/aws_cloudfront_distribution-resource-permissions.json",
+    "aws_cloudfront_distribution_tenant-resource-permissions": "/assets/cloudfront/aws_cloudfront_distribution_tenant-resource-permissions.json",
     "aws_cloudfront_field_level_encryption_config-resource-permissions": "/assets/cloudfront/aws_cloudfront_field_level_encryption_config-resource-permissions.json",
     "aws_cloudfront_field_level_encryption_profile-resource-permissions": "/assets/cloudfront/aws_cloudfront_field_level_encryption_profile-resource-permissions.json",
     "aws_cloudfront_function-datasource-permissions": "/assets/cloudfront/aws_cloudfront_function-datasource-permissions.json",

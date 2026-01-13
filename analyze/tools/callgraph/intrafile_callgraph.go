@@ -84,7 +84,7 @@ func applyExceptionMappings(mapping map[string]string, serviceName, outDir strin
 	}
 
 	// Look for exception-mapping.json in the current working directory
-	exceptionsPath := "exception-mapping.json"
+	exceptionsPath := "./tools/callgraph/exception-mapping.json"
 	if _, err := os.Stat(exceptionsPath); os.IsNotExist(err) {
 		// Try in the analyze directory (parent of service directories)
 		exceptionsPath = "../../exception-mapping.json"

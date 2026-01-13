@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeListeners"
+            "elasticloadbalancing:DescribeListeners"
         ],
         "update": []
     }

@@ -1,19 +1,19 @@
 {
     "aws_opensearchserverless_collection": {
         "create": [
-            "opensearchserverless:BatchGetCollection",
-            "opensearchserverless:CreateCollection"
+            "aoss:BatchGetCollection",
+            "aoss:CreateCollection"
         ],
         "delete": [
-            "opensearchserverless:BatchGetCollection",
-            "opensearchserverless:DeleteCollection"
+            "aoss:BatchGetCollection",
+            "aoss:DeleteCollection"
         ],
         "put": [],
         "read": [
-            "opensearchserverless:BatchGetCollection"
+            "aoss:BatchGetCollection"
         ],
         "update": [
-            "opensearchserverless:UpdateCollection"
+            "aoss:UpdateCollection"
         ]
     }
 }

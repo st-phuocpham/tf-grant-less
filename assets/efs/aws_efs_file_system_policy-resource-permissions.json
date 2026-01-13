@@ -2,14 +2,14 @@
     "aws_efs_file_system_policy": {
         "create": [],
         "delete": [
-            "efs:DeleteFileSystemPolicy"
+            "elasticfilesystem:DeleteFileSystemPolicy"
         ],
         "put": [
-            "efs:DescribeFileSystemPolicy",
-            "efs:PutFileSystemPolicy"
+            "elasticfilesystem:DescribeFileSystemPolicy",
+            "elasticfilesystem:PutFileSystemPolicy"
         ],
         "read": [
-            "efs:DescribeFileSystemPolicy"
+            "elasticfilesystem:DescribeFileSystemPolicy"
         ],
         "update": []
     }

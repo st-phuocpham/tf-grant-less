@@ -4,9 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeLoadBalancerAttributes",
-            "elasticloadbalancingv2:DescribeLoadBalancers",
-            "elasticloadbalancingv2:DescribeTags"
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:DescribeTags"
         ],
         "update": []
     }

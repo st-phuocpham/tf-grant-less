@@ -1,22 +1,22 @@
 {
     "aws_route53recoverycontrolconfig_control_panel": {
         "create": [
-            "route53recoverycontrolconfig:CreateControlPanel",
-            "route53recoverycontrolconfig:DescribeControlPanel",
-            "route53recoverycontrolconfig:TagResource",
-            "route53recoverycontrolconfig:UntagResource"
+            "route53-recovery-control-config:CreateControlPanel",
+            "route53-recovery-control-config:DescribeControlPanel",
+            "route53-recovery-control-config:TagResource",
+            "route53-recovery-control-config:UntagResource"
         ],
         "delete": [
-            "route53recoverycontrolconfig:DeleteControlPanel",
-            "route53recoverycontrolconfig:DescribeControlPanel"
+            "route53-recovery-control-config:DeleteControlPanel",
+            "route53-recovery-control-config:DescribeControlPanel"
         ],
         "put": [],
         "read": [
-            "route53recoverycontrolconfig:DescribeControlPanel"
+            "route53-recovery-control-config:DescribeControlPanel"
         ],
         "update": [
-            "route53recoverycontrolconfig:DescribeControlPanel",
-            "route53recoverycontrolconfig:UpdateControlPanel"
+            "route53-recovery-control-config:DescribeControlPanel",
+            "route53-recovery-control-config:UpdateControlPanel"
         ]
     }
 }

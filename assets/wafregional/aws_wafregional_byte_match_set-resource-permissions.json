@@ -1,21 +1,21 @@
 {
     "aws_wafregional_byte_match_set": {
         "create": [
-            "wafregional:CreateByteMatchSet",
-            "wafregional:GetByteMatchSet",
-            "wafregional:UpdateByteMatchSet"
+            "waf-regional:CreateByteMatchSet",
+            "waf-regional:GetByteMatchSet",
+            "waf-regional:UpdateByteMatchSet"
         ],
         "delete": [
-            "wafregional:DeleteByteMatchSet",
-            "wafregional:UpdateByteMatchSet"
+            "waf-regional:DeleteByteMatchSet",
+            "waf-regional:UpdateByteMatchSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetByteMatchSet"
+            "waf-regional:GetByteMatchSet"
         ],
         "update": [
-            "wafregional:GetByteMatchSet",
-            "wafregional:UpdateByteMatchSet"
+            "waf-regional:GetByteMatchSet",
+            "waf-regional:UpdateByteMatchSet"
         ]
     }
 }

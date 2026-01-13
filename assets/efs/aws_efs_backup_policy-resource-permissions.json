@@ -1,20 +1,20 @@
 {
     "aws_efs_backup_policy": {
         "create": [
-            "efs:DescribeBackupPolicy",
-            "efs:PutBackupPolicy"
+            "elasticfilesystem:DescribeBackupPolicy",
+            "elasticfilesystem:PutBackupPolicy"
         ],
         "delete": [
-            "efs:DescribeBackupPolicy",
-            "efs:PutBackupPolicy"
+            "elasticfilesystem:DescribeBackupPolicy",
+            "elasticfilesystem:PutBackupPolicy"
         ],
         "put": [],
         "read": [
-            "efs:DescribeBackupPolicy"
+            "elasticfilesystem:DescribeBackupPolicy"
         ],
         "update": [
-            "efs:DescribeBackupPolicy",
-            "efs:PutBackupPolicy"
+            "elasticfilesystem:DescribeBackupPolicy",
+            "elasticfilesystem:PutBackupPolicy"
         ]
     }
 }

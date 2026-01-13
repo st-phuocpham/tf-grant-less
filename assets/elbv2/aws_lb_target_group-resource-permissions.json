@@ -1,26 +1,26 @@
 {
     "aws_lb_target_group": {
         "create": [
-            "elasticloadbalancingv2:AddTags",
-            "elasticloadbalancingv2:CreateTargetGroup",
-            "elasticloadbalancingv2:DescribeTargetGroupAttributes",
-            "elasticloadbalancingv2:DescribeTargetGroups",
-            "elasticloadbalancingv2:ModifyTargetGroupAttributes",
-            "elasticloadbalancingv2:RemoveTags"
+            "elasticloadbalancing:AddTags",
+            "elasticloadbalancing:CreateTargetGroup",
+            "elasticloadbalancing:DescribeTargetGroupAttributes",
+            "elasticloadbalancing:DescribeTargetGroups",
+            "elasticloadbalancing:ModifyTargetGroupAttributes",
+            "elasticloadbalancing:RemoveTags"
         ],
         "delete": [
-            "elasticloadbalancingv2:DeleteTargetGroup"
+            "elasticloadbalancing:DeleteTargetGroup"
         ],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeTargetGroupAttributes",
-            "elasticloadbalancingv2:DescribeTargetGroups"
+            "elasticloadbalancing:DescribeTargetGroupAttributes",
+            "elasticloadbalancing:DescribeTargetGroups"
         ],
         "update": [
-            "elasticloadbalancingv2:DescribeTargetGroupAttributes",
-            "elasticloadbalancingv2:DescribeTargetGroups",
-            "elasticloadbalancingv2:ModifyTargetGroup",
-            "elasticloadbalancingv2:ModifyTargetGroupAttributes"
+            "elasticloadbalancing:DescribeTargetGroupAttributes",
+            "elasticloadbalancing:DescribeTargetGroups",
+            "elasticloadbalancing:ModifyTargetGroup",
+            "elasticloadbalancing:ModifyTargetGroupAttributes"
         ]
     }
 }

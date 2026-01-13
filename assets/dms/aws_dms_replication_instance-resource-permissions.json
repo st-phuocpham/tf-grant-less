@@ -1,15 +1,15 @@
 {
     "aws_dms_replication_instance": {
         "create": [
-            "databasemigrationservice:CreateReplicationInstance"
+            "dms:CreateReplicationInstance"
         ],
         "delete": [
-            "databasemigrationservice:DeleteReplicationInstance"
+            "dms:DeleteReplicationInstance"
         ],
         "put": [],
         "read": [],
         "update": [
-            "databasemigrationservice:ModifyReplicationInstance"
+            "dms:ModifyReplicationInstance"
         ]
     }
 }

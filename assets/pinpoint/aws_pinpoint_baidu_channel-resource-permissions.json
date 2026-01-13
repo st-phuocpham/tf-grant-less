@@ -2,11 +2,11 @@
     "aws_pinpoint_baidu_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteBaiduChannel"
+            "mobiletargeting:DeleteBaiduChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetBaiduChannel"
+            "mobiletargeting:GetBaiduChannel"
         ],
         "update": []
     }

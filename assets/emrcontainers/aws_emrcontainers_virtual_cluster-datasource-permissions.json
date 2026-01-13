@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "emrcontainers:DescribeVirtualCluster"
+            "emr-containers:DescribeVirtualCluster"
         ],
         "update": []
     }

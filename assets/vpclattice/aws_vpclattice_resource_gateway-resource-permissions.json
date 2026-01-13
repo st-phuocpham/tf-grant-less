@@ -1,20 +1,20 @@
 {
     "aws_vpclattice_resource_gateway": {
         "create": [
-            "vpclattice:CreateResourceGateway",
-            "vpclattice:GetResourceGateway"
+            "vpc-lattice:CreateResourceGateway",
+            "vpc-lattice:GetResourceGateway"
         ],
         "delete": [
-            "vpclattice:DeleteResourceGateway",
-            "vpclattice:GetResourceGateway"
+            "vpc-lattice:DeleteResourceGateway",
+            "vpc-lattice:GetResourceGateway"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetResourceGateway"
+            "vpc-lattice:GetResourceGateway"
         ],
         "update": [
-            "vpclattice:GetResourceGateway",
-            "vpclattice:UpdateResourceGateway"
+            "vpc-lattice:GetResourceGateway",
+            "vpc-lattice:UpdateResourceGateway"
         ]
     }
 }

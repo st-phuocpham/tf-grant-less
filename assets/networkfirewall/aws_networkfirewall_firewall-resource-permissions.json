@@ -1,31 +1,31 @@
 {
     "aws_networkfirewall_firewall": {
         "create": [
-            "networkfirewall:CreateFirewall",
-            "networkfirewall:DescribeFirewall"
+            "network-firewall:CreateFirewall",
+            "network-firewall:DescribeFirewall"
         ],
         "delete": [
-            "networkfirewall:DeleteFirewall",
-            "networkfirewall:DescribeFirewall"
+            "network-firewall:DeleteFirewall",
+            "network-firewall:DescribeFirewall"
         ],
         "put": [],
         "read": [
-            "networkfirewall:DescribeFirewall"
+            "network-firewall:DescribeFirewall"
         ],
         "update": [
-            "networkfirewall:AssociateAvailabilityZones",
-            "networkfirewall:AssociateFirewallPolicy",
-            "networkfirewall:AssociateSubnets",
-            "networkfirewall:DescribeFirewall",
-            "networkfirewall:DisassociateAvailabilityZones",
-            "networkfirewall:DisassociateSubnets",
-            "networkfirewall:UpdateAvailabilityZoneChangeProtection",
-            "networkfirewall:UpdateFirewallAnalysisSettings",
-            "networkfirewall:UpdateFirewallDeleteProtection",
-            "networkfirewall:UpdateFirewallDescription",
-            "networkfirewall:UpdateFirewallEncryptionConfiguration",
-            "networkfirewall:UpdateFirewallPolicyChangeProtection",
-            "networkfirewall:UpdateSubnetChangeProtection"
+            "network-firewall:AssociateAvailabilityZones",
+            "network-firewall:AssociateFirewallPolicy",
+            "network-firewall:AssociateSubnets",
+            "network-firewall:DescribeFirewall",
+            "network-firewall:DisassociateAvailabilityZones",
+            "network-firewall:DisassociateSubnets",
+            "network-firewall:UpdateAvailabilityZoneChangeProtection",
+            "network-firewall:UpdateFirewallAnalysisSettings",
+            "network-firewall:UpdateFirewallDeleteProtection",
+            "network-firewall:UpdateFirewallDescription",
+            "network-firewall:UpdateFirewallEncryptionConfiguration",
+            "network-firewall:UpdateFirewallPolicyChangeProtection",
+            "network-firewall:UpdateSubnetChangeProtection"
         ]
     }
 }

@@ -1,21 +1,21 @@
 {
     "aws_wafregional_ipset": {
         "create": [
-            "wafregional:CreateIPSet",
-            "wafregional:GetIPSet",
-            "wafregional:UpdateIPSet"
+            "waf-regional:CreateIPSet",
+            "waf-regional:GetIPSet",
+            "waf-regional:UpdateIPSet"
         ],
         "delete": [
-            "wafregional:DeleteIPSet",
-            "wafregional:UpdateIPSet"
+            "waf-regional:DeleteIPSet",
+            "waf-regional:UpdateIPSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetIPSet"
+            "waf-regional:GetIPSet"
         ],
         "update": [
-            "wafregional:GetIPSet",
-            "wafregional:UpdateIPSet"
+            "waf-regional:GetIPSet",
+            "waf-regional:UpdateIPSet"
         ]
     }
 }

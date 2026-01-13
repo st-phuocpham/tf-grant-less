@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "vpclattice:GetServiceNetwork",
-            "vpclattice:ListTagsForResource"
+            "vpc-lattice:GetServiceNetwork",
+            "vpc-lattice:ListTagsForResource"
         ],
         "update": []
     }

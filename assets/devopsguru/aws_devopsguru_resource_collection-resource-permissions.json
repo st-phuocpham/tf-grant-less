@@ -1,14 +1,14 @@
 {
     "aws_devopsguru_resource_collection": {
         "create": [
-            "devopsguru:UpdateResourceCollection"
+            "devops-guru:UpdateResourceCollection"
         ],
         "delete": [
-            "devopsguru:UpdateResourceCollection"
+            "devops-guru:UpdateResourceCollection"
         ],
         "put": [],
         "read": [
-            "devopsguru:GetResourceCollection"
+            "devops-guru:GetResourceCollection"
         ],
         "update": []
     }

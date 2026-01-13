@@ -2,14 +2,14 @@
     "aws_appautoscaling_scheduled_action": {
         "create": [],
         "delete": [
-            "applicationautoscaling:DeleteScheduledAction"
+            "application-autoscaling:DeleteScheduledAction"
         ],
         "put": [
-            "applicationautoscaling:DescribeScheduledActions",
-            "applicationautoscaling:PutScheduledAction"
+            "application-autoscaling:DescribeScheduledActions",
+            "application-autoscaling:PutScheduledAction"
         ],
         "read": [
-            "applicationautoscaling:DescribeScheduledActions"
+            "application-autoscaling:DescribeScheduledActions"
         ],
         "update": []
     }

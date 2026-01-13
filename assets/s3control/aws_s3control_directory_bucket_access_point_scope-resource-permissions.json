@@ -1,17 +1,17 @@
 {
     "aws_s3control_directory_bucket_access_point_scope": {
         "create": [
-            "s3control:PutAccessPointScope"
+            "s3-control:PutAccessPointScope"
         ],
         "delete": [
-            "s3control:DeleteAccessPointScope"
+            "s3-control:DeleteAccessPointScope"
         ],
         "put": [],
         "read": [
-            "s3control:GetAccessPointScope"
+            "s3-control:GetAccessPointScope"
         ],
         "update": [
-            "s3control:PutAccessPointScope"
+            "s3-control:PutAccessPointScope"
         ]
     }
 }

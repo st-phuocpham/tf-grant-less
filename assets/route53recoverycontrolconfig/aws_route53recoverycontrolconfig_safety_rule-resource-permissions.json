@@ -1,22 +1,22 @@
 {
     "aws_route53recoverycontrolconfig_safety_rule": {
         "create": [
-            "route53recoverycontrolconfig:CreateSafetyRule",
-            "route53recoverycontrolconfig:DescribeSafetyRule",
-            "route53recoverycontrolconfig:TagResource",
-            "route53recoverycontrolconfig:UntagResource"
+            "route53-recovery-control-config:CreateSafetyRule",
+            "route53-recovery-control-config:DescribeSafetyRule",
+            "route53-recovery-control-config:TagResource",
+            "route53-recovery-control-config:UntagResource"
         ],
         "delete": [
-            "route53recoverycontrolconfig:DeleteSafetyRule",
-            "route53recoverycontrolconfig:DescribeSafetyRule"
+            "route53-recovery-control-config:DeleteSafetyRule",
+            "route53-recovery-control-config:DescribeSafetyRule"
         ],
         "put": [],
         "read": [
-            "route53recoverycontrolconfig:DescribeSafetyRule"
+            "route53-recovery-control-config:DescribeSafetyRule"
         ],
         "update": [
-            "route53recoverycontrolconfig:DescribeSafetyRule",
-            "route53recoverycontrolconfig:UpdateSafetyRule"
+            "route53-recovery-control-config:DescribeSafetyRule",
+            "route53-recovery-control-config:UpdateSafetyRule"
         ]
     }
 }

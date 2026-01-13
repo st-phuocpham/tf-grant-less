@@ -1,19 +1,19 @@
 {
     "aws_kinesis_stream_consumer": {
         "create": [
-            "kinesis:DescribeStreamConsumer",
-            "kinesis:RegisterStreamConsumer"
+            "firehose:DescribeStreamConsumer",
+            "firehose:RegisterStreamConsumer"
         ],
         "delete": [
-            "kinesis:DeregisterStreamConsumer",
-            "kinesis:DescribeStreamConsumer"
+            "firehose:DeregisterStreamConsumer",
+            "firehose:DescribeStreamConsumer"
         ],
         "put": [],
         "read": [
-            "kinesis:DescribeStreamConsumer"
+            "firehose:DescribeStreamConsumer"
         ],
         "update": [
-            "kinesis:DescribeStreamConsumer"
+            "firehose:DescribeStreamConsumer"
         ]
     }
 }

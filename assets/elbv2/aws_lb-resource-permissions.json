@@ -1,38 +1,38 @@
 {
     "aws_lb": {
         "create": [
-            "elasticloadbalancingv2:AddTags",
-            "elasticloadbalancingv2:CreateLoadBalancer",
-            "elasticloadbalancingv2:DescribeCapacityReservation",
-            "elasticloadbalancingv2:DescribeLoadBalancerAttributes",
-            "elasticloadbalancingv2:DescribeLoadBalancers",
-            "elasticloadbalancingv2:ModifyCapacityReservation",
-            "elasticloadbalancingv2:ModifyIpPools",
-            "elasticloadbalancingv2:ModifyLoadBalancerAttributes",
-            "elasticloadbalancingv2:RemoveTags",
-            "elasticloadbalancingv2:SetIpAddressType",
-            "elasticloadbalancingv2:SetSecurityGroups",
-            "elasticloadbalancingv2:SetSubnets"
+            "elasticloadbalancing:AddTags",
+            "elasticloadbalancing:CreateLoadBalancer",
+            "elasticloadbalancing:DescribeCapacityReservation",
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:ModifyCapacityReservation",
+            "elasticloadbalancing:ModifyIpPools",
+            "elasticloadbalancing:ModifyLoadBalancerAttributes",
+            "elasticloadbalancing:RemoveTags",
+            "elasticloadbalancing:SetIpAddressType",
+            "elasticloadbalancing:SetSecurityGroups",
+            "elasticloadbalancing:SetSubnets"
         ],
         "delete": [
-            "elasticloadbalancingv2:DeleteLoadBalancer"
+            "elasticloadbalancing:DeleteLoadBalancer"
         ],
         "put": [],
         "read": [
-            "elasticloadbalancingv2:DescribeCapacityReservation",
-            "elasticloadbalancingv2:DescribeLoadBalancerAttributes",
-            "elasticloadbalancingv2:DescribeLoadBalancers"
+            "elasticloadbalancing:DescribeCapacityReservation",
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers"
         ],
         "update": [
-            "elasticloadbalancingv2:DescribeCapacityReservation",
-            "elasticloadbalancingv2:DescribeLoadBalancerAttributes",
-            "elasticloadbalancingv2:DescribeLoadBalancers",
-            "elasticloadbalancingv2:ModifyCapacityReservation",
-            "elasticloadbalancingv2:ModifyIpPools",
-            "elasticloadbalancingv2:ModifyLoadBalancerAttributes",
-            "elasticloadbalancingv2:SetIpAddressType",
-            "elasticloadbalancingv2:SetSecurityGroups",
-            "elasticloadbalancingv2:SetSubnets"
+            "elasticloadbalancing:DescribeCapacityReservation",
+            "elasticloadbalancing:DescribeLoadBalancerAttributes",
+            "elasticloadbalancing:DescribeLoadBalancers",
+            "elasticloadbalancing:ModifyCapacityReservation",
+            "elasticloadbalancing:ModifyIpPools",
+            "elasticloadbalancing:ModifyLoadBalancerAttributes",
+            "elasticloadbalancing:SetIpAddressType",
+            "elasticloadbalancing:SetSecurityGroups",
+            "elasticloadbalancing:SetSubnets"
         ]
     }
 }

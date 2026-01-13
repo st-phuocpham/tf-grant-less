@@ -1,20 +1,20 @@
 {
     "aws_vpclattice_resource_configuration": {
         "create": [
-            "vpclattice:CreateResourceConfiguration",
-            "vpclattice:GetResourceConfiguration"
+            "vpc-lattice:CreateResourceConfiguration",
+            "vpc-lattice:GetResourceConfiguration"
         ],
         "delete": [
-            "vpclattice:DeleteResourceConfiguration",
-            "vpclattice:GetResourceConfiguration"
+            "vpc-lattice:DeleteResourceConfiguration",
+            "vpc-lattice:GetResourceConfiguration"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetResourceConfiguration"
+            "vpc-lattice:GetResourceConfiguration"
         ],
         "update": [
-            "vpclattice:GetResourceConfiguration",
-            "vpclattice:UpdateResourceConfiguration"
+            "vpc-lattice:GetResourceConfiguration",
+            "vpc-lattice:UpdateResourceConfiguration"
         ]
     }
 }

@@ -1,15 +1,15 @@
 {
     "aws_sesv2_account_suppression_attributes": {
         "create": [
-            "sesv2:PutAccountSuppressionAttributes"
+            "ses:PutAccountSuppressionAttributes"
         ],
         "delete": [],
         "put": [],
         "read": [
-            "sesv2:GetAccount"
+            "ses:GetAccount"
         ],
         "update": [
-            "sesv2:PutAccountSuppressionAttributes"
+            "ses:PutAccountSuppressionAttributes"
         ]
     }
 }

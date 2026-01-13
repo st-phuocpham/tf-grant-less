@@ -4,8 +4,8 @@
         "delete": [],
         "put": [],
         "read": [
-            "sesv2:GetDedicatedIpPool",
-            "sesv2:GetDedicatedIps"
+            "ses:GetDedicatedIpPool",
+            "ses:GetDedicatedIps"
         ],
         "update": []
     }

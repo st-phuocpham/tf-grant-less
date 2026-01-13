@@ -1,20 +1,20 @@
 {
     "aws_bedrockagentcore_gateway_target": {
         "create": [
-            "bedrockagentcore:CreateGatewayTarget",
-            "bedrockagentcore:GetGatewayTarget"
+            "bedrock-agentcore:CreateGatewayTarget",
+            "bedrock-agentcore:GetGatewayTarget"
         ],
         "delete": [
-            "bedrockagentcore:DeleteGatewayTarget",
-            "bedrockagentcore:GetGatewayTarget"
+            "bedrock-agentcore:DeleteGatewayTarget",
+            "bedrock-agentcore:GetGatewayTarget"
         ],
         "put": [],
         "read": [
-            "bedrockagentcore:GetGatewayTarget"
+            "bedrock-agentcore:GetGatewayTarget"
         ],
         "update": [
-            "bedrockagentcore:GetGatewayTarget",
-            "bedrockagentcore:UpdateGatewayTarget"
+            "bedrock-agentcore:GetGatewayTarget",
+            "bedrock-agentcore:UpdateGatewayTarget"
         ]
     }
 }

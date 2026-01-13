@@ -2,11 +2,11 @@
     "aws_pinpoint_apns_voip_channel": {
         "create": [],
         "delete": [
-            "pinpoint:DeleteApnsVoipChannel"
+            "mobiletargeting:DeleteApnsVoipChannel"
         ],
         "put": [],
         "read": [
-            "pinpoint:GetApnsVoipChannel"
+            "mobiletargeting:GetApnsVoipChannel"
         ],
         "update": []
     }

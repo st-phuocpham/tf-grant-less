@@ -1,15 +1,15 @@
 {
     "aws_sesv2_dedicated_ip_assignment": {
         "create": [
-            "sesv2:GetDedicatedIp",
-            "sesv2:PutDedicatedIpInPool"
+            "ses:GetDedicatedIp",
+            "ses:PutDedicatedIpInPool"
         ],
         "delete": [
-            "sesv2:PutDedicatedIpInPool"
+            "ses:PutDedicatedIpInPool"
         ],
         "put": [],
         "read": [
-            "sesv2:GetDedicatedIp"
+            "ses:GetDedicatedIp"
         ],
         "update": []
     }

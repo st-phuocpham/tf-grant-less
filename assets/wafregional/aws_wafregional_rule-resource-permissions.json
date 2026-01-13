@@ -1,21 +1,21 @@
 {
     "aws_wafregional_rule": {
         "create": [
-            "wafregional:CreateRule",
-            "wafregional:GetRule",
-            "wafregional:UpdateRule"
+            "waf-regional:CreateRule",
+            "waf-regional:GetRule",
+            "waf-regional:UpdateRule"
         ],
         "delete": [
-            "wafregional:DeleteRule",
-            "wafregional:UpdateRule"
+            "waf-regional:DeleteRule",
+            "waf-regional:UpdateRule"
         ],
         "put": [],
         "read": [
-            "wafregional:GetRule"
+            "waf-regional:GetRule"
         ],
         "update": [
-            "wafregional:GetRule",
-            "wafregional:UpdateRule"
+            "waf-regional:GetRule",
+            "waf-regional:UpdateRule"
         ]
     }
 }

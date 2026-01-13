@@ -1,16 +1,16 @@
 {
     "aws_vpclattice_service_network_resource_association": {
         "create": [
-            "vpclattice:CreateServiceNetworkResourceAssociation",
-            "vpclattice:GetServiceNetworkResourceAssociation"
+            "vpc-lattice:CreateServiceNetworkResourceAssociation",
+            "vpc-lattice:GetServiceNetworkResourceAssociation"
         ],
         "delete": [
-            "vpclattice:DeleteServiceNetworkResourceAssociation",
-            "vpclattice:GetServiceNetworkResourceAssociation"
+            "vpc-lattice:DeleteServiceNetworkResourceAssociation",
+            "vpc-lattice:GetServiceNetworkResourceAssociation"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetServiceNetworkResourceAssociation"
+            "vpc-lattice:GetServiceNetworkResourceAssociation"
         ],
         "update": []
     }

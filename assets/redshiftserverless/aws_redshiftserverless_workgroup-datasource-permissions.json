@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "redshiftserverless:GetWorkgroup"
+            "redshift-serverless:GetWorkgroup"
         ],
         "update": []
     }

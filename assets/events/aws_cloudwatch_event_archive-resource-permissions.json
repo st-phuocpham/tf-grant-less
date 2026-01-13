@@ -1,19 +1,19 @@
 {
     "aws_cloudwatch_event_archive": {
         "create": [
-            "eventbridge:CreateArchive",
-            "eventbridge:DescribeArchive"
+            "events:CreateArchive",
+            "events:DescribeArchive"
         ],
         "delete": [
-            "eventbridge:DeleteArchive"
+            "events:DeleteArchive"
         ],
         "put": [],
         "read": [
-            "eventbridge:DescribeArchive"
+            "events:DescribeArchive"
         ],
         "update": [
-            "eventbridge:DescribeArchive",
-            "eventbridge:UpdateArchive"
+            "events:DescribeArchive",
+            "events:UpdateArchive"
         ]
     }
 }

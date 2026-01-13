@@ -2,14 +2,14 @@
     "aws_api_gateway_integration_response": {
         "create": [],
         "delete": [
-            "apigateway:DeleteIntegrationResponse"
+            "execute-api:DeleteIntegrationResponse"
         ],
         "put": [
-            "apigateway:GetIntegrationResponse",
-            "apigateway:PutIntegrationResponse"
+            "execute-api:GetIntegrationResponse",
+            "execute-api:PutIntegrationResponse"
         ],
         "read": [
-            "apigateway:GetIntegrationResponse"
+            "execute-api:GetIntegrationResponse"
         ],
         "update": []
     }

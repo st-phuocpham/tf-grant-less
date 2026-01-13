@@ -1,21 +1,21 @@
 {
     "aws_wafregional_sql_injection_match_set": {
         "create": [
-            "wafregional:CreateSqlInjectionMatchSet",
-            "wafregional:GetSqlInjectionMatchSet",
-            "wafregional:UpdateSqlInjectionMatchSet"
+            "waf-regional:CreateSqlInjectionMatchSet",
+            "waf-regional:GetSqlInjectionMatchSet",
+            "waf-regional:UpdateSqlInjectionMatchSet"
         ],
         "delete": [
-            "wafregional:DeleteSqlInjectionMatchSet",
-            "wafregional:UpdateSqlInjectionMatchSet"
+            "waf-regional:DeleteSqlInjectionMatchSet",
+            "waf-regional:UpdateSqlInjectionMatchSet"
         ],
         "put": [],
         "read": [
-            "wafregional:GetSqlInjectionMatchSet"
+            "waf-regional:GetSqlInjectionMatchSet"
         ],
         "update": [
-            "wafregional:GetSqlInjectionMatchSet",
-            "wafregional:UpdateSqlInjectionMatchSet"
+            "waf-regional:GetSqlInjectionMatchSet",
+            "waf-regional:UpdateSqlInjectionMatchSet"
         ]
     }
 }

@@ -2,14 +2,14 @@
     "aws_api_gateway_rest_api_policy": {
         "create": [],
         "delete": [
-            "apigateway:UpdateRestApi"
+            "execute-api:UpdateRestApi"
         ],
         "put": [
-            "apigateway:GetRestApi",
-            "apigateway:UpdateRestApi"
+            "execute-api:GetRestApi",
+            "execute-api:UpdateRestApi"
         ],
         "read": [
-            "apigateway:GetRestApi"
+            "execute-api:GetRestApi"
         ],
         "update": []
     }

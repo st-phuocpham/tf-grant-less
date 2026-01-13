@@ -1,20 +1,20 @@
 {
     "aws_redshiftserverless_workgroup": {
         "create": [
-            "redshiftserverless:CreateWorkgroup",
-            "redshiftserverless:GetWorkgroup"
+            "redshift-serverless:CreateWorkgroup",
+            "redshift-serverless:GetWorkgroup"
         ],
         "delete": [
-            "redshiftserverless:DeleteWorkgroup",
-            "redshiftserverless:GetWorkgroup"
+            "redshift-serverless:DeleteWorkgroup",
+            "redshift-serverless:GetWorkgroup"
         ],
         "put": [],
         "read": [
-            "redshiftserverless:GetWorkgroup"
+            "redshift-serverless:GetWorkgroup"
         ],
         "update": [
-            "redshiftserverless:GetWorkgroup",
-            "redshiftserverless:UpdateWorkgroup"
+            "redshift-serverless:GetWorkgroup",
+            "redshift-serverless:UpdateWorkgroup"
         ]
     }
 }

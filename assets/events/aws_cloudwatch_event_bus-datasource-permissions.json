@@ -4,7 +4,7 @@
         "delete": [],
         "put": [],
         "read": [
-            "eventbridge:DescribeEventBus"
+            "events:DescribeEventBus"
         ],
         "update": []
     }

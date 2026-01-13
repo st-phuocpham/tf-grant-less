@@ -1,19 +1,19 @@
 {
     "aws_keyspaces_keyspace": {
         "create": [
-            "keyspaces:CreateKeyspace",
-            "keyspaces:GetKeyspace"
+            "cassandra:CreateKeyspace",
+            "cassandra:GetKeyspace"
         ],
         "delete": [
-            "keyspaces:DeleteKeyspace",
-            "keyspaces:GetKeyspace"
+            "cassandra:DeleteKeyspace",
+            "cassandra:GetKeyspace"
         ],
         "put": [],
         "read": [
-            "keyspaces:GetKeyspace"
+            "cassandra:GetKeyspace"
         ],
         "update": [
-            "keyspaces:GetKeyspace"
+            "cassandra:GetKeyspace"
         ]
     }
 }

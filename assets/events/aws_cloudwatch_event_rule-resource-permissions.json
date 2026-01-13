@@ -1,21 +1,21 @@
 {
     "aws_cloudwatch_event_rule": {
         "create": [
-            "eventbridge:DescribeRule",
-            "eventbridge:PutRule",
-            "eventbridge:TagResource",
-            "eventbridge:UntagResource"
+            "events:DescribeRule",
+            "events:PutRule",
+            "events:TagResource",
+            "events:UntagResource"
         ],
         "delete": [
-            "eventbridge:DeleteRule"
+            "events:DeleteRule"
         ],
         "put": [],
         "read": [
-            "eventbridge:DescribeRule"
+            "events:DescribeRule"
         ],
         "update": [
-            "eventbridge:DescribeRule",
-            "eventbridge:PutRule"
+            "events:DescribeRule",
+            "events:PutRule"
         ]
     }
 }

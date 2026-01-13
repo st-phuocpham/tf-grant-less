@@ -1,17 +1,17 @@
 {
     "aws_opensearchserverless_security_config": {
         "create": [
-            "opensearchserverless:CreateSecurityConfig"
+            "aoss:CreateSecurityConfig"
         ],
         "delete": [
-            "opensearchserverless:DeleteSecurityConfig"
+            "aoss:DeleteSecurityConfig"
         ],
         "put": [],
         "read": [
-            "opensearchserverless:GetSecurityConfig"
+            "aoss:GetSecurityConfig"
         ],
         "update": [
-            "opensearchserverless:UpdateSecurityConfig"
+            "aoss:UpdateSecurityConfig"
         ]
     }
 }

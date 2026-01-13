@@ -1,20 +1,20 @@
 {
     "aws_sesv2_email_identity": {
         "create": [
-            "sesv2:CreateEmailIdentity",
-            "sesv2:GetEmailIdentity"
+            "ses:CreateEmailIdentity",
+            "ses:GetEmailIdentity"
         ],
         "delete": [
-            "sesv2:DeleteEmailIdentity"
+            "ses:DeleteEmailIdentity"
         ],
         "put": [],
         "read": [
-            "sesv2:GetEmailIdentity"
+            "ses:GetEmailIdentity"
         ],
         "update": [
-            "sesv2:GetEmailIdentity",
-            "sesv2:PutEmailIdentityConfigurationSetAttributes",
-            "sesv2:PutEmailIdentityDkimSigningAttributes"
+            "ses:GetEmailIdentity",
+            "ses:PutEmailIdentityConfigurationSetAttributes",
+            "ses:PutEmailIdentityDkimSigningAttributes"
         ]
     }
 }

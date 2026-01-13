@@ -1,19 +1,19 @@
 {
     "aws_cloudhsm_v2_cluster": {
         "create": [
-            "cloudhsmv2:CreateCluster",
-            "cloudhsmv2:DescribeClusters"
+            "cloudhsm:CreateCluster",
+            "cloudhsm:DescribeClusters"
         ],
         "delete": [
-            "cloudhsmv2:DeleteCluster",
-            "cloudhsmv2:DescribeClusters"
+            "cloudhsm:DeleteCluster",
+            "cloudhsm:DescribeClusters"
         ],
         "put": [],
         "read": [
-            "cloudhsmv2:DescribeClusters"
+            "cloudhsm:DescribeClusters"
         ],
         "update": [
-            "cloudhsmv2:DescribeClusters"
+            "cloudhsm:DescribeClusters"
         ]
     }
 }

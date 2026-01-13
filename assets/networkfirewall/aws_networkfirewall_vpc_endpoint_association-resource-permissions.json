@@ -1,16 +1,16 @@
 {
     "aws_networkfirewall_vpc_endpoint_association": {
         "create": [
-            "networkfirewall:CreateVpcEndpointAssociation",
-            "networkfirewall:DescribeVpcEndpointAssociation"
+            "network-firewall:CreateVpcEndpointAssociation",
+            "network-firewall:DescribeVpcEndpointAssociation"
         ],
         "delete": [
-            "networkfirewall:DeleteVpcEndpointAssociation",
-            "networkfirewall:DescribeVpcEndpointAssociation"
+            "network-firewall:DeleteVpcEndpointAssociation",
+            "network-firewall:DescribeVpcEndpointAssociation"
         ],
         "put": [],
         "read": [
-            "networkfirewall:DescribeVpcEndpointAssociation"
+            "network-firewall:DescribeVpcEndpointAssociation"
         ],
         "update": []
     }

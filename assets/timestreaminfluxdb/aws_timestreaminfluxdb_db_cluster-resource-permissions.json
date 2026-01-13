@@ -1,20 +1,20 @@
 {
     "aws_timestreaminfluxdb_db_cluster": {
         "create": [
-            "timestreaminfluxdb:CreateDbCluster",
-            "timestreaminfluxdb:GetDbCluster"
+            "timestream-influxdb:CreateDbCluster",
+            "timestream-influxdb:GetDbCluster"
         ],
         "delete": [
-            "timestreaminfluxdb:DeleteDbCluster",
-            "timestreaminfluxdb:GetDbCluster"
+            "timestream-influxdb:DeleteDbCluster",
+            "timestream-influxdb:GetDbCluster"
         ],
         "put": [],
         "read": [
-            "timestreaminfluxdb:GetDbCluster"
+            "timestream-influxdb:GetDbCluster"
         ],
         "update": [
-            "timestreaminfluxdb:GetDbCluster",
-            "timestreaminfluxdb:UpdateDbCluster"
+            "timestream-influxdb:GetDbCluster",
+            "timestream-influxdb:UpdateDbCluster"
         ]
     }
 }

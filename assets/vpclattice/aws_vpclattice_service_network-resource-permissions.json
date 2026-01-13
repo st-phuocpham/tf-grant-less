@@ -1,19 +1,19 @@
 {
     "aws_vpclattice_service_network": {
         "create": [
-            "vpclattice:CreateServiceNetwork",
-            "vpclattice:GetServiceNetwork"
+            "vpc-lattice:CreateServiceNetwork",
+            "vpc-lattice:GetServiceNetwork"
         ],
         "delete": [
-            "vpclattice:DeleteServiceNetwork"
+            "vpc-lattice:DeleteServiceNetwork"
         ],
         "put": [],
         "read": [
-            "vpclattice:GetServiceNetwork"
+            "vpc-lattice:GetServiceNetwork"
         ],
         "update": [
-            "vpclattice:GetServiceNetwork",
-            "vpclattice:UpdateServiceNetwork"
+            "vpc-lattice:GetServiceNetwork",
+            "vpc-lattice:UpdateServiceNetwork"
         ]
     }
 }

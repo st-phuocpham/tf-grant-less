@@ -1,20 +1,20 @@
 {
     "aws_route53recoverycontrolconfig_routing_control": {
         "create": [
-            "route53recoverycontrolconfig:CreateRoutingControl",
-            "route53recoverycontrolconfig:DescribeRoutingControl"
+            "route53-recovery-control-config:CreateRoutingControl",
+            "route53-recovery-control-config:DescribeRoutingControl"
         ],
         "delete": [
-            "route53recoverycontrolconfig:DeleteRoutingControl",
-            "route53recoverycontrolconfig:DescribeRoutingControl"
+            "route53-recovery-control-config:DeleteRoutingControl",
+            "route53-recovery-control-config:DescribeRoutingControl"
         ],
         "put": [],
         "read": [
-            "route53recoverycontrolconfig:DescribeRoutingControl"
+            "route53-recovery-control-config:DescribeRoutingControl"
         ],
         "update": [
-            "route53recoverycontrolconfig:DescribeRoutingControl",
-            "route53recoverycontrolconfig:UpdateRoutingControl"
+            "route53-recovery-control-config:DescribeRoutingControl",
+            "route53-recovery-control-config:UpdateRoutingControl"
         ]
     }
 }

@@ -1,16 +1,16 @@
 {
     "aws_bedrockagentcore_code_interpreter": {
         "create": [
-            "bedrockagentcore:CreateCodeInterpreter",
-            "bedrockagentcore:GetCodeInterpreter"
+            "bedrock-agentcore:CreateCodeInterpreter",
+            "bedrock-agentcore:GetCodeInterpreter"
         ],
         "delete": [
-            "bedrockagentcore:DeleteCodeInterpreter",
-            "bedrockagentcore:GetCodeInterpreter"
+            "bedrock-agentcore:DeleteCodeInterpreter",
+            "bedrock-agentcore:GetCodeInterpreter"
         ],
         "put": [],
         "read": [
-            "bedrockagentcore:GetCodeInterpreter"
+            "bedrock-agentcore:GetCodeInterpreter"
         ],
         "update": []
     }

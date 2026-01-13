@@ -1,20 +1,20 @@
 {
     "aws_keyspaces_table": {
         "create": [
-            "keyspaces:CreateTable",
-            "keyspaces:GetTable"
+            "cassandra:CreateTable",
+            "cassandra:GetTable"
         ],
         "delete": [
-            "keyspaces:DeleteTable",
-            "keyspaces:GetTable"
+            "cassandra:DeleteTable",
+            "cassandra:GetTable"
         ],
         "put": [],
         "read": [
-            "keyspaces:GetTable"
+            "cassandra:GetTable"
         ],
         "update": [
-            "keyspaces:GetTable",
-            "keyspaces:UpdateTable"
+            "cassandra:GetTable",
+            "cassandra:UpdateTable"
         ]
     }
 }

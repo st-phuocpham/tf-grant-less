@@ -4,9 +4,9 @@
         "delete": [],
         "put": [],
         "read": [
-            "codestarconnections:GetConnection",
-            "codestarconnections:ListConnections",
-            "codestarconnections:ListTagsForResource"
+            "codestar-connections:GetConnection",
+            "codestar-connections:ListConnections",
+            "codestar-connections:ListTagsForResource"
         ],
         "update": []
     }
